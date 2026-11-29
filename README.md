@@ -4,22 +4,22 @@ A static website showing the **top 10 most-read articles on English Wikipedia to
 
 For each article the page shows:
 
-- the title, extract and thumbnail, plus a link to the article
+- the title, Wikipedia's short description and thumbnail, plus a link to the article
 - a short summary of recent events that explain the interest
-- **News**: links to news coverage
-- **Discourse**: links to Reddit threads and X posts about the topic
+- **News**: a swipeable row of 4 news articles
+- **Discourse**: a swipeable row of 4 embedded Reddit and X posts
 
 ## How it works
 
 ```
-Wikimedia Feed API ──► scripts/build_data.py ──► site/data/latest.json ──► site/ (static HTML/JS)
+Wikimedia Feed API ──► scripts/build_data.py ──► site/data/latest.json ──► Cloudflare Pages (site/)
                               │
                               └── Claude (claude-haiku-5-5) + web search, one request per article
 ```
 
-- **Rankings, extracts and thumbnails** come from the Wikimedia featured feed
+- **Rankings, descriptions and thumbnails** come from the Wikimedia featured feed
   (`api.wikimedia.org/feed/v1/wikipedia/en/featured/YYYY/MM/DD`). The feed for a given
-  day ranks articles by page views on the previous full day, so the page shows both dates.
+  day ranks articles by page views on the previous full day.
 - **Summaries and links** come from Claude with the web search tool. The script keeps
   only URLs that actually appeared in Claude's search results, so links are never
   invented. When nothing is found, the page offers Reddit / X / news search links instead.
@@ -27,12 +27,31 @@ Wikimedia Feed API ──► scripts/build_data.py ──► site/data/latest.js
   data is left untouched.
 - A dated copy of each day's data is kept in `site/data/archive/`.
 
-## Setup (GitHub Pages)
+## Setup (Cloudflare Pages + GitHub Actions)
 
-1. Add a repository secret `ANTHROPIC_API_KEY` (Settings → Secrets and variables → Actions).
-2. Enable Pages with source **GitHub Actions** (Settings → Pages).
-3. Run the **Update and deploy** workflow once from the Actions tab. After that it runs
-   daily at 05:41 UTC, commits the new data, and redeploys.
+The site is static and hosted on Cloudflare Pages. A GitHub Actions workflow
+(`.github/workflows/update.yml`) runs the research script once a day and commits
+the new `site/data/latest.json`; Cloudflare Pages sees that commit and redeploys.
+
+**1. Add the Anthropic API key to GitHub** (the script runs in GitHub Actions, so the
+key lives there, not in Cloudflare):
+Repository → Settings → Secrets and variables → Actions → New repository secret,
+named `ANTHROPIC_API_KEY`.
+
+**2. Connect the repository to Cloudflare Pages:**
+Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git, choose this
+repository, then use these build settings:
+
+| Setting | Value |
+|---|---|
+| Production branch | `main` |
+| Framework preset | None |
+| Build command | *(leave empty)* |
+| Build output directory | `site` |
+
+**3. Create the first day's data:** GitHub → Actions → **Update data** → Run workflow.
+After that it runs daily at 05:41 UTC. Each run commits new data to `main`, which
+triggers a Cloudflare Pages deployment.
 
 ## Running locally
 

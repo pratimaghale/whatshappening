@@ -1,27 +1,24 @@
-name: Update and deploy
+name: Update data
+
+# Runs the research script daily and commits site/data/latest.json.
+# Cloudflare Pages is connected to this repository and redeploys the site
+# automatically whenever that commit lands on the production branch.
 
 on:
   schedule:
     # Daily, after Wikimedia publishes the previous day's most-read list.
     - cron: "41 5 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["site/**", ".github/workflows/update.yml"]
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
-  group: update-and-deploy
+  group: update-data
   cancel-in-progress: false
 
 jobs:
   update:
-    # Only regenerate data on the schedule or a manual run; pushes just redeploy.
-    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -41,22 +38,3 @@ jobs:
           git add site/data
           git diff --cached --quiet || git commit -m "Update most-read data for $(date -u +%F)"
           git push
-
-  deploy:
-    needs: update
-    if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref }}
-      - run: git pull --ff-only || true
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-      - id: deployment
-        uses: actions/deploy-pages@v4
