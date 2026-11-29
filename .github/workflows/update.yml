@@ -1,14 +1,17 @@
 name: Update data
 
-# Runs the research script daily and commits site/data/latest.json.
-# Cloudflare is connected to this repository and redeploys the site
-# automatically whenever that commit lands on the production branch.
+# Runs the research script daily at noon Pacific time and commits
+# site/data/latest.json. Cloudflare is connected to this repository and
+# redeploys the site whenever that commit lands on the production branch.
 
 on:
   schedule:
-    # Daily, after Wikimedia publishes the previous day's most-read list.
-    - cron: "41 5 * * *"
-  workflow_dispatch:
+    # GitHub cron is UTC-only, and noon Pacific is 19:00 UTC in summer (PDT)
+    # but 20:00 UTC in winter (PST). Run at both; the "gate" step below lets
+    # only the first run at or after noon Pacific do the work each day.
+    - cron: "7 19 * * *"
+    - cron: "7 20 * * *"
+  workflow_dispatch: # manual runs always go ahead
 
 permissions:
   contents: write
@@ -21,20 +24,48 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    env:
+      TZ: America/Los_Angeles
     steps:
       - uses: actions/checkout@v4
+
+      - name: Gate on noon Pacific
+        id: gate
+        run: |
+          hour=$(date +%H)
+          today=$(date +%F)
+          built=$(python3 -c "import json; print(json.load(open('site/data/latest.json'))['date'])" 2>/dev/null || true)
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          elif [ "$hour" -lt 12 ]; then
+            echo "Before noon Pacific ($(date)); skipping."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          elif [ "$built" = "$today" ]; then
+            echo "Data for $today already built; skipping."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
         with:
           python-version: "3.12"
-      - run: pip install -r requirements.txt
+
+      - if: steps.gate.outputs.run == 'true'
+        run: pip install -r requirements.txt
+
       - name: Build data
+        if: steps.gate.outputs.run == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python scripts/build_data.py
+
       - name: Commit data
+        if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data
-          git diff --cached --quiet || git commit -m "Update most-read data for $(date -u +%F)"
+          git diff --cached --quiet || git commit -m "Update most-read data for $(date +%F)"
           git push

@@ -6,5 +6,8 @@
   // Static site only: serve everything in ./site, no Worker script needed.
   "assets": {
     "directory": "./site"
-  }
+  },
+  // Lets Workers Builds create Previews for non-production branches
+  // (it runs `npx wrangler preview`, which requires this block; empty is fine).
+  "previews": {}
 }

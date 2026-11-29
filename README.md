@@ -1,4 +1,4 @@
-# What's Happening
+# What's Happening Today
 
 A static website showing the **top 10 most-read articles on English Wikipedia today**, and why people are reading them.
 
@@ -7,7 +7,7 @@ For each article the page shows:
 - the title, Wikipedia's short description and thumbnail, plus a link to the article
 - a short summary of recent events that explain the interest
 - **News**: a swipeable row of 4 news articles
-- **Discourse**: a swipeable row of 4 embedded Reddit and X posts
+- **Discourse**: a swipeable row of 4 embedded X posts
 
 ## How it works
 
@@ -22,7 +22,9 @@ Wikimedia Feed API ──► scripts/build_data.py ──► site/data/latest.js
   day ranks articles by page views on the previous full day.
 - **Summaries and links** come from Claude with the web search tool. The script keeps
   only URLs that actually appeared in Claude's search results, so links are never
-  invented. When nothing is found, the page offers Reddit / X / news search links instead.
+  invented. When nothing is found, the page offers X and news search links instead.
+- Reddit is excluded everywhere, because it blocks embedding and much automated traffic.
+- Dates use Pacific time (`America/Los_Angeles`), and articles are numbered 1–10 in order.
 - One article failing does not fail the run; if *every* article fails, the existing
   data is left untouched.
 - A dated copy of each day's data is kept in `site/data/archive/`.
@@ -51,7 +53,9 @@ repository. Use these settings:
 | Deploy command | `npx wrangler deploy` |
 
 **3. Create the first day's data:** GitHub → Actions → **Update data** → Run workflow.
-After that it runs daily at 05:41 UTC. Each run commits new data to `main`, which
+After that it runs daily at noon Pacific time (GitHub's schedule is UTC-only, so the
+workflow is scheduled at both 19:07 and 20:07 UTC and a check skips whichever run is
+not the first one at or after noon Pacific). Each run commits new data to `main`, which
 triggers a Cloudflare deployment.
 
 ## Running locally

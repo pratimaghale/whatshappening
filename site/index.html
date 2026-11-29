@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>What's Happening</title>
+  <title>What's Happening Today</title>
   <meta name="description" content="The ten most-read articles on English Wikipedia today, and why people are reading them.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,7 +21,7 @@
 
   <header class="masthead">
     <div class="wrap">
-      <h1>What's Happening</h1>
+      <h1>What's Happening Today</h1>
       <p class="tagline">The 10 most-read articles on English Wikipedia today, and why they're trending.</p>
       <p class="today-date"><time id="today"></time></p>
     </div>
@@ -40,6 +40,7 @@
       follow the sources to check.
     </p>
     <p id="generated"></p>
+    <p>Source code on <a href="https://github.com/pratimaghale/whatshappening">GitHub</a>.</p>
   </footer>
 
   <template id="article-tpl">
@@ -57,7 +58,7 @@
       </div>
 
       <section class="why">
-        <h3>Why people are reading it</h3>
+        <h3>Why people are interested</h3>
         <p class="summary"></p>
       </section>
 
@@ -83,7 +84,7 @@
             <button type="button" class="nav next" aria-label="Next posts">→</button>
           </div>
         </div>
-        <div class="carousel" tabindex="0" aria-label="Posts on Reddit and X">
+        <div class="carousel" tabindex="0" aria-label="Posts on X">
           <div class="track"></div>
         </div>
         <p class="browse"></p>
