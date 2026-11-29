@@ -89,9 +89,9 @@ h1 {
   font-family: var(--display);
   font-weight: 900;
   font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 144;
-  /* About 30% smaller than before. The title is ~10.6x its font size wide,
-     so these bounds keep it on one line from 320px phones up. */
-  font-size: clamp(26px, 7vw, 52px);
+  /* 15% larger than the previous clamp(26px, 7vw, 52px). "What's Happening"
+     fits on one line at these sizes from 320px phones up. */
+  font-size: clamp(30px, 8.05vw, 60px);
   line-height: 1;
   letter-spacing: -.025em;
   white-space: nowrap;

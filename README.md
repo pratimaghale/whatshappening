@@ -1,4 +1,4 @@
-# What's Happening Today
+# What's Happening
 
 A static website showing the **top 10 most-read articles on English Wikipedia today**, and why people are reading them.
 
