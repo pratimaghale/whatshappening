@@ -14,7 +14,7 @@ For each article the page shows:
 ```
 Wikimedia Feed API ──► scripts/build_data.py ──► site/data/latest.json ──► site/ (static HTML/JS)
                               │
-                              └── Claude (claude-opus-5-5) + web search, one request per article
+                              └── Claude (claude-haiku-5-5) + web search, one request per article
 ```
 
 - **Rankings, extracts and thumbnails** come from the Wikimedia featured feed

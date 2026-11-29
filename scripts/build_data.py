@@ -30,7 +30,7 @@ import anthropic
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "site" / "data"
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-haiku-5-5"
 TOP_N = 10
 MAX_WORKERS = 5
 MAX_CONTINUATIONS = 5
@@ -259,18 +259,20 @@ def run_turn(client: anthropic.Anthropic, messages: list[dict]):
 
     Returns the final response and the turn's full content (all resumed parts).
     """
-    tools = [{"type": "web_search_20260209", "name": "web_search", "max_uses": 10}]
+    # Haiku uses the basic web search tool; the dynamic-filtering version
+    # (web_search_20260209) is for Opus, Sonnet and Fable models.
+    tools = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 10}]
     content: list = []
     response = None
     for _ in range(MAX_CONTINUATIONS + 1):
         turn = messages + ([{"role": "assistant", "content": content}] if content else [])
-        with client.beta.messages.stream(
+        # Haiku has no server-side refusal fallback, so this is a plain request;
+        # a declined article is caught by the refusal check below.
+        with client.messages.stream(
             model=MODEL,
             max_tokens=32000,
             system=SYSTEM_PROMPT,
             output_config={"effort": "medium"},
-            betas=["server-side-fallback-2026-07-01"],
-            fallbacks="default",
             tools=tools,
             messages=turn,
         ) as stream:

@@ -111,7 +111,7 @@ def _client(responses, calls):
         calls.append(kw)
         return _FakeStream(next(it))
 
-    return _ns(beta=_ns(messages=_ns(stream=stream)))
+    return _ns(messages=_ns(stream=stream))
 
 
 NEWS = [f"https://outlet{i}.example/story" for i in range(4)]
@@ -129,7 +129,8 @@ def test_research_resumes_pause_turn_and_skips_topup_when_enough():
     assert len(out["news"]) == 4 and len(out["discourse"]) == 4
     assert [d["platform"] for d in out["discourse"]] == ["Reddit", "X", "X", "Reddit"]
     assert len(calls) == 2 and calls[1]["messages"][-1]["role"] == "assistant"
-    assert calls[0]["model"] == "claude-opus-5-5" and calls[0]["fallbacks"] == "default"
+    assert calls[0]["model"] == "claude-haiku-5-5" and "fallbacks" not in calls[0]
+    assert calls[0]["tools"][0]["type"] == "web_search_20250305"
 
 
 def test_research_tops_up_short_lists():
