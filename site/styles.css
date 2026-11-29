@@ -3,7 +3,7 @@
   --paper-2: #fdf6e6;
   --ink: #2a1d16;
   --muted: #6f5a4a;
-  --tomato: #d4472a;
+  --tomato: #d4472a; /* accent: rank numbers only */
   --mustard: #e8b23c;
   --highlight: rgba(232, 178, 60, .45);
   --line: rgba(42, 29, 22, .18);
@@ -68,13 +68,13 @@ body::before {
 :root[data-theme="dark"] body::before { mix-blend-mode: screen; }
 .masthead, main, .footer { position: relative; z-index: 1; }
 
-a { color: var(--ink); text-decoration-color: var(--tomato); text-underline-offset: 3px; }
-a:hover { color: var(--tomato); }
+a { color: var(--ink); text-decoration-color: var(--muted); text-underline-offset: 3px; }
+a:hover { text-decoration-color: currentColor; }
 
 .wrap { max-width: 860px; margin: 0 auto; padding: 0 16px; }
 
 /* ---------- Masthead ---------- */
-.masthead { padding: 56px 0 24px; text-align: center; }
+.masthead { padding: 48px 0 20px; text-align: center; }
 .masthead .wrap { position: relative; }
 
 h1 {
@@ -82,31 +82,25 @@ h1 {
   font-family: var(--display);
   font-weight: 900;
   font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 144;
-  /* One line at every width: the title is ~10.6x its font size wide, so
-     scale with the viewport (minus the 16px gutters) and cap at the column. */
-  font-size: min(74px, calc((100vw - 32px) / 11));
+  /* About 30% smaller than before. The title is ~10.6x its font size wide,
+     so these bounds keep it on one line from 320px phones up. */
+  font-size: clamp(26px, 7vw, 52px);
   line-height: 1;
   letter-spacing: -.025em;
   white-space: nowrap;
 }
 .tagline {
-  margin: 30px auto 14px;
-  max-width: 32em;
-  font-size: 20px;
+  margin: 12px 0 6px;
+  font-size: 1rem;
+  line-height: 1.4;
   color: var(--muted);
 }
-.update-note {
-  margin: 6px 0 0;
-  font: 400 12px/1.4 var(--sans);
-  color: var(--muted);
-}
-.today-date {
+.dateline {
   margin: 0;
-  font: 600 13px/1 var(--sans);
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: var(--tomato);
+  font: 400 .9rem/1.4 var(--sans);
+  color: var(--muted);
 }
+.dateline time { white-space: nowrap; }
 
 .status {
   margin: 56px 0;
@@ -134,29 +128,19 @@ h1 {
 
 .head {
   display: grid;
-  grid-template-columns: 64px 1fr auto;
-  gap: 0 22px;
+  grid-template-columns: 40px 1fr auto;
+  gap: 0 18px;
   align-items: start;
 }
 
-.rank {
-  position: relative;
-  display: grid;
-  place-items: center;
-  width: 56px;
-  height: 56px;
-}
-.rank::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border: 2.5px solid var(--tomato);
-  border-radius: 50% 46% 52% 48%;
-  filter: url(#wobble);
-}
+/* Plain coral numeral, vertically centred on the title's first line: it gets
+   the same top offset and line height as the title, so both share a line box. */
+.article { --title-size: 38px; }
+.rank { padding-top: 2px; text-align: right; }
 .rank-num {
-  font: 800 26px/1 var(--display);
-  font-variation-settings: "SOFT" 100, "WONK" 1;
+  display: block;
+  font: 600 1.95rem/calc(var(--title-size) * 1.05) var(--display);
+  font-variant-numeric: lining-nums;
   color: var(--tomato);
 }
 
@@ -166,17 +150,17 @@ h2 {
   font-family: var(--display);
   font-weight: 800;
   font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 72;
-  font-size: 38px;
+  font-size: var(--title-size);
   line-height: 1.05;
   letter-spacing: -.015em;
 }
 h2 a { color: inherit; text-decoration: none; }
-h2 a:hover { color: var(--tomato); }
+h2 a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 
 .description { margin: 0 0 8px; font-style: italic; color: var(--muted); }
 .wiki-link {
   font: 600 14px/1.2 var(--sans);
-  color: var(--tomato);
+  color: var(--ink);
   text-decoration: none;
 }
 .wiki-link:hover { text-decoration: underline; }
@@ -194,7 +178,7 @@ h2 a:hover { color: var(--tomato); }
 .thumb[hidden] { display: none; }
 
 /* Everything below the headline lines up with the title. */
-.why, .block { margin-left: 86px; }
+.why, .block { margin-left: 58px; }
 
 h3 {
   margin: 0;
@@ -203,7 +187,7 @@ h3 {
   text-transform: uppercase;
 }
 .why { margin-top: 26px; }
-.why h3 { margin-bottom: 8px; color: var(--tomato); }
+.why h3 { margin-bottom: 8px; color: var(--muted); }
 .why p { margin: 0; font-size: 19px; line-height: 1.6; }
 
 /* ---------- Carousels ---------- */
@@ -232,7 +216,7 @@ h3 {
   font: 500 18px/1 var(--sans);
   cursor: pointer;
 }
-.nav:hover:not(:disabled) { color: var(--tomato); border-color: var(--tomato); }
+.nav:hover:not(:disabled) { background: var(--paper-2); }
 .nav:disabled { opacity: .3; cursor: default; }
 
 .carousel {
@@ -246,7 +230,7 @@ h3 {
   scroll-padding: 0 8px;
 }
 .carousel::-webkit-scrollbar { display: none; }
-.carousel:focus-visible { outline: 2px dashed var(--tomato); outline-offset: 2px; }
+.carousel:focus-visible { outline: 2px dashed var(--muted); outline-offset: 2px; }
 .track { display: flex; gap: 16px; width: max-content; }
 
 /* News tiles: index cards. */
@@ -267,12 +251,12 @@ h3 {
   text-decoration: none;
   transition: border-color .15s ease, transform .15s ease;
 }
-.news a.card:hover { border-color: var(--tomato); transform: translateY(-2px); }
+.news a.card:hover { border-color: var(--muted); transform: translateY(-2px); }
 .news .source {
   font: 600 12px/1.2 var(--sans);
   letter-spacing: .06em;
   text-transform: uppercase;
-  color: var(--tomato);
+  color: var(--muted);
 }
 .news .headline { font-size: 18px; font-weight: 600; line-height: 1.3; }
 .news .date { margin-top: auto; padding-top: 6px; font: 400 13px/1.2 var(--sans); color: var(--muted); }
@@ -308,7 +292,7 @@ h3 {
 }
 .post .who strong { color: var(--ink); font-weight: 600; }
 .post p { margin: 0; font: 500 16px/1.4 var(--display); }
-.post .open { margin-top: auto; font: 600 13px/1 var(--sans); color: var(--tomato); text-decoration: none; }
+.post .open { margin-top: auto; font: 600 13px/1 var(--sans); color: var(--ink); text-decoration: none; }
 .post .open:hover { text-decoration: underline; }
 
 .browse { margin: 6px 0 0; font: 400 14px/1.4 var(--sans); color: var(--muted); }
@@ -330,11 +314,9 @@ h3 {
 @media (max-width: 640px) {
   body { font-size: 17px; }
   .masthead { padding-top: 40px; }
-  .tagline { font-size: 17px; }
-  .head { grid-template-columns: 1fr auto; gap: 10px 14px; }
-  .rank { grid-column: 1 / -1; width: 46px; height: 46px; }
-  .rank-num { font-size: 22px; }
-  h2 { font-size: 28px; }
+  .article { --title-size: 28px; }
+  .head { grid-template-columns: 28px 1fr auto; gap: 0 10px; }
+  .rank-num { font-size: 1.69rem; }
   .thumb-wrap { width: 88px; height: 88px; }
   .why, .block { margin-left: 0; }
   .why p { font-size: 18px; }

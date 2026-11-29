@@ -11,20 +11,11 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Filter that gives the rank circles a hand-drawn edge. -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <filter id="wobble">
-      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="3" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3"/>
-    </filter>
-  </svg>
-
   <header class="masthead">
     <div class="wrap">
       <h1>What's Happening Today</h1>
-      <p class="tagline">The 10 most-read articles on English Wikipedia today, and why they're trending.</p>
-      <p class="today-date"><time id="today"></time></p>
-      <p class="update-note">Updated every day at noon Pacific Time</p>
+      <p class="tagline">Top 10 on English Wikipedia today, and why they're trending.</p>
+      <p class="dateline"><time id="today"></time></p>
     </div>
   </header>
 
