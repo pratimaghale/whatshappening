@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What's Happening</title>
+  <meta name="description" content="The ten most-read articles on English Wikipedia today, and why people are reading them.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..900,100,1;1,9..144,400,100,1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Filter that gives the rank circles a hand-drawn edge. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="wobble">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3"/>
+    </filter>
+  </svg>
+
+  <header class="masthead">
+    <div class="wrap">
+      <h1>What's Happening</h1>
+      <p class="tagline">The 10 most-read articles on English Wikipedia today, and why they're trending.</p>
+      <p class="today-date"><time id="today"></time></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p id="status" class="status" role="status">Loading today's list…</p>
+    <ol id="articles" class="articles" hidden></ol>
+  </main>
+
+  <footer class="wrap footer">
+    <p>
+      Rankings, descriptions and pictures from the
+      <a href="https://api.wikimedia.org/wiki/Feed_API">Wikimedia Feed API</a>.
+      Summaries and links are gathered by Claude using web search and may contain mistakes —
+      follow the sources to check.
+    </p>
+    <p id="generated"></p>
+  </footer>
+
+  <template id="article-tpl">
+    <li class="article">
+      <div class="head">
+        <span class="rank"><span class="rank-num"></span></span>
+        <div class="head-text">
+          <h2><a class="title" target="_blank" rel="noopener"></a></h2>
+          <p class="description"></p>
+          <a class="wiki-link" target="_blank" rel="noopener">Read more on Wikipedia <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="thumb-wrap">
+          <img class="thumb" alt="" loading="lazy" decoding="async">
+        </div>
+      </div>
+
+      <section class="why">
+        <h3>Why people are reading it</h3>
+        <p class="summary"></p>
+      </section>
+
+      <section class="block news-block">
+        <div class="carousel-head">
+          <h3>News</h3>
+          <div class="carousel-nav">
+            <button type="button" class="nav prev" aria-label="Previous news stories">←</button>
+            <button type="button" class="nav next" aria-label="Next news stories">→</button>
+          </div>
+        </div>
+        <div class="carousel" tabindex="0" aria-label="News coverage">
+          <ul class="track news"></ul>
+        </div>
+        <p class="browse"></p>
+      </section>
+
+      <section class="block discourse-block">
+        <div class="carousel-head">
+          <h3>Discourse</h3>
+          <div class="carousel-nav">
+            <button type="button" class="nav prev" aria-label="Previous posts">←</button>
+            <button type="button" class="nav next" aria-label="Next posts">→</button>
+          </div>
+        </div>
+        <div class="carousel" tabindex="0" aria-label="Posts on Reddit and X">
+          <div class="track"></div>
+        </div>
+        <p class="browse"></p>
+      </section>
+
+      <svg class="divider" viewBox="0 0 400 20" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M2 10 Q 12 2, 22 10 T 42 10 T 62 10 T 82 10 T 102 10 T 122 10 T 142 10 T 162 10 T 182 10 T 202 10 T 222 10 T 242 10 T 262 10 T 282 10 T 302 10 T 322 10 T 342 10 T 362 10 T 382 10 T 398 10"/>
+      </svg>
+    </li>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
