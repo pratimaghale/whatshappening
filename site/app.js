@@ -91,9 +91,8 @@
     var slide = el("div", "slide");
     var bq = el("blockquote", "post " + info.kind);
     var who = el("div", "who");
-    who.append(el("span", "badge", info.kind === "reddit" ? "r/" : "𝕏"));
+    who.append(el("span", "badge", info.kind === "reddit" ? "Reddit" : "X"));
     who.append(el("strong", null, info.who));
-    who.append(info.kind === "reddit" ? " on Reddit" : " on X");
     bq.append(who);
     bq.append(el("p", null, item.title || "View post"));
 
@@ -199,7 +198,7 @@
 
   function renderArticle(tpl, a) {
     var node = tpl.content.firstElementChild.cloneNode(true);
-    $(".rank", node).textContent = "No. " + a.rank;
+    $(".rank", node).textContent = a.rank;
 
     var wiki = (safeUrl(a.url) || new URL("https://en.wikipedia.org/")).href;
     var title = $(".title", node);

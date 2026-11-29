@@ -7,18 +7,18 @@
   <meta name="description" content="The ten most-read articles on English Wikipedia today, and why people are reading them.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="masthead">
     <div class="wrap">
-      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Top 10 on English Wikipedia</p>
       <h1>What's Happening</h1>
-      <p class="dateline">
+      <p class="tagline">The ten most-read articles on English Wikipedia, and why people are reading them</p>
+      <div class="dateline">
         <time id="today"></time>
         <span id="views-note"></span>
-      </p>
+      </div>
     </div>
   </header>
 
@@ -40,14 +40,14 @@
   <template id="article-tpl">
     <li class="article">
       <div class="head">
-        <div class="thumb-wrap">
-          <img class="thumb" alt="" loading="lazy" decoding="async">
-        </div>
+        <span class="rank" aria-hidden="true"></span>
         <div class="head-text">
-          <span class="rank"></span>
           <h2><a class="title" target="_blank" rel="noopener"></a></h2>
           <p class="description"></p>
           <a class="wiki-link" target="_blank" rel="noopener">Read more on Wikipedia <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="thumb-wrap">
+          <img class="thumb" alt="" loading="lazy" decoding="async">
         </div>
       </div>
 
