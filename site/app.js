@@ -3,7 +3,7 @@
 
   var DATA_URL = "data/latest.json";
   var X_WIDGETS = "https://platform.twitter.com/widgets.js";
-  var REDDIT_WIDGETS = "https://embed.reddit.com/widgets.js";
+  var TIME_ZONE = "America/Los_Angeles"; // Pacific time, for every date shown
   var MAX_TILES = 4;
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
@@ -21,6 +21,14 @@
     var d = new Date(parts[0], parts[1] - 1, parts[2]);
     if (isNaN(d)) return "";
     return d.toLocaleDateString(undefined, opts || { weekday: "long", year: "numeric", month: "long", day: "numeric" });
+  }
+
+  // Today's calendar date in Pacific time, as YYYY-MM-DD.
+  function pacificToday() {
+    var parts = new Intl.DateTimeFormat("en-CA", { timeZone: TIME_ZONE, year: "numeric", month: "2-digit", day: "2-digit" })
+      .formatToParts(new Date());
+    var get = function (t) { return parts.find(function (p) { return p.type === t; }).value; };
+    return get("year") + "-" + get("month") + "-" + get("day");
   }
 
   function safeUrl(url) {
@@ -64,7 +72,7 @@
     if (!valid.length) {
       $(".carousel", section).hidden = true;
       $(".carousel-nav", section).hidden = true;
-      browse.append("No news links found. ");
+      browse.append("No news coverage was found. ");
     }
     if (s.news && safeUrl(s.news)) browse.append(link(s.news, valid.length ? "More news coverage →" : "Search news →"));
     if (valid.length) setupCarousel(section);
@@ -77,9 +85,6 @@
     if (!u) return null;
     var host = u.hostname.replace(/^(www|old|new)\./, "");
     var path = u.pathname.split("/").filter(Boolean);
-    if (/(^|\.)reddit\.com$/.test(host) && path[0] === "r" && path[2] === "comments") {
-      return { kind: "reddit", url: "https://www.reddit.com" + u.pathname, who: "r/" + path[1] };
-    }
     if (/^(x|twitter)\.com$/.test(host) && path[1] === "status") {
       // X's embed script expects twitter.com status URLs.
       return { kind: "x", url: "https://twitter.com/" + path[0] + "/status/" + path[2], who: "@" + path[0], href: u.href };
@@ -91,26 +96,18 @@
     var slide = el("div", "slide");
     var bq = el("blockquote", "post " + info.kind);
     var who = el("div", "who");
-    who.append(el("span", "badge", info.kind === "reddit" ? "Reddit" : "X"));
+    who.append(el("span", "badge", "X"));
     who.append(el("strong", null, info.who));
     bq.append(who);
     bq.append(el("p", null, item.title || "View post"));
 
-    if (info.kind === "x") {
-      bq.classList.add("twitter-tweet");
-      bq.setAttribute("data-dnt", "true");
-      bq.setAttribute("data-conversation", "none");
-      bq.setAttribute("data-width", "340");
-      if (isDark()) bq.setAttribute("data-theme", "dark");
-      // widgets.js reads the last link in the blockquote as the post URL.
-      bq.append(link(info.url, "View on X →", "open"));
-    } else {
-      bq.classList.add("reddit-embed-bq");
-      bq.setAttribute("data-embed-height", "360");
-      bq.setAttribute("data-embed-showmedia", "true");
-      if (isDark()) bq.setAttribute("data-embed-theme", "dark");
-      bq.append(link(info.url, "View on Reddit →", "open"));
-    }
+    bq.classList.add("twitter-tweet");
+    bq.setAttribute("data-dnt", "true");
+    bq.setAttribute("data-conversation", "none");
+    bq.setAttribute("data-width", "340");
+    if (isDark()) bq.setAttribute("data-theme", "dark");
+    // widgets.js reads the last link in the blockquote as the post URL.
+    bq.append(link(info.url, "View on X →", "open"));
     slide.append(bq);
     return slide;
   }
@@ -157,12 +154,8 @@
     if (!posts.length) {
       $(".carousel", section).hidden = true;
       $(".carousel-nav", section).hidden = true;
-      browse.append("No posts found. ");
     }
-    browse.append(posts.length ? "See more on " : "Browse ");
-    if (s.reddit) browse.append(link(s.reddit, "Reddit"));
-    if (s.reddit && s.x) browse.append(" · ");
-    if (s.x) browse.append(link(s.x, "X"));
+    if (s.x) browse.append(link(s.x, posts.length ? "See more on X →" : "Browse posts on X →"));
     if (posts.length) setupCarousel(section);
     return posts.length;
   }
@@ -173,13 +166,11 @@
   function loadEmbedScripts() {
     if (embedsLoaded) return;
     embedsLoaded = true;
-    [X_WIDGETS, REDDIT_WIDGETS].forEach(function (src) {
-      var sc = document.createElement("script");
-      sc.src = src;
-      sc.async = true;
-      sc.charset = "utf-8";
-      document.body.append(sc);
-    });
+    var sc = document.createElement("script");
+    sc.src = X_WIDGETS;
+    sc.async = true;
+    sc.charset = "utf-8";
+    document.body.append(sc);
   }
 
   function watchForEmbeds(sections) {
@@ -196,9 +187,10 @@
 
   /* ---------- Article ---------- */
 
-  function renderArticle(tpl, a) {
+  function renderArticle(tpl, a, position) {
     var node = tpl.content.firstElementChild.cloneNode(true);
-    $(".rank-num", node).textContent = a.rank;
+    // Number by position (1, 2, 3...) rather than trusting the stored rank.
+    $(".rank-num", node).textContent = position;
 
     var wiki = (safeUrl(a.url) || new URL("https://en.wikipedia.org/")).href;
     var title = $(".title", node);
@@ -231,7 +223,7 @@
     s.hidden = false;
   }
 
-  $("#today").textContent = formatDate(new Date().toISOString().slice(0, 10));
+  $("#today").textContent = formatDate(pacificToday());
 
   fetch(DATA_URL, { cache: "no-cache" })
     .then(function (r) {
@@ -244,14 +236,19 @@
       $("#today").textContent = formatDate(data.date);
       $("#today").dateTime = data.date;
       if (data.generated_at) {
-        $("#generated").textContent = "Last updated " + new Date(data.generated_at).toLocaleString();
+        try {
+          $("#generated").textContent = "Last updated " + new Date(data.generated_at).toLocaleString(undefined, {
+            timeZone: TIME_ZONE, month: "short", day: "numeric", year: "numeric",
+            hour: "numeric", minute: "2-digit", timeZoneName: "short"
+          });
+        } catch (e) { /* a formatting problem must never hide the list */ }
       }
 
       var tpl = $("#article-tpl");
       var list = $("#articles");
       var withPosts = [];
-      data.articles.forEach(function (a) {
-        var node = renderArticle(tpl, a);
+      data.articles.forEach(function (a, i) {
+        var node = renderArticle(tpl, a, i + 1);
         list.append(node);
         // Carousel setup measures layout, so render it once the card is in the DOM.
         renderNews($(".news-block", node), a.news, a);

@@ -17,15 +17,13 @@ def test_clean_links_keeps_only_seen_urls_and_splits_social():
     seen = {bd.normalize_url(u) for u in [
         "https://www.bbc.com/news/1",
         "https://www.reddit.com/r/news/comments/abc/x/",
-        "https://www.reddit.com/r/news/",
         "https://x.com/someone/status/123",
         "https://x.com/someone",
     ]}
     items = [
         {"url": "https://bbc.com/news/1", "title": "BBC", "source": "BBC"},
         {"url": "https://made-up.example/news", "title": "Invented"},
-        {"url": "https://www.reddit.com/r/news/comments/abc/x", "title": "Thread"},
-        {"url": "https://www.reddit.com/r/news/", "title": "Subreddit page"},
+        {"url": "https://www.reddit.com/r/news/comments/abc/x", "title": "Reddit thread"},
         {"url": "https://x.com/someone", "title": "Profile page"},
         {"url": "javascript:alert(1)", "title": "bad"},
     ]
@@ -33,7 +31,8 @@ def test_clean_links_keeps_only_seen_urls_and_splits_social():
     assert [n["title"] for n in news] == ["BBC"]
     social = bd.clean_links(items + [{"url": "https://x.com/someone/status/123", "title": "Post"}],
                             seen, ("title", "platform"), discourse=True)
-    assert [(s["title"], s["platform"]) for s in social] == [("Thread", "Reddit"), ("Post", "X")]
+    # Reddit is excluded everywhere; only individual X posts count as discourse.
+    assert [(s["title"], s["platform"]) for s in social] == [("Post", "X")]
 
 
 def test_article_record_maps_feed_fields():
@@ -51,7 +50,8 @@ def test_article_record_maps_feed_fields():
 
 def test_main_end_to_end_with_fakes(tmp_path, monkeypatch):
     feed = {"mostread": {"date": "2026-11-28Z", "articles": [
-        {"rank": i, "views": 1000 - i, "title": f"T{i}", "titles": {"normalized": f"T {i}"},
+        # Wikimedia's ranks have gaps where it filtered pages out.
+        {"rank": i + i // 3, "views": 1000 - i, "title": f"T{i}", "titles": {"normalized": f"T {i}"},
          "extract": "e", "content_urls": {"desktop": {"page": f"https://en.wikipedia.org/wiki/T{i}"}}}
         for i in range(12, 0, -1)
     ]}}
@@ -67,9 +67,11 @@ def test_main_end_to_end_with_fakes(tmp_path, monkeypatch):
     assert bd.main(["--date", "2026-11-29", "--out", str(tmp_path)]) == 0
     data = json.loads((tmp_path / "latest.json").read_text())
     assert data["date"] == "2026-11-29" and data["views_date"] == "2026-11-28"
-    assert [a["rank"] for a in data["articles"]] == list(range(1, 11))
+    assert [a["rank"] for a in data["articles"]] == list(range(1, 11))  # renumbered 1-10
+    assert [a["title"] for a in data["articles"]] == [f"T {i}" for i in range(1, 11)]  # order kept
     assert data["articles"][1]["summary"] is None  # failure is isolated
-    assert data["articles"][0]["search_links"]["reddit"].startswith("https://www.reddit.com/search/")
+    assert "reddit" not in data["articles"][0]["search_links"]
+    assert data["articles"][0]["search_links"]["x"].startswith("https://x.com/search")
     assert (tmp_path / "archive" / "2026-11-29.json").exists()
 
 
@@ -115,8 +117,8 @@ def _client(responses, calls):
 
 
 NEWS = [f"https://outlet{i}.example/story" for i in range(4)]
-POSTS = ["https://www.reddit.com/r/movies/comments/1/foo/", "https://x.com/a/status/1",
-         "https://x.com/b/status/2", "https://www.reddit.com/r/films/comments/2/bar/"]
+POSTS = ["https://x.com/a/status/1", "https://x.com/b/status/2",
+         "https://twitter.com/c/status/3", "https://x.com/d/status/4"]
 ARTICLE = {"title": "Foo", "description": "", "extract": "x", "views": 5, "rank": 1}
 
 
@@ -127,7 +129,7 @@ def test_research_resumes_pause_turn_and_skips_topup_when_enough():
     out = bd.research(_client([paused, done], calls), dict(ARTICLE), "2026-11-28")
     assert out["summary"] == "Foo released a film."
     assert len(out["news"]) == 4 and len(out["discourse"]) == 4
-    assert [d["platform"] for d in out["discourse"]] == ["Reddit", "X", "X", "Reddit"]
+    assert [d["platform"] for d in out["discourse"]] == ["X", "X", "X", "X"]
     assert len(calls) == 2 and calls[1]["messages"][-1]["role"] == "assistant"
     assert calls[0]["model"] == "claude-haiku-5-5" and "fallbacks" not in calls[0]
     assert calls[0]["tools"][0]["type"] == "web_search_20250305"
@@ -146,3 +148,16 @@ def test_research_tops_up_short_lists():
     assert "Search again" in followup[-1]["content"]
     assert [n["url"] for n in out["news"]] == NEWS  # merged, deduplicated
     assert len(out["discourse"]) == 4
+
+
+def test_reddit_links_never_used_as_news():
+    seen = {bd.normalize_url("https://www.reddit.com/r/news/comments/1/x/"),
+            bd.normalize_url("https://apnews.com/a")}
+    items = [{"url": "https://www.reddit.com/r/news/comments/1/x/", "title": "r"},
+             {"url": "https://apnews.com/a", "title": "AP"}]
+    assert [n["title"] for n in bd.clean_links(items, seen, ("title",), discourse=False)] == ["AP"]
+
+
+def test_prompt_forbids_first_person_and_reddit_discourse():
+    assert "Never refer to yourself" in bd.SYSTEM_PROMPT
+    assert "never Reddit" in bd.SYSTEM_PROMPT

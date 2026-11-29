@@ -3,7 +3,7 @@
 1. Fetches the top 10 most-read articles on English Wikipedia from the
    Wikimedia featured-content feed.
 2. For each article, asks Claude (with the web search tool) why people are
-   reading it, and collects links to news coverage and to Reddit / X posts.
+   reading it, and collects links to news coverage and to X posts.
 3. Writes everything to site/data/latest.json (plus a dated copy in
    site/data/archive/) for the static front end to render.
 
@@ -24,6 +24,7 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import anthropic
 
@@ -37,6 +38,7 @@ MAX_CONTINUATIONS = 5
 MIN_LINKS = 4
 MAX_LINKS = 4
 USER_AGENT = "whatshappening/1.0 (https://github.com/pratimaghale/whatshappening)"
+PACIFIC = ZoneInfo("America/Los_Angeles")
 FEED_URL = "https://api.wikimedia.org/feed/v1/wikipedia/en/featured/{y}/{m:02d}/{d:02d}"
 
 log = logging.getLogger("build_data")
@@ -50,17 +52,17 @@ deaths, anniversaries, sports results, viral moments, holidays and so on.
 
 Search for:
 - recent news coverage of the topic from reputable outlets;
-- discussion of the topic on Reddit (reddit.com) and X (x.com / twitter.com).
+- discussion of the topic on X (x.com / twitter.com).
 
 Then reply with ONLY a JSON object, no other prose, of this shape:
 
 {
-  "summary": "2-4 sentences, plain text, on what happened recently and why people are likely reading the article. If you found no clear trigger, say so and give the most plausible reason.",
+  "summary": "2-4 sentences, plain text, on what happened recently and why people are likely reading the article.",
   "news": [
     {"title": "headline", "url": "https://...", "source": "outlet name", "date": "YYYY-MM-DD or empty"}
   ],
   "discourse": [
-    {"title": "post or thread title", "url": "https://...", "platform": "Reddit or X"}
+    {"title": "short description of the post", "url": "https://x.com/<user>/status/<id>", "platform": "X"}
   ]
 }
 
@@ -69,13 +71,18 @@ Rules:
   guess a URL.
 - "news": exactly 4 articles from different outlets, most recent and most
   relevant first.
-- "discourse": exactly 4 links to individual posts, which the site embeds. Each must be a Reddit post URL containing /comments/
-  (https://www.reddit.com/r/<sub>/comments/<id>/...) or an X post URL
-  (https://x.com/<user>/status/<id>). Not search, profile or subreddit pages.
-  Prefer a mix of Reddit and X.
+- "news": never include reddit.com links.
+- "discourse": exactly 4 links to individual X posts, which the site embeds.
+  Each must be an X post URL (https://x.com/<user>/status/<id>). Not search or
+  profile pages, and never Reddit.
 - Search as many times as you need to find 4 of each. If after searching
   you still cannot find 4 of either kind, return what you found.
-- Keep the summary neutral and factual."""
+- Keep the summary neutral and factual, written for a general reader.
+- Write the summary in the third person. Never refer to yourself, the
+  research or the search ("I", "we", "my search", "I couldn't find").
+  If no specific recent trigger is clear, give the most plausible reason
+  directly (for example, "Interest is likely driven by ..."), or use the
+  passive voice ("No single recent event has been reported ...")."""
 
 
 # ---------------------------------------------------------------------------
@@ -160,8 +167,9 @@ def collect_search_urls(content) -> set[str]:
     return seen
 
 
-DISCOURSE_HOSTS = ("reddit.com", "x.com", "twitter.com")
-REDDIT_POST = re.compile(r"^(?:[a-z]+\.)?reddit\.com/r/[^/]+/comments/[a-z0-9]+", re.I)
+DISCOURSE_HOSTS = ("x.com", "twitter.com")
+# Reddit blocks embedding and much automated traffic, so it is left out entirely.
+EXCLUDED_HOSTS = ("reddit.com", "redd.it")
 X_POST = re.compile(r"^(?:x|twitter)\.com/[A-Za-z0-9_]+/status/\d+", re.I)
 
 
@@ -178,22 +186,19 @@ def clean_links(items, seen: set[str], fields: tuple[str, ...], discourse: bool)
         if key not in seen or key in used:
             continue
         host = key.split("/", 1)[0]
+        if any(host == h or host.endswith("." + h) for h in EXCLUDED_HOSTS):
+            continue
         is_social = any(host == h or host.endswith("." + h) for h in DISCOURSE_HOSTS)
         if discourse != is_social:
             continue
-        if discourse:
-            if REDDIT_POST.match(key):
-                platform = "Reddit"
-            elif X_POST.match(key):
-                platform = "X"
-            else:
-                continue  # not an individual, embeddable post
+        if discourse and not X_POST.match(key):
+            continue  # not an individual, embeddable X post
         used.add(key)
         rec = {"url": url}
         for f in fields:
             rec[f] = str(item.get(f, "") or "").strip()
         if discourse:
-            rec["platform"] = platform
+            rec["platform"] = "X"
         out.append(rec)
     return out[:MAX_LINKS]
 
@@ -238,7 +243,7 @@ def research(client: anthropic.Anthropic, article: dict, views_date: str) -> dic
             {"role": "assistant", "content": content},
             {"role": "user", "content": (
                 f"Only {counts} could be used (each URL must appear in your search results, and "
-                "discourse links must be individual Reddit /comments/ posts or x.com/<user>/status/<id> posts). "
+                "discourse links must be individual x.com/<user>/status/<id> posts). "
                 f"Search again to find {MIN_LINKS} of each, then reply with the complete JSON object again."
             )},
         ]
@@ -299,7 +304,6 @@ def enrich(client: anthropic.Anthropic, article: dict, views_date: str) -> dict:
         article.update({"summary": None, "news": [], "discourse": []})
     q = urllib.parse.quote(article["title"])
     article["search_links"] = {
-        "reddit": f"https://www.reddit.com/search/?q={q}&sort=new",
         "x": f"https://x.com/search?q={q}&f=live",
         "news": f"https://news.google.com/search?q={q}",
     }
@@ -312,14 +316,18 @@ def enrich(client: anthropic.Anthropic, article: dict, views_date: str) -> dict:
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--date", help="Feed date YYYY-MM-DD (default: today, UTC)")
+    parser.add_argument("--date", help="Feed date YYYY-MM-DD (default: today, Pacific time)")
     parser.add_argument("--out", type=Path, default=DATA_DIR)
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
 
-    day = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(dt.timezone.utc).date()
+    day = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(PACIFIC).date()
     views_date, raw = fetch_most_read(day)
     articles = [article_record(a) for a in raw]
+    # Wikimedia's own ranks skip pages it filters out (e.g. 1, 2, 4, 7...),
+    # so number the list 1-10 in order.
+    for i, a in enumerate(articles, start=1):
+        a["rank"] = i
     log.info("Fetched %d most-read articles for %s", len(articles), views_date)
 
     client = anthropic.Anthropic()
@@ -333,7 +341,7 @@ def main(argv=None) -> int:
     payload = {
         "date": day.isoformat(),
         "views_date": views_date,
-        "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "generated_at": dt.datetime.now(PACIFIC).isoformat(timespec="seconds"),
         "articles": articles,
     }
     args.out.mkdir(parents=True, exist_ok=True)
