@@ -12,7 +12,7 @@ For each article the page shows:
 ## How it works
 
 ```
-Wikimedia Feed API ──► scripts/build_data.py ──► site/data/latest.json ──► Cloudflare Pages (site/)
+Wikimedia Feed API ──► scripts/build_data.py ──► site/data/latest.json ──► Cloudflare (serves site/)
                               │
                               └── Claude (claude-haiku-5-5) + web search, one request per article
 ```
@@ -27,31 +27,32 @@ Wikimedia Feed API ──► scripts/build_data.py ──► site/data/latest.js
   data is left untouched.
 - A dated copy of each day's data is kept in `site/data/archive/`.
 
-## Setup (Cloudflare Pages + GitHub Actions)
+## Setup (Cloudflare + GitHub Actions)
 
-The site is static and hosted on Cloudflare Pages. A GitHub Actions workflow
-(`.github/workflows/update.yml`) runs the research script once a day and commits
-the new `site/data/latest.json`; Cloudflare Pages sees that commit and redeploys.
+The site is static and hosted on Cloudflare (Workers static assets, configured by
+`wrangler.jsonc`, which points Cloudflare at the `site/` folder). A GitHub Actions
+workflow (`.github/workflows/update.yml`) runs the research script once a day and
+commits the new `site/data/latest.json`; Cloudflare sees that commit and redeploys.
 
 **1. Add the Anthropic API key to GitHub** (the script runs in GitHub Actions, so the
 key lives there, not in Cloudflare):
 Repository → Settings → Secrets and variables → Actions → New repository secret,
 named `ANTHROPIC_API_KEY`.
 
-**2. Connect the repository to Cloudflare Pages:**
-Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git, choose this
-repository, then use these build settings:
+**2. Connect the repository to Cloudflare:**
+Cloudflare dashboard → Workers & Pages → Create → Import a repository, and choose this
+repository. Use these settings:
 
 | Setting | Value |
 |---|---|
+| Project name | `whatshappening` (must match `name` in `wrangler.jsonc`) |
 | Production branch | `main` |
-| Framework preset | None |
 | Build command | *(leave empty)* |
-| Build output directory | `site` |
+| Deploy command | `npx wrangler deploy` |
 
 **3. Create the first day's data:** GitHub → Actions → **Update data** → Run workflow.
 After that it runs daily at 05:41 UTC. Each run commits new data to `main`, which
-triggers a Cloudflare Pages deployment.
+triggers a Cloudflare deployment.
 
 ## Running locally
 

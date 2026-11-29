@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Must match the project (Worker) name shown in the Cloudflare dashboard.
+  "name": "whatshappening",
+  "compatibility_date": "2026-11-29",
+  // Static site only: serve everything in ./site, no Worker script needed.
+  "assets": {
+    "directory": "./site"
+  }
+}

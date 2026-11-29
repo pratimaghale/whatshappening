@@ -1,7 +1,7 @@
 name: Update data
 
 # Runs the research script daily and commits site/data/latest.json.
-# Cloudflare Pages is connected to this repository and redeploys the site
+# Cloudflare is connected to this repository and redeploys the site
 # automatically whenever that commit lands on the production branch.
 
 on:
