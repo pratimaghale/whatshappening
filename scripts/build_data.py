@@ -34,8 +34,8 @@ MODEL = "claude-opus-5-5"
 TOP_N = 10
 MAX_WORKERS = 5
 MAX_CONTINUATIONS = 5
-MIN_LINKS = 3
-MAX_LINKS = 6
+MIN_LINKS = 4
+MAX_LINKS = 4
 USER_AGENT = "whatshappening/1.0 (https://github.com/pratimaghale/whatshappening)"
 FEED_URL = "https://api.wikimedia.org/feed/v1/wikipedia/en/featured/{y}/{m:02d}/{d:02d}"
 
@@ -67,15 +67,14 @@ Then reply with ONLY a JSON object, no other prose, of this shape:
 Rules:
 - Only include URLs that appeared in your web search results. Never invent or
   guess a URL.
-- "news": at least 3 and at most 6 articles from different outlets, most
-  recent and most relevant first.
-- "discourse": at least 3 and at most 6 links to individual posts, which the
-  site embeds. Each must be a Reddit post URL containing /comments/
+- "news": exactly 4 articles from different outlets, most recent and most
+  relevant first.
+- "discourse": exactly 4 links to individual posts, which the site embeds. Each must be a Reddit post URL containing /comments/
   (https://www.reddit.com/r/<sub>/comments/<id>/...) or an X post URL
   (https://x.com/<user>/status/<id>). Not search, profile or subreddit pages.
   Prefer a mix of Reddit and X.
-- Search as many times as you need to reach the minimums. If after searching
-  you still cannot find 3 of either kind, return what you found.
+- Search as many times as you need to find 4 of each. If after searching
+  you still cannot find 4 of either kind, return what you found.
 - Keep the summary neutral and factual."""
 
 
@@ -240,7 +239,7 @@ def research(client: anthropic.Anthropic, article: dict, views_date: str) -> dic
             {"role": "user", "content": (
                 f"Only {counts} could be used (each URL must appear in your search results, and "
                 "discourse links must be individual Reddit /comments/ posts or x.com/<user>/status/<id> posts). "
-                f"Search again to find at least {MIN_LINKS} of each, then reply with the complete JSON object again."
+                f"Search again to find {MIN_LINKS} of each, then reply with the complete JSON object again."
             )},
         ]
         try:

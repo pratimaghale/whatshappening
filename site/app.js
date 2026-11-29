@@ -4,6 +4,7 @@
   var DATA_URL = "data/latest.json";
   var X_WIDGETS = "https://platform.twitter.com/widgets.js";
   var REDDIT_WIDGETS = "https://embed.reddit.com/widgets.js";
+  var MAX_TILES = 4;
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
 
@@ -45,15 +46,9 @@
 
   /* ---------- News ---------- */
 
-  function renderNews(ul, items, article) {
-    var valid = (items || []).filter(function (n) { return safeUrl(n.url); });
-    if (!valid.length) {
-      var li = el("li", "empty", "No news links found. ");
-      var s = article.search_links || {};
-      if (s.news && safeUrl(s.news)) li.append(link(s.news, "Search news →"));
-      ul.append(li);
-      return;
-    }
+  function renderNews(section, items, article) {
+    var track = $(".track", section);
+    var valid = (items || []).filter(function (n) { return safeUrl(n.url); }).slice(0, MAX_TILES);
     valid.forEach(function (n) {
       var u = safeUrl(n.url);
       var a = link(u.href, null, "card");
@@ -62,8 +57,17 @@
       if (n.date) a.append(el("span", "date", formatDate(n.date, { month: "short", day: "numeric", year: "numeric" })));
       var li = el("li");
       li.append(a);
-      ul.append(li);
+      track.append(li);
     });
+    var s = article.search_links || {};
+    var browse = $(".browse", section);
+    if (!valid.length) {
+      $(".carousel", section).hidden = true;
+      $(".carousel-nav", section).hidden = true;
+      browse.append("No news links found. ");
+    }
+    if (s.news && safeUrl(s.news)) browse.append(link(s.news, valid.length ? "More news coverage →" : "Search news →"));
+    if (valid.length) setupCarousel(section);
   }
 
   /* ---------- Discourse carousel ---------- */
@@ -125,7 +129,7 @@
       next.disabled = scroller.scrollLeft >= max - 4;
     }
     function step(dir) {
-      var slide = $(".slide", scroller);
+      var slide = $(".track > *", scroller);
       var w = slide ? slide.getBoundingClientRect().width + 12 : scroller.clientWidth * 0.8;
       scroller.scrollBy({ left: dir * w, behavior: "smooth" });
     }
@@ -145,7 +149,7 @@
   function renderDiscourse(section, items, article) {
     var track = $(".track", section);
     var posts = (items || []).map(function (i) { return [i, postInfo(i)]; })
-      .filter(function (p) { return p[1]; });
+      .filter(function (p) { return p[1]; }).slice(0, MAX_TILES);
 
     posts.forEach(function (p) { track.append(postSlide(p[0], p[1])); });
 
@@ -219,7 +223,6 @@
     }
 
     $(".summary", node).textContent = a.summary || "A summary isn't available for this article today.";
-    renderNews($(".news", node), a.news, a);
     return node;
   }
 
@@ -256,6 +259,7 @@
         var node = renderArticle(tpl, a);
         list.append(node);
         // Carousel setup measures layout, so render it once the card is in the DOM.
+        renderNews($(".news-block", node), a.news, a);
         var section = $(".discourse-block", node);
         if (renderDiscourse(section, a.discourse, a)) withPosts.push(section);
       });

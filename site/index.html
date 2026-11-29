@@ -56,9 +56,18 @@
         <p class="summary"></p>
       </section>
 
-      <section class="block">
-        <h3>News</h3>
-        <ul class="news"></ul>
+      <section class="block news-block">
+        <div class="carousel-head">
+          <h3>News</h3>
+          <div class="carousel-nav">
+            <button type="button" class="nav prev" aria-label="Previous news stories">‹</button>
+            <button type="button" class="nav next" aria-label="Next news stories">›</button>
+          </div>
+        </div>
+        <div class="carousel" tabindex="0" aria-label="News coverage">
+          <ul class="track news"></ul>
+        </div>
+        <p class="browse"></p>
       </section>
 
       <section class="block discourse-block">
