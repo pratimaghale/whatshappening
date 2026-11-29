@@ -119,9 +119,10 @@ h1 {
 /* ---------- Articles ---------- */
 .articles { list-style: none; margin: 16px 0 0; padding: 0; }
 
-/* Quiet divider between the masthead and the first article: a short,
+/* Quiet divider used under the masthead and between articles: a short,
    faint squiggle, centred. Uses --muted so it follows light/dark mode. */
-.articles::before {
+.articles::before,
+.divider {
   content: "";
   display: block;
   width: 96px;
@@ -134,17 +135,7 @@ h1 {
 }
 .article { padding: 36px 0 0; min-width: 0; /* let carousels scroll instead of widening the page */ }
 
-.divider {
-  display: block;
-  width: 100%;
-  height: 18px;
-  margin-top: 48px;
-  fill: none;
-  stroke: var(--muted);
-  stroke-width: 2;
-  stroke-linecap: round;
-  opacity: .6;
-}
+.divider { margin: 48px auto 0; }
 .article:last-child .divider { display: none; }
 
 .head {
