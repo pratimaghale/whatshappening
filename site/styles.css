@@ -100,9 +100,7 @@ h1 {
   font: 400 .9rem/1.4 var(--sans);
   color: var(--muted);
 }
-/* The date and the update note each wrap as a whole phrase. */
 .dateline time { white-space: nowrap; }
-.update-note { font-size: .85em; opacity: .85; white-space: nowrap; }
 
 .status {
   margin: 56px 0;
@@ -130,15 +128,18 @@ h1 {
 
 .head {
   display: grid;
-  grid-template-columns: 32px 1fr auto;
+  grid-template-columns: 40px 1fr auto;
   gap: 0 18px;
   align-items: start;
 }
 
-/* Plain coral numeral, its top lined up with the top of the title. */
-.rank { padding-top: 4px; text-align: right; }
+/* Plain coral numeral, vertically centred on the title's first line: it gets
+   the same top offset and line height as the title, so both share a line box. */
+.article { --title-size: 38px; }
+.rank { padding-top: 2px; text-align: right; }
 .rank-num {
-  font: 600 1.5rem/1 var(--display);
+  display: block;
+  font: 600 1.95rem/calc(var(--title-size) * 1.05) var(--display);
   font-variant-numeric: lining-nums;
   color: var(--tomato);
 }
@@ -149,7 +150,7 @@ h2 {
   font-family: var(--display);
   font-weight: 800;
   font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 72;
-  font-size: 38px;
+  font-size: var(--title-size);
   line-height: 1.05;
   letter-spacing: -.015em;
 }
@@ -177,7 +178,7 @@ h2 a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 .thumb[hidden] { display: none; }
 
 /* Everything below the headline lines up with the title. */
-.why, .block { margin-left: 50px; }
+.why, .block { margin-left: 58px; }
 
 h3 {
   margin: 0;
@@ -313,10 +314,9 @@ h3 {
 @media (max-width: 640px) {
   body { font-size: 17px; }
   .masthead { padding-top: 40px; }
-  .head { grid-template-columns: 22px 1fr auto; gap: 0 10px; }
-  .rank { padding-top: 2px; }
-  .rank-num { font-size: 1.3rem; }
-  h2 { font-size: 28px; }
+  .article { --title-size: 28px; }
+  .head { grid-template-columns: 28px 1fr auto; gap: 0 10px; }
+  .rank-num { font-size: 1.69rem; }
   .thumb-wrap { width: 88px; height: 88px; }
   .why, .block { margin-left: 0; }
   .why p { font-size: 18px; }
