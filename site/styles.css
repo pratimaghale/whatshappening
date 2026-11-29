@@ -10,6 +10,8 @@
   --grain-opacity: .35;
   --display: "Fraunces", Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --body-ink: var(--ink);       /* long-form text colour */
+  --smoothing: antialiased;     /* fine for dark text on light paper */
   color-scheme: light;
 }
 
@@ -24,6 +26,8 @@
     --highlight: rgba(240, 198, 94, .28);
     --line: rgba(243, 230, 204, .18);
     --grain-opacity: .12;
+    --body-ink: #e9dfcf;        /* a touch softer than headline cream */
+    --smoothing: auto;          /* antialiased thins light-on-dark text */
     color-scheme: dark;
   }
 }
@@ -38,6 +42,8 @@
   --highlight: rgba(240, 198, 94, .28);
   --line: rgba(243, 230, 204, .18);
   --grain-opacity: .12;
+  --body-ink: #e9dfcf;
+  --smoothing: auto;
   color-scheme: dark;
 }
 
@@ -48,8 +54,9 @@ body {
   background: var(--paper);
   color: var(--ink);
   font: 18px/1.6 var(--display);
-  font-variation-settings: "SOFT" 50, "WONK" 0;
-  -webkit-font-smoothing: antialiased;
+  /* SOFT 0 keeps body text crisp; headings set their own softer values. */
+  font-variation-settings: "SOFT" 0, "WONK" 0;
+  -webkit-font-smoothing: var(--smoothing);
   position: relative;
   overflow-x: clip;
 }
@@ -111,6 +118,20 @@ h1 {
 
 /* ---------- Articles ---------- */
 .articles { list-style: none; margin: 16px 0 0; padding: 0; }
+
+/* Quiet divider between the masthead and the first article: a short,
+   faint squiggle, centred. Uses --muted so it follows light/dark mode. */
+.articles::before {
+  content: "";
+  display: block;
+  width: 96px;
+  height: 12px;
+  margin: 28px auto 8px;
+  background: var(--muted);
+  opacity: .45;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='12'%3E%3Cpath d='M0 6 Q5 3 10 6 T20 6' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x center / 20px 12px;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='12'%3E%3Cpath d='M0 6 Q5 3 10 6 T20 6' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x center / 20px 12px;
+}
 .article { padding: 36px 0 0; min-width: 0; /* let carousels scroll instead of widening the page */ }
 
 .divider {
@@ -157,7 +178,7 @@ h2 {
 h2 a { color: inherit; text-decoration: none; }
 h2 a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 
-.description { margin: 0 0 8px; font-style: italic; color: var(--muted); }
+.description { margin: 0 0 8px; color: var(--muted); }
 .wiki-link {
   font: 600 14px/1.2 var(--sans);
   color: var(--ink);
@@ -188,7 +209,13 @@ h3 {
 }
 .why { margin-top: 26px; }
 .why h3 { margin-bottom: 8px; color: var(--muted); }
-.why p { margin: 0; font-size: 19px; line-height: 1.6; }
+.why p {
+  margin: 0;
+  max-width: 65ch;              /* about 65-75 characters per line */
+  font-size: 19px;
+  line-height: 1.65;
+  color: var(--body-ink);
+}
 
 /* ---------- Carousels ---------- */
 .block { margin-top: 30px; min-width: 0; }
