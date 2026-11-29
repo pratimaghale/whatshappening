@@ -7,17 +7,17 @@
   <meta name="description" content="The ten most-read articles on English Wikipedia today, and why people are reading them.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="masthead">
     <div class="wrap">
-      <p class="eyebrow">English Wikipedia · Top 10 most read</p>
+      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Top 10 on English Wikipedia</p>
       <h1>What's Happening</h1>
       <p class="dateline">
         <time id="today"></time>
-        <span id="views-note" class="muted"></span>
+        <span id="views-note"></span>
       </p>
     </div>
   </header>
@@ -29,45 +29,51 @@
 
   <footer class="wrap footer">
     <p>
-      Rankings, extracts and thumbnails from the
+      Rankings, descriptions and thumbnails from the
       <a href="https://api.wikimedia.org/wiki/Feed_API">Wikimedia Feed API</a>.
       Summaries and links are gathered by Claude using web search and may contain mistakes —
       follow the sources to check.
     </p>
-    <p id="generated" class="muted"></p>
+    <p id="generated"></p>
   </footer>
 
   <template id="article-tpl">
     <li class="article">
-      <div class="rank" aria-hidden="true"></div>
-      <div class="body">
-        <div class="head">
-          <div class="head-text">
-            <h2><a class="title" target="_blank" rel="noopener"></a></h2>
-            <p class="description muted"></p>
-            <p class="views muted"></p>
-          </div>
+      <div class="head">
+        <div class="thumb-wrap">
           <img class="thumb" alt="" loading="lazy" decoding="async">
         </div>
-        <p class="extract"></p>
-        <a class="wiki-link" target="_blank" rel="noopener"></a>
-
-        <section class="why">
-          <h3>Why people are reading it</h3>
-          <p class="summary"></p>
-        </section>
-
-        <div class="links">
-          <section>
-            <h3>News</h3>
-            <ul class="news"></ul>
-          </section>
-          <section>
-            <h3>Discourse</h3>
-            <ul class="discourse"></ul>
-          </section>
+        <div class="head-text">
+          <span class="rank"></span>
+          <h2><a class="title" target="_blank" rel="noopener"></a></h2>
+          <p class="description"></p>
+          <a class="wiki-link" target="_blank" rel="noopener">Read more on Wikipedia <span aria-hidden="true">→</span></a>
         </div>
       </div>
+
+      <section class="why">
+        <h3>Why people are reading it</h3>
+        <p class="summary"></p>
+      </section>
+
+      <section class="block">
+        <h3>News</h3>
+        <ul class="news"></ul>
+      </section>
+
+      <section class="block discourse-block">
+        <div class="carousel-head">
+          <h3>Discourse</h3>
+          <div class="carousel-nav">
+            <button type="button" class="nav prev" aria-label="Previous posts">‹</button>
+            <button type="button" class="nav next" aria-label="Next posts">›</button>
+          </div>
+        </div>
+        <div class="carousel" tabindex="0" aria-label="Posts on Reddit and X">
+          <div class="track"></div>
+        </div>
+        <p class="browse"></p>
+      </section>
     </li>
   </template>
 

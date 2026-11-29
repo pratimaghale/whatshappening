@@ -34,6 +34,8 @@ MODEL = "claude-opus-5-5"
 TOP_N = 10
 MAX_WORKERS = 5
 MAX_CONTINUATIONS = 5
+MIN_LINKS = 3
+MAX_LINKS = 6
 USER_AGENT = "whatshappening/1.0 (https://github.com/pratimaghale/whatshappening)"
 FEED_URL = "https://api.wikimedia.org/feed/v1/wikipedia/en/featured/{y}/{m:02d}/{d:02d}"
 
@@ -65,9 +67,15 @@ Then reply with ONLY a JSON object, no other prose, of this shape:
 Rules:
 - Only include URLs that appeared in your web search results. Never invent or
   guess a URL.
-- "news": up to 5 articles, most recent and most relevant first.
-- "discourse": up to 5 links to individual Reddit threads or X posts (not
-  search pages or profile pages). Use an empty list if you found none.
+- "news": at least 3 and at most 6 articles from different outlets, most
+  recent and most relevant first.
+- "discourse": at least 3 and at most 6 links to individual posts, which the
+  site embeds. Each must be a Reddit post URL containing /comments/
+  (https://www.reddit.com/r/<sub>/comments/<id>/...) or an X post URL
+  (https://x.com/<user>/status/<id>). Not search, profile or subreddit pages.
+  Prefer a mix of Reddit and X.
+- Search as many times as you need to reach the minimums. If after searching
+  you still cannot find 3 of either kind, return what you found.
 - Keep the summary neutral and factual."""
 
 
@@ -153,7 +161,9 @@ def collect_search_urls(content) -> set[str]:
     return seen
 
 
-DISCOURSE_HOSTS = ("reddit.com", "x.com", "twitter.com", "redd.it")
+DISCOURSE_HOSTS = ("reddit.com", "x.com", "twitter.com")
+REDDIT_POST = re.compile(r"^(?:[a-z]+\.)?reddit\.com/r/[^/]+/comments/[a-z0-9]+", re.I)
+X_POST = re.compile(r"^(?:x|twitter)\.com/[A-Za-z0-9_]+/status/\d+", re.I)
 
 
 def clean_links(items, seen: set[str], fields: tuple[str, ...], discourse: bool) -> list[dict]:
@@ -172,14 +182,31 @@ def clean_links(items, seen: set[str], fields: tuple[str, ...], discourse: bool)
         is_social = any(host == h or host.endswith("." + h) for h in DISCOURSE_HOSTS)
         if discourse != is_social:
             continue
+        if discourse:
+            if REDDIT_POST.match(key):
+                platform = "Reddit"
+            elif X_POST.match(key):
+                platform = "X"
+            else:
+                continue  # not an individual, embeddable post
         used.add(key)
         rec = {"url": url}
         for f in fields:
             rec[f] = str(item.get(f, "") or "").strip()
-        if discourse and not rec.get("platform"):
-            rec["platform"] = "Reddit" if "reddit" in host or "redd.it" in host else "X"
+        if discourse:
+            rec["platform"] = platform
         out.append(rec)
-    return out[:5]
+    return out[:MAX_LINKS]
+
+
+def merge_links(first: list[dict], second: list[dict]) -> list[dict]:
+    seen, out = set(), []
+    for item in first + second:
+        key = normalize_url(item["url"])
+        if key not in seen:
+            seen.add(key)
+            out.append(item)
+    return out[:MAX_LINKS]
 
 
 def research(client: anthropic.Anthropic, article: dict, views_date: str) -> dict:
@@ -193,11 +220,51 @@ def research(client: anthropic.Anthropic, article: dict, views_date: str) -> dic
         "Why are people reading this article right now?"
     )
     messages = [{"role": "user", "content": prompt}]
-    tools = [{"type": "web_search_20260209", "name": "web_search", "max_uses": 8}]
+    seen: set[str] = set()
 
-    all_content = []
+    response, content = run_turn(client, messages)
+    seen |= collect_search_urls(content)
+    data = parse_answer(response)
+    result = {
+        "summary": str(data.get("summary", "")).strip(),
+        "news": clean_links(data.get("news"), seen, ("title", "source", "date"), discourse=False),
+        "discourse": clean_links(data.get("discourse"), seen, ("title", "platform"), discourse=True),
+    }
+
+    short = [k for k in ("news", "discourse") if len(result[k]) < MIN_LINKS]
+    if short:
+        # One follow-up turn to top up whichever list came back short.
+        counts = ", ".join(f'{len(result[k])} usable "{k}" links' for k in short)
+        messages += [
+            {"role": "assistant", "content": content},
+            {"role": "user", "content": (
+                f"Only {counts} could be used (each URL must appear in your search results, and "
+                "discourse links must be individual Reddit /comments/ posts or x.com/<user>/status/<id> posts). "
+                f"Search again to find at least {MIN_LINKS} of each, then reply with the complete JSON object again."
+            )},
+        ]
+        try:
+            response, more = run_turn(client, messages)
+            seen |= collect_search_urls(more)
+            extra = parse_answer(response)
+            for k, fields, disc in (("news", ("title", "source", "date"), False),
+                                    ("discourse", ("title", "platform"), True)):
+                result[k] = merge_links(result[k], clean_links(extra.get(k), seen, fields, disc))
+        except (anthropic.APIError, ValueError, RuntimeError) as e:
+            log.warning("Top-up search failed for %s: %s", article["title"], e)
+    return result
+
+
+def run_turn(client: anthropic.Anthropic, messages: list[dict]):
+    """Run one assistant turn, resuming the server-side tool loop on pause_turn.
+
+    Returns the final response and the turn's full content (all resumed parts).
+    """
+    tools = [{"type": "web_search_20260209", "name": "web_search", "max_uses": 10}]
+    content: list = []
     response = None
     for _ in range(MAX_CONTINUATIONS + 1):
+        turn = messages + ([{"role": "assistant", "content": content}] if content else [])
         with client.beta.messages.stream(
             model=MODEL,
             max_tokens=32000,
@@ -206,26 +273,20 @@ def research(client: anthropic.Anthropic, article: dict, views_date: str) -> dic
             betas=["server-side-fallback-2026-07-01"],
             fallbacks="default",
             tools=tools,
-            messages=messages,
+            messages=turn,
         ) as stream:
             response = stream.get_final_message()
-        all_content.extend(response.content)
+        content = content + list(response.content)
         if response.stop_reason != "pause_turn":
             break
-        # Resume the server-side tool loop: resend with the paused assistant turn.
-        messages = [messages[0], {"role": "assistant", "content": response.content}]
-
     if response.stop_reason == "refusal":
         raise RuntimeError(f"Model declined: {getattr(response.stop_details, 'category', None)}")
+    return response, content
 
+
+def parse_answer(response) -> dict:
     text = "".join(b.text for b in response.content if b.type == "text")
-    data = extract_json(text)
-    seen = collect_search_urls(all_content)
-    return {
-        "summary": str(data.get("summary", "")).strip(),
-        "news": clean_links(data.get("news"), seen, ("title", "source", "date"), discourse=False),
-        "discourse": clean_links(data.get("discourse"), seen, ("title", "platform"), discourse=True),
-    }
+    return extract_json(text)
 
 
 def enrich(client: anthropic.Anthropic, article: dict, views_date: str) -> dict:
