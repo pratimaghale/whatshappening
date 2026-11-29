@@ -82,14 +82,22 @@ h1 {
   font-family: var(--display);
   font-weight: 900;
   font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 144;
-  font-size: clamp(44px, 9vw, 92px);
-  line-height: .92;
+  /* One line at every width: the title is ~10.6x its font size wide, so
+     scale with the viewport (minus the 16px gutters) and cap at the column. */
+  font-size: min(74px, calc((100vw - 32px) / 11));
+  line-height: 1;
   letter-spacing: -.025em;
+  white-space: nowrap;
 }
 .tagline {
   margin: 30px auto 14px;
   max-width: 32em;
   font-size: 20px;
+  color: var(--muted);
+}
+.update-note {
+  margin: 6px 0 0;
+  font: 400 12px/1.4 var(--sans);
   color: var(--muted);
 }
 .today-date {
