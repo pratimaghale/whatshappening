@@ -7,29 +7,48 @@
   <meta name="description" content="The ten most-read articles on English Wikipedia today, and why people are reading them.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..900,100,1;1,9..144,400,100,1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <!-- Filter that makes borders and doodles look hand-drawn. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="wobble">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3"/>
+    </filter>
+  </svg>
+
   <header class="masthead">
     <div class="wrap">
+      <svg class="doodle sparkles" viewBox="0 0 90 60" aria-hidden="true">
+        <path d="M14 8 L16 20 M8 14 L22 14"/>
+        <path d="M60 30 l3 10 m-8 -5 l13 0"/>
+        <path d="M38 4 l1.5 6 m-4 -3 l7 0"/>
+      </svg>
+      <svg class="doodle sun" viewBox="0 0 80 80" aria-hidden="true">
+        <circle cx="40" cy="40" r="14"/>
+        <path d="M40 8v10M40 62v10M8 40h10M62 40h10M17 17l7 7M56 56l7 7M63 17l-7 7M24 56l-7 7"/>
+      </svg>
+
+      <p class="kicker">today on English Wikipedia…</p>
       <h1>What's Happening</h1>
-      <p class="tagline">The ten most-read articles on English Wikipedia, and why people are reading them</p>
-      <div class="dateline">
-        <time id="today"></time>
-        <span id="views-note"></span>
-      </div>
+      <svg class="squiggle" viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M3 9 C 25 2, 40 15, 62 8 S 100 2, 122 9 S 160 15, 182 8 S 220 2, 242 9 S 280 15, 297 7"/>
+      </svg>
+      <p class="tagline">The ten pages everyone's been reading, and the reasons why.</p>
+      <p class="date-sticker"><time id="today"></time></p>
     </div>
   </header>
 
   <main class="wrap">
-    <p id="status" class="status" role="status">Loading today's list…</p>
+    <p id="status" class="status" role="status">Fetching today's list…</p>
     <ol id="articles" class="articles" hidden></ol>
   </main>
 
   <footer class="wrap footer">
     <p>
-      Rankings, descriptions and thumbnails from the
+      Rankings, descriptions and pictures from the
       <a href="https://api.wikimedia.org/wiki/Feed_API">Wikimedia Feed API</a>.
       Summaries and links are gathered by Claude using web search and may contain mistakes —
       follow the sources to check.
@@ -40,7 +59,7 @@
   <template id="article-tpl">
     <li class="article">
       <div class="head">
-        <span class="rank" aria-hidden="true"></span>
+        <span class="rank"><span class="rank-num"></span></span>
         <div class="head-text">
           <h2><a class="title" target="_blank" rel="noopener"></a></h2>
           <p class="description"></p>
@@ -52,7 +71,9 @@
       </div>
 
       <section class="why">
-        <h3>Why people are reading it</h3>
+        <h3 class="hand">why everyone's looking
+          <svg class="arrow" viewBox="0 0 60 30" aria-hidden="true"><path d="M2 6 C 18 2, 34 8, 44 22 M36 20 L45 23 L46 13"/></svg>
+        </h3>
         <p class="summary"></p>
       </section>
 
@@ -60,8 +81,8 @@
         <div class="carousel-head">
           <h3>News</h3>
           <div class="carousel-nav">
-            <button type="button" class="nav prev" aria-label="Previous news stories">‹</button>
-            <button type="button" class="nav next" aria-label="Next news stories">›</button>
+            <button type="button" class="nav prev" aria-label="Previous news stories">←</button>
+            <button type="button" class="nav next" aria-label="Next news stories">→</button>
           </div>
         </div>
         <div class="carousel" tabindex="0" aria-label="News coverage">
@@ -74,8 +95,8 @@
         <div class="carousel-head">
           <h3>Discourse</h3>
           <div class="carousel-nav">
-            <button type="button" class="nav prev" aria-label="Previous posts">‹</button>
-            <button type="button" class="nav next" aria-label="Next posts">›</button>
+            <button type="button" class="nav prev" aria-label="Previous posts">←</button>
+            <button type="button" class="nav next" aria-label="Next posts">→</button>
           </div>
         </div>
         <div class="carousel" tabindex="0" aria-label="Posts on Reddit and X">
@@ -83,6 +104,10 @@
         </div>
         <p class="browse"></p>
       </section>
+
+      <svg class="divider" viewBox="0 0 400 20" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M2 10 Q 12 2, 22 10 T 42 10 T 62 10 T 82 10 T 102 10 T 122 10 T 142 10 T 162 10 T 182 10 T 202 10 T 222 10 T 242 10 T 262 10 T 282 10 T 302 10 T 322 10 T 342 10 T 362 10 T 382 10 T 398 10"/>
+      </svg>
     </li>
   </template>
 

@@ -198,7 +198,7 @@
 
   function renderArticle(tpl, a) {
     var node = tpl.content.firstElementChild.cloneNode(true);
-    $(".rank", node).textContent = a.rank;
+    $(".rank-num", node).textContent = a.rank;
 
     var wiki = (safeUrl(a.url) || new URL("https://en.wikipedia.org/")).href;
     var title = $(".title", node);
@@ -243,10 +243,6 @@
 
       $("#today").textContent = formatDate(data.date);
       $("#today").dateTime = data.date;
-      if (data.views_date) {
-        $("#views-note").textContent = "Ranked by page views on " +
-          formatDate(data.views_date, { month: "long", day: "numeric", year: "numeric" });
-      }
       if (data.generated_at) {
         $("#generated").textContent = "Last updated " + new Date(data.generated_at).toLocaleString();
       }
