@@ -1,7 +1,8 @@
 {
+  "lang": "en",
   "date": "2026-11-29",
   "views_date": "2026-11-28",
-  "generated_at": "2026-11-29T17:02:56-08:00",
+  "generated_at": "2026-11-29T17:35:14-08:00",
   "articles": [
     {
       "rank": 1,
@@ -16,24 +17,24 @@
         "width": 330,
         "height": 406
       },
-      "summary": "WWE announced on November 27, 2026, that Jermaine Haley, known to fans as Bronson Reed, died at age 38 from medical complications. He had last appeared at WWE Crown Jewel in Saudi Arabia on November 7, where reports said he was injured in a spot with Oba Femi, though the company did not link the death to those injuries. Tributes from wrestlers, WWE and the wider industry spread quickly on social media, and readers are likely looking up the article to learn about his career and his two WWE runs.",
+      "summary": "Bronson Reed, the Australian-born WWE wrestler whose real name was Jermaine Haley, died on November 27, 2026, at age 38, and WWE announced his death as due to medical complications. He was last seen on screen at WWE Crown Jewel on November 7 in Riyadh, where he reportedly suffered broken ribs and a lacerated kidney, though WWE did not say whether his death was related to those injuries. Tributes from WWE, AEW, TNA and many wrestlers followed on social media, and WWE held a ten-bell salute at Survivor Series: WarGames.",
       "news": [
         {
           "url": "https://www.itv.com/news/2026-11-28/wwe-star-bronson-reed-died-of-medical-complications-aged-38",
           "title": "WWE star Bronson Reed dies of medical complications aged 38",
-          "source": "ITV News",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://abcnews.com/US/wwe-star-bronson-reed-dies-38-due-medical/story?id=138490946",
-          "title": "WWE star Bronson Reed dies at 38 due to 'medical complications'",
-          "source": "ABC News",
+          "source": "ITV",
           "date": "2026-11-28"
         },
         {
           "url": "https://www.espn.com/wwe/story/_/id/50617477/wwe-star-jermaine-haley-known-ring-bronson-reed-dies-38",
           "title": "WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38",
           "source": "ESPN",
+          "date": "2026-11-27"
+        },
+        {
+          "url": "https://edition.cnn.com/2026/11/27/sport/bronson-reed-wwe-dies",
+          "title": "WWE star Bronson Reed dies at 38 due to 'medical complications'",
+          "source": "CNN",
           "date": "2026-11-27"
         },
         {
@@ -45,29 +46,29 @@
       ],
       "discourse": [
         {
-          "url": "https://x.com/WWE/status/2126486850374123582",
-          "title": "WWE's official post remembering Jermaine Haley, also known as Bronson Reed, and offering condolences to his family",
+          "url": "https://x.com/WWE/status/2126469293093314656",
+          "title": "WWE's official announcement of Jermaine Haley's death, known to fans as Bronson Reed",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Fightful/status/2126736428495204545",
-          "title": "Fightful Wrestling post on Maxxine Dupri's tribute to Bronson Reed",
+          "url": "https://x.com/WWE/status/2126815331003871281",
+          "title": "WWE post on Michael Cole's emotional tribute and 10-bell salute at Survivor Series: WarGames",
           "platform": "X"
         },
         {
-          "url": "https://x.com/411wrestling/status/2126498056443191634",
-          "title": "411 Wrestling post on the wrestling world paying tribute after Reed's passing",
+          "url": "https://x.com/ThisIsTNA/status/2126489925574967606",
+          "title": "TNA Wrestling's post mourning Jermaine 'Bronson Reed' Haley, who competed there as JONAH",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Cultaholic/status/2126853368253440094",
-          "title": "Cultaholic Wrestling post on WWE's AI-voiced SmackDown tribute to Reed and the reported reasons behind it",
+          "url": "https://x.com/nwa/status/2126486292108296487",
+          "title": "NWA's post remembering Jermaine Haley, known to fans as Bronson Reed",
           "platform": "X"
         }
       ],
       "search_links": {
         "x": "https://x.com/search?q=Bronson%20Reed&f=live",
-        "news": "https://news.google.com/search?q=Bronson%20Reed"
+        "news": "https://news.google.com/search?q=Bronson%20Reed&hl=en"
       }
     },
     {
@@ -83,58 +84,58 @@
         "width": 330,
         "height": 330
       },
-      "summary": "No single confirmed news event has been tied to this surge in readership. Interest appears to follow renewed coverage of Archaic Greek statues, including a mid-November 2026 Greek Reporter feature on Acropolis Kore 670 and a November 2026 piece on the Klenia Kouroi, along with an X post from the past day that linked the article. Readers may also be arriving through links from related articles such as Kroisos Kouros and Peplos Kore.",
+      "summary": "Interest on 28 November 2026 appears to have been driven by a viral X post that linked to this article with a joke that modern smiles are fake, and that post drew about 808,000 views. Replies disputed the claim, and no major news event tied specifically to the archaic smile was reported. Readers may also be following wider coverage of fake smiles, such as a recent study on forced smiling.",
       "news": [
         {
-          "url": "https://greekreporter.com/2026/11/16/acropolis-kore-number-670/",
-          "title": "The Unparalleled Beauty of the Acropolis Kore Number 670",
-          "source": "GreekReporter.com",
-          "date": "2026-11-16"
-        },
-        {
-          "url": "https://www.finestresullarte.info/en/archaeology/the-kouros-of-lentini-returns-home-starting-september-13-the-statue-will-be-on-display-at-the-archaeological-museum",
-          "title": "The Kouros of Lentini Returns Home: Starting September 13, the Statue Will Be on Display at the Archaeological Museum",
-          "source": "Finestre sull'Arte",
+          "url": "https://www.newsweek.com/forcing-a-smile-has-surprising-effect-on-happiness-study-12668924",
+          "title": "Scientists Asked People to Fake Smiles. Something Unexpected Happened",
+          "source": "Newsweek",
           "date": ""
         },
         {
-          "url": "https://news.gtp.gr/2026/08/27/kilkis-archaeological-museum-to-undergo-major-upgrade-kouros-gets-earthquake-protection/",
-          "title": "Kilkis Archaeological Museum to Undergo Major Upgrade, Kouros Gets Earthquake Protection",
-          "source": "GTP News",
-          "date": "2026-08-27"
+          "url": "https://theeducationweneverhad.substack.com/p/how-on-earth-do-we-know-how-old-anything",
+          "title": "How on Earth Do We Know How Old Anything Is?",
+          "source": "The Education We Never Had (Substack)",
+          "date": ""
         },
         {
-          "url": "https://greekcitytimes.com/2026/04/25/greece-secures-return-of-antiquities-from-united-states",
-          "title": "Greece Secures Return of Antiquities From United States",
-          "source": "Greek City Times",
-          "date": "2026-04-25"
+          "url": "https://www.theartnewbie.com/blog/greece/archaic-smile",
+          "title": "What Is the Archaic Smile? Why Greek Statues Smile",
+          "source": "The Art Newbie",
+          "date": ""
+        },
+        {
+          "url": "https://www.yahoo.com/news/science/articles/scientists-had-people-try-happiness-121500279.html",
+          "title": "Scientists had people try a happiness trick—something unexpected happened",
+          "source": "Yahoo News",
+          "date": ""
         }
       ],
       "discourse": [
         {
           "url": "https://x.com/nosilverv/status/2126607710431166497",
-          "title": "User reply quoting the archaic smile article and calling it a meditation tip for joy, with a reply disputing the sculptural evidence",
+          "title": "Viral post joking that modern smiles are fake, linking to the Archaic smile Wikipedia article (808K views on Nov 28, 2026)",
           "platform": "X"
         },
         {
-          "url": "https://x.com/archeohistories/status/1959120705880302057",
-          "title": "Archaeo - Histories post summarizing the archaic smile and its Kroisos Kouros and Peplos Kore examples",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/archaeologyart/status/2040124949789065292",
-          "title": "Archaeology & Art post noting the archaic smile's last traces on the Goddess of Tarentum",
+          "url": "https://x.com/archeohistories/status/1959120705880302057?lang=en",
+          "title": "Archaeo - Histories post reproducing the article's opening text about the archaic smile and the Kroisos Kouros",
           "platform": "X"
         },
         {
           "url": "https://x.com/Dr_TheHistories/status/1824047248423997565",
-          "title": "Dr. M.F. Khan post describing the archaic smile as a feature of Greek Archaic sculpture",
+          "title": "Dr. M.F. Khan post explaining the archaic smile in Greek sculpture",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/hormeze/status/1404621346877837312",
+          "title": "2021 post suggesting readers try an 'archaic smile' as a meditation tip, linking the Wikipedia article",
           "platform": "X"
         }
       ],
       "search_links": {
         "x": "https://x.com/search?q=Archaic%20smile&f=live",
-        "news": "https://news.google.com/search?q=Archaic%20smile"
+        "news": "https://news.google.com/search?q=Archaic%20smile&hl=en"
       }
     },
     {
@@ -142,7 +143,7 @@
       "title": "Ramayana: Part 1",
       "display_title": "<i>Ramayana: Part 1</i>",
       "description": "2026 Indian film by Nitesh Tiwari",
-      "extract": "Ramayana: Part 1 is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the Hindu epic Ramayana by Valmiki. It is the first instalment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile. The first part features an ensemble cast that includes Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Anupam Kher, Lara Dutta, Shobana, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi, Kunal Kapoor, Arun Govil, Adinath Kothare.",
+      "extract": "Ramayana: Part 1 is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the Hindu epic Ramayana by Valmiki. It is the first installment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile. The first part features an ensemble cast that includes Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Anupam Kher, Lara Dutta, Shobana, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi, Kunal Kapoor, Arun Govil, Adinath Kothare.",
       "views": 248713,
       "url": "https://en.wikipedia.org/wiki/Ramayana%3A_Part_1",
       "thumbnail": {
@@ -150,14 +151,8 @@
         "width": 283,
         "height": 354
       },
-      "summary": "Ramayana: Part 1 was released in theatres worldwide on November 5, 2026, and it is still earning strongly in its fourth week. Reports around November 28–29 put its worldwide gross at about ₹1,814 crore, passing Dhurandhar 2 to become India's second-highest global grosser. Reports of a large OTT deal and the producer's response also surfaced on November 29, so interest in the article is most likely driven by the film's box-office run and its streaming-rights news.",
+      "summary": "Ramayana: Part 1 is being read heavily because the Nitesh Tiwari epic, released worldwide on 5 November 2026, is still in a record-setting box office run. Reports from the past few days say it has grossed about ₹1,814 crore worldwide in 24 days and has passed Dhurandhar 2 to become India's second-highest global earner. Interest has also been fed by a reported ₹450 crore digital rights deal, which the producer has publicly dismissed, and by a mix of positive and negative reviews that drew wide attention on social media.",
       "news": [
-        {
-          "url": "https://gigantum.net/article/news/culture/c53d36305a5803",
-          "title": "'Ramayana' OTT rights acquired for Rs 450 crore by a leading platform? Producer Namit Malhotra breaks silence",
-          "source": "Gigantum.net",
-          "date": "2026-11-29"
-        },
         {
           "url": "https://theoptimist.news/ramayana-part-1-box-office-collection-worldwide/",
           "title": "Ramayana Part 1 Hits ₹1,814 Cr Worldwide, Beats Dhurandhar 2",
@@ -165,43 +160,49 @@
           "date": "2026-11-29"
         },
         {
-          "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/11/05/ramayana-review-500-million-film-budget-price-cast/",
-          "title": "Ramayana review: Can this $500m film saga live up to expectations?",
-          "source": "The National",
-          "date": "2026-11-05"
+          "url": "https://www.archyde.com/nitesh-tiwaris-ramayana-tops-dhurandhar-2-globally-without-china-release/",
+          "title": "Nitesh Tiwari's \"Ramayana\" Tops Dhurandhar 2 Globally Without China Release",
+          "source": "Archyde",
+          "date": ""
         },
         {
-          "url": "https://www.indiatvnews.com/entertainment/news/ranbir-kapoor-s-ramayana-set-for-grand-release-cast-runtime-to-cbfc-certificate-all-you-need-to-know-2026-11-04-1058685",
-          "title": "Ranbir Kapoor's Ramayana set for grand release: Cast, runtime, to CBFC certificate; all you need to know",
-          "source": "India TV News",
-          "date": "2026-11-04"
+          "url": "https://gigantum.net/article/news/culture/c53d36305a5803",
+          "title": "'Ramayana' OTT rights acquired for Rs 450 crore by a leading platform? Producer Namit Malhotra breaks silence",
+          "source": "Gigantum.net",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://andhravilas.net/ramayanam-part-1-shatters-records-dhurandhar-2-second-sunday-surge/",
+          "title": "Ramayanam Part 1 Shatters Records, Surpasses Dhurandhar 2 with Second Sunday Surge!",
+          "source": "Andhravilas.net",
+          "date": ""
         }
       ],
       "discourse": [
         {
           "url": "https://x.com/baradwajrangan/status/2118242260865151047",
-          "title": "Baradwaj Rangan's text review calling Ramayana: Part 1 a sturdy, respectful retelling, with praise for Yash and Ranbir Kapoor",
+          "title": "Baradwaj Rangan's text review calling the film a solid, respectful retelling that leaves viewers wanting more",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Movies4u_Officl/status/2118228042015559710",
-          "title": "Movies4u Official post calling the Jatayu episode one of the most memorable sequences in Indian cinema",
+          "url": "https://x.com/aavishhkar/status/2117902159371186671",
+          "title": "Aavishkar's 4.5-star review praising Ranbir Kapoor, Sai Pallavi and Yash",
           "platform": "X"
         },
         {
-          "url": "https://x.com/TheGazerfoj/status/2118262266302976060",
-          "title": "The Gazer post praising the ten-headed Ravana sequence and the Jatayu–Ravana fight",
+          "url": "https://x.com/GabbbarSingh/status/2118714669695479884",
+          "title": "Gabbar's review, with mixed views on the film's faithfulness to the original epic",
           "platform": "X"
         },
         {
-          "url": "https://x.com/letscinema/status/2118038290331013626",
-          "title": "Lets Cinema review post highlighting the Jatayu sequence as the film's biggest high",
+          "url": "https://x.com/ZoomTV/status/2118366924862304366",
+          "title": "ZoomTV post explaining the Rama and Parshuram encounter, both played by Ranbir Kapoor",
           "platform": "X"
         }
       ],
       "search_links": {
         "x": "https://x.com/search?q=Ramayana%3A%20Part%201&f=live",
-        "news": "https://news.google.com/search?q=Ramayana%3A%20Part%201"
+        "news": "https://news.google.com/search?q=Ramayana%3A%20Part%201&hl=en"
       }
     },
     {
@@ -217,20 +218,8 @@
         "width": 330,
         "height": 456
       },
-      "summary": "Irish comedian, actor and broadcaster PJ Gallagher died on 27 November 2026 at age 51, and his agency confirmed the death that evening; no cause of death has been made public. He was best known as co-creator and star of the RTÉ hidden-camera show Naked Camera, as Principal Barry Walsh in The Young Offenders, and as a co-host of Radio Nova's breakfast show. Tributes from the Taoiseach, the President, and many colleagues have driven a surge of readers to his article.",
+      "summary": "Irish comedian and broadcaster PJ Gallagher, co-creator of the RTÉ hidden-camera show Naked Camera, died on 27 November 2026 at age 51, and the news has prompted a wave of tributes. His agency announced the death and asked for privacy for his family, and no cause of death has been made public. Tributes came from Taoiseach Micheál Martin and Tánaiste Simon Harris, fellow comedians, his co-stars in The Young Offenders, and his Radio Nova colleagues. Readers are likely looking him up because of this death and his long run on Irish television and radio.",
       "news": [
-        {
-          "url": "https://www.irishpost.com/news/president-joins-tributes-to-wonderful-comedian-actor-and-broadcaster-pj-gallagher-316583",
-          "title": "President joins tributes to 'wonderful comedian, actor and broadcaster' PJ Gallagher",
-          "source": "Irish Post",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://extra.ie/2026/11/29/news/pj-gallagher-rnli",
-          "title": "The side of PJ Gallagher few knew about, as lifeboat crew pay tribute",
-          "source": "Extra.ie",
-          "date": "2026-11-29"
-        },
         {
           "url": "https://www.rte.ie/entertainment/2026/1128/1600976-tributes-pj-gallagher/",
           "title": "PJ Gallagher remembered as 'powerhouse in entertainment'",
@@ -242,28 +231,45 @@
           "title": "Broadcaster and comedian PJ Gallagher dies aged 51",
           "source": "The Irish Times",
           "date": "2026-11-27"
+        },
+        {
+          "url": "https://www.thejournal.ie/pj-gallagher-dies-7240976-Nov2026/",
+          "title": "Comedian and presenter PJ Gallagher dies aged 51",
+          "source": "TheJournal.ie",
+          "date": "2026-11-27"
+        },
+        {
+          "url": "https://www.irishexaminer.com/news/arid-41943612.html",
+          "title": "PJ Gallagher dies aged 51: Comedian and broadcaster remembered as a 'true treasure'",
+          "source": "Irish Examiner",
+          "date": ""
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/MaryLouMcDonald/status/2126600039069864135",
-          "title": "Mary Lou McDonald on his death: heartbroken, remembers his warmth and his support for Dublin GAA and Bohemians",
+          "url": "https://x.com/MichealMartinTD/status/2126449979443007786",
+          "title": "Micheál Martin's statement on Gallagher's passing, calling him a gifted comedian, actor and broadcaster",
           "platform": "X"
         },
         {
-          "url": "https://x.com/MichealMartinTD/status/2126449979443007786",
-          "title": "Taoiseach Micheál Martin: deeply saddened, a gifted comedian, actor and broadcaster who brought warmth and laughter",
+          "url": "https://x.com/corkbeo/status/2126619790802550794",
+          "title": "Cork Beo post remembering Gallagher's Cork roots and his mental health advocacy",
           "platform": "X"
         },
         {
           "url": "https://x.com/TodayFM/status/2126451055424676182",
-          "title": "Today FM announcement that PJ Gallagher has died at 51, recalling his start on Naked Camera in 2005",
+          "title": "Today FM post announcing Gallagher's death and his Naked Camera breakthrough in 2005",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/thekaraokekinga/status/2126409062417846505",
+          "title": "Early post asking whether the news of Gallagher's death was true, with replies reacting to it",
           "platform": "X"
         }
       ],
       "search_links": {
         "x": "https://x.com/search?q=P.%20J.%20Gallagher%20%28comedian%29&f=live",
-        "news": "https://news.google.com/search?q=P.%20J.%20Gallagher%20%28comedian%29"
+        "news": "https://news.google.com/search?q=P.%20J.%20Gallagher%20%28comedian%29&hl=en"
       }
     },
     {
@@ -279,7 +285,7 @@
         "width": 330,
         "height": 440
       },
-      "summary": "Interest is being driven by renewed attention to Elizabeth Holmes's imprisonment and eventual release. Her longtime partner, Billy Evans, publicly called for her release in late November 2026, and she is scheduled to move to a halfway house in August 2027 with release in February 2030. Nathan Fielder and Lance Oppenheim's documentary \"You Can See Everything\" (released in theaters in October 2026) and a Fortune retrospective on her 2014 cover story have also kept the Theranos story in the news, while her X account has drawn wide attention.",
+      "summary": "Interest is likely driven by the Nathan Fielder and Lance Oppenheim documentary \"You Can See Everything\" and the renewed public debate over Holmes's prison sentence, which her partner Billy Evans amplified with a Thanksgiving 2026 post on X calling for her release. Holmes is serving a reduced 11-year federal sentence for wire fraud, with a scheduled move to a halfway house in August 2027 and release set for February 2030. The film's digital release on November 24 came just before the holiday, and it has reportedly passed $100 million at the global box office. Fortune's November 29 retrospective on her 2014 cover story has added to the coverage.",
       "news": [
         {
           "url": "https://fortune.com/2026/11/29/elizabeth-holmes-cover-story-moment-parloff-2014-you-can-see-everything-archives/",
@@ -294,10 +300,10 @@
           "date": "2026-11-28"
         },
         {
-          "url": "https://variety.com/2026/film/news/elizabeth-holmes-innocent-you-can-see-everything-1236897075/",
-          "title": "Elizabeth Holmes Group Defends Her at You Can See Everything Screening",
-          "source": "Variety",
-          "date": ""
+          "url": "https://www.yahoo.com/news/us/articles/elizabeth-holmes-partner-met-backlash-171500662.html",
+          "title": "Elizabeth Holmes' Partner Met With Backlash After Asking 'Who Benefits?' As Kids Spend Holiday Without Her",
+          "source": "Yahoo",
+          "date": "2026-11-28"
         },
         {
           "url": "https://abcnews.com/US/elizabeth-holmes-scheduled-move-halfway-house-august-2027/story?id=136698221",
@@ -308,29 +314,29 @@
       ],
       "discourse": [
         {
-          "url": "https://x.com/ElizabethHolmes/status/2096765423869956438",
-          "title": "Holmes's post 'I'm always being real.' (Sep 7, 2026), drawing replies about the fraud case",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/ElizabethHolmes/status/2099324752863379523",
-          "title": "Holmes's post 'The answer to every challenge lies in your heart.' (Sep 14, 2026), with a follow-up noting the photo's age, widely viewed",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/ElizabethHolmes/status/2105326605581041762",
-          "title": "Holmes's post about family and her fight to prove her innocence (late Sep 2026), with community context added",
+          "url": "https://x.com/YahooEnt/status/2104919177752387725",
+          "title": "Yahoo Entertainment post on Holmes's mysterious message on X ahead of the documentary's release",
           "platform": "X"
         },
         {
           "url": "https://x.com/ElizabethHolmes/status/2023517120743829912",
-          "title": "Holmes's 'Throwback to the weirdest demo I gave at Theranos' (Feb 16, 2026), with a reply on prison social media accounts",
+          "title": "Holmes's account post with a Theranos 'weirdest demo' throwback photo that drew millions of views",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/ElizabethHolmes/status/2108354278117056723",
+          "title": "Holmes's account reply to a viral website letting users explore her Theranos-era desk and devices",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/celestesangels/status/2113265255300190590",
+          "title": "Reaction video post from a viewer reacting to a Holmes interview clip from the documentary",
           "platform": "X"
         }
       ],
       "search_links": {
         "x": "https://x.com/search?q=Elizabeth%20Holmes&f=live",
-        "news": "https://news.google.com/search?q=Elizabeth%20Holmes"
+        "news": "https://news.google.com/search?q=Elizabeth%20Holmes&hl=en"
       }
     },
     {
@@ -346,58 +352,58 @@
         "width": 282,
         "height": 353
       },
-      "summary": "Survivor Series: WarGames took place on November 28, 2026, at Daikin Park in Houston, the 40th annual Survivor Series. The Bloodline won the men's WarGames main event, and Team Mexico beat Team USA. The Rock returned to WWE to mark 30 years since his 1996 Survivor Series debut. Rey Mysterio announced during the post-show that his final match will take place on June 12, 2027, in Mexico City, which is likely drawing readers to the article along with the event's marquee moments.",
+      "summary": "Interest is most likely driven by Dwayne \"The Rock\" Johnson's return to WWE at Survivor Series: WarGames on November 28, 2026, which marked the 30th anniversary of his 1996 debut. The show ended his segment with him leaving his microphone and sunglasses in the ring, which fueled speculation that he had retired. The card also included The Bloodline's win over The 946 in the men's WarGames main event and Team Mexico's comeback victory over Team USA, with Penta as the sole survivor.",
       "news": [
         {
           "url": "https://www.espn.com/wwe/story/_/id/50584961/wwe-survivor-series-wargames-2026-live-results-analysis",
           "title": "WWE Survivor Series 2026 results: The Bloodline, Team Flair win WarGames",
           "source": "ESPN",
-          "date": "2026-11-28"
+          "date": ""
         },
         {
-          "url": "https://www.vice.com/en/article/rey-mysterio-announces-wwe-retirement-reveals-date-and-location-of-his-final-match/",
-          "title": "Rey Mysterio Announces WWE Retirement, Reveals Date and Location of His Final Match",
-          "source": "Vice",
-          "date": "2026-11-28"
+          "url": "https://www.si.com/fannation/wrestling/wwe/did-the-rock-retire-at-wwe-survivor-series",
+          "title": "Did The Rock Retire at WWE Survivor Series?",
+          "source": "Sports Illustrated",
+          "date": ""
         },
         {
-          "url": "https://www.forbes.com/sites/alfredkonuwa/2026/11/28/wwe-survivor-series-2026-results-the-rock-returned-said-nothing-and-teased-retirement/",
-          "title": "WWE Survivor Series 2026 Results: The Rock Returned, Said Nothing And Teased Retirement",
-          "source": "Forbes",
-          "date": "2026-11-28"
+          "url": "https://www.yardbarker.com/wrestling/articles/the_rock_leaves_sunglasses_in_ring_at_wwe_survivor_series/s1_17899_44633596",
+          "title": "The Rock Leaves Sunglasses In Ring At WWE Survivor Series",
+          "source": "Yardbarker",
+          "date": ""
         },
         {
-          "url": "https://sports.yahoo.com/wrestling/articles/chula-vista-native-rey-mysterio-204135020.html",
-          "title": "Chula Vista native Rey Mysterio announces retirement from WWE",
+          "url": "https://sports.yahoo.com/wrestling/articles/details-rocks-planned-segment-wwe-220032430.html",
+          "title": "Details On The Rock's Planned Segment At WWE Survivor Series WarGames",
           "source": "Yahoo Sports",
-          "date": "2026-11-28"
+          "date": ""
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/WWE/status/2126499698970099716",
-          "title": "WWE's pre-event post promoting WarGames at Survivor Series, posted Nov. 28, 2026",
+          "url": "https://x.com/WrestleOps/status/2121435457896776055",
+          "title": "Wrestle Ops post announcing the official Women's WarGames match for Survivor Series 2026, which drew strong view counts",
           "platform": "X"
         },
         {
-          "url": "https://x.com/TheStatesmanLtd/status/2126993145451946352",
-          "title": "The Statesman post on Rey Mysterio announcing his retirement match in Mexico City",
+          "url": "https://x.com/WrestleTix/status/2124098076671377602",
+          "title": "WrestleTix post with ticket distribution and sales updates ahead of the Houston show",
           "platform": "X"
         },
         {
-          "url": "https://x.com/WrestleOps/status/2126884942668062805",
-          "title": "Wrestle Ops breaking post on Rey Mysterio's June 12, 2027 final match",
+          "url": "https://x.com/WONF4W/status/2126731930179600699",
+          "title": "Wrestling Observer post sharing its Survivor Series WarGames 2026 predictions card image",
           "platform": "X"
         },
         {
-          "url": "https://x.com/EliteClubS0B/status/2126884481743434235",
-          "title": "EliteRockerz breaking post on Rey Mysterio's retirement match in Mexico",
+          "url": "https://x.com/steviebreech/status/2126807950153175503",
+          "title": "Steven Breech post sharing the full show of WWE Survivor Series: WarGames 2026",
           "platform": "X"
         }
       ],
       "search_links": {
         "x": "https://x.com/search?q=Survivor%20Series%3A%20WarGames%20%282026%29&f=live",
-        "news": "https://news.google.com/search?q=Survivor%20Series%3A%20WarGames%20%282026%29"
+        "news": "https://news.google.com/search?q=Survivor%20Series%3A%20WarGames%20%282026%29&hl=en"
       }
     },
     {
@@ -409,12 +415,18 @@
       "views": 140754,
       "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
       "thumbnail": null,
-      "summary": "Ramayana, Nitesh Tiwari's film starring Ranbir Kapoor, has become the highest-grossing Indian film worldwide when China is excluded, passing Dhurandhar 2. Including China, Dangal still ranks first and Ramayana sits second. The film is also closing in on Baahubali 2's lifetime India net total, so readers are likely checking how it compares with the existing all-time leaders.",
+      "summary": "Interest is most likely driven by the record run of Ramayana, the Nitesh Tiwari epic starring Ranbir Kapoor, which on 29 November 2026 passed Dhurandhar 2 to become the highest-grossing Indian film worldwide without a China release. The article's rankings are directly affected by that shift. Tracker Sacnilk put Ramayana's worldwide gross near ₹1,814.5 crore after 24 days, just above Dhurandhar 2's ₹1,813.4 crore, while Dangal, boosted by its Chinese release, still holds the overall top spot. Ramayana's run also follows earlier milestones, including overtaking Pushpa 2 in 27 countries, and comes during what trackers describe as India's biggest box office year.",
       "news": [
         {
-          "url": "https://www.theweek.in/news/entertainment/2026/11/29/ramayana-box-office-nears-baahubali-record.html",
-          "title": "'Ramayana' Day 25 Box Office Collection: Ranbir-Yash epic needs THIS much to beat 'Baahubali 2' lifetime India net haul",
-          "source": "The Week",
+          "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-ranbir-kapoors-film-crosses-rs1000-crore-in-india-overtakes-dhurandhar-2-and-baahubali-2-570116-2026-11-29",
+          "title": "Ramayana box office: Ranbir Kapoor's film crosses ₹1,000 crore in India, overtakes Dhurandhar 2 and Baahubali 2",
+          "source": "BusinessToday",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.sacnilk.com/news/ramayana-becomes-highest-grossing-indian-film-worldwide-without-china-surpasses-dhurandhar-2-to-create-history",
+          "title": "Ramayana Becomes Highest-Grossing Indian Film Worldwide Without China, Surpasses Dhurandhar 2 to Create History",
+          "source": "Sacnilk",
           "date": "2026-11-29"
         },
         {
@@ -424,43 +436,37 @@
           "date": "2026-11-29"
         },
         {
-          "url": "https://www.indiatvnews.com/entertainment/news/highest-grossing-indian-films-of-all-time-dangal-still-rules-as-dhurandhar-2-and-ramayana-shake-up-the-list-2026-11-16-1059551",
-          "title": "Highest-grossing Indian films of all time: Dangal still rules as Dhurandhar 2 and Ramayana shake up the list",
-          "source": "India TV News",
-          "date": "2026-11-16"
-        },
-        {
-          "url": "https://gulfnews.com/entertainment/dhurandhar-roars-past-rs-935-billion-worldwide-enters-the-top-10-highest-grossing-indian-films-ever-1.500390016",
-          "title": "Dhurandhar roars past Rs 9.35 billion worldwide, enters the top 10 highest-grossing Indian films ever",
-          "source": "Gulf News",
-          "date": ""
+          "url": "https://www.theweek.in/news/entertainment/2026/11/26/ramayana-box-office-record-ranbir-yash-epic-is-now-the-highest-grossing-indian-film-in-27-countries.html",
+          "title": "'Ramayana' box office record: From Canada to Ghana, Ranbir-Yash epic is now the highest-grossing Indian film in 27 countries!",
+          "source": "The Week",
+          "date": "2026-11-26"
         }
       ],
       "discourse": [
         {
+          "url": "https://x.com/SacnilkEntmt/status/2126960343100563799",
+          "title": "Sacnilk Entertainment post announcing Ramayana as highest-grossing Indian film worldwide without China, surpassing Dhurandhar 2",
+          "platform": "X"
+        },
+        {
           "url": "https://x.com/Bolly_BoxOffice/status/2125220151645901125",
-          "title": "Bollywood Box Office post saying Ramayana is now the highest-grossing Indian film worldwide among first-phase releases, passing Baahubali 2's gross",
+          "title": "Bollywood Box Office post saying Ramayana is the highest-grossing Indian film worldwide among first-phase releases, passing Baahubali 2",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Bolly_BoxOffice/status/2120871879514997068",
-          "title": "Bollywood Box Office post listing the fastest Indian films to cross 1,000 crore gross worldwide, with Ramayana at 8 days",
+          "url": "https://x.com/pinkvilla/status/2125449375283630250",
+          "title": "Pinkvilla post listing Ramayana at the top of highest-grossing Indian films worldwide in original release, around ₹1,700 crore",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Bolly_BoxOffice/status/2125917746810781697",
-          "title": "Bollywood Box Office post with a year-by-year list of the highest-grossing Indian film worldwide since 1940, starting with Ramayana for 2026",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/TradeBOC/status/1993577480226230590",
-          "title": "Indian Box Office post ranking the top 20 highest-grossing Indian movies worldwide for 2025",
+          "url": "https://x.com/AmitManoj5/status/2124475055430344879",
+          "title": "AMIT post ranking highest-grossing Indian films overseas excluding China, with Ramayana at the top",
           "platform": "X"
         }
       ],
       "search_links": {
         "x": "https://x.com/search?q=List%20of%20highest-grossing%20Indian%20films&f=live",
-        "news": "https://news.google.com/search?q=List%20of%20highest-grossing%20Indian%20films"
+        "news": "https://news.google.com/search?q=List%20of%20highest-grossing%20Indian%20films&hl=en"
       }
     },
     {
@@ -468,7 +474,7 @@
       "title": "Jess Wilson",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jess Wilson</span></span>",
       "description": "Australian politician (born 1990)",
-      "extract": "Jessica Kate Wilson is an Australian politician who is serving as the 51st premier of Victoria since 30 November 2026 and the leader of the Victorian Liberal Party since 2025. She has been the member of parliament (MP) for the district of Kew since 2022.",
+      "extract": "Jessica Kate Wilson is an Australian politician who is serving as the 51st premier of Victoria since November 2026 and the leader of the Victorian Liberal Party since 2025. She has been the member of Legislative Assembly (MP) for the district of Kew since 2022. She is the youngest Victorian premier since federation, and the first popularly elected female premier in the states history.",
       "views": 140649,
       "url": "https://en.wikipedia.org/wiki/Jess_Wilson",
       "thumbnail": {
@@ -476,58 +482,58 @@
         "width": 330,
         "height": 437
       },
-      "summary": "The Coalition won Victoria's November 28, 2026 state election, ending Labor's 12 years in government, and Liberal leader Jess Wilson was sworn in as the state's 51st premier on November 30. She is the state's first popularly elected female premier and one of its youngest. Readers are likely looking her up around the election result and her swearing-in, and the premier-elect's early announcements, including plans to recall parliament before Christmas.",
+      "summary": "Jess Wilson is drawing readers because the Liberal-National Coalition she leads won the Victorian state election held on 28 November 2026, making her the state's next premier and its first directly elected female one. She was sworn in as the 51st premier on 30 November and also took the treasury portfolio, with Nationals leader Danny O'Brien as deputy premier. The win ended Labor's 12 years in government, and at 36 she is the youngest Victorian premier since Federation. Congratulations from federal and state political leaders, and commentary on social media, have added to the attention.",
       "news": [
         {
+          "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320",
+          "title": "Jess Wilson to become 51st Victorian premier as Coalition swept to state election victory",
+          "source": "ABC News",
+          "date": "2026-11-28"
+        },
+        {
           "url": "https://www.abc.net.au/news/2026-11-30/victorian-election-result-jess-wilson-sworn-in-as-premier/107441266",
-          "title": "Liberal leader Jess Wilson sworn in as premier as Greens, Labor battle for official opposition",
+          "title": "Victorian election live: Liberal leader Jess Wilson sworn in as premier as Greens, Labor battle for official opposition",
           "source": "ABC News",
           "date": "2026-11-30"
         },
         {
-          "url": "https://www.thecourier.com.au/story/9400210/premier-elect-jess-wilson-to-be-sworn-in-after-win/",
-          "title": "Premier-elect Jess Wilson to be sworn in after win",
-          "source": "The Courier",
+          "url": "https://www.standard.net.au/story/9400210/premier-elect-jess-wilson-to-be-sworn-in-after-win/",
+          "title": "Victoria's first elected female premier sworn in",
+          "source": "The Standard",
           "date": "2026-11-30"
         },
         {
-          "url": "https://www.thenewdaily.com.au/news/state/vic/2026/11/29/jess-wilson-woman-premier-victoria",
-          "title": "'Reach for stars': first elected female premier lauded",
-          "source": "The New Daily",
+          "url": "https://www.theaustraliatoday.com.au/a-fresh-start-for-victoria-as-jess-wilson-makes-history-as-the-states-youngest-elected-female-premier/",
+          "title": "A fresh start for Victoria as Jess Wilson makes history as the state's youngest elected female Premier",
+          "source": "The Australia Today",
           "date": "2026-11-29"
-        },
-        {
-          "url": "https://au.news.yahoo.com/jess-wilson-sworn-victorian-premier-210057462.html",
-          "title": "Jess Wilson to be sworn in as Victoria's youngest and first popularly elected female premier",
-          "source": "Yahoo News Australia",
-          "date": ""
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/SimonBanksHB/status/2126580928713805966",
-          "title": "Simon Banks says Wilson will be the next premier but notes reports of Liberal MPs briefing against her plan to privatise Melbourne Water",
+          "url": "https://x.com/AlboMP/status/2126629709161328979",
+          "title": "Anthony Albanese congratulates Jess Wilson on her election as Premier of Victoria and thanks Labor's outgoing team",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/JacintaAllanMP/status/2126898895641076159",
+          "title": "Jacinta Allan's statement congratulating Jess Wilson as the first woman elected to lead Victoria",
           "platform": "X"
         },
         {
           "url": "https://x.com/theprojecttv/status/2126606609572913377",
-          "title": "The Project post noting Wilson will become Victoria's 51st premier and the state's first popularly elected female premier",
+          "title": "The Project post announcing Wilson will become Victoria's 51st premier and first popularly elected female premier",
           "platform": "X"
         },
         {
-          "url": "https://x.com/AlboMP/status/2126629709161328979",
-          "title": "Anthony Albanese congratulates Jess Wilson on her election as Premier of Victoria",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/IsraelinOZ/status/2126781553665884384",
-          "title": "Israel in Australia embassy account congratulates Wilson on her election, with replies criticising the message",
+          "url": "https://x.com/SimonBanksHB/status/2126580928713805966",
+          "title": "Simon Banks comments that Liberal MPs were already briefing against Wilson's plan to privatise Melbourne Water",
           "platform": "X"
         }
       ],
       "search_links": {
         "x": "https://x.com/search?q=Jess%20Wilson&f=live",
-        "news": "https://news.google.com/search?q=Jess%20Wilson"
+        "news": "https://news.google.com/search?q=Jess%20Wilson&hl=en"
       }
     },
     {
@@ -539,58 +545,58 @@
       "views": 132283,
       "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
       "thumbnail": null,
-      "summary": "Beach Boys co-founder Mike Love died on November 28, 2026, at age 85, at his home in California, according to his publicist. He had been in declining health, and his last public performances were in October. Tributes followed from bandmates, friends and public figures, and the death came amid a run of other notable 2026 deaths, so readers are likely checking the list for Love's entry and recent additions.",
+      "summary": "Interest is most likely driven by the death of Beach Boys co-founder Mike Love, who died on November 28, 2026, at age 85, and by the death of WWE wrestler Bronson Reed (Jermaine Haley), who died at 38 the same weekend. The article is a running list of notable deaths, so readers are likely checking these recent entries. Tributes to Love came from figures including John Stamos and Donald Trump, and WWE confirmed Reed's death citing medical complications that followed an injury weeks earlier.",
       "news": [
         {
-          "url": "https://abcnews.com/Entertainment/wireStory/death-mike-love-beach-boys-brings-tributes-sorrow-138517185",
-          "title": "The death of Mike Love of the Beach Boys brings tributes and sorrow from family, admirers",
-          "source": "ABC News",
+          "url": "https://variety.com/2026/music/news/donald-trump-pays-tribute-beach-boys-mike-love-1236960538/",
+          "title": "Donald Trump Pays Tribute to The Beach Boys' Mike Love",
+          "source": "Variety",
           "date": "2026-11-29"
         },
         {
-          "url": "https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/",
-          "title": "Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85",
-          "source": "Variety",
+          "url": "https://www.thewrap.com/creative-content/music/mike-love-dead-john-stamos-more-pay-tribute/",
+          "title": "Mike Love Remembered: John Stamos, Trump and More Pay Tribute to Late Beach Boys Co-Founder",
+          "source": "TheWrap",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://1news.co.nz/2026/11/28/wwe-wrestler-jermaine-haley-known-as-bronson-reed-dies-at-38",
+          "title": "WWE wrestler Jermaine Haley, known as Bronson Reed, dies at 38",
+          "source": "1News",
           "date": "2026-11-28"
         },
         {
-          "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-dead-obituary-203476/",
-          "title": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
-          "source": "Rolling Stone",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.foxnews.com/entertainment/beach-boys-co-founder-mike-love-dead-85",
-          "title": "Beach Boys co-founder and legendary singer Mike Love dead at 85",
-          "source": "Fox News",
-          "date": "2026-11-28"
+          "url": "https://www.billboard.com/music/music-news/mike-love-tributes-john-stamos-beach-boys-1236390600/",
+          "title": "John Stamos, Carnie Wilson and More Remember Beach Boys' Mike Love",
+          "source": "Billboard",
+          "date": ""
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/Variety/status/2126891623057645707",
+          "url": "https://x.com/Variety/status/2126888340381110486",
           "title": "Variety post announcing Mike Love's death at 85",
           "platform": "X"
         },
         {
-          "url": "https://x.com/TMZ/status/2126891987299099119",
-          "title": "TMZ post reporting Mike Love has died at 85",
+          "url": "https://x.com/RollingStone/status/2126892861442621575",
+          "title": "Rolling Stone post announcing Mike Love has died at 85",
           "platform": "X"
         },
         {
-          "url": "https://x.com/DougKyed/status/2126927274884911600",
-          "title": "Doug Kyed post reflecting on Mike Love's complicated legacy among Beach Boys fans",
+          "url": "https://x.com/FoxNews/status/2127014784759456035",
+          "title": "Fox News post on Mike Love's death and his legacy",
           "platform": "X"
         },
         {
-          "url": "https://x.com/WillSloanEsq/status/2126894932031950850",
-          "title": "Will Sloan post mixing praise for Love's songs with criticism of him as a person",
+          "url": "https://x.com/AdamZagoria/status/2127015919910064530",
+          "title": "Adam Zagoria post noting Mike Love's death and his NBA-connected family tie",
           "platform": "X"
         }
       ],
       "search_links": {
         "x": "https://x.com/search?q=Deaths%20in%202026&f=live",
-        "news": "https://news.google.com/search?q=Deaths%20in%202026"
+        "news": "https://news.google.com/search?q=Deaths%20in%202026&hl=en"
       }
     },
     {
@@ -606,12 +612,12 @@
         "width": 330,
         "height": 417
       },
-      "summary": "No single event on or just before November 28, 2026 was clearly identified as the trigger. Late-November coverage includes a Scala note framing 2026 as a milestone for Adams's birth, and the 2027 wall calendar is marking the centennial of his photograph Monolith, which may be drawing readers. Earlier in 2026, the Ansel Adams Publishing Rights Trust publicly condemned a gallery's AI-colorized version of Moonrise, Hernandez, New Mexico, and the Adams gallery has pursued a trade-secrets lawsuit, keeping his name in the news.",
+      "summary": "No single news event tied to November 28, 2026 has been reported, so interest is most likely driven by steady seasonal attention to Adams's work. The article has been on the most-read list since early November 2026, and a November 24 feature on his role in protecting the national parks has circulated. His name also stayed in the news through 2026 after the Ansel Adams Publishing Rights Trust publicly objected to an AI-colorized version of his photograph \"Moonrise, Hernandez, New Mexico\" sold at a New York photography fair. Late-November holiday gift-buying, when his calendars and prints are commonly sold, may also contribute, though no source confirms this.",
       "news": [
         {
           "url": "https://scalarchives.com/ansel-adams-the-master-who-taught-america-to-see-its-wilderness",
           "title": "Ansel Adams: The Master Who Taught America to See its Wilderness",
-          "source": "Scala Archives",
+          "source": "Scalar Archives",
           "date": "2026-11-24"
         },
         {
@@ -621,33 +627,43 @@
           "date": "2026-08-03"
         },
         {
-          "url": "https://petapixel.com/2026/05/26/nyc-gallery-says-it-has-every-right-to-create-ai-version-of-iconic-ansel-adams-photo/",
-          "title": "NYC Gallery Says it Has 'Every Right' to Create AI Version of Iconic Ansel Adams Photo",
-          "source": "PetaPixel",
-          "date": "2026-05-26"
-        },
-        {
           "url": "https://hyperallergic.com/ansel-adams-trust-decries-dealers-sale-of-photo-colorized-using-ai/",
           "title": "Ansel Adams Trust Decries Dealer's Sale of Photo Colorized Using AI",
           "source": "Hyperallergic",
           "date": "2026-05-26"
+        },
+        {
+          "url": "https://petapixel.com/2026/05/25/nyc-gallery-sold-an-ai-generated-ansel-adams-photo-without-permission/",
+          "title": "NYC Gallery Sold an AI-Generated Ansel Adams Photo Without Permission",
+          "source": "PetaPixel",
+          "date": "2026-05-25"
         }
       ],
       "discourse": [
         {
           "url": "https://x.com/cosmos4u/status/2058600679099314339",
-          "title": "Post noting that Grok returns a similar color version when given the same prompt used for the AI-colorized Moonrise, which was described as a scandal in the art world",
+          "title": "Daniel Fischer (@cosmos4u) post testing an AI prompt for the colorized Moonrise and linking to the controversy",
           "platform": "X"
         },
         {
-          "url": "https://x.com/engadget/status/2058284013010215175",
-          "title": "Engadget post reporting that the AI-generated version of Moonrise was on display at AIPAD's Photography Show (May 23, 2026)",
+          "url": "https://x.com/kotobakatachi/status/1987825010313228361",
+          "title": "Post by Japanese user (@kotobakatachi) praising the stillness of Adams's photographs, quoting a Nov 2025 image post",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/photos4justice/status/1938688039741726957",
+          "title": "David Bacon (@photos4justice) post sharing a Jacobin article on Adams's political shift",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/USPS/status/1790834762300465261",
+          "title": "U.S. Postal Service (@USPS) post announcing Ansel Adams stamps",
           "platform": "X"
         }
       ],
       "search_links": {
         "x": "https://x.com/search?q=Ansel%20Adams&f=live",
-        "news": "https://news.google.com/search?q=Ansel%20Adams"
+        "news": "https://news.google.com/search?q=Ansel%20Adams&hl=en"
       }
     }
   ]
