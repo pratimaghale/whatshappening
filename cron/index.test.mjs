@@ -30,7 +30,7 @@ test("scheduled() dispatches only at run times", async () => {
   assert.equal(url, "https://api.github.com/repos/pratimaghale/whatshappening/actions/workflows/update.yml/dispatches");
   assert.equal(init.method, "POST");
   assert.equal(init.headers.Authorization, "Bearer test-token");
-  assert.deepEqual(JSON.parse(init.body), { ref: "main", inputs: { force: "false" } });
+  assert.deepEqual(JSON.parse(init.body), { ref: "main" });
 });
 
 test("a failed dispatch is reported, not swallowed", async () => {

@@ -3,28 +3,15 @@ name: Update data
 # Builds the day's data and commits it under site/data/. Cloudflare is
 # connected to this repository and redeploys the site on each data commit.
 #
-# Runs twice a day, Pacific time:
-#   4 AM  - the main run; builds today's lists
-#   1 PM  - a backup; only does work if today's data is still missing
-#
-# The schedule is started by a Cloudflare Worker (cron/), because GitHub's
-# own scheduler has proved unreliable. GitHub's schedule below is kept as a
-# second backup; the "gate" step makes every scheduled start safe to repeat.
+# Started twice a day by a Cloudflare Worker (cron/), at 4 AM and 1 PM
+# Pacific time; GitHub's own scheduler proved unreliable, so there is no
+# schedule here. Every start does a full run, but research already done
+# earlier today or yesterday is reused, so the 1 PM run only calls Claude
+# for articles that haven't been researched yet (or whose research failed).
+# "Run workflow" in the Actions tab starts it by hand.
 
 on:
-  schedule:
-    # GitHub cron is UTC-only and Pacific time shifts with daylight saving:
-    # 4 AM PT is 11:00 UTC (PDT) or 12:00 UTC (PST); 1 PM PT is 20:00 or 21:00.
-    - cron: "7 11 * * *"
-    - cron: "7 12 * * *"
-    - cron: "7 20 * * *"
-    - cron: "7 21 * * *"
   workflow_dispatch:
-    inputs:
-      force:
-        description: "Run now even if today's data is already built"
-        type: boolean
-        default: true # the Run workflow button; the Cloudflare Worker sends false
 
 permissions:
   contents: write
@@ -42,45 +29,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Gate on the 4 AM / 1 PM Pacific windows
-        id: gate
-        env:
-          EVENT: ${{ github.event_name }}
-          FORCE: ${{ inputs.force }}
-        run: |
-          hour=$((10#$(date +%H)))
-          today=$(date +%F)
-          built=$(python3 -c "import json; print(json.load(open('site/data/en/latest.json'))['date'])" 2>/dev/null || true)
-          if [ "$EVENT" = "workflow_dispatch" ] && [ "$FORCE" = "true" ]; then
-            echo "Forced run."
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          elif [ "$hour" -lt 4 ] || [ "$hour" -eq 12 ]; then
-            # Before 4 AM, or 12:xx (a 1 PM slot that lands early in winter).
-            echo "Outside the 4 AM / 1 PM Pacific windows ($(date)); skipping."
-            echo "run=false" >> "$GITHUB_OUTPUT"
-          elif [ "$built" = "$today" ]; then
-            echo "Data for $today already built; skipping."
-            echo "run=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          fi
-
       - uses: actions/setup-python@v5
-        if: steps.gate.outputs.run == 'true'
         with:
           python-version: "3.12"
 
-      - if: steps.gate.outputs.run == 'true'
-        run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt
 
       - name: Build data
-        if: steps.gate.outputs.run == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python scripts/build_data.py
 
       - name: Commit data
-        if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

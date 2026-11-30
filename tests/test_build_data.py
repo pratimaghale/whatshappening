@@ -302,3 +302,33 @@ def test_same_day_rerun_reuses_todays_research(tmp_path, monkeypatch):
     researched, data = _run(tmp_path, monkeypatch, ["A", "B", "C"], day="2026-11-30")
     assert researched == ["C"]
     assert {a["title"]: a["summary"] for a in data["articles"]} == {"A": "new A", "B": "new B", "C": "new C"}
+
+
+def test_1pm_run_makes_no_claude_calls_for_articles_done_at_4am_or_yesterday(tmp_path, monkeypatch):
+    calls = []
+    fail_once = {"Flaky"}
+
+    def fake_research(client, article, views_date, lang):
+        calls.append(article["title"])
+        if article["title"] in fail_once:
+            fail_once.discard(article["title"])
+            raise RuntimeError("API error")
+        return {"summary": f"about {article['title']}", "news": [], "discourse": []}
+
+    monkeypatch.setattr(bd, "research", fake_research)
+    monkeypatch.setattr(bd.anthropic, "Anthropic", lambda: types.SimpleNamespace())
+
+    def run(titles, day):
+        calls.clear()
+        monkeypatch.setattr(bd, "http_get_json", lambda url: _feed(titles))
+        assert bd.main(["--date", day, "--langs", "en", "--out", str(tmp_path)]) == 0
+        return list(calls)
+
+    # Yesterday's lists.
+    assert sorted(run(["Old", "Kept"], "2026-11-29")) == ["Kept", "Old"]
+    # 4 AM today: "Kept" comes from yesterday; only new articles are researched.
+    assert sorted(run(["Kept", "Fresh", "Flaky"], "2026-11-30")) == ["Flaky", "Fresh"]
+    # 1 PM today, same list: the only call is the retry for the article that failed at 4 AM.
+    assert run(["Kept", "Fresh", "Flaky"], "2026-11-30") == ["Flaky"]
+    # And a further run the same day makes none at all.
+    assert run(["Kept", "Fresh", "Flaky"], "2026-11-30") == []

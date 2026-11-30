@@ -82,15 +82,15 @@ repository. Use these settings:
   named `GITHUB_TOKEN` with the token from above.
 
 The Worker fires at 11:07, 12:07, 20:07 and 21:07 UTC and starts the workflow only at
-the firing that is **4 AM** or **1 PM Pacific** (it handles daylight saving):
+the firing that is **4 AM** or **1 PM Pacific** (it handles daylight saving). This is
+the only schedule: the workflow has no GitHub `schedule`, because GitHub's scheduler
+skipped runs.
 
-- **4 AM** is the main run and builds the day's lists.
-- **1 PM** is a backup: the workflow's gate skips it if today's data already exists,
-  so it only does work when the morning run failed or was missed.
-
-GitHub's own schedule stays as a further backup at the same times; the same gate makes
-repeated starts harmless. **Run workflow** in GitHub (Actions → Update data) always
-runs, regardless of the time.
+Both runs do a full build, but research is never repeated: an article researched
+earlier today or yesterday reuses that research, so the 1 PM run normally makes no
+Claude calls at all. It only calls Claude for an article that isn't researched yet,
+for example one whose research failed at 4 AM. **Run workflow** in GitHub
+(Actions → Update data) starts a run by hand, with the same reuse.
 
 **4. Create the first day's data:** GitHub → Actions → **Update data** → Run workflow.
 

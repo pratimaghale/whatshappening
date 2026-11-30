@@ -1,9 +1,9 @@
 // Starts the "Update data" GitHub workflow at 4 AM and 1 PM Pacific time.
 //
 // GitHub's own scheduler skipped runs, so Cloudflare's Cron Triggers start
-// the workflow instead, through GitHub's workflow_dispatch API. The workflow
-// still decides whether there is work to do (force=false): the 1 PM run only
-// builds if the 4 AM run didn't.
+// the workflow instead, through GitHub's workflow_dispatch API. Both runs do
+// a full build; research done earlier today or yesterday is reused, so the
+// 1 PM run only calls Claude for articles that still need researching.
 
 export const RUN_HOURS = [4, 13]; // Pacific time
 const TIME_ZONE = "America/Los_Angeles";
@@ -24,7 +24,7 @@ export async function dispatch(env, fetchFn = fetch) {
       "Content-Type": "application/json",
       "User-Agent": "whatshappening-cron",
     },
-    body: JSON.stringify({ ref: env.REF || "main", inputs: { force: "false" } }),
+    body: JSON.stringify({ ref: env.REF || "main" }),
   });
   if (res.status !== 204) {
     // Throwing marks this cron run as failed in the Cloudflare dashboard.
