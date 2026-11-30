@@ -39,6 +39,8 @@ Wikimedia Feed API ──► scripts/build_data.py ──► site/data/<lang>/la
   research was done.
 - Each language is built separately into `site/data/<lang>/` (with a dated copy in
   `site/data/<lang>/archive/`); if one language fails, the others are still published.
+- The archive keeps at most 7 days per language (today and the 6 days before); each
+  run deletes older dated files, and the data commit removes them from the repo.
 - Summaries are written in that Wikipedia's language, preferring news coverage and
   X posts in the same language.
 

@@ -35,6 +35,7 @@ MODEL = "claude-haiku-5-5"
 TOP_N = 10
 MAX_WORKERS = 5
 MAX_CONTINUATIONS = 5
+ARCHIVE_DAYS = 7  # dated files kept per language: today and the 6 days before
 MIN_LINKS = 4
 MAX_LINKS = 4
 USER_AGENT = "whatshappening/1.0 (https://github.com/pratimaghale/whatshappening)"
@@ -391,6 +392,27 @@ def load_cache(out: Path, lang: str, day: dt.date) -> dict[str, dict]:
 # Main
 # ---------------------------------------------------------------------------
 
+def prune_archive(out: Path, lang: str, day: dt.date, keep_days: int = ARCHIVE_DAYS) -> list[str]:
+    """Delete dated archive files older than `keep_days` days (counting `day`).
+
+    Only files named YYYY-MM-DD.json are touched. Returns the removed names.
+    """
+    oldest_kept = day - dt.timedelta(days=keep_days - 1)
+    removed = []
+    for f in sorted((out / lang / "archive").glob("*.json")):
+        try:
+            file_day = dt.date.fromisoformat(f.stem)
+        except ValueError:
+            continue  # not a dated archive file
+        if file_day < oldest_kept:
+            f.unlink()
+            removed.append(f.name)
+    if removed:
+        log.info("[%s] Removed %d archive file(s) older than %s: %s",
+                 lang, len(removed), oldest_kept, ", ".join(removed))
+    return removed
+
+
 def build_language(client: anthropic.Anthropic, day: dt.date, lang: str, out: Path,
                    feed_day: dt.date | None = None) -> bool:
     """Fetch, research and write one language's list. Returns True if written."""
@@ -470,6 +492,8 @@ def main(argv=None) -> int:
                 written.append(lang)
         except (RuntimeError, urllib.error.URLError, OSError) as e:
             log.error("[%s] Skipped: %s", lang, e)
+        # Keep at most ARCHIVE_DAYS of dated files, even for a language that failed today.
+        prune_archive(args.out, lang, day)
 
     log.info("Updated languages: %s", ", ".join(written) or "none")
     return 0 if written else 1
