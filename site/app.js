@@ -15,8 +15,7 @@
       loading: "Loading today's list…", notPublished: "Today's list hasn't been published yet. Check back soon.",
       noSummary: "A summary isn't available for this article today.", lastUpdated: "Last updated {time}",
       footerSource1: "Rankings, descriptions and pictures from the",
-      footerSource2: ". Summaries and links are gathered by Claude using web search and may contain mistakes — follow the sources to check.",
-      sourceCode: "Source code on"
+      footerSource2: ". Summaries and links are gathered by Claude using web search and may contain mistakes — follow the sources to check."
     },
     de: {
       tagline: "Die Top 10 auf Wikipedia heute – und warum sie im Trend liegen.", langLabel: "Wikipedia-Sprache",
@@ -29,8 +28,7 @@
       loading: "Die heutige Liste wird geladen …", notPublished: "Die heutige Liste ist noch nicht veröffentlicht. Bitte später noch einmal vorbeischauen.",
       noSummary: "Für diesen Artikel ist heute keine Zusammenfassung verfügbar.", lastUpdated: "Zuletzt aktualisiert: {time}",
       footerSource1: "Ranglisten, Beschreibungen und Bilder stammen aus der",
-      footerSource2: ". Zusammenfassungen und Links werden von Claude per Websuche zusammengestellt und können Fehler enthalten – bitte die Quellen prüfen.",
-      sourceCode: "Quellcode auf"
+      footerSource2: ". Zusammenfassungen und Links werden von Claude per Websuche zusammengestellt und können Fehler enthalten – bitte die Quellen prüfen."
     },
     fr: {
       tagline: "Le top 10 de Wikipédia aujourd'hui, et pourquoi ces articles font tendance.", langLabel: "Langue de Wikipédia",
@@ -43,8 +41,7 @@
       loading: "Chargement de la liste du jour…", notPublished: "La liste du jour n'a pas encore été publiée. Revenez un peu plus tard.",
       noSummary: "Aucun résumé n'est disponible aujourd'hui pour cet article.", lastUpdated: "Dernière mise à jour : {time}",
       footerSource1: "Classements, descriptions et images :",
-      footerSource2: ". Les résumés et les liens sont rassemblés par Claude à l'aide d'une recherche sur le Web et peuvent contenir des erreurs ; vérifiez les sources.",
-      sourceCode: "Code source sur"
+      footerSource2: ". Les résumés et les liens sont rassemblés par Claude à l'aide d'une recherche sur le Web et peuvent contenir des erreurs ; vérifiez les sources."
     },
     sv: {
       tagline: "Topp 10 på Wikipedia i dag – och varför de trendar.", langLabel: "Wikipediaspråk",
@@ -57,8 +54,7 @@
       loading: "Dagens lista laddas …", notPublished: "Dagens lista har inte publicerats än. Titta in igen senare.",
       noSummary: "Ingen sammanfattning finns för den här artikeln i dag.", lastUpdated: "Senast uppdaterad {time}",
       footerSource1: "Rankningar, beskrivningar och bilder från",
-      footerSource2: ". Sammanfattningar och länkar sammanställs av Claude med webbsökning och kan innehålla fel – kontrollera källorna.",
-      sourceCode: "Källkod på"
+      footerSource2: ". Sammanfattningar och länkar sammanställs av Claude med webbsökning och kan innehålla fel – kontrollera källorna."
     },
     es: {
       tagline: "Los 10 más leídos de Wikipedia hoy y por qué son tendencia.", langLabel: "Idioma de Wikipedia",
@@ -71,8 +67,7 @@
       loading: "Cargando la lista de hoy…", notPublished: "La lista de hoy aún no se ha publicado. Vuelve a consultarla más tarde.",
       noSummary: "Hoy no hay un resumen disponible para este artículo.", lastUpdated: "Última actualización: {time}",
       footerSource1: "Clasificaciones, descripciones e imágenes de la",
-      footerSource2: ". Claude recopila los resúmenes y enlaces mediante búsquedas web y pueden contener errores: consulta las fuentes.",
-      sourceCode: "Código fuente en"
+      footerSource2: ". Claude recopila los resúmenes y enlaces mediante búsquedas web y pueden contener errores: consulta las fuentes."
     },
     nl: {
       tagline: "De top 10 op Wikipedia vandaag, en waarom ze trending zijn.", langLabel: "Wikipedia-taal",
@@ -85,8 +80,7 @@
       loading: "De lijst van vandaag wordt geladen…", notPublished: "De lijst van vandaag is nog niet gepubliceerd. Kom later nog eens terug.",
       noSummary: "Voor dit artikel is vandaag geen samenvatting beschikbaar.", lastUpdated: "Laatst bijgewerkt: {time}",
       footerSource1: "Ranglijsten, beschrijvingen en afbeeldingen afkomstig van de",
-      footerSource2: ". Samenvattingen en links worden door Claude via zoekopdrachten op het web verzameld en kunnen fouten bevatten – controleer de bronnen.",
-      sourceCode: "Broncode op"
+      footerSource2: ". Samenvattingen en links worden door Claude via zoekopdrachten op het web verzameld en kunnen fouten bevatten – controleer de bronnen."
     }
   };
   var uiLang = "en";
