@@ -413,7 +413,8 @@
           link.append(el("span", "rank-num", String(rank)));
           var text = el("span", "new-text");
           var title = el("span", "new-title", a.title);
-          var arrow = el("span", "new-arrow", "↓"); // hints that it jumps down the page
+          // A chevron, not a down arrow, which could read as "dropped in rank".
+          var arrow = el("span", "new-arrow", "›");
           arrow.setAttribute("aria-hidden", "true");
           title.append(arrow);
           text.append(title);

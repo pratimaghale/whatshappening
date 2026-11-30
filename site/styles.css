@@ -213,13 +213,13 @@ h1 {
 .new-arrow {
   display: inline-block;
   margin-left: .4em; /* spacing outside the title's hover underline */
-  font: 400 15px/1 var(--sans);
+  font: 500 20px/1 var(--sans);
   color: var(--muted);
   opacity: .7;
   transition: transform .15s ease, opacity .15s ease, color .15s ease;
 }
 .new-item:hover .new-arrow,
-.new-item:focus-visible .new-arrow { opacity: 1; color: var(--ink); transform: translateY(2px); }
+.new-item:focus-visible .new-arrow { opacity: 1; color: var(--ink); transform: translateX(3px); }
 .new-item:hover .new-title .new-arrow { text-decoration: none; }
 .new-empty { margin: 0 0 0 58px; color: var(--muted); font: 400 15px/1.5 var(--sans); }
 .article { scroll-margin-top: 16px; }
