@@ -1,17 +1,17 @@
 name: Update data
 
-# Runs the research script daily at noon Pacific time and commits
-# site/data/latest.json. Cloudflare is connected to this repository and
-# redeploys the site whenever that commit lands on the production branch.
+# Builds the day's data and commits it under site/data/. Cloudflare is
+# connected to this repository and redeploys the site on each data commit.
+#
+# Started twice a day by a Cloudflare Worker (cron/), at 4 AM and 1 PM
+# Pacific time; GitHub's own scheduler proved unreliable, so there is no
+# schedule here. Every start does a full run, but research already done
+# earlier today or yesterday is reused, so the 1 PM run only calls Claude
+# for articles that haven't been researched yet (or whose research failed).
+# "Run workflow" in the Actions tab starts it by hand.
 
 on:
-  schedule:
-    # GitHub cron is UTC-only, and noon Pacific is 19:00 UTC in summer (PDT)
-    # but 20:00 UTC in winter (PST). Run at both; the "gate" step below lets
-    # only the first run at or after noon Pacific do the work each day.
-    - cron: "7 19 * * *"
-    - cron: "7 20 * * *"
-  workflow_dispatch: # manual runs always go ahead
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -29,40 +29,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Gate on noon Pacific
-        id: gate
-        run: |
-          hour=$(date +%H)
-          today=$(date +%F)
-          built=$(python3 -c "import json; print(json.load(open('site/data/en/latest.json'))['date'])" 2>/dev/null || true)
-          if [ "${{ github.event_name }}" != "schedule" ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          elif [ "$hour" -lt 12 ]; then
-            echo "Before noon Pacific ($(date)); skipping."
-            echo "run=false" >> "$GITHUB_OUTPUT"
-          elif [ "$built" = "$today" ]; then
-            echo "Data for $today already built; skipping."
-            echo "run=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          fi
-
       - uses: actions/setup-python@v5
-        if: steps.gate.outputs.run == 'true'
         with:
           python-version: "3.12"
 
-      - if: steps.gate.outputs.run == 'true'
-        run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt
 
       - name: Build data
-        if: steps.gate.outputs.run == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python scripts/build_data.py
 
       - name: Commit data
-        if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

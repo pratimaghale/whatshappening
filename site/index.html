@@ -38,6 +38,12 @@
 
   <main class="wrap">
     <p id="status" class="status" role="status" data-i18n="loading">Loading today's list…</p>
+    <!-- Articles that weren't in yesterday's list, shown by their real rank. -->
+    <section id="new-today" class="new-today" aria-labelledby="new-heading" hidden>
+      <h2 id="new-heading" class="new-heading" data-i18n="newHeading">New today</h2>
+      <ol class="new-list"></ol>
+      <p class="new-empty" data-i18n="noNew" hidden>No new articles today.</p>
+    </section>
     <ol id="articles" class="articles" hidden></ol>
   </main>
 

@@ -110,27 +110,42 @@ def http_get_json(url: str) -> dict:
         return json.load(resp)
 
 
-def fetch_most_read(day: dt.date, lang: str = "en") -> tuple[str, list[dict]]:
-    """Return (views_date, articles) for the feed published on `day`.
+def utc_today() -> dt.date:
+    return dt.datetime.now(dt.timezone.utc).date()
 
-    The feed for a given day reports the most-read list for the previous full
-    day. If `day`'s feed has no most-read list yet, fall back one day.
+
+def pacific_today() -> dt.date:
+    return dt.datetime.now(PACIFIC).date()
+
+
+def fetch_most_read(feed_day: dt.date, lang: str = "en") -> tuple[str, list[dict]]:
+    """Return (views_date, articles) for the newest most-read list available.
+
+    Wikimedia ranks articles by a full UTC day of page views, so the feed
+    dated D carries the list for D-1, and the list for a day only exists
+    once that UTC day is over and processed. Start from the feed for
+    `feed_day` (normally today in UTC, i.e. yesterday's list, the newest
+    that can exist) and fall back a day at a time if it isn't published yet.
     """
     for offset in range(3):
-        d = day - dt.timedelta(days=offset)
+        d = feed_day - dt.timedelta(days=offset)
         url = FEED_URL.format(lang=lang, y=d.year, m=d.month, d=d.day)
         try:
             feed = http_get_json(url)
         except urllib.error.HTTPError as e:
-            log.warning("Feed %s returned HTTP %s", url, e.code)
+            log.warning("[%s] Feed %s returned HTTP %s", lang, url, e.code)
             continue
         most_read = feed.get("mostread") or {}
         articles = most_read.get("articles") or []
         if articles:
             articles = sorted(articles, key=lambda a: a.get("rank", 10**6))
-            views_date = (most_read.get("date") or d.isoformat()).rstrip("Z")
+            views_date = (most_read.get("date") or (d - dt.timedelta(days=1)).isoformat()).rstrip("Z")
+            newest = (feed_day - dt.timedelta(days=1)).isoformat()
+            if views_date < newest:
+                log.warning("[%s] The list for %s isn't published yet; using the one for %s",
+                            lang, newest, views_date)
             return views_date, articles[:TOP_N]
-    raise RuntimeError(f"No {lang} most-read data found for {day} or the two days before")
+    raise RuntimeError(f"No {lang} most-read data found in the feeds for {feed_day} or the two days before")
 
 
 def article_record(a: dict, lang: str = "en") -> dict:
@@ -350,23 +365,25 @@ def cache_key(article: dict) -> str:
 
 
 def load_cache(out: Path, lang: str, day: dt.date) -> dict[str, dict]:
-    """Research from yesterday's published list for `lang`, keyed by article.
+    """Research already done for `lang`, keyed by article.
 
-    Only articles whose research succeeded (have a summary) are cached, so a
-    failed article is researched again instead of carrying the failure forward.
+    Comes from yesterday's published list and, for a second run on the same
+    day (e.g. a forced rerun), today's; today's research wins. Only articles
+    whose research succeeded (have a summary) are cached, so a failed article
+    is researched again instead of carrying the failure forward.
     """
-    yesterday = (day - dt.timedelta(days=1)).isoformat()
-    path = out / lang / "archive" / f"{yesterday}.json"
-    try:
-        data = json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return {}
     cache = {}
-    for a in data.get("articles") or []:
-        if isinstance(a, dict) and a.get("summary"):
-            # Older files have no researched_on: their research is from that day.
-            cache[cache_key(a)] = {"researched_on": data.get("date") or yesterday,
-                                   **{k: a[k] for k in RESEARCH_FIELDS if k in a}}
+    for d in (day - dt.timedelta(days=1), day):  # later days overwrite earlier ones
+        path = out / lang / "archive" / f"{d.isoformat()}.json"
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        for a in data.get("articles") or []:
+            if isinstance(a, dict) and a.get("summary"):
+                # Older files have no researched_on: their research is from that day.
+                cache[cache_key(a)] = {"researched_on": data.get("date") or d.isoformat(),
+                                       **{k: a[k] for k in RESEARCH_FIELDS if k in a}}
     return cache
 
 
@@ -374,9 +391,10 @@ def load_cache(out: Path, lang: str, day: dt.date) -> dict[str, dict]:
 # Main
 # ---------------------------------------------------------------------------
 
-def build_language(client: anthropic.Anthropic, day: dt.date, lang: str, out: Path) -> bool:
+def build_language(client: anthropic.Anthropic, day: dt.date, lang: str, out: Path,
+                   feed_day: dt.date | None = None) -> bool:
     """Fetch, research and write one language's list. Returns True if written."""
-    views_date, raw = fetch_most_read(day, lang)
+    views_date, raw = fetch_most_read(feed_day or day, lang)
     articles = [article_record(a, lang) for a in raw]
     # Wikimedia's own ranks skip pages it filters out (e.g. 1, 2, 4, 7...),
     # so number the list 1-10 in order.
@@ -384,8 +402,9 @@ def build_language(client: anthropic.Anthropic, day: dt.date, lang: str, out: Pa
         a["rank"] = i
     log.info("[%s] Fetched %d most-read articles for %s", lang, len(articles), views_date)
 
-    # Articles already in yesterday's list keep yesterday's research; only the
-    # new ones go to Claude. Rank, description and thumbnail stay fresh.
+    # Every run (4 AM and 1 PM) fetches the list from Wikipedia afresh above.
+    # Articles already researched earlier today or yesterday keep that research;
+    # only the others go to Claude. Rank, description and thumbnail stay fresh.
     cache = load_cache(out, lang, day)
     todo = []
     for a in articles:
@@ -435,13 +454,19 @@ def main(argv=None) -> int:
     if unknown:
         parser.error(f"unsupported language(s): {', '.join(unknown)}")
 
-    day = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(PACIFIC).date()
+    if args.date:  # rebuilding a given day: the feed published that day
+        day = feed_day = dt.date.fromisoformat(args.date)
+    else:
+        # The page is dated by the Pacific calendar day, but Wikimedia's lists
+        # follow UTC: ask for the newest one that can exist right now.
+        day = pacific_today()
+        feed_day = utc_today()
     client = anthropic.Anthropic()
     written = []
     for lang in langs:
         # One language failing (feed outage, API errors) must not block the others.
         try:
-            if build_language(client, day, lang, args.out):
+            if build_language(client, day, lang, args.out, feed_day):
                 written.append(lang)
         except (RuntimeError, urllib.error.URLError, OSError) as e:
             log.error("[%s] Skipped: %s", lang, e)

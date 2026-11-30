@@ -293,3 +293,100 @@ def test_cache_carries_across_several_days(tmp_path, monkeypatch):
     assert researched == ["Steady"]
     researched, data = _run(tmp_path, monkeypatch, ["Steady"], day="2026-11-30")
     assert researched == [] and data["articles"][0]["researched_on"] == "2026-11-29"
+
+
+def test_same_day_rerun_reuses_todays_research(tmp_path, monkeypatch):
+    researched, _ = _run(tmp_path, monkeypatch, ["A", "B"], day="2026-11-30")
+    assert sorted(researched) == ["A", "B"]
+    # A forced second run the same day only researches what is new since the first.
+    researched, data = _run(tmp_path, monkeypatch, ["A", "B", "C"], day="2026-11-30")
+    assert researched == ["C"]
+    assert {a["title"]: a["summary"] for a in data["articles"]} == {"A": "new A", "B": "new B", "C": "new C"}
+
+
+def test_1pm_run_makes_no_claude_calls_for_articles_done_at_4am_or_yesterday(tmp_path, monkeypatch):
+    calls = []
+    fail_once = {"Flaky"}
+
+    def fake_research(client, article, views_date, lang):
+        calls.append(article["title"])
+        if article["title"] in fail_once:
+            fail_once.discard(article["title"])
+            raise RuntimeError("API error")
+        return {"summary": f"about {article['title']}", "news": [], "discourse": []}
+
+    monkeypatch.setattr(bd, "research", fake_research)
+    monkeypatch.setattr(bd.anthropic, "Anthropic", lambda: types.SimpleNamespace())
+
+    def run(titles, day):
+        calls.clear()
+        monkeypatch.setattr(bd, "http_get_json", lambda url: _feed(titles))
+        assert bd.main(["--date", day, "--langs", "en", "--out", str(tmp_path)]) == 0
+        return list(calls)
+
+    # Yesterday's lists.
+    assert sorted(run(["Old", "Kept"], "2026-11-29")) == ["Kept", "Old"]
+    # 4 AM today: "Kept" comes from yesterday; only new articles are researched.
+    assert sorted(run(["Kept", "Fresh", "Flaky"], "2026-11-30")) == ["Flaky", "Fresh"]
+    # 1 PM today, same list: the only call is the retry for the article that failed at 4 AM.
+    assert run(["Kept", "Fresh", "Flaky"], "2026-11-30") == ["Flaky"]
+    # And a further run the same day makes none at all.
+    assert run(["Kept", "Fresh", "Flaky"], "2026-11-30") == []
+
+
+# ---------------------------------------------------------------------------
+# Which Wikimedia list each run fetches
+# ---------------------------------------------------------------------------
+
+def _dated_feeds(published_through, requested):
+    """Fake Wikimedia: the feed dated D carries the list for D-1, which exists
+    only once that day's list is published (D-1 <= published_through)."""
+    def get(url):
+        y, m, d = url.rstrip("/").split("/")[-3:]
+        feed_date = bd.dt.date(int(y), int(m), int(d))
+        requested.append(feed_date.isoformat())
+        views = feed_date - bd.dt.timedelta(days=1)
+        if views > published_through:
+            raise bd.urllib.error.HTTPError(url, 404, "Not Found", {}, None)
+        return {"mostread": {"date": views.isoformat() + "Z", "articles": [
+            {"rank": 1, "title": f"Top_{views}", "titles": {"normalized": f"Top {views}"},
+             "content_urls": {"desktop": {"page": f"https://en.wikipedia.org/wiki/Top_{views}"}}}]}}
+    return get
+
+
+def _live_run(tmp_path, monkeypatch, pacific, utc, published_through):
+    requested = []
+    monkeypatch.setattr(bd, "http_get_json", _dated_feeds(bd.dt.date.fromisoformat(published_through), requested))
+    monkeypatch.setattr(bd, "pacific_today", lambda: bd.dt.date.fromisoformat(pacific))
+    monkeypatch.setattr(bd, "utc_today", lambda: bd.dt.date.fromisoformat(utc))
+    monkeypatch.setattr(bd, "research", lambda c, a, v, l: {"summary": "s", "news": [], "discourse": []})
+    monkeypatch.setattr(bd.anthropic, "Anthropic", lambda: types.SimpleNamespace())
+    assert bd.main(["--langs", "en", "--out", str(tmp_path)]) == 0
+    data = json.loads((tmp_path / "en" / "latest.json").read_text())
+    return data, requested
+
+
+def test_4am_and_1pm_runs_fetch_yesterdays_list_the_newest_that_exists(tmp_path, monkeypatch):
+    # 4 AM PST Nov 30 = 12:00 UTC Nov 30; 1 PM PST = 21:00 UTC Nov 30. Nov 30 isn't over
+    # in UTC at either time, so Nov 29's list is the newest possible.
+    for _ in ("4 AM", "1 PM"):
+        data, requested = _live_run(tmp_path, monkeypatch, "2026-11-30", "2026-11-30", "2026-11-29")
+        assert requested == ["2026-11-30"]
+        assert data["date"] == "2026-11-30" and data["views_date"] == "2026-11-29"
+
+
+def test_evening_run_gets_todays_list_once_published(tmp_path, monkeypatch):
+    # 9 PM PST Nov 30 = 05:00 UTC Dec 1: Nov 30's list exists and is used.
+    data, requested = _live_run(tmp_path, monkeypatch, "2026-11-30", "2026-12-01", "2026-11-30")
+    assert requested == ["2026-12-01"] and data["views_date"] == "2026-11-30"
+
+
+def test_falls_back_only_while_the_newest_list_is_unpublished(tmp_path, monkeypatch, caplog):
+    # 4 AM: Nov 29's list not published yet -> Nov 28's, with a warning.
+    with caplog.at_level("WARNING"):
+        data, requested = _live_run(tmp_path, monkeypatch, "2026-11-30", "2026-11-30", "2026-11-28")
+    assert requested == ["2026-11-30", "2026-11-29"] and data["views_date"] == "2026-11-28"
+    assert "isn't published yet" in caplog.text
+    # 1 PM: now published -> the same day's page moves to Nov 29's list.
+    data, _ = _live_run(tmp_path, monkeypatch, "2026-11-30", "2026-11-30", "2026-11-29")
+    assert data["views_date"] == "2026-11-29" and data["articles"][0]["title"] == "Top 2026-11-29"
