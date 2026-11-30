@@ -1,134 +1,201 @@
 {
-  "date": "2026-11-28",
-  "views_date": "2026-11-27",
-  "generated_at": "2026-11-28T21:09:41-08:00",
+  "date": "2026-11-29",
+  "views_date": "2026-11-28",
+  "generated_at": "2026-11-29T17:02:56-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Joe Milton",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joe Milton</span></span>",
-      "description": "American football player (born 2000)",
-      "extract": "Joseph Jay Milton III is an American professional football quarterback for the Philadelphia Eagles of the National Football League (NFL). He played college football for the Michigan Wolverines and Tennessee Volunteers before being selected by the New England Patriots in the sixth round of the 2024 NFL draft. He has also played for the Dallas Cowboys.",
-      "views": 385182,
-      "url": "https://en.wikipedia.org/wiki/Joe_Milton",
+      "title": "Bronson Reed",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bronson Reed</span></span>",
+      "description": "Australian professional wrestler (1988–2026)",
+      "extract": "Jermaine Haley, better known by his ring name Bronson Reed, was an Australian professional wrestler. He was best known for his two tenures with the American professional wrestling promotion WWE from 2019 to 2021 and 2022 to 2026.",
+      "views": 705423,
+      "url": "https://en.wikipedia.org/wiki/Bronson_Reed",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Joe_Milton_Senior_Bowl.png/330px-Joe_Milton_Senior_Bowl.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bronson_Reed_2022.jpg/330px-Bronson_Reed_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 460
+        "height": 406
       },
-      "summary": "Joe Milton, the Eagles quarterback, led Philadelphia to a 39-38 come-from-behind win over his former team, the Dallas Cowboys, on Thanksgiving (November 26, 2026). He threw three touchdown passes and ran for another after the Eagles trailed by 21 points, and the comeback is being described as the largest in NFL Thanksgiving history. Fox broadcaster Tom Brady's praise for Milton's arm and their postgame exchange also spread widely online, so readers are likely looking up his background and career path.",
+      "summary": "WWE announced on November 27, 2026, that Jermaine Haley, known to fans as Bronson Reed, died at age 38 from medical complications. He had last appeared at WWE Crown Jewel in Saudi Arabia on November 7, where reports said he was injured in a spot with Oba Femi, though the company did not link the death to those injuries. Tributes from wrestlers, WWE and the wider industry spread quickly on social media, and readers are likely looking up the article to learn about his career and his two WWE runs.",
       "news": [
         {
-          "url": "https://www.inquirer.com/eagles/eagles-cowboys-draft-pick-joe-milton-jordan-mailata-20261128.html",
-          "title": "Inquirer: Eagles' win over Cowboys cost them draft position, but Milton's performance was worth it",
-          "source": "Philadelphia Inquirer",
+          "url": "https://www.itv.com/news/2026-11-28/wwe-star-bronson-reed-died-of-medical-complications-aged-38",
+          "title": "WWE star Bronson Reed dies of medical complications aged 38",
+          "source": "ITV News",
           "date": "2026-11-28"
         },
         {
-          "url": "https://www.boston.com/sports/new-england-patriots/2026/11/27/joe-milton-eagles-cowboys-thanksgiving/",
-          "title": "Former Patriots QB Joe Milton has Thanksgiving to remember as Eagles starter",
-          "source": "Boston.com",
-          "date": "2026-11-27"
+          "url": "https://abcnews.com/US/wwe-star-bronson-reed-dies-38-due-medical/story?id=138490946",
+          "title": "WWE star Bronson Reed dies at 38 due to 'medical complications'",
+          "source": "ABC News",
+          "date": "2026-11-28"
         },
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-eagles-dont-quit-so-happy-to-be-on-this-team",
-          "title": "Joe Milton: Eagles don't quit, so happy to be on this team",
-          "source": "NBC Sports",
-          "date": "2026-11-27"
-        },
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50605786/cowboys-eagles-thanksgiving-dak-prescott-saquon-barkley",
-          "title": "Joe Milton has huge game as Eagles shock Cowboys on Thanksgiving",
+          "url": "https://www.espn.com/wwe/story/_/id/50617477/wwe-star-jermaine-haley-known-ring-bronson-reed-dies-38",
+          "title": "WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38",
           "source": "ESPN",
-          "date": "2026-11-26"
+          "date": "2026-11-27"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/bronson-reed-dead-jermaine-haley-wwe-wrestler-1236959879/",
+          "title": "Bronson Reed Dead: WWE Wrestler Jermaine Haley Was 38",
+          "source": "Variety",
+          "date": "2026-11-27"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/UnderdogNFL/status/2126121914301386972",
-          "title": "Underdog NFL post quoting Tom Brady's 'marshmallow through a steel door' remark about Milton's arm, with over 780K views",
+          "url": "https://x.com/WWE/status/2126486850374123582",
+          "title": "WWE's official post remembering Jermaine Haley, also known as Bronson Reed, and offering condolences to his family",
           "platform": "X"
         },
         {
-          "url": "https://x.com/zachTNT/status/2126121414071927131",
-          "title": "zach ragan post sharing Brady's 'marshmallow through a steel door' line about Milton",
+          "url": "https://x.com/Fightful/status/2126736428495204545",
+          "title": "Fightful Wrestling post on Maxxine Dupri's tribute to Bronson Reed",
           "platform": "X"
         },
         {
-          "url": "https://x.com/OOSSports/status/2126124870362886500",
-          "title": "OutOfSightSports post highlighting Brady's praise of Milton's arm strength after the Eagles' Thanksgiving win",
+          "url": "https://x.com/411wrestling/status/2126498056443191634",
+          "title": "411 Wrestling post on the wrestling world paying tribute after Reed's passing",
           "platform": "X"
         },
         {
-          "url": "https://x.com/PFF/status/2126127427436875998",
-          "title": "PFF post recapping Milton leading the Eagles to the Thanksgiving comeback over the Cowboys",
+          "url": "https://x.com/Cultaholic/status/2126853368253440094",
+          "title": "Cultaholic Wrestling post on WWE's AI-voiced SmackDown tribute to Reed and the reported reasons behind it",
           "platform": "X"
         }
       ],
       "search_links": {
-        "x": "https://x.com/search?q=Joe%20Milton&f=live",
-        "news": "https://news.google.com/search?q=Joe%20Milton"
+        "x": "https://x.com/search?q=Bronson%20Reed&f=live",
+        "news": "https://news.google.com/search?q=Bronson%20Reed"
       }
     },
     {
       "rank": 2,
+      "title": "Archaic smile",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Archaic smile</span></span>",
+      "description": "Feature used by Archaic Greek sculptors",
+      "extract": "The archaic smile was used by sculptors in Archaic Greece, especially in the second quarter of the sixth century BCE, possibly to suggest that their subject was alive and infused with a sense of well-being. One of the most famous examples of the archaic smile is the Kroisos Kouros, and the Peplos Kore is another.",
+      "views": 262694,
+      "url": "https://en.wikipedia.org/wiki/Archaic_smile",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Kouros_of_Tenea_560-550_BC%2C_Glyptothek_Munich_168_120292x.jpg/330px-Kouros_of_Tenea_560-550_BC%2C_Glyptothek_Munich_168_120292x.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 330
+      },
+      "summary": "No single confirmed news event has been tied to this surge in readership. Interest appears to follow renewed coverage of Archaic Greek statues, including a mid-November 2026 Greek Reporter feature on Acropolis Kore 670 and a November 2026 piece on the Klenia Kouroi, along with an X post from the past day that linked the article. Readers may also be arriving through links from related articles such as Kroisos Kouros and Peplos Kore.",
+      "news": [
+        {
+          "url": "https://greekreporter.com/2026/11/16/acropolis-kore-number-670/",
+          "title": "The Unparalleled Beauty of the Acropolis Kore Number 670",
+          "source": "GreekReporter.com",
+          "date": "2026-11-16"
+        },
+        {
+          "url": "https://www.finestresullarte.info/en/archaeology/the-kouros-of-lentini-returns-home-starting-september-13-the-statue-will-be-on-display-at-the-archaeological-museum",
+          "title": "The Kouros of Lentini Returns Home: Starting September 13, the Statue Will Be on Display at the Archaeological Museum",
+          "source": "Finestre sull'Arte",
+          "date": ""
+        },
+        {
+          "url": "https://news.gtp.gr/2026/08/27/kilkis-archaeological-museum-to-undergo-major-upgrade-kouros-gets-earthquake-protection/",
+          "title": "Kilkis Archaeological Museum to Undergo Major Upgrade, Kouros Gets Earthquake Protection",
+          "source": "GTP News",
+          "date": "2026-08-27"
+        },
+        {
+          "url": "https://greekcitytimes.com/2026/04/25/greece-secures-return-of-antiquities-from-united-states",
+          "title": "Greece Secures Return of Antiquities From United States",
+          "source": "Greek City Times",
+          "date": "2026-04-25"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/nosilverv/status/2126607710431166497",
+          "title": "User reply quoting the archaic smile article and calling it a meditation tip for joy, with a reply disputing the sculptural evidence",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/archeohistories/status/1959120705880302057",
+          "title": "Archaeo - Histories post summarizing the archaic smile and its Kroisos Kouros and Peplos Kore examples",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/archaeologyart/status/2040124949789065292",
+          "title": "Archaeology & Art post noting the archaic smile's last traces on the Goddess of Tarentum",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Dr_TheHistories/status/1824047248423997565",
+          "title": "Dr. M.F. Khan post describing the archaic smile as a feature of Greek Archaic sculpture",
+          "platform": "X"
+        }
+      ],
+      "search_links": {
+        "x": "https://x.com/search?q=Archaic%20smile&f=live",
+        "news": "https://news.google.com/search?q=Archaic%20smile"
+      }
+    },
+    {
+      "rank": 3,
       "title": "Ramayana: Part 1",
       "display_title": "<i>Ramayana: Part 1</i>",
       "description": "2026 Indian film by Nitesh Tiwari",
       "extract": "Ramayana: Part 1 is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the Hindu epic Ramayana by Valmiki. It is the first instalment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile. The first part features an ensemble cast that includes Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Anupam Kher, Lara Dutta, Shobana, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi, Kunal Kapoor, Arun Govil, Adinath Kothare.",
-      "views": 229774,
+      "views": 248713,
       "url": "https://en.wikipedia.org/wiki/Ramayana%3A_Part_1",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
         "width": 283,
         "height": 354
       },
-      "summary": "Ramayana: Part 1 was released worldwide on 5 November 2026 for Diwali and has continued to earn large box office totals, with trade trackers reporting more than ₹1,700 crore worldwide. Reviews were mixed to positive, and a pay-per-view streaming deal on JioHotstar has been announced. Interest is likely being driven by the film's box office milestones, its ongoing theatrical run, and the upcoming digital release.",
+      "summary": "Ramayana: Part 1 was released in theatres worldwide on November 5, 2026, and it is still earning strongly in its fourth week. Reports around November 28–29 put its worldwide gross at about ₹1,814 crore, passing Dhurandhar 2 to become India's second-highest global grosser. Reports of a large OTT deal and the producer's response also surfaced on November 29, so interest in the article is most likely driven by the film's box-office run and its streaming-rights news.",
       "news": [
         {
-          "url": "https://tracktollywood.com/box-office-daily/ramayana-part-1-box-office-collections-day-25-india/",
-          "title": "Ramayana: Part 1 Box Office Collections Day 25 (India)",
-          "source": "TrackTollywood",
+          "url": "https://gigantum.net/article/news/culture/c53d36305a5803",
+          "title": "'Ramayana' OTT rights acquired for Rs 450 crore by a leading platform? Producer Namit Malhotra breaks silence",
+          "source": "Gigantum.net",
           "date": "2026-11-29"
         },
         {
-          "url": "https://www.wionews.com/entertainment/bollywood/ramayana-part-1-box-office-ranbir-kapoor-s-film-crosses-rs-1-600-crore-worldwide-sets-new-record-1795344271880",
-          "title": "Ramayana Part 1 box office: Ranbir Kapoor's film crosses Rs 1,600 crore worldwide, sets new record",
-          "source": "WION",
-          "date": ""
+          "url": "https://theoptimist.news/ramayana-part-1-box-office-collection-worldwide/",
+          "title": "Ramayana Part 1 Hits ₹1,814 Cr Worldwide, Beats Dhurandhar 2",
+          "source": "The Optimist",
+          "date": "2026-11-29"
         },
         {
-          "url": "https://theopenpress.in/article/ramayana-ott-release-jiohotstar-part-1-part-2-diwali-2028",
-          "title": "Ramayana OTT Release: Ranbir Kapoor's Part 1 to Stream on JioHotstar, Part 2 Set for Diwali 2028",
-          "source": "The Open Press",
-          "date": "2026-11-19"
+          "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/11/05/ramayana-review-500-million-film-budget-price-cast/",
+          "title": "Ramayana review: Can this $500m film saga live up to expectations?",
+          "source": "The National",
+          "date": "2026-11-05"
         },
         {
-          "url": "https://www.bollywoodhungama.com/movie/ramayana-part-i/box-office/",
-          "title": "Ramayana: Part 1 box office collection tracker",
-          "source": "Bollywood Hungama",
-          "date": ""
+          "url": "https://www.indiatvnews.com/entertainment/news/ranbir-kapoor-s-ramayana-set-for-grand-release-cast-runtime-to-cbfc-certificate-all-you-need-to-know-2026-11-04-1058685",
+          "title": "Ranbir Kapoor's Ramayana set for grand release: Cast, runtime, to CBFC certificate; all you need to know",
+          "source": "India TV News",
+          "date": "2026-11-04"
         }
       ],
       "discourse": [
         {
           "url": "https://x.com/baradwajrangan/status/2118242260865151047",
-          "title": "Baradwaj Rangan's text review calling Part 1 a sturdy, respectful retelling with Ranbir Kapoor and Yash praised",
+          "title": "Baradwaj Rangan's text review calling Ramayana: Part 1 a sturdy, respectful retelling, with praise for Yash and Ranbir Kapoor",
           "platform": "X"
         },
         {
-          "url": "https://x.com/TheReal_Tanmay/status/2112881286742466729",
-          "title": "Tanmay's post comparing Ramanand Sagar's Garuda scene with the film's visual scale",
+          "url": "https://x.com/Movies4u_Officl/status/2118228042015559710",
+          "title": "Movies4u Official post calling the Jatayu episode one of the most memorable sequences in Indian cinema",
           "platform": "X"
         },
         {
-          "url": "https://x.com/RottenTomatoes/status/2082821602178220104",
-          "title": "Rotten Tomatoes post sharing the all-new trailer for the film ahead of Diwali 2026",
+          "url": "https://x.com/TheGazerfoj/status/2118262266302976060",
+          "title": "The Gazer post praising the ten-headed Ravana sequence and the Jatayu–Ravana fight",
           "platform": "X"
         },
         {
-          "url": "https://x.com/WorldOfRamayana/status/2111314664932143264",
-          "title": "The World of Ramayana post promoting a conversation with Namit Malhotra, Nitesh Tiwari and Ranbir Kapoor ahead of the November 5 release",
+          "url": "https://x.com/letscinema/status/2118038290331013626",
+          "title": "Lets Cinema review post highlighting the Jatayu sequence as the film's biggest high",
           "platform": "X"
         }
       ],
@@ -138,16 +205,32 @@
       }
     },
     {
-      "rank": 3,
-      "title": "Deaths in 2026",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
-      "description": "",
-      "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
-      "views": 127653,
-      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-      "thumbnail": null,
-      "summary": "Interest is most likely driven by a cluster of recent notable deaths that were added to the list around the page's peak day. WWE wrestler Bronson Reed (Jermaine Haley), 38, was announced dead on November 27, 2026, after what WWE described as medical complications, weeks after an injury at a Crown Jewel event in Saudi Arabia. Irish comedian and broadcaster PJ Gallagher, 51, also died and was announced the same day, drawing tributes from Irish political leaders. Duran Duran guitarist Andy Taylor, 65, whose death was announced November 25, adds to the recent names drawing attention.",
+      "rank": 4,
+      "title": "P. J. Gallagher (comedian)",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">P. J. Gallagher (comedian)</span></span>",
+      "description": "Irish comedian (1975–2026)",
+      "extract": "Patrick Joseph Gallagher was an Irish stand-up comedian, actor, radio presenter and co-creator of the television show Naked Camera. His various characters in the programme include a mentally unstable taxi driver, ladies' man Jake Stevens and a \"Dirty Auld One\", an old woman who makes sexual comments.",
+      "views": 156034,
+      "url": "https://en.wikipedia.org/wiki/P._J._Gallagher_(comedian)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/PJ_Gallagher_2014.jpg/330px-PJ_Gallagher_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 456
+      },
+      "summary": "Irish comedian, actor and broadcaster PJ Gallagher died on 27 November 2026 at age 51, and his agency confirmed the death that evening; no cause of death has been made public. He was best known as co-creator and star of the RTÉ hidden-camera show Naked Camera, as Principal Barry Walsh in The Young Offenders, and as a co-host of Radio Nova's breakfast show. Tributes from the Taoiseach, the President, and many colleagues have driven a surge of readers to his article.",
       "news": [
+        {
+          "url": "https://www.irishpost.com/news/president-joins-tributes-to-wonderful-comedian-actor-and-broadcaster-pj-gallagher-316583",
+          "title": "President joins tributes to 'wonderful comedian, actor and broadcaster' PJ Gallagher",
+          "source": "Irish Post",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://extra.ie/2026/11/29/news/pj-gallagher-rnli",
+          "title": "The side of PJ Gallagher few knew about, as lifeboat crew pay tribute",
+          "source": "Extra.ie",
+          "date": "2026-11-29"
+        },
         {
           "url": "https://www.rte.ie/entertainment/2026/1128/1600976-tributes-pj-gallagher/",
           "title": "PJ Gallagher remembered as 'powerhouse in entertainment'",
@@ -155,116 +238,32 @@
           "date": "2026-11-28"
         },
         {
-          "url": "https://uk.news.yahoo.com/young-offenders-star-pj-gallagher-111400930.html",
-          "title": "The Young Offenders star PJ Gallagher dies aged 51",
-          "source": "Yahoo News UK",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://blueprint.ng/wwe-superstar-bronson-reed-who-fought-nigerias-oba-femi-dies/",
-          "title": "WWE superstar Bronson Reed who fought Nigeria's Oba Femi dies",
-          "source": "Blueprint Newspapers Limited",
-          "date": "2026-11-27"
-        },
-        {
-          "url": "https://www.billboard.com/music/rock/nile-rodgers-remembers-duran-duran-andy-taylor-1236390263/",
-          "title": "Nile Rodgers Remembers Duran Duran's Andy Taylor as 'True Family'",
-          "source": "Billboard",
+          "url": "https://www.irishtimes.com/culture/tv-radio/2026/11/27/broadcaster-and-comedian-pj-gallagher-dies-age-51/",
+          "title": "Broadcaster and comedian PJ Gallagher dies aged 51",
+          "source": "The Irish Times",
           "date": "2026-11-27"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/WWE/status/2126788490377429179",
-          "title": "WWE's post paying tribute to Jermaine Haley, also known as Bronson Reed",
+          "url": "https://x.com/MaryLouMcDonald/status/2126600039069864135",
+          "title": "Mary Lou McDonald on his death: heartbroken, remembers his warmth and his support for Dublin GAA and Bohemians",
           "platform": "X"
         },
         {
           "url": "https://x.com/MichealMartinTD/status/2126449979443007786",
-          "title": "Irish Taoiseach Micheál Martin's post on the death of PJ Gallagher",
+          "title": "Taoiseach Micheál Martin: deeply saddened, a gifted comedian, actor and broadcaster who brought warmth and laughter",
           "platform": "X"
         },
         {
-          "url": "https://x.com/SimonHarrisTD/status/2126455528545309062",
-          "title": "Simon Harris TD's post calling PJ Gallagher a true treasure of Irish broadcasting",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/ScottSteiner/status/2126474265377513753",
-          "title": "Wrestler Scott Steiner's short RIP post for Bronson Reed",
+          "url": "https://x.com/TodayFM/status/2126451055424676182",
+          "title": "Today FM announcement that PJ Gallagher has died at 51, recalling his start on Naked Camera in 2005",
           "platform": "X"
         }
       ],
       "search_links": {
-        "x": "https://x.com/search?q=Deaths%20in%202026&f=live",
-        "news": "https://news.google.com/search?q=Deaths%20in%202026"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "Mason Rudolph (American football)",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mason Rudolph (American football)</span></span>",
-      "description": "American football player (born 1995)",
-      "extract": "Brett Mason Rudolph III is an American professional football quarterback for the Pittsburgh Steelers of the National Football League (NFL). He played college football for the Oklahoma State Cowboys, winning the Johnny Unitas Golden Arm Award during his last year before being selected by the Steelers in the third round of the 2018 NFL draft. Rudolph has also played for the Tennessee Titans.",
-      "views": 117924,
-      "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_(American_football)",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Mason_Rudolph_2025.jpg/330px-Mason_Rudolph_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "summary": "Mason Rudolph became the Pittsburgh Steelers' starting quarterback after the team benched Aaron Rodgers and later released him, following Rodgers' televised criticism of coach Mike McCarthy. Rudolph made his first start of the 2026 season in a 27-5 win over the Denver Broncos on November 27, 2026. Prime Video broadcaster Al Michaels also said on air that Rudolph is considering a run for the U.S. Senate in South Carolina after his playing career, a claim that spread quickly on social media. Readers are likely looking up the quarterback's background amid this news.",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/nfl/news/steelers-mason-rudolph-appears-to-pick-side-aaron-rodgers-mike-mccarthy-clash/",
-          "title": "Steelers' Mason Rudolph appears to pick side in Aaron Rodgers-Mike McCarthy clash",
-          "source": "CBS Sports",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25538454-mason-rudolph-addresses-aaron-rodgers-friendship-and-challenging-comments-pat-mcafee-show",
-          "title": "Mason Rudolph Addresses Aaron Rodgers 'Friendship' and 'Challenging' Comments on Pat McAfee Show",
-          "source": "Bleacher Report",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.operationsports.com/mason-rudolph-stars-in-steelers-win-over-the-broncos-then-al-michaels-reveals-the-qbs-potential-plans-for-the-u-s-senate-that-blew-me-away",
-          "title": "Mason Rudolph stars in Steelers' win over the Broncos, then Al Michaels reveals the QB's potential plans for the U.S. Senate",
-          "source": "Operation Sports",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.aol.com/articles/al-michaels-announces-mason-rudolph-231002000.html",
-          "title": "Al Michaels announces Mason Rudolph plans to enter 'politics' during Prime broadcast",
-          "source": "AOL",
-          "date": "2026-11-27"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/TomPelissero/status/2126486319207710837",
-          "title": "Tom Pelissero posts 'A message from Mason Rudolph' after the Steelers' win, with an image",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/TheCalvinCooli1/status/2126420575404827056",
-          "title": "The Calvin Coolidge Project shares Al Michaels' claim that Rudolph is considering a South Carolina Senate run",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/MLFootball/status/2126408206390018395",
-          "title": "MLFootball posts a breaking-news item on Rudolph's reported Senate plans, citing Al Michaels",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Rudolph2Mason/status/2018460810058813890",
-          "title": "Rudolph's own post thanking head coach Mike Tomlin, from February 2026",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Mason%20Rudolph%20%28American%20football%29&f=live",
-        "news": "https://news.google.com/search?q=Mason%20Rudolph%20%28American%20football%29"
+        "x": "https://x.com/search?q=P.%20J.%20Gallagher%20%28comedian%29&f=live",
+        "news": "https://news.google.com/search?q=P.%20J.%20Gallagher%20%28comedian%29"
       }
     },
     {
@@ -273,15 +272,21 @@
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elizabeth Holmes</span></span>",
       "description": "American businesswoman and fraudster (born 1984)",
       "extract": "Elizabeth Anne Holmes is an American businesswoman convicted of fraud in connection with her health technology company Theranos. Holmes founded Theranos in 2003, and its valuation soared in the early 2010s after it claimed to have revolutionized blood testing by developing methods that needed only very small volumes of blood, such as from a fingerprick. In 2015, Forbes named Holmes the youngest and wealthiest self-made female billionaire in the United States on the basis of a $9 billion valuation of Theranos. In the following year, as accusations of fraud about Theranos's claims began to surface, Forbes revised its estimate of Holmes's net worth to zero, and Fortune named her in its feature article on \"The World's 19 Most Disappointing Leaders\".",
-      "views": 117706,
+      "views": 147420,
       "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg/330px-Elizabeth_Holmes_2014_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
         "height": 440
       },
-      "summary": "Interest is likely driven by renewed attention to Holmes's prison sentence. On November 27, 2026, her partner Billy Evans publicly called for her release, citing their children, while she is scheduled to move to a halfway house in August 2027. Public interest has also been fueled by the Nathan Fielder and Lance Oppenheim documentary \"You Can See Everything\" (released October 2026) and by viral posts from her X account, which is run with Evans's help.",
+      "summary": "Interest is being driven by renewed attention to Elizabeth Holmes's imprisonment and eventual release. Her longtime partner, Billy Evans, publicly called for her release in late November 2026, and she is scheduled to move to a halfway house in August 2027 with release in February 2030. Nathan Fielder and Lance Oppenheim's documentary \"You Can See Everything\" (released in theaters in October 2026) and a Fortune retrospective on her 2014 cover story have also kept the Theranos story in the news, while her X account has drawn wide attention.",
       "news": [
+        {
+          "url": "https://fortune.com/2026/11/29/elizabeth-holmes-cover-story-moment-parloff-2014-you-can-see-everything-archives/",
+          "title": "Elizabeth Holmes's Fortune cover star moment",
+          "source": "Fortune",
+          "date": "2026-11-29"
+        },
         {
           "url": "https://www.inc.com/kevin-haynes/billy-evans-wants-elizabeth-holmes-freed-plea-centers-2-people-paying-price/91443570",
           "title": "Billy Evans Wants Elizabeth Holmes Freed. His Plea Centers on 2 People Who He Says Are Paying the Price",
@@ -289,43 +294,37 @@
           "date": "2026-11-28"
         },
         {
-          "url": "https://wisevoter.com/world/us/2026/11/27/billy-evans-calls-elizabeth-holmes-release",
-          "title": "Evans Calls for Holmes's Release From Prison",
-          "source": "WiseVoter",
-          "date": "2026-11-27"
-        },
-        {
-          "url": "https://www.axios.com/2026/10/19/elizabeth-holmes-prison-documentary-release",
-          "title": "Elizabeth Holmes documentary: What's next for Theranos founder",
-          "source": "Axios",
-          "date": "2026-10-19"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/elizabeth-holmes-you-can-see-everything-1236877293/",
-          "title": "Elizabeth Holmes Ahead of You Can See Everything Release: I Was Silenced",
+          "url": "https://variety.com/2026/film/news/elizabeth-holmes-innocent-you-can-see-everything-1236897075/",
+          "title": "Elizabeth Holmes Group Defends Her at You Can See Everything Screening",
           "source": "Variety",
-          "date": "2026-09-28"
+          "date": ""
+        },
+        {
+          "url": "https://abcnews.com/US/elizabeth-holmes-scheduled-move-halfway-house-august-2027/story?id=136698221",
+          "title": "Elizabeth Holmes scheduled to move to halfway house in August 2027",
+          "source": "ABC News",
+          "date": ""
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/ElizabethHolmes/status/2099324752863379523",
-          "title": "Holmes's X post \"The answer to every challenge lies in your heart,\" with a photo, which drew millions of views in September 2026",
-          "platform": "X"
-        },
-        {
           "url": "https://x.com/ElizabethHolmes/status/2096765423869956438",
-          "title": "Holmes's X post \"I'm always being real,\" a video that drew millions of views in September 2026",
+          "title": "Holmes's post 'I'm always being real.' (Sep 7, 2026), drawing replies about the fraud case",
           "platform": "X"
         },
         {
-          "url": "https://x.com/ElizabethHolmes/status/2025012226172596480",
-          "title": "Holmes's X post \"No one can stop what's coming,\" posted February 2026",
+          "url": "https://x.com/ElizabethHolmes/status/2099324752863379523",
+          "title": "Holmes's post 'The answer to every challenge lies in your heart.' (Sep 14, 2026), with a follow-up noting the photo's age, widely viewed",
           "platform": "X"
         },
         {
-          "url": "https://x.com/ElizabethHolmes/status/2014132982416560504",
-          "title": "Holmes's X post \"We are continuing to fight for my innocence,\" posted January 2026",
+          "url": "https://x.com/ElizabethHolmes/status/2105326605581041762",
+          "title": "Holmes's post about family and her fight to prove her innocence (late Sep 2026), with community context added",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/ElizabethHolmes/status/2023517120743829912",
+          "title": "Holmes's 'Throwback to the weirdest demo I gave at Theranos' (Feb 16, 2026), with a reply on prison social media accounts",
           "platform": "X"
         }
       ],
@@ -336,59 +335,126 @@
     },
     {
       "rank": 6,
-      "title": "List of highest-grossing Indian films",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">List of highest-grossing Indian films</span></span>",
-      "description": "",
-      "extract": "This ranking lists the highest-grossing Indian films produced by Indian cinema, based on conservative global box office estimates as reported by organisations classified as green by Wikipedia. The figures are not adjusted for inflation. However, there is no official tracking of figures and sources publishing data are frequently pressured to increase their estimates.",
-      "views": 116885,
-      "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
-      "thumbnail": null,
-      "summary": "Interest is likely driven by the record run of Nitesh Tiwari's Ramayana: Part 1, which has been topping Indian box office charts and, per trackers, passed ₹1,000 crore net in India on November 27, 2026. Online comparisons have placed it among the highest-grossing Indian films worldwide, alongside Dangal, Baahubali 2 and Dhurandhar 2. Box office figures come from estimates by trade trackers and are not officially audited, so the rankings are often debated.",
+      "title": "Survivor Series: WarGames (2026)",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Survivor Series: WarGames (2026)</span></span>",
+      "description": "WWE professional wrestling event",
+      "extract": "The 2026 Survivor Series: WarGames, also promoted as Survivor Series: WarGames Houston, was a professional wrestling premium live event (PLE) produced by WWE, held for wrestlers from the promotion's main roster brands, Raw and SmackDown. It was the 40th annual Survivor Series event, and the fifth annual branded as \"WarGames\", and took place during Thanksgiving weekend in the United States on Saturday, November 28, 2026, at Daikin Park in Houston, Texas. This was the second Survivor Series held in Houston, after 2017. The event also celebrated the 30th anniversary of Dwayne \"The Rock\" Johnson's debut at the 1996 Survivor Series, as well as the final Survivor Series appearance of Rey Mysterio due to his retirement from professional wrestling in June 2027.",
+      "views": 142922,
+      "url": "https://en.wikipedia.org/wiki/Survivor_Series%3A_WarGames_(2026)",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/b/bd/Survivor_Series_2026_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 282,
+        "height": 353
+      },
+      "summary": "Survivor Series: WarGames took place on November 28, 2026, at Daikin Park in Houston, the 40th annual Survivor Series. The Bloodline won the men's WarGames main event, and Team Mexico beat Team USA. The Rock returned to WWE to mark 30 years since his 1996 Survivor Series debut. Rey Mysterio announced during the post-show that his final match will take place on June 12, 2027, in Mexico City, which is likely drawing readers to the article along with the event's marquee moments.",
       "news": [
         {
-          "url": "https://www.indiatvnews.com/entertainment/news/box-office-report-of-november-27-ramayana-part-1-om-gunmaaster-g9-bhogi-and-godzilla-minus-zero-2026-11-28-1060573",
-          "title": "Box Office Report of November 27: Ramayana Part 1, OM, Gunmaaster G9, Bhogi and Godzilla Minus Zero compete",
-          "source": "India TV News",
+          "url": "https://www.espn.com/wwe/story/_/id/50584961/wwe-survivor-series-wargames-2026-live-results-analysis",
+          "title": "WWE Survivor Series 2026 results: The Bloodline, Team Flair win WarGames",
+          "source": "ESPN",
           "date": "2026-11-28"
         },
         {
-          "url": "https://bollywoodmascot.com/bollywood-news/aakasamlo-oka-tara-box-office-day-9-dulquer-salmaans-film-crosses-50-crore-worldwide",
-          "title": "Aakasamlo Oka Tara Box Office Day 9: Dulquer Salmaan's Film Crosses ₹50 Crore Worldwide",
-          "source": "Bollywood Mascot",
+          "url": "https://www.vice.com/en/article/rey-mysterio-announces-wwe-retirement-reveals-date-and-location-of-his-final-match/",
+          "title": "Rey Mysterio Announces WWE Retirement, Reveals Date and Location of His Final Match",
+          "source": "Vice",
           "date": "2026-11-28"
         },
         {
-          "url": "https://www.businesstoday.in/trending/entertainment/photo/2026-is-indias-biggest-box-office-year-ever-rs13775-crore-with-45-days-still-left-568213-2026-11-19",
-          "title": "2026 is India's biggest box office year ever: ₹13,775 crore with 45 days still left",
-          "source": "Business Today",
-          "date": "2026-11-19"
+          "url": "https://www.forbes.com/sites/alfredkonuwa/2026/11/28/wwe-survivor-series-2026-results-the-rock-returned-said-nothing-and-teased-retirement/",
+          "title": "WWE Survivor Series 2026 Results: The Rock Returned, Said Nothing And Teased Retirement",
+          "source": "Forbes",
+          "date": "2026-11-28"
         },
         {
-          "url": "https://www.bollywoodhungama.com/box-office-collections/bollywood-box-office/15-Nov-2026/",
-          "title": "Bollywood Box Office Collection 15 November 2026",
-          "source": "Bollywood Hungama",
-          "date": "2026-11-15"
+          "url": "https://sports.yahoo.com/wrestling/articles/chula-vista-native-rey-mysterio-204135020.html",
+          "title": "Chula Vista native Rey Mysterio announces retirement from WWE",
+          "source": "Yahoo Sports",
+          "date": "2026-11-28"
         }
       ],
       "discourse": [
         {
+          "url": "https://x.com/WWE/status/2126499698970099716",
+          "title": "WWE's pre-event post promoting WarGames at Survivor Series, posted Nov. 28, 2026",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/TheStatesmanLtd/status/2126993145451946352",
+          "title": "The Statesman post on Rey Mysterio announcing his retirement match in Mexico City",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/WrestleOps/status/2126884942668062805",
+          "title": "Wrestle Ops breaking post on Rey Mysterio's June 12, 2027 final match",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/EliteClubS0B/status/2126884481743434235",
+          "title": "EliteRockerz breaking post on Rey Mysterio's retirement match in Mexico",
+          "platform": "X"
+        }
+      ],
+      "search_links": {
+        "x": "https://x.com/search?q=Survivor%20Series%3A%20WarGames%20%282026%29&f=live",
+        "news": "https://news.google.com/search?q=Survivor%20Series%3A%20WarGames%20%282026%29"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "List of highest-grossing Indian films",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">List of highest-grossing Indian films</span></span>",
+      "description": "",
+      "extract": "This ranking lists the highest-grossing Indian films produced by Indian cinema, based on conservative global box office estimates as reported by organisations classified as green by Wikipedia. The figures are not adjusted for inflation. However, there is no official tracking of figures and sources publishing data are frequently pressured to increase their estimates.",
+      "views": 140754,
+      "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
+      "thumbnail": null,
+      "summary": "Ramayana, Nitesh Tiwari's film starring Ranbir Kapoor, has become the highest-grossing Indian film worldwide when China is excluded, passing Dhurandhar 2. Including China, Dangal still ranks first and Ramayana sits second. The film is also closing in on Baahubali 2's lifetime India net total, so readers are likely checking how it compares with the existing all-time leaders.",
+      "news": [
+        {
+          "url": "https://www.theweek.in/news/entertainment/2026/11/29/ramayana-box-office-nears-baahubali-record.html",
+          "title": "'Ramayana' Day 25 Box Office Collection: Ranbir-Yash epic needs THIS much to beat 'Baahubali 2' lifetime India net haul",
+          "source": "The Week",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.etvbharat.com/en/entertainment/ramayana-box-office-collection-day-25-biggest-indian-film-without-china-but-can-it-beat-dangal-enn26112904791",
+          "title": "Ramayana Box Office Collection Day 25: Biggest Indian Film Without China, But Can It Beat Dangal?",
+          "source": "ETV Bharat",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.indiatvnews.com/entertainment/news/highest-grossing-indian-films-of-all-time-dangal-still-rules-as-dhurandhar-2-and-ramayana-shake-up-the-list-2026-11-16-1059551",
+          "title": "Highest-grossing Indian films of all time: Dangal still rules as Dhurandhar 2 and Ramayana shake up the list",
+          "source": "India TV News",
+          "date": "2026-11-16"
+        },
+        {
+          "url": "https://gulfnews.com/entertainment/dhurandhar-roars-past-rs-935-billion-worldwide-enters-the-top-10-highest-grossing-indian-films-ever-1.500390016",
+          "title": "Dhurandhar roars past Rs 9.35 billion worldwide, enters the top 10 highest-grossing Indian films ever",
+          "source": "Gulf News",
+          "date": ""
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/Bolly_BoxOffice/status/2125220151645901125",
+          "title": "Bollywood Box Office post saying Ramayana is now the highest-grossing Indian film worldwide among first-phase releases, passing Baahubali 2's gross",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Bolly_BoxOffice/status/2120871879514997068",
+          "title": "Bollywood Box Office post listing the fastest Indian films to cross 1,000 crore gross worldwide, with Ramayana at 8 days",
+          "platform": "X"
+        },
+        {
           "url": "https://x.com/Bolly_BoxOffice/status/2125917746810781697",
-          "title": "Bollywood Box Office post listing year-by-year top worldwide Indian films, with 2026 credited to Ramayana",
+          "title": "Bollywood Box Office post with a year-by-year list of the highest-grossing Indian film worldwide since 1940, starting with Ramayana for 2026",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Its_CineHub/status/2126271566183039106",
-          "title": "CineHub post ranking the top three Indian worldwide grossers, with Ramayana placed third at ₹1,800 crore",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Its_CineHub/status/2120767800386179368",
-          "title": "CineHub post listing top worldwide Indian films and noting Ramayana overtaking Kalki 2898 AD",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/greatandhranews/status/2043977839087890810",
-          "title": "greatandhra post listing the top 10 highest-grossing Indian films worldwide (April 2026)",
+          "url": "https://x.com/TradeBOC/status/1993577480226230590",
+          "title": "Indian Box Office post ranking the top 20 highest-grossing Indian movies worldwide for 2025",
           "platform": "X"
         }
       ],
@@ -398,31 +464,161 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "title": "Jess Wilson",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jess Wilson</span></span>",
+      "description": "Australian politician (born 1990)",
+      "extract": "Jessica Kate Wilson is an Australian politician who is serving as the 51st premier of Victoria since 30 November 2026 and the leader of the Victorian Liberal Party since 2025. She has been the member of parliament (MP) for the district of Kew since 2022.",
+      "views": 140649,
+      "url": "https://en.wikipedia.org/wiki/Jess_Wilson",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Jess_Wilson_0026_%28cropped%29.png/330px-Jess_Wilson_0026_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 437
+      },
+      "summary": "The Coalition won Victoria's November 28, 2026 state election, ending Labor's 12 years in government, and Liberal leader Jess Wilson was sworn in as the state's 51st premier on November 30. She is the state's first popularly elected female premier and one of its youngest. Readers are likely looking her up around the election result and her swearing-in, and the premier-elect's early announcements, including plans to recall parliament before Christmas.",
+      "news": [
+        {
+          "url": "https://www.abc.net.au/news/2026-11-30/victorian-election-result-jess-wilson-sworn-in-as-premier/107441266",
+          "title": "Liberal leader Jess Wilson sworn in as premier as Greens, Labor battle for official opposition",
+          "source": "ABC News",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.thecourier.com.au/story/9400210/premier-elect-jess-wilson-to-be-sworn-in-after-win/",
+          "title": "Premier-elect Jess Wilson to be sworn in after win",
+          "source": "The Courier",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.thenewdaily.com.au/news/state/vic/2026/11/29/jess-wilson-woman-premier-victoria",
+          "title": "'Reach for stars': first elected female premier lauded",
+          "source": "The New Daily",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://au.news.yahoo.com/jess-wilson-sworn-victorian-premier-210057462.html",
+          "title": "Jess Wilson to be sworn in as Victoria's youngest and first popularly elected female premier",
+          "source": "Yahoo News Australia",
+          "date": ""
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/SimonBanksHB/status/2126580928713805966",
+          "title": "Simon Banks says Wilson will be the next premier but notes reports of Liberal MPs briefing against her plan to privatise Melbourne Water",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/theprojecttv/status/2126606609572913377",
+          "title": "The Project post noting Wilson will become Victoria's 51st premier and the state's first popularly elected female premier",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/AlboMP/status/2126629709161328979",
+          "title": "Anthony Albanese congratulates Jess Wilson on her election as Premier of Victoria",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/IsraelinOZ/status/2126781553665884384",
+          "title": "Israel in Australia embassy account congratulates Wilson on her election, with replies criticising the message",
+          "platform": "X"
+        }
+      ],
+      "search_links": {
+        "x": "https://x.com/search?q=Jess%20Wilson&f=live",
+        "news": "https://news.google.com/search?q=Jess%20Wilson"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Deaths in 2026",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
+      "description": "",
+      "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
+      "views": 132283,
+      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+      "thumbnail": null,
+      "summary": "Beach Boys co-founder Mike Love died on November 28, 2026, at age 85, at his home in California, according to his publicist. He had been in declining health, and his last public performances were in October. Tributes followed from bandmates, friends and public figures, and the death came amid a run of other notable 2026 deaths, so readers are likely checking the list for Love's entry and recent additions.",
+      "news": [
+        {
+          "url": "https://abcnews.com/Entertainment/wireStory/death-mike-love-beach-boys-brings-tributes-sorrow-138517185",
+          "title": "The death of Mike Love of the Beach Boys brings tributes and sorrow from family, admirers",
+          "source": "ABC News",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/",
+          "title": "Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85",
+          "source": "Variety",
+          "date": "2026-11-28"
+        },
+        {
+          "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-dead-obituary-203476/",
+          "title": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
+          "source": "Rolling Stone",
+          "date": "2026-11-28"
+        },
+        {
+          "url": "https://www.foxnews.com/entertainment/beach-boys-co-founder-mike-love-dead-85",
+          "title": "Beach Boys co-founder and legendary singer Mike Love dead at 85",
+          "source": "Fox News",
+          "date": "2026-11-28"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/Variety/status/2126891623057645707",
+          "title": "Variety post announcing Mike Love's death at 85",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/TMZ/status/2126891987299099119",
+          "title": "TMZ post reporting Mike Love has died at 85",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/DougKyed/status/2126927274884911600",
+          "title": "Doug Kyed post reflecting on Mike Love's complicated legacy among Beach Boys fans",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/WillSloanEsq/status/2126894932031950850",
+          "title": "Will Sloan post mixing praise for Love's songs with criticism of him as a person",
+          "platform": "X"
+        }
+      ],
+      "search_links": {
+        "x": "https://x.com/search?q=Deaths%20in%202026&f=live",
+        "news": "https://news.google.com/search?q=Deaths%20in%202026"
+      }
+    },
+    {
+      "rank": 10,
       "title": "Ansel Adams",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ansel Adams</span></span>",
       "description": "American photographer and environmentalist (1902–1984)",
       "extract": "Ansel Easton Adams was an American landscape photographer and environmentalist who was known for his black-and-white photographs of the American West. He helped found Group f/64, an association of photographers advocating \"pure\" photography which favored sharp focus and the use of the full tonal range of a photograph. He and Fred Archer developed a system of image-making called the Zone System, a method of achieving a desired final print through a technical understanding of how the tonal range of an image is the result of choices made in exposure, negative development, and printing.",
-      "views": 111201,
+      "views": 131013,
       "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ansel_Adams_and_camera.jpg/330px-Ansel_Adams_and_camera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
         "height": 417
       },
-      "summary": "No single event tied to November 27 surfaced in the search results, so the traffic likely reflects ongoing interest rather than one news hook. Recent coverage has centered on the Ansel Adams Publishing Rights Trust's May 2026 condemnation of a New York gallery's AI-colorized version of \"Moonrise, Hernandez, New Mexico,\" shown at an April photography fair. The Ansel Adams Gallery has also been pursuing a trade-secrets lawsuit against a former sales executive, which drew coverage in July and August. Readers may also be looking up the photographer's biography and the Zone System amid these stories and current exhibitions.",
+      "summary": "No single event on or just before November 28, 2026 was clearly identified as the trigger. Late-November coverage includes a Scala note framing 2026 as a milestone for Adams's birth, and the 2027 wall calendar is marking the centennial of his photograph Monolith, which may be drawing readers. Earlier in 2026, the Ansel Adams Publishing Rights Trust publicly condemned a gallery's AI-colorized version of Moonrise, Hernandez, New Mexico, and the Adams gallery has pursued a trade-secrets lawsuit, keeping his name in the news.",
       "news": [
+        {
+          "url": "https://scalarchives.com/ansel-adams-the-master-who-taught-america-to-see-its-wilderness",
+          "title": "Ansel Adams: The Master Who Taught America to See its Wilderness",
+          "source": "Scala Archives",
+          "date": "2026-11-24"
+        },
         {
           "url": "https://news.bloomberglaw.com/ip-law/ansel-adams-gallery-denied-early-order-in-trade-secrets-case",
           "title": "Ansel Adams Gallery Denied Early Order in Trade Secrets Case",
           "source": "Bloomberg Law",
           "date": "2026-08-03"
-        },
-        {
-          "url": "https://www.theartnewspaper.com/2026/05/27/ansel-adams-photograph-ai-colourised-danziger-aipad-controversy",
-          "title": "AI debate erupts over 'colourised' version of a classic Ansel Adams photo",
-          "source": "The Art Newspaper",
-          "date": "2026-05-27"
         },
         {
           "url": "https://petapixel.com/2026/05/26/nyc-gallery-says-it-has-every-right-to-create-ai-version-of-iconic-ansel-adams-photo/",
@@ -431,223 +627,27 @@
           "date": "2026-05-26"
         },
         {
-          "url": "https://www.engadget.com/2180105/ansel-adams-trust-says-ai-colorized-version-moonrise-was-exhibited-without-permission/",
-          "title": "Ansel Adams' trust says AI-colorized version of his work was exhibited without permission",
-          "source": "Engadget",
-          "date": "2026-05-23"
+          "url": "https://hyperallergic.com/ansel-adams-trust-decries-dealers-sale-of-photo-colorized-using-ai/",
+          "title": "Ansel Adams Trust Decries Dealer's Sale of Photo Colorized Using AI",
+          "source": "Hyperallergic",
+          "date": "2026-05-26"
         }
       ],
       "discourse": [
         {
           "url": "https://x.com/cosmos4u/status/2058600679099314339",
-          "title": "Daniel Fischer post running the disputed AI 'Moonrise' prompt through Grok, noting the art-world controversy",
+          "title": "Post noting that Grok returns a similar color version when given the same prompt used for the AI-colorized Moonrise, which was described as a scandal in the art world",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/engadget/status/2058284013010215175",
+          "title": "Engadget post reporting that the AI-generated version of Moonrise was on display at AIPAD's Photography Show (May 23, 2026)",
           "platform": "X"
         }
       ],
       "search_links": {
         "x": "https://x.com/search?q=Ansel%20Adams&f=live",
         "news": "https://news.google.com/search?q=Ansel%20Adams"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Aaron Rodgers",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Aaron Rodgers</span></span>",
-      "description": "American football player (born 1983)",
-      "extract": "Aaron Charles Rodgers is an American professional football quarterback. He played college football for the California Golden Bears, setting the school's record for lowest single-season and career interception rates before being selected by the Green Bay Packers in the first round of the 2005 NFL draft. After backing up Brett Favre for the first three years of his NFL career, Rodgers became the Packers' starting quarterback in 2008. In the 2010 season, he led them to a victory in Super Bowl XLV, earning the Super Bowl MVP. He was named Associated Press Athlete of the Year in 2011, was voted league MVP by the Associated Press for the 2011, 2014, 2020, and 2021 NFL seasons and is a four-time winner of the Best NFL Player ESPY Award. Rodgers is regarded as one of the greatest and most talented quarterbacks of all time.",
-      "views": 110558,
-      "url": "https://en.wikipedia.org/wiki/Aaron_Rodgers",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Aaron_Rodgers_OCT2022_%28cropped%29.jpg/330px-Aaron_Rodgers_OCT2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 495
-      },
-      "summary": "Aaron Rodgers has been in the news since the Pittsburgh Steelers benched him on November 24 for Mason Rudolph. The Steelers released him on November 25 after he criticized coach Mike McCarthy on The Pat McAfee Show, and he cleared waivers as a free agent on November 26. On Black Friday, November 27, Rodgers reportedly texted Al Michaels during the Steelers-Broncos broadcast, claiming he had been barred from the facility, which kept the saga in the headlines. Interest is likely driven by this fallout, along with the turn of a Hall of Fame-caliber career that he has said is ending.",
-      "news": [
-        {
-          "url": "https://www.bizpacreview.com/2026/11/28/steel-curtain-aaron-rodgers-claims-steelers-barred-him-from-team-facility-1669108/",
-          "title": "Aaron Rodgers claims Steelers 'barred' him from team facility",
-          "source": "BizPac Review",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-clears-waivers",
-          "title": "Aaron Rodgers clears waivers",
-          "source": "NBC Sports",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50606625/aaron-rodgers-officially-free-agent-clearing-waivers",
-          "title": "Aaron Rodgers officially a free agent after clearing waivers",
-          "source": "ESPN",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://www.npr.org/2026/11/26/nx-s1-6054760/steelers-cut-aaron-rodgers",
-          "title": "Steelers cut Aaron Rodgers after the QB rips coach Mike McCarthy on TV",
-          "source": "NPR",
-          "date": "2026-11-26"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/AdamSchefter/status/2126444123502637141",
-          "title": "Adam Schefter reports Al Michaels said Rodgers texted him that he was barred from the Steelers' facility",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/AdamSchefter/status/2125607342146228700",
-          "title": "Adam Schefter reports Rodgers was excused from the facility while processing his benching",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/AdamSchefter/status/2125598184336757019",
-          "title": "Adam Schefter reports Rodgers was not at the facility for the 8 a.m. team meeting",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/steelers/status/2125707460334014901",
-          "title": "Pittsburgh Steelers post announcing the release of QB Aaron Rodgers",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Aaron%20Rodgers&f=live",
-        "news": "https://news.google.com/search?q=Aaron%20Rodgers"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Grand Theft Auto VI",
-      "display_title": "<i>Grand Theft Auto VI</i>",
-      "description": "2026 video game",
-      "extract": "Grand Theft Auto VI is a 2026 action-adventure game developed and published by Rockstar Games. It is the eighth main entry in the Grand Theft Auto series, following 2013's Grand Theft Auto V, and the sixteenth entry overall. Set in the fictional US state of Leonida, based on Florida, the story follows Jason Duval and Lucia Caminos as they lead a life of crime to secure a better life. Along the way, they uncover a state-wide criminal conspiracy involving corrupt police officers. The game's open world allows players to freely roam Leonida and its Miami-inspired Vice City and engage in various side activities.",
-      "views": 109088,
-      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/4/46/Grand_Theft_Auto_VI.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 282,
-        "height": 353
-      },
-      "summary": "Grand Theft Auto VI launched on November 19, 2026, for PlayStation 5 and Xbox Series X|S, after two earlier delays. Rockstar reported $3.79 billion in first-24-hour sales, and the game has drawn continuing coverage, including an unofficial PC port that is making progress. Readers are likely looking up the article because of the launch and the surrounding news.",
-      "news": [
-        {
-          "url": "https://www.heise.de/en/news/GTA-6-Unofficial-PC-port-makes-major-progress-11540120.html",
-          "title": "Unofficial GTA 6 PC port makes major progress",
-          "source": "heise online",
-          "date": "2026-11-27"
-        },
-        {
-          "url": "https://www.foxbusiness.com/entertainment/grand-theft-auto-vi-shatters-entertainment-records-staggering-3-79b-debut",
-          "title": "GTA VI smashes records with $3.79 billion in first 24 hours, Rockstar says",
-          "source": "Fox Business",
-          "date": ""
-        },
-        {
-          "url": "https://www.fragster.com/gta-6-launch-november-2026/",
-          "title": "GTA 6 Is Out Now: Rockstar Launches Grand Theft Auto VI",
-          "source": "Fragster",
-          "date": "2026-11-19"
-        },
-        {
-          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-hacker-who-reportedly-cost-rockstar-usd5-million-pleads-guilty-to-everything/",
-          "title": "GTA 6 hacker who reportedly cost Rockstar $5 million pleads guilty to everything",
-          "source": "GamesRadar+",
-          "date": "2026-11-16"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/thedorbrothers/status/2123139649992311027",
-          "title": "The Dor Brothers post a 'GTA VI: Cursed Trailer' video ahead of launch, made largely with AI tools",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/GTABase/status/2120157455497691579",
-          "title": "GTABase.com shares details from a surprise 30-second preload trailer and its QR codes",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/RockstarGames/status/1986540361011880167",
-          "title": "Rockstar Games' official post announcing the move to November 19, 2026",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/_GTAVI_/status/2110458902156366140",
-          "title": "GTA VI News fan account asks when the next trailer will arrive",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Grand%20Theft%20Auto%20VI&f=live",
-        "news": "https://news.google.com/search?q=Grand%20Theft%20Auto%20VI"
-      }
-    },
-    {
-      "rank": 10,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "display_title": "<i>The Hunger Games: Sunrise on the Reaping</i>",
-      "description": "2026 film by Francis Lawrence",
-      "extract": "The Hunger Games: Sunrise on the Reaping is a 2026 American dystopian film produced and directed by Francis Lawrence from a screenplay by Billy Ray and Michael Lesslie. Based on the 2025 novel Sunrise on the Reaping by Suzanne Collins, it is the sixth installment in The Hunger Games film series, serving as the second prequel to The Hunger Games (2012) after The Hunger Games: The Ballad of Songbirds & Snakes (2023).",
-      "views": 96530,
-      "url": "https://en.wikipedia.org/wiki/The_Hunger_Games%3A_Sunrise_on_the_Reaping",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/d/da/The_Hunger_Games_-_Sunrise_on_the_Reaping_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 258,
-        "height": 387
-      },
-      "summary": "The Hunger Games: Sunrise on the Reaping opened in US theaters on November 20, 2026, and has been a major box-office story since. Its Thanksgiving run was the franchise's second-best, and it set a franchise Monday record, which likely explains the surge in readers looking up the film's background and cast. Interest may also reflect questions about when it will reach home viewing, though sources disagree on whether a digital date has been set.",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/11/box-office-hunger-games-sunrise-on-the-reaping-monday-1237231975/",
-          "title": "'Hunger Games: Sunrise On The Reaping' Notches Franchise-Record Monday With Near $13M",
-          "source": "Deadline",
-          "date": "2026-11-24"
-        },
-        {
-          "url": "https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-on-the-reaping-focker-in-law-1236960026/",
-          "title": "Box Office: 'Hunger Games: Sunrise on the Reaping' Continues Its Rule With $22.5 Million as 'Focker-In-Law' Makes $10.5 Million on Friday",
-          "source": "Variety",
-          "date": ""
-        },
-        {
-          "url": "https://screenrant.com/hunger-games-sunrise-on-the-reaping-box-office-200-million-domestic-milestone",
-          "title": "Mckenna Grace's New Sci-Fi Movie Hits Second Big Box Office Milestone In 4 Days",
-          "source": "Screen Rant",
-          "date": ""
-        },
-        {
-          "url": "https://www.darkhorizons.com/sunrise-on-the-reaping-scores-51m-first-day/",
-          "title": "\"Sunrise on the Reaping\" Scores $51M First Day",
-          "source": "Dark Horizons",
-          "date": "2026-11-20"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/TheHungerGames/status/2123083844223918146",
-          "title": "Lionsgate's @TheHungerGames post announcing the film arrives in theaters and IMAX, with early access tickets",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/TheHungerGames/status/2110400665340014594",
-          "title": "Lionsgate's @TheHungerGames post saying the film is only in theaters and IMAX November 20, with fan art replies",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/TheHungerGames/status/2095274645041951142",
-          "title": "Lionsgate's @TheHungerGames post asking followers for questions for the Sunrise on the Reaping cast, with fan replies",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/TheHungerGames/status/2043674314302750800",
-          "title": "Lionsgate's @TheHungerGames trailer-teaser post with the tagline 'Break the machine. Change the Games.'",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=The%20Hunger%20Games%3A%20Sunrise%20on%20the%20Reaping&f=live",
-        "news": "https://news.google.com/search?q=The%20Hunger%20Games%3A%20Sunrise%20on%20the%20Reaping"
       }
     }
   ]
