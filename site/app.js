@@ -1,7 +1,12 @@
 (function () {
   "use strict";
 
-  var DATA_URL = "data/latest.json";
+  var LANGS = { en: "English", de: "Deutsch", fr: "Français", sv: "Svenska", es: "Español", nl: "Nederlands" };
+  // English names, for messages shown in the (English) page interface.
+  var LANG_NAMES_EN = { en: "English", de: "German", fr: "French", sv: "Swedish", es: "Spanish", nl: "Dutch" };
+  var DEFAULT_LANG = "en";
+  var LANG_KEY = "whatshappening.lang";
+  function dataUrl(lang) { return "data/" + lang + "/latest.json"; }
   var X_WIDGETS = "https://platform.twitter.com/widgets.js";
   var TIME_ZONE = "America/Los_Angeles"; // Pacific time, for every date shown
   var MAX_TILES = 4;
@@ -175,6 +180,11 @@
 
   function watchForEmbeds(sections) {
     if (!sections.length) return;
+    if (embedsLoaded) {
+      // Script already on the page (e.g. after a language switch): embed the new posts.
+      if (window.twttr && window.twttr.widgets) window.twttr.widgets.load($("#articles"));
+      return;
+    }
     if (!("IntersectionObserver" in window)) { loadEmbedScripts(); return; }
     var io = new IntersectionObserver(function (entries) {
       if (entries.some(function (e) { return e.isIntersecting; })) {
@@ -187,7 +197,7 @@
 
   /* ---------- Article ---------- */
 
-  function renderArticle(tpl, a, position) {
+  function renderArticle(tpl, a, position, lang) {
     var node = tpl.content.firstElementChild.cloneNode(true);
     // Number by position (1, 2, 3...) rather than trusting the stored rank.
     $(".rank-num", node).textContent = position;
@@ -213,8 +223,42 @@
       $(".thumb-wrap", node).classList.add("empty");
     }
 
-    $(".summary", node).textContent = a.summary || "A summary isn't available for this article today.";
+    renderSummary(node, a.summary, lang, position);
     return node;
+  }
+
+  // Split into sentences with the browser's language-aware segmenter, which
+  // copes with abbreviations like "U.S." or "z. B."; fall back to a regex.
+  function splitSentences(text, lang) {
+    if (window.Intl && Intl.Segmenter) {
+      var seg = new Intl.Segmenter(lang, { granularity: "sentence" });
+      return Array.from(seg.segment(text), function (s) { return s.segment; });
+    }
+    return text.match(/[^.!?]+[.!?]+["'”’)]*\s*|[^.!?]+$/g) || [text];
+  }
+
+  function renderSummary(node, summary, lang, position) {
+    var lead = $(".summary-lead", node);
+    var rest = $(".summary-rest", node);
+    var toggle = $(".summary-toggle", node);
+    if (!summary) {
+      lead.textContent = "A summary isn't available for this article today.";
+      return;
+    }
+    var parts = splitSentences(summary.trim(), lang);
+    lead.textContent = parts[0].trim();
+    var more = parts.slice(1).join("").trim();
+    if (!more) return; // one sentence: nothing to expand
+    rest.textContent = " " + more;
+    rest.id = "summary-rest-" + position;
+    toggle.setAttribute("aria-controls", rest.id);
+    toggle.hidden = false;
+    toggle.addEventListener("click", function () {
+      var open = toggle.getAttribute("aria-expanded") === "true";
+      toggle.setAttribute("aria-expanded", String(!open));
+      toggle.textContent = open ? "Read more" : "Show less";
+      rest.hidden = open;
+    });
   }
 
   function showError(msg) {
@@ -223,43 +267,82 @@
     s.hidden = false;
   }
 
+  function initialLang() {
+    var fromUrl = new URLSearchParams(location.search).get("lang");
+    if (fromUrl && LANGS[fromUrl]) return fromUrl;
+    try {
+      var saved = localStorage.getItem(LANG_KEY);
+      if (saved && LANGS[saved]) return saved;
+    } catch (e) { /* storage unavailable: use the default */ }
+    return DEFAULT_LANG;
+  }
+
+  var loadToken = 0;
+  function load(lang) {
+    var token = ++loadToken;
+    var list = $("#articles");
+    var status = $("#status");
+    list.hidden = true;
+    list.textContent = "";
+    list.lang = lang; // article text is in the chosen Wikipedia's language
+    $("#generated").textContent = "";
+    status.textContent = "Loading today's list…";
+    status.hidden = false;
+
+    fetch(dataUrl(lang), { cache: "no-cache" })
+      .then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      })
+      .then(function (data) {
+        if (token !== loadToken) return; // a newer language was chosen meanwhile
+        if (!data || !Array.isArray(data.articles) || !data.articles.length) throw new Error("empty");
+
+        $("#today").textContent = formatDate(data.date);
+        $("#today").dateTime = data.date;
+        if (data.generated_at) {
+          try {
+            $("#generated").textContent = "Last updated " + new Date(data.generated_at).toLocaleString(undefined, {
+              timeZone: TIME_ZONE, month: "short", day: "numeric", year: "numeric",
+              hour: "numeric", minute: "2-digit", timeZoneName: "short"
+            });
+          } catch (e) { /* a formatting problem must never hide the list */ }
+        }
+
+        var tpl = $("#article-tpl");
+        var withPosts = [];
+        data.articles.forEach(function (a, i) {
+          var node = renderArticle(tpl, a, i + 1, lang);
+          list.append(node);
+          // Carousel setup measures layout, so render it once the card is in the DOM.
+          renderNews($(".news-block", node), a.news, a);
+          var section = $(".discourse-block", node);
+          if (renderDiscourse(section, a.discourse, a)) withPosts.push(section);
+        });
+        list.hidden = false;
+        status.hidden = true;
+        watchForEmbeds(withPosts);
+      })
+      .catch(function () {
+        if (token !== loadToken) return;
+        showError(lang === DEFAULT_LANG
+          ? "Today's list hasn't been published yet. Check back soon."
+          : "Today's " + LANG_NAMES_EN[lang] + " list hasn't been published yet. Check back soon.");
+      });
+  }
+
   $("#today").textContent = formatDate(pacificToday());
 
-  fetch(DATA_URL, { cache: "no-cache" })
-    .then(function (r) {
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return r.json();
-    })
-    .then(function (data) {
-      if (!data || !Array.isArray(data.articles) || !data.articles.length) throw new Error("empty");
-
-      $("#today").textContent = formatDate(data.date);
-      $("#today").dateTime = data.date;
-      if (data.generated_at) {
-        try {
-          $("#generated").textContent = "Last updated " + new Date(data.generated_at).toLocaleString(undefined, {
-            timeZone: TIME_ZONE, month: "short", day: "numeric", year: "numeric",
-            hour: "numeric", minute: "2-digit", timeZoneName: "short"
-          });
-        } catch (e) { /* a formatting problem must never hide the list */ }
-      }
-
-      var tpl = $("#article-tpl");
-      var list = $("#articles");
-      var withPosts = [];
-      data.articles.forEach(function (a, i) {
-        var node = renderArticle(tpl, a, i + 1);
-        list.append(node);
-        // Carousel setup measures layout, so render it once the card is in the DOM.
-        renderNews($(".news-block", node), a.news, a);
-        var section = $(".discourse-block", node);
-        if (renderDiscourse(section, a.discourse, a)) withPosts.push(section);
-      });
-      list.hidden = false;
-      $("#status").hidden = true;
-      watchForEmbeds(withPosts);
-    })
-    .catch(function () {
-      showError("Today's list hasn't been published yet. Check back soon.");
-    });
+  var picker = $("#lang");
+  var current = initialLang();
+  picker.value = current;
+  picker.addEventListener("change", function () {
+    var lang = picker.value;
+    var url = new URL(location.href);
+    if (lang === DEFAULT_LANG) url.searchParams.delete("lang"); else url.searchParams.set("lang", lang);
+    history.replaceState(null, "", url);
+    try { localStorage.setItem(LANG_KEY, lang); } catch (e) { /* not critical */ }
+    load(lang);
+  });
+  load(current);
 })();

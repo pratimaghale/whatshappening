@@ -1,18 +1,18 @@
 # What's Happening
 
-A static website showing the **top 10 most-read articles on English Wikipedia today**, and why people are reading them.
+A static website showing the **top 10 most-read articles on Wikipedia today**, and why people are reading them, for English (default), German, French, Swedish, Spanish and Dutch Wikipedia. A dropdown on the page switches between them.
 
 For each article the page shows:
 
 - the title, Wikipedia's short description and thumbnail, plus a link to the article
-- a short summary of recent events that explain the interest
+- a short summary of recent events that explain the interest: the first sentence gives the main reason, and the rest expands on demand
 - **News**: a swipeable row of 4 news articles
 - **Discourse**: a swipeable row of 4 embedded X posts
 
 ## How it works
 
 ```
-Wikimedia Feed API ──► scripts/build_data.py ──► site/data/latest.json ──► Cloudflare (serves site/)
+Wikimedia Feed API ──► scripts/build_data.py ──► site/data/<lang>/latest.json ──► Cloudflare (serves site/)
                               │
                               └── Claude (claude-haiku-5-5) + web search, one request per article
 ```
@@ -27,7 +27,10 @@ Wikimedia Feed API ──► scripts/build_data.py ──► site/data/latest.js
 - Dates use Pacific time (`America/Los_Angeles`), and articles are numbered 1–10 in order.
 - One article failing does not fail the run; if *every* article fails, the existing
   data is left untouched.
-- A dated copy of each day's data is kept in `site/data/archive/`.
+- Each language is built separately into `site/data/<lang>/` (with a dated copy in
+  `site/data/<lang>/archive/`); if one language fails, the others are still published.
+- Summaries are written in that Wikipedia's language, preferring news coverage and
+  X posts in the same language.
 
 ## Setup (Cloudflare + GitHub Actions)
 

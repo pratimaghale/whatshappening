@@ -108,6 +108,47 @@ h1 {
   color: var(--muted);
 }
 .dateline time { white-space: nowrap; }
+.dateline .sep { margin: 0 .35em; }
+
+/* Wikipedia language picker: reads as part of the muted date line. */
+.lang-picker { display: inline-block; position: relative; white-space: nowrap; }
+.lang-picker select {
+  appearance: none;
+  -webkit-appearance: none;
+  field-sizing: content; /* fit the chosen language name where supported */
+  margin: 0;
+  padding: 1px 18px 1px 2px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.lang-picker::after {
+  content: "▾";
+  position: absolute;
+  right: 3px;
+  top: 50%;
+  transform: translateY(-52%);
+  font-size: .8em;
+  color: var(--muted);
+  pointer-events: none;
+}
+.lang-picker select:hover { border-bottom-color: var(--muted); }
+.lang-picker select:focus-visible { outline: 2px solid var(--muted); outline-offset: 2px; }
+.lang-picker option { color: #2a1d16; background: #fdf6e6; }
+
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
 
 .status {
   margin: 56px 0;
@@ -200,6 +241,23 @@ h3 {
 }
 .why { margin-top: 26px; }
 .why h3 { margin-bottom: 8px; color: var(--muted); }
+/* "Read more" for the rest of the summary after its first sentence. */
+.summary-toggle {
+  margin: 6px 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: 600 14px/1.4 var(--sans);
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--muted);
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.summary-toggle:hover { text-decoration-color: currentColor; }
+.summary-toggle:focus-visible { outline: 2px solid var(--muted); outline-offset: 2px; }
+.summary-toggle[hidden] { display: none; }
+
 .why p {
   margin: 0;
   max-width: 65ch;              /* about 65-75 characters per line */

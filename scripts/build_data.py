@@ -1,14 +1,14 @@
-"""Build the data file for the What's Happening site.
+"""Build the data files for the What's Happening site.
 
-1. Fetches the top 10 most-read articles on English Wikipedia from the
-   Wikimedia featured-content feed.
+1. For each supported Wikipedia language, fetches the top 10 most-read
+   articles from the Wikimedia featured-content feed.
 2. For each article, asks Claude (with the web search tool) why people are
    reading it, and collects links to news coverage and to X posts.
-3. Writes everything to site/data/latest.json (plus a dated copy in
-   site/data/archive/) for the static front end to render.
+3. Writes site/data/<lang>/latest.json (plus a dated copy in
+   site/data/<lang>/archive/) for the static front end to render.
 
 Usage:
-    ANTHROPIC_API_KEY=... python scripts/build_data.py [--date YYYY-MM-DD]
+    ANTHROPIC_API_KEY=... python scripts/build_data.py [--date YYYY-MM-DD] [--langs en,de]
 """
 
 from __future__ import annotations
@@ -39,14 +39,25 @@ MIN_LINKS = 4
 MAX_LINKS = 4
 USER_AGENT = "whatshappening/1.0 (https://github.com/pratimaghale/whatshappening)"
 PACIFIC = ZoneInfo("America/Los_Angeles")
-FEED_URL = "https://api.wikimedia.org/feed/v1/wikipedia/en/featured/{y}/{m:02d}/{d:02d}"
+FEED_URL = "https://api.wikimedia.org/feed/v1/wikipedia/{lang}/featured/{y}/{m:02d}/{d:02d}"
+
+# Wikipedia editions the site offers, with the language name used in prompts.
+# English is the default on the site.
+LANGUAGES = {
+    "en": "English",
+    "de": "German",
+    "fr": "French",
+    "sv": "Swedish",
+    "es": "Spanish",
+    "nl": "Dutch",
+}
 
 log = logging.getLogger("build_data")
 
 SYSTEM_PROMPT = """You research why a Wikipedia article is trending.
 
-You will be given an article that was among the most-read articles on English
-Wikipedia on a given day. Use web search to find out what happened in the
+You will be given an article that was among the most-read articles on a
+given language edition of Wikipedia on a given day. Use web search to find out what happened in the
 preceding few weeks that is driving interest in it: news events, releases,
 deaths, anniversaries, sports results, viral moments, holidays and so on.
 
@@ -57,7 +68,7 @@ Search for:
 Then reply with ONLY a JSON object, no other prose, of this shape:
 
 {
-  "summary": "2-4 sentences, plain text, on what happened recently and why people are likely reading the article.",
+  "summary": "2-4 sentences, plain text. The first sentence must stand on its own as a one-sentence answer to why the article is trending; the following sentences add detail.",
   "news": [
     {"title": "headline", "url": "https://...", "source": "outlet name", "date": "YYYY-MM-DD or empty"}
   ],
@@ -77,6 +88,10 @@ Rules:
   profile pages, and never Reddit.
 - Search as many times as you need to find 4 of each. If after searching
   you still cannot find 4 of either kind, return what you found.
+- Write the summary in the language named in the request, for readers of
+  that Wikipedia edition.
+- The first sentence of the summary is shown on its own until the reader
+  expands it, so it must make sense alone and give the main reason.
 - Keep the summary neutral and factual, written for a general reader.
 - Write the summary in the third person. Never refer to yourself, the
   research or the search ("I", "we", "my search", "I couldn't find").
@@ -95,7 +110,7 @@ def http_get_json(url: str) -> dict:
         return json.load(resp)
 
 
-def fetch_most_read(day: dt.date) -> tuple[str, list[dict]]:
+def fetch_most_read(day: dt.date, lang: str = "en") -> tuple[str, list[dict]]:
     """Return (views_date, articles) for the feed published on `day`.
 
     The feed for a given day reports the most-read list for the previous full
@@ -103,7 +118,7 @@ def fetch_most_read(day: dt.date) -> tuple[str, list[dict]]:
     """
     for offset in range(3):
         d = day - dt.timedelta(days=offset)
-        url = FEED_URL.format(y=d.year, m=d.month, d=d.day)
+        url = FEED_URL.format(lang=lang, y=d.year, m=d.month, d=d.day)
         try:
             feed = http_get_json(url)
         except urllib.error.HTTPError as e:
@@ -115,10 +130,10 @@ def fetch_most_read(day: dt.date) -> tuple[str, list[dict]]:
             articles = sorted(articles, key=lambda a: a.get("rank", 10**6))
             views_date = (most_read.get("date") or d.isoformat()).rstrip("Z")
             return views_date, articles[:TOP_N]
-    raise RuntimeError(f"No most-read data found for {day} or the two days before")
+    raise RuntimeError(f"No {lang} most-read data found for {day} or the two days before")
 
 
-def article_record(a: dict) -> dict:
+def article_record(a: dict, lang: str = "en") -> dict:
     thumb = a.get("thumbnail") or {}
     titles = a.get("titles") or {}
     urls = (a.get("content_urls") or {}).get("desktop") or {}
@@ -130,7 +145,7 @@ def article_record(a: dict) -> dict:
         "description": a.get("description", ""),
         "extract": a.get("extract", ""),
         "views": a.get("views"),
-        "url": urls.get("page") or "https://en.wikipedia.org/wiki/" + urllib.parse.quote(a.get("title", "")),
+        "url": urls.get("page") or f"https://{lang}.wikipedia.org/wiki/" + urllib.parse.quote(a.get("title", "")),
         "thumbnail": {
             "url": thumb.get("source"),
             "width": thumb.get("width"),
@@ -213,15 +228,20 @@ def merge_links(first: list[dict], second: list[dict]) -> list[dict]:
     return out[:MAX_LINKS]
 
 
-def research(client: anthropic.Anthropic, article: dict, views_date: str) -> dict:
+def research(client: anthropic.Anthropic, article: dict, views_date: str, lang: str = "en") -> dict:
     views = f"{article['views']:,}" if article.get("views") is not None else "unknown"
+    language = LANGUAGES.get(lang, "English")
     prompt = (
+        f"Wikipedia edition: {language} ({lang}.wikipedia.org)\n"
         f"Article: {article['title']}\n"
         f"Wikipedia description: {article['description'] or '(none)'}\n"
         f"Extract: {article['extract']}\n"
         f"Page views on {views_date}: {views}\n"
-        f"Rank among most-read English Wikipedia articles that day: {article['rank']}\n\n"
-        "Why are people reading this article right now?"
+        f"Rank among most-read {language} Wikipedia articles that day: {article['rank']}\n\n"
+        f"Why are people reading this article right now? Write the summary in {language}."
+        + ("" if lang == "en" else
+           f" Prefer news coverage and X posts in {language} where they exist; use other"
+           " languages only when there is not enough.")
     )
     messages = [{"role": "user", "content": prompt}]
     seen: set[str] = set()
@@ -295,9 +315,9 @@ def parse_answer(response) -> dict:
     return extract_json(text)
 
 
-def enrich(client: anthropic.Anthropic, article: dict, views_date: str) -> dict:
+def enrich(client: anthropic.Anthropic, article: dict, views_date: str, lang: str = "en") -> dict:
     try:
-        article.update(research(client, article, views_date))
+        article.update(research(client, article, views_date, lang))
         log.info("Researched #%s %s", article["rank"], article["title"])
     except (anthropic.APIError, ValueError, RuntimeError) as e:
         log.error("Research failed for %s: %s", article["title"], e)
@@ -305,7 +325,7 @@ def enrich(client: anthropic.Anthropic, article: dict, views_date: str) -> dict:
     q = urllib.parse.quote(article["title"])
     article["search_links"] = {
         "x": f"https://x.com/search?q={q}&f=live",
-        "news": f"https://news.google.com/search?q={q}",
+        "news": f"https://news.google.com/search?q={q}&hl={lang}",
     }
     return article
 
@@ -314,43 +334,66 @@ def enrich(client: anthropic.Anthropic, article: dict, views_date: str) -> dict:
 # Main
 # ---------------------------------------------------------------------------
 
-def main(argv=None) -> int:
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--date", help="Feed date YYYY-MM-DD (default: today, Pacific time)")
-    parser.add_argument("--out", type=Path, default=DATA_DIR)
-    args = parser.parse_args(argv)
-    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
-
-    day = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(PACIFIC).date()
-    views_date, raw = fetch_most_read(day)
-    articles = [article_record(a) for a in raw]
+def build_language(client: anthropic.Anthropic, day: dt.date, lang: str, out: Path) -> bool:
+    """Fetch, research and write one language's list. Returns True if written."""
+    views_date, raw = fetch_most_read(day, lang)
+    articles = [article_record(a, lang) for a in raw]
     # Wikimedia's own ranks skip pages it filters out (e.g. 1, 2, 4, 7...),
     # so number the list 1-10 in order.
     for i, a in enumerate(articles, start=1):
         a["rank"] = i
-    log.info("Fetched %d most-read articles for %s", len(articles), views_date)
+    log.info("[%s] Fetched %d most-read articles for %s", lang, len(articles), views_date)
 
-    client = anthropic.Anthropic()
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
-        articles = list(pool.map(lambda a: enrich(client, a, views_date), articles))
+        articles = list(pool.map(lambda a: enrich(client, a, views_date, lang), articles))
 
     if not any(a.get("summary") for a in articles):
-        log.error("Research failed for every article; not overwriting existing data")
-        return 1
+        log.error("[%s] Research failed for every article; keeping existing data", lang)
+        return False
 
     payload = {
+        "lang": lang,
         "date": day.isoformat(),
         "views_date": views_date,
         "generated_at": dt.datetime.now(PACIFIC).isoformat(timespec="seconds"),
         "articles": articles,
     }
-    args.out.mkdir(parents=True, exist_ok=True)
-    (args.out / "archive").mkdir(exist_ok=True)
-    body = json.dumps(payload, indent=2, ensure_ascii=False)
-    (args.out / "latest.json").write_text(body + "\n", encoding="utf-8")
-    (args.out / "archive" / f"{day.isoformat()}.json").write_text(body + "\n", encoding="utf-8")
-    log.info("Wrote %s", args.out / "latest.json")
-    return 0
+    lang_dir = out / lang
+    (lang_dir / "archive").mkdir(parents=True, exist_ok=True)
+    body = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+    (lang_dir / "latest.json").write_text(body, encoding="utf-8")
+    (lang_dir / "archive" / f"{day.isoformat()}.json").write_text(body, encoding="utf-8")
+    log.info("[%s] Wrote %s", lang, lang_dir / "latest.json")
+    return True
+
+
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--date", help="Feed date YYYY-MM-DD (default: today, Pacific time)")
+    parser.add_argument("--langs", default=",".join(LANGUAGES),
+                        help="Comma-separated Wikipedia language codes (default: all supported)")
+    parser.add_argument("--out", type=Path, default=DATA_DIR)
+    args = parser.parse_args(argv)
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+
+    langs = [l.strip() for l in args.langs.split(",") if l.strip()]
+    unknown = [l for l in langs if l not in LANGUAGES]
+    if unknown:
+        parser.error(f"unsupported language(s): {', '.join(unknown)}")
+
+    day = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(PACIFIC).date()
+    client = anthropic.Anthropic()
+    written = []
+    for lang in langs:
+        # One language failing (feed outage, API errors) must not block the others.
+        try:
+            if build_language(client, day, lang, args.out):
+                written.append(lang)
+        except (RuntimeError, urllib.error.URLError, OSError) as e:
+            log.error("[%s] Skipped: %s", lang, e)
+
+    log.info("Updated languages: %s", ", ".join(written) or "none")
+    return 0 if written else 1
 
 
 if __name__ == "__main__":
