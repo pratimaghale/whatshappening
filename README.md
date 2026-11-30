@@ -18,8 +18,12 @@ Wikimedia Feed API ──► scripts/build_data.py ──► site/data/<lang>/la
 ```
 
 - **Rankings, descriptions and thumbnails** come from the Wikimedia featured feed
-  (`api.wikimedia.org/feed/v1/wikipedia/en/featured/YYYY/MM/DD`). The feed for a given
-  day ranks articles by page views on the previous full day.
+  (`api.wikimedia.org/feed/v1/wikipedia/<lang>/featured/YYYY/MM/DD`). Wikimedia ranks
+  articles by a full UTC day of page views, so a day's list only exists after that day
+  ends in UTC (4–5 PM Pacific) and is processed. Each run asks for the newest list
+  that can exist at that moment: at 4 AM and 1 PM Pacific that is yesterday's. If it
+  isn't published yet, the run falls back to the day before and logs a warning; the
+  next run picks up the newer list.
 - **Summaries and links** come from Claude with the web search tool. The script keeps
   only URLs that actually appeared in Claude's search results, so links are never
   invented. When nothing is found, the page offers X and news search links instead.
