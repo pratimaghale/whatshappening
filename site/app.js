@@ -5,7 +5,7 @@
   // Interface text for each language. Arrows ("→") are added in code.
   var I18N = {
     en: {
-      tagline: "Why Wikipedia articles are trending", langLabel: "Wikipedia language",
+      tagline: "Top 10 on Wikipedia today, and why they're trending.", langLabel: "Wikipedia language",
       wikiLink: "Wikipedia article", why: "Why people are interested", more: "More", less: "Less",
       news: "News", discourse: "Discourse",
       prevNews: "Previous news stories", nextNews: "Next news stories", newsCarousel: "News coverage",
@@ -19,7 +19,7 @@
       sourceCode: "Source code on"
     },
     de: {
-      tagline: "Warum Wikipedia-Artikel gerade im Trend liegen", langLabel: "Wikipedia-Sprache",
+      tagline: "Die Top 10 auf Wikipedia heute – und warum sie im Trend liegen.", langLabel: "Wikipedia-Sprache",
       wikiLink: "Wikipedia-Artikel", why: "Warum sich Leute dafür interessieren", more: "Mehr", less: "Weniger",
       news: "Nachrichten", discourse: "Diskussion",
       prevNews: "Vorherige Nachrichten", nextNews: "Nächste Nachrichten", newsCarousel: "Berichterstattung",
@@ -33,7 +33,7 @@
       sourceCode: "Quellcode auf"
     },
     fr: {
-      tagline: "Pourquoi ces articles de Wikipédia font tendance", langLabel: "Langue de Wikipédia",
+      tagline: "Le top 10 de Wikipédia aujourd'hui, et pourquoi ces articles font tendance.", langLabel: "Langue de Wikipédia",
       wikiLink: "Article Wikipédia", why: "Pourquoi le public s'y intéresse", more: "Plus", less: "Moins",
       news: "Actualités", discourse: "Discussions",
       prevNews: "Articles précédents", nextNews: "Articles suivants", newsCarousel: "Couverture médiatique",
@@ -47,7 +47,7 @@
       sourceCode: "Code source sur"
     },
     sv: {
-      tagline: "Varför Wikipediaartiklar trendar", langLabel: "Wikipediaspråk",
+      tagline: "Topp 10 på Wikipedia i dag – och varför de trendar.", langLabel: "Wikipediaspråk",
       wikiLink: "Wikipediaartikel", why: "Varför folk är intresserade", more: "Mer", less: "Mindre",
       news: "Nyheter", discourse: "Diskussion",
       prevNews: "Föregående nyheter", nextNews: "Nästa nyheter", newsCarousel: "Nyhetsbevakning",
@@ -61,7 +61,7 @@
       sourceCode: "Källkod på"
     },
     es: {
-      tagline: "Por qué son tendencia estos artículos de Wikipedia", langLabel: "Idioma de Wikipedia",
+      tagline: "Los 10 más leídos de Wikipedia hoy y por qué son tendencia.", langLabel: "Idioma de Wikipedia",
       wikiLink: "Artículo de Wikipedia", why: "Por qué interesa", more: "Más", less: "Menos",
       news: "Noticias", discourse: "Conversación",
       prevNews: "Noticias anteriores", nextNews: "Noticias siguientes", newsCarousel: "Cobertura informativa",
@@ -75,7 +75,7 @@
       sourceCode: "Código fuente en"
     },
     nl: {
-      tagline: "Waarom Wikipedia-artikelen trending zijn", langLabel: "Wikipedia-taal",
+      tagline: "De top 10 op Wikipedia vandaag, en waarom ze trending zijn.", langLabel: "Wikipedia-taal",
       wikiLink: "Wikipedia-artikel", why: "Waarom mensen geïnteresseerd zijn", more: "Meer", less: "Minder",
       news: "Nieuws", discourse: "Discussie",
       prevNews: "Vorige nieuwsberichten", nextNews: "Volgende nieuwsberichten", newsCarousel: "Nieuwsberichtgeving",

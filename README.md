@@ -5,7 +5,7 @@ A static website showing the **top 10 most-read articles on Wikipedia today**, a
 For each article the page shows:
 
 - the title, Wikipedia's short description and thumbnail, plus a link to the article
-- a short summary of recent events that explain the interest: the first sentence gives the main reason, and the rest expands on demand
+- a short summary of recent events that explain the interest: on phones the first sentence (the main reason) shows first and the rest expands on demand
 - **News**: a swipeable row of 4 news articles
 - **Discourse**: a swipeable row of 4 embedded X posts
 

@@ -258,6 +258,13 @@ h3 {
 .summary-toggle:focus-visible { outline: 2px solid var(--muted); outline-offset: 2px; }
 .summary-toggle[hidden] { display: none; }
 
+/* The summary collapses only on phones; wider screens always show all of it. */
+@media (min-width: 641px) {
+  .summary-rest[hidden] { display: inline; }
+  .summary-toggle,
+  .summary-toggle[hidden] { display: none; }
+}
+
 .why p {
   margin: 0;
   max-width: 65ch;              /* about 65-75 characters per line */
