@@ -386,8 +386,9 @@ def build_language(client: anthropic.Anthropic, day: dt.date, lang: str, out: Pa
         a["rank"] = i
     log.info("[%s] Fetched %d most-read articles for %s", lang, len(articles), views_date)
 
-    # Articles already in yesterday's list keep yesterday's research; only the
-    # new ones go to Claude. Rank, description and thumbnail stay fresh.
+    # Every run (4 AM and 1 PM) fetches the list from Wikipedia afresh above.
+    # Articles already researched earlier today or yesterday keep that research;
+    # only the others go to Claude. Rank, description and thumbnail stay fresh.
     cache = load_cache(out, lang, day)
     todo = []
     for a in articles:
