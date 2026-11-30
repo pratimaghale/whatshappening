@@ -447,23 +447,37 @@
 
   // Scroll to the entry named in the URL (if any) and highlight it once the
   // scroll has finished, so the highlight is still visible on arrival.
+  var SCROLL_MARGIN = 16;   // matches .article { scroll-margin-top }
+  var MAX_SCROLL_MS = 400;  // however far the entry is, arrive within this
+
+  // Scroll to the entry named in the URL (if any) and highlight it on arrival.
+  // The browser's own smooth scroll can take 1-2 s over a long page, so a
+  // short eased scroll of our own is used instead.
   function goToHash(smooth) {
     var id = location.hash.slice(1);
     var target = /^article-\d+$/.test(id) && document.getElementById(id);
     if (!target) return;
-    var done = false;
-    function arrive() {
-      if (done) return;
-      done = true;
-      window.removeEventListener("scrollend", arrive);
+    var start = window.scrollY;
+    var maxY = document.documentElement.scrollHeight - window.innerHeight;
+    var end = Math.max(0, Math.min(maxY, start + target.getBoundingClientRect().top - SCROLL_MARGIN));
+    var distance = end - start;
+    if (!smooth || Math.abs(distance) < 2) {
+      window.scrollTo({ top: end, behavior: "instant" });
       flash(target);
+      return;
     }
-    window.addEventListener("scrollend", arrive);
-    setTimeout(arrive, 2500); // browsers without scrollend, or nothing to scroll
-    target.scrollIntoView({ behavior: smooth ? "smooth" : "instant" });
-    // Already in view: no scroll happens, so no scrollend either.
-    var r = target.getBoundingClientRect();
-    if (Math.abs(r.top - 16) < 2) arrive();
+    // Short hops are quicker still: 200 ms plus a little per screen, capped.
+    var duration = Math.min(MAX_SCROLL_MS, 200 + Math.abs(distance) / window.innerHeight * 40);
+    var t0 = null;
+    function step(now) {
+      if (t0 === null) t0 = now;
+      var t = Math.min(1, (now - t0) / duration);
+      var eased = 1 - Math.pow(1 - t, 3); // ease-out: fast start, gentle landing
+      window.scrollTo({ top: start + distance * eased, behavior: "instant" });
+      if (t < 1) requestAnimationFrame(step);
+      else flash(target);
+    }
+    requestAnimationFrame(step);
   }
 
   // The title reloads the page in the current language, with no #article-N.
