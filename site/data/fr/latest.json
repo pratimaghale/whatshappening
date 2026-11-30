@@ -1,152 +1,227 @@
 {
   "lang": "fr",
-  "date": "2026-11-29",
-  "views_date": "2026-11-28",
-  "generated_at": "2026-11-29T17:36:57-08:00",
+  "date": "2026-11-30",
+  "views_date": "2026-11-29",
+  "generated_at": "2026-11-30T13:44:34-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "David Lisnard",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">David Lisnard</span></span>",
-      "description": "homme politique français",
-      "extract": "David Lisnard, né le 2 février 1969 à Limoges (Haute-Vienne), est un homme politique français.",
-      "views": 41283,
-      "url": "https://fr.wikipedia.org/wiki/David_Lisnard",
+      "title": "Robert Oppenheimer",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Robert Oppenheimer</span></span>",
+      "description": "physicien américain",
+      "extract": "Julius Robert Oppenheimer, généralement appelé Robert Oppenheimer ou J. Robert Oppenheimer, est un physicien américain, né le 22 avril 1904 à New York et mort le 18 février 1967 à Princeton. Il s'est distingué en physique théorique puis comme directeur scientifique du projet Manhattan. Par son rôle éminent, il est régulièrement surnommé le « père de la bombe atomique ». Opposé au développement d'armes thermonucléaires, il est discrédité par le gouvernement américain dans les années 1950 à l'époque du maccarthysme. Réhabilité dans les années 1960, il termine brillamment sa carrière universitaire.",
+      "views": 144454,
+      "url": "https://fr.wikipedia.org/wiki/Robert_Oppenheimer",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/330px-David_Lisnard_en_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/JROppenheimer-LosAlamos.jpg/330px-JROppenheimer-LosAlamos.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 440
+        "height": 454
       },
-      "summary": "David Lisnard, maire de Cannes, est très lu parce qu'il est candidat à l'élection présidentielle de 2027 et que sa popularité a fortement progressé dans les sondages et sur les réseaux sociaux à la fin novembre 2026. Il a été réélu à la présidence de l'Association des maires de France le 25 novembre avec environ 72 % des voix, ce qui a provoqué des débats politiques. Son mouvement Nouvelle Énergie a aussi organisé le « LisnaRun », une course à pied à Paris le 29 novembre, qui a mobilisé plusieurs centaines de sympathisants.",
+      "summary": "L'article est en tête des consultations sur fr.wikipedia le 29 novembre 2026, principalement parce que TF1 diffuse ce soir-là le film « Oppenheimer » de Christopher Nolan à 21 h 10, en clair et pour la première fois sur la chaîne. Le biopic, qui suit le physicien pendant la direction du laboratoire de Los Alamos puis pendant son audition de sécurité, a remporté sept Oscars en 2024. La diffusion relance aussi le débat sur une scène contestée, que la famille du physicien juge historiquement inexacte.",
       "news": [
         {
-          "url": "https://www.cnews.fr/france/2026-11-28/lisnarun-pres-de-500-soutiens-de-david-lisnard-trottent-sur-les-quais-de-seine",
-          "title": "«LisnaRun» : près de 500 soutiens de David Lisnard ont couru ce dimanche à Paris pour soutenir le candidat",
-          "source": "CNEWS",
+          "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000233880.html",
+          "title": "Oppenheimer avec Cillian Murphy : la famille du physicien juge une scène « mensongère » et aurait voulu la couper",
+          "source": "AlloCiné",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.feminactu.com/2026/11/oppenheimer-ce-soir-sur-tf1/",
+          "title": "Oppenheimer ce soir sur TF1, le film de Nolan qui se joue autant dans les auditions qu'à Los Alamos",
+          "source": "Femin Actu",
           "date": "2026-11-29"
         },
         {
-          "url": "https://entrevue.fr/person/david-lisnard/",
-          "title": "David Lisnard largement réélu à la tête de l'AMF avec 72 % des voix",
-          "source": "Entrevue",
-          "date": "2026-11-25"
+          "url": "https://stephanelarue.com/oppenheimer-ce-soir-sur-tf1-christopher-nolan-filme-la-naissance-de-la-bombe-atomique/",
+          "title": "« Oppenheimer » ce soir sur TF1 : Christopher Nolan filme la naissance de la bombe atomique",
+          "source": "Stéphane Larue",
+          "date": "2026-11-29"
         },
         {
-          "url": "https://www.rts.ch/info/monde/2026/article/presidentielle-francaise-la-percee-surprise-de-david-lisnard-a-11-29429083.html",
-          "title": "Présidentielle française: la percée surprise de David Lisnard à 11%",
-          "source": "RTS",
-          "date": ""
-        },
-        {
-          "url": "https://www.lessentiel.lu/fr/story/presidentielle-francaise-david-lisnard-le-candidat-inattendu-qui-grimpe-dans-les-sondages-103674423",
-          "title": "David Lisnard grimpe à 11% dans les sondages de la présidentielle française",
-          "source": "L'essentiel",
-          "date": ""
+          "url": "https://www.serie-news.com/tnt/tf1/77161-oppenheimer-sur-tf1-la-fin-expliquee-que-dit-le-physicien-a-einstein-au-bord-de-letang-29-11-2026/",
+          "title": "Oppenheimer sur TF1, la fin expliquée : que dit le physicien à Einstein au bord de l'étang ?",
+          "source": "Serie-News",
+          "date": "2026-11-29"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/faureolivier/status/2125685809366073630",
-          "title": "Le président de l'AMF Olivier Faure réagit à la réélection de David Lisnard et demande son retrait de la fonction tant qu'il reste candidat",
+          "url": "https://x.com/NolanAnalyst/status/2017254223789080805",
+          "title": "Compte d'archives consacré à Nolan : Nolan commente l'accueil du public et de la critique envers Oppenheimer (30 janvier 2026, en anglais)",
           "platform": "X"
         },
         {
-          "url": "https://x.com/ALERTES_INFO/status/2125571426115883367",
-          "title": "ALERTES INFO annonce la réélection de David Lisnard à la tête de l'Association des maires de France",
+          "url": "https://x.com/NolanAnalyst/status/2007264649797046317",
+          "title": "Compte d'archives consacré à Nolan : Nolan décrit le film comme trois films en un (2 janvier 2026, en anglais)",
           "platform": "X"
         },
         {
-          "url": "https://x.com/PaulLarrouturou/status/2125130800639180962",
-          "title": "Paul Larrouturou analyse la hausse de la cote de David Lisnard sur le marché prédictif Polymarket",
+          "url": "https://x.com/NolanAnalyst/status/2009168444055330952",
+          "title": "Compte d'archives consacré à Nolan : publication d'extrait du film Oppenheimer (8 janvier 2026, en anglais)",
           "platform": "X"
         },
         {
-          "url": "https://x.com/SirAfuera/status/2125182044707934252",
-          "title": "Un compte politique salue la campagne de David Lisnard et sa progression dans les sondages",
+          "url": "https://x.com/TIFF_NET/status/2075626105822716264",
+          "title": "Compte du TIFF : publication annonçant la projection d'Oppenheimer (10 juillet 2026, en anglais)",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=David%20Lisnard&f=live",
-        "news": "https://news.google.com/search?q=David%20Lisnard&hl=fr"
+        "x": "https://x.com/search?q=Robert%20Oppenheimer&f=live",
+        "news": "https://news.google.com/search?q=Robert%20Oppenheimer&hl=fr"
       }
     },
     {
       "rank": 2,
-      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
-      "description": "page de liste de Wikimédia",
-      "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 18 avril 2027 et 2 mai 2027.",
-      "views": 36861,
-      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-      "thumbnail": null,
-      "summary": "La page est très consultée parce que de nouveaux sondages sur la présidentielle de 2027 ont été publiés fin novembre 2026, dont un sondage OpinionWay pour CNews qui place Marine Le Pen en tête avec 33 %. Jean-Luc Mélenchon reste second avec 16 % et David Lisnard progresse jusqu'à la troisième place dans ce même sondage. Le retrait de François Ruffin, le 21 novembre, et l'entrée en lice de nouveaux candidats comme Dominique de Villepin ont aussi alimenté l'attention autour de la course. Le scrutin doit se tenir les 18 avril et 2 mai 2027.",
+      "title": "Oppenheimer (film)",
+      "display_title": "<i><span lang=\"en\">Oppenheimer</span></i> (film)",
+      "description": "film de Christopher Nolan, sorti en 2023",
+      "extract": "Oppenheimer est un film britannico-américain écrit, produit et réalisé par Christopher Nolan, sorti en 2023.",
+      "views": 59668,
+      "url": "https://fr.wikipedia.org/wiki/Oppenheimer_(film)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/BFI_IMAX%2C_Waterloo.jpg/330px-BFI_IMAX%2C_Waterloo.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 248
+      },
+      "summary": "L'article attire un grand nombre de lecteurs le 29 novembre 2026 parce que TF1 diffuse le film en clair à 21h10 ce soir-là, en version multilingue, pour sa première diffusion sur la chaîne. Le long-métrage, qui a remporté sept Oscars dont celui du meilleur film, reste accessible en replay sur TF1+. Des médias français ont aussi mis en avant une scène que la famille du physicien juge historiquement inexacte, ce qui nourrit l'intérêt autour du film.",
       "news": [
         {
-          "url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
-          "title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
-          "source": "CNews",
-          "date": "2026-11-26"
+          "url": "https://www.stars-actu.fr/2026/11/oppenheimer-histoire-et-interpretes-du-film-inedit-ce-soir-sur-tf1-29-novembre-2026/",
+          "title": "« Oppenheimer » : histoire et interprètes du film inédit ce soir sur TF1 (29 novembre 2026)",
+          "source": "Stars Actu",
+          "date": "2026-11-29"
         },
         {
-          "url": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-a-50-chez-les-18-24-ans-contre-5-chez-les-plus-de-65-ans-189843",
-          "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
-          "source": "Le JDD",
-          "date": ""
+          "url": "https://www.feminactu.com/2026/11/oppenheimer-ce-soir-sur-tf1/",
+          "title": "Oppenheimer ce soir sur TF1, le film de Nolan qui se joue autant dans les auditions qu'à Los Alamos",
+          "source": "Femin Actu",
+          "date": "2026-11-29"
         },
         {
-          "url": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion",
-          "title": "Sondage : le vainqueur de l'élection présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
-          "source": "Public Sénat",
-          "date": ""
+          "url": "https://www.serie-news.com/tnt/tf1/77161-oppenheimer-sur-tf1-la-fin-expliquee-que-dit-le-physicien-a-einstein-au-bord-de-letang-29-11-2026/",
+          "title": "Oppenheimer sur TF1, la fin expliquée : que dit le physicien à Einstein au bord de l'étang ?",
+          "source": "Serie-News",
+          "date": "2026-11-29"
         },
         {
-          "url": "https://fr.news.yahoo.com/sport/francois-ruffin-retire-candidature-a-181352223.html",
-          "title": "François Ruffin retire sa candidature à la présidentielle 2027 face à « l'impasse » à gauche",
-          "source": "Yahoo! Actualités",
-          "date": "2026-11-21"
+          "url": "https://allocine.fr/article/fichearticle_gen_carticle=1000233880.html",
+          "title": "Oppenheimer avec Cillian Murphy : « C'est du révisionnisme historique... » La famille du physicien aurait voulu couper cette scène polémique",
+          "source": "AlloCiné",
+          "date": "2026-11-29"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/BFMTV/status/2124738446824706407",
-          "title": "BFM : post sur le sondage où David Lisnard double Édouard Philippe et Marine Le Pen recule",
+          "url": "https://x.com/ARTEfr/status/1766010971913642371",
+          "title": "Post d'ARTE (2024) rappelant la nomination d'Oppenheimer aux Oscars, en français",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Europe1/status/2113318798744858930",
-          "title": "Europe 1 : post annonçant un sondage où Marine Le Pen consolide son avance et Lisnard devance Attal",
+          "url": "https://x.com/nolananalyst/status/1678812387808247810",
+          "title": "Compte Nolan Archive relayant l'avis d'un critique français ayant vu le film (2023)",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Cluster_17/status/2111820599001526704",
-          "title": "Cluster17 : post sur le sondage pour Le Point avec David Lisnard à 7 % au premier tour",
+          "url": "https://x.com/NolanAnalyst/status/2017254223789080805",
+          "title": "Compte Nolan Archive citant Christopher Nolan sur l'accueil du public et de la critique, repris de Premiere FR",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Cluster_17/status/2096897823908262194",
-          "title": "Cluster17 : post sur un sondage Le Point testant une hypothèse avec Philippe, Ruffin et Lisnard",
+          "url": "https://x.com/NolanAnalyst/status/2009168444055330952",
+          "title": "Compte Nolan Archive publiant une vidéo du film Oppenheimer (janvier 2026)",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&f=live",
-        "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
+        "x": "https://x.com/search?q=Oppenheimer%20%28film%29&f=live",
+        "news": "https://news.google.com/search?q=Oppenheimer%20%28film%29&hl=fr"
       }
     },
     {
       "rank": 3,
+      "title": "L'Amour ouf",
+      "display_title": "<i>L'Amour ouf</i>",
+      "description": "film franco-belge de Gilles Lellouche, sorti en 2024",
+      "extract": "L'Amour ouf est un drame franco-belge co-écrit et réalisé par Gilles Lellouche, sorti en 2024.",
+      "views": 53414,
+      "url": "https://fr.wikipedia.org/wiki/L'Amour_ouf",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/L%27Amour_ouf_%282024_film%29_-_logo.png/330px-L%27Amour_ouf_%282024_film%29_-_logo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 163
+      },
+      "summary": "L'Amour ouf attire l'attention parce que France 2 le diffuse en clair pour la première fois ce dimanche 29 novembre 2026 à 21h10. Sorti en salles en octobre 2024, le film de Gilles Lellouche a dépassé les 4,9 millions de spectateurs et reste visible sept jours en replay sur france.tv. Il avait aussi été diffusé en avant-première sur la RTBF en Belgique le 16 novembre et a obtenu 13 nominations aux César 2025.",
+      "news": [
+        {
+          "url": "https://www.feminactu.com/2026/11/lamour-ouf-ce-soir-sur-france-2/",
+          "title": "« L'Amour ouf » ce soir sur France 2 : un film évènement inédit en clair",
+          "source": "Femin Actu",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.stars-actu.fr/2026/11/lamour-ouf-histoire-et-interpretes-du-film-inedit-ce-soir-sur-france-2-29-novembre-2026/",
+          "title": "« L'Amour ouf » : histoire et interprètes du film inédit ce soir sur France 2 (29 novembre 2026)",
+          "source": "Stars Actu",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.serie-news.com/tnt/france-2/76910-lamour-ouf-sur-france-2-la-fresque-romanesque-de-gilles-lellouche-en-clair-29-11-2026/",
+          "title": "L'Amour ouf sur France 2 : la fresque romanesque de Gilles Lellouche en clair",
+          "source": "Série-News",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.lavenir.net/regions/wallonie-picarde/mouscron/2026/11/16/tourne-a-mouscron-et-a-comines-lamour-ouf-est-diffuse-ce-lundi-soir-sur-la-rtbf-en-avant-premiere-AVGV3YX4C5GVNKKPMCU3C3LCTM/",
+          "title": "Tourné à Mouscron et à Comines, « L'Amour ouf » est diffusé ce lundi soir, sur la RTBF, en avant-première !",
+          "source": "L'Avenir",
+          "date": "2026-11-16"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/larueofficiel/status/2127136480585785534",
+          "title": "Stéphane Larue annonce L'Amour ouf sur France 2 dimanche à 21h10, avec replay sept jours (29 novembre 2026)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/NetflixFR/status/2012148439929565447",
+          "title": "Netflix France annonce la sortie du film L'Amour ouf sur sa plateforme (janvier 2026)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/lemondefr/status/1793711218584109378",
+          "title": "Le Monde partage sa couverture de L'Amour ouf à Cannes 2024 (mai 2024)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Leclubofficiel/status/1846883406774260187",
+          "title": "Le Club relaie l'avis d'Hugues Dayez sur L'Amour ouf (octobre 2024)",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=L%27Amour%20ouf&f=live",
+        "news": "https://news.google.com/search?q=L%27Amour%20ouf&hl=fr"
+      }
+    },
+    {
+      "rank": 4,
       "title": "Le Canon français",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Le Canon français</span></span>",
       "description": "entreprise d'événementiel française",
       "extract": "Le Canon français est une entreprise d’événementiel française créée en décembre 2020 par Géraud du Fayet de La Tour et Pierre-Alexandre Mortemard de Boisse, qui organise notamment des banquets. L'organisation, que les créateurs présentent comme apolitique, est décrite comme proche de l'extrême droite française. Elle est détenue à 30 % par Odyssée Impact, un fonds d'investissement créé par le milliardaire et militant identitaire Pierre-Édouard Stérin. L'organisation de plusieurs de ces banquets suscite des oppositions et plaintes en raison de propos haineux et possibles saluts nazis accomplis pendant et après les banquets.",
-      "views": 33075,
+      "views": 41568,
       "url": "https://fr.wikipedia.org/wiki/Le_Canon_fran%C3%A7ais",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Logo-noir.webp/330px-Logo-noir.webp?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
         "height": 148
       },
+      "researched_on": "2026-11-29",
       "summary": "Le Canon français fait l'objet d'une forte attention après les affrontements survenus le 28 novembre 2026 à Biarritz, où des opposants ont tenté de bloquer un banquet d'environ 1 500 convives. Lors des heurts, sept agents des forces de l'ordre ont été touchés, dont un grièvement, et quatre personnes ont été placées en garde à vue. Les réactions politiques, de Jordan Bardella à Bruno Retailleau, relancent le débat sur cette entreprise, accusée par ses détracteurs de véhiculer des idées d'extrême droite et cofinancée par le milliardaire Pierre-Édouard Stérin.",
       "news": [
         {
@@ -202,444 +277,397 @@
       }
     },
     {
-      "rank": 4,
-      "title": "Bronson Reed",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bronson Reed</span></span>",
-      "description": "catcheur australien",
-      "extract": "Jermaine Haley, connu sous le nom de « Big » Bronson Reed, est un catcheur australien, né le 25 août 1988 à Adélaïde (Australie) et mort le 27 novembre 2026.",
-      "views": 32432,
-      "url": "https://fr.wikipedia.org/wiki/Bronson_Reed",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bronson_Reed_2022.jpg/330px-Bronson_Reed_2022.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 406
-      },
-      "summary": "Le catcheur australien Bronson Reed, de son vrai nom Jermaine Haley, est mort le 27 novembre 2026 à l'âge de 38 ans, la WWE ayant annoncé son décès pour « complications médicales ». Sa mort, survenue une vingtaine de jours après une chute lors de l'événement Crown Jewel à Riyad, suscite une vive émotion dans le monde du catch, ce qui explique l'afflux de lecteurs sur sa page. La WWE n'a pas précisé la cause du décès ni établi de lien avec sa blessure en Arabie saoudite.",
-      "news": [
-        {
-          "url": "https://www.itv.com/news/2026-11-28/wwe-star-bronson-reed-died-of-medical-complications-aged-38",
-          "title": "WWE star Bronson Reed dies of medical complications aged 38",
-          "source": "ITV News",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.nbcnews.com/sports/wrestling/wwe-wrestler-bronson-reed-dies-rcna611656",
-          "title": "WWE wrestler Bronson Reed dies at 38",
-          "source": "NBC News",
-          "date": "2026-11-27"
-        },
-        {
-          "url": "https://mcetv.ouest-france.fr/2026/bronson-reed-mort-38-ans-cascade-wwe/",
-          "title": "Bronson Reed, catcheur star de la WWE, mort à 38 ans après une cascade ratée",
-          "source": "Ouest-France",
-          "date": "2026-11-27"
-        },
-        {
-          "url": "https://www.20min.ch/fr/story/carnet-noir-un-celebre-catcheur-meurt-a-seulement-38-ans-103675080",
-          "title": "Bronson Reed, catcheur emblématique, décède à 38 ans : la WWE en deuil",
-          "source": "20 minutes",
-          "date": "2026-11-27"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/WWE/status/2126469293093314656",
-          "title": "Annonce officielle de la WWE sur le décès de Jermaine Haley, alias Bronson Reed",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/itsbrandonde/status/2126472257388388753",
-          "title": "Message de BDE : « Wow, RIP Bronson Reed. This is so heartbreaking man »",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/AustinCreedWins/status/2126494592132399548",
-          "title": "Hommage d'Austin Creed : « RIP to the Kaiju, Big Bronson Reed »",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/ThisIsTNA/status/2126489925574967606",
-          "title": "Message de TNA Wrestling sur le décès de Jermaine « Bronson Reed » Haley, ancien de TNA",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Bronson%20Reed&f=live",
-        "news": "https://news.google.com/search?q=Bronson%20Reed&hl=fr"
-      }
-    },
-    {
       "rank": 5,
-      "title": "Pierre-Édouard Stérin",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pierre-Édouard Stérin</span></span>",
-      "description": "entrepreneur français et militant d'extrême droite",
-      "extract": "Pierre-Édouard Stérin, né le 3 janvier 1974 à Évreux, est un entrepreneur et milliardaire français. Militant, promoteur et financeur de l'extrême droite française, ses convictions s'inscrivent notamment dans le catholicisme identitaire. En juillet 2026, sa fortune est estimée à 1,8 milliard d'euros, faisant de Pierre-Édouard Stérin la 74e fortune française.",
-      "views": 21587,
-      "url": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_St%C3%A9rin",
-      "thumbnail": null,
-      "summary": "L'intérêt pour la page s'explique surtout par les heurts survenus le 28 novembre 2026 à Biarritz, en marge d'un banquet du Canon français cofinancé par Pierre-Édouard Stérin. Selon l'AFP, plusieurs centaines d'opposants ont tenté d'empêcher la tenue de cet événement, et une douzaine de personnes ont été blessées, dont sept policiers. Un autre sujet d'actualité rattaché au nom de Stérin est son procès prévu le 19 janvier 2027 à Paris, pour avoir refusé de comparaître devant une commission d'enquête parlementaire.",
+      "title": "Élections générales espagnoles de 2026",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Élections générales espagnoles de 2026</span></span>",
+      "description": "élections générales du Congrès des députés et Sénat espagnol",
+      "extract": "Les élections générales espagnoles de 2026 ont lieu le 29 novembre 2026 de manière anticipée, afin d'élire les 350 députés ainsi que 209 des 267 sénateurs de la XVIe législature des Cortes Generales.",
+      "views": 41444,
+      "url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_espagnoles_de_2026",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Elections_espagnoles_2026_Congr%C3%A8s_des_d%C3%A9put%C3%A9s.svg/langfr-330px-Elections_espagnoles_2026_Congr%C3%A8s_des_d%C3%A9put%C3%A9s.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 193
+      },
+      "summary": "Les élections générales espagnoles, anticipées et organisées le 29 novembre 2026, ont suscité un fort intérêt, ce qui explique la fréquentation de cet article. Le Parti populaire d'Alberto Núñez Feijóo arrive en tête avec 132 sièges, devant le PSOE de Pedro Sánchez (116 sièges), tandis que Vox progresse à 52 sièges et donne à la droite une majorité absolue avec ses alliés. Pedro Sánchez, qui avait dissous les Cortes le 5 octobre après le rejet de décrets sur le logement, a reconnu sa défaite le soir du scrutin.",
       "news": [
         {
-          "url": "https://www.ouest-france.fr/societe/faits-divers/banquet-du-canon-francais-policiers-blesses-quatre-interpellations-ce-que-lon-sait-des-violences-qui-se-sont-deroulees-a-biarritz-c0915e60-ec05-11f1-8e4e-f44a9b15a834",
-          "title": "Banquet du « Canon français » : policiers blessés, quatre interpellations… Ce que l'on sait des violences qui se sont déroulées à Biarritz",
-          "source": "Ouest-France",
+          "url": "https://www.lapresse.ca/international/europe/2026-11-30/elections-legislatives-en-espagne/pedro-sanchez-demissionne-apres-sa-defaite-droite-et-extreme-droite-se-preparent-au-pouvoir.php",
+          "title": "Élections législatives en Espagne : Pedro Sánchez démissionne après sa défaite, la droite et l'extrême droite se préparent au pouvoir",
+          "source": "La Presse",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://lcp.fr/actualites/vague-patriote-ou-mauvaise-nouvelle-les-reactions-francaises-a-la-victoire-de-la-droite",
+          "title": "« Vague patriote » ou « mauvaise nouvelle » : les réactions françaises à la victoire de la droite et de l'extrême droite en Espagne",
+          "source": "LCP",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.france24.com/fr/europe/20261129-elections-legislatives-espagne-2026-direct-resultats",
+          "title": "Législatives : les Espagnols ont demandé « un changement radical », estime Alberto Nuñez Feijoo",
+          "source": "France 24",
           "date": "2026-11-29"
         },
         {
-          "url": "https://www.france24.com/fr/info-en-continu/20261128-affrontements-en-marge-d-un-banquet-du-canon-fran%C3%A7ais-%C3%A0-biarritz-un-policier-bless%C3%A9",
-          "title": "Affrontements aux abords d'un banquet du Canon français à Biarritz, des policiers blessés",
-          "source": "France 24",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://actu.orange.fr/france/banquet-du-canon-francais-a-biarritz-bruno-retailleau-veut-des-sanctions-fermes-contre-les-fascistes-rouges-l-express-via-6medias-CNT000002u6OTe.html",
-          "title": "Banquet du Canon français à Biarritz : Bruno Retailleau veut des sanctions fermes contre « les fascistes rouges »",
-          "source": "Orange (actu)",
-          "date": ""
-        },
-        {
-          "url": "https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/biarritz/banquet-du-canon-francais-a-biarritz-une-manifestation-et-des-blocages-annonces-pour-se-rendre-a-la-halle-d-iraty-9084142",
-          "title": "Banquet du Canon français à Biarritz : des heurts entre opposants et forces de l'ordre, sept policiers blessés",
-          "source": "ICI",
-          "date": ""
+          "url": "https://ouest-france.fr/europe/espagne/elections-legislatives-en-espagne-alberto-nunez-feijoo-arrive-en-tete-devant-pedro-sanchez-selon-de-premieres-estimations-334a890c-ec0d-11f1-bb2d-c71dc7920c2a",
+          "title": "Élections législatives en Espagne : la droite remporte les élections et devrait diriger le pays avec le soutien de l'extrême droite",
+          "source": "Ouest-France",
+          "date": "2026-11-29"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/afpfr/status/2126677558380916776",
-          "title": "Compte de l'AFP (fil en français) sur les affrontements lors du banquet du Canon français à Biarritz",
+          "url": "https://x.com/EmmanuelMacron/status/2127165576350990479",
+          "title": "Emmanuel Macron félicite Alberto Núñez Feijóo pour sa victoire et salue l'engagement européen de Pedro Sánchez",
           "platform": "X"
         },
         {
-          "url": "https://x.com/le20hfrancetele/status/2127041783200686193",
-          "title": "Le 20h de France Télévisions relaie les affrontements à Biarritz et le nombre de convives, près de 1 500",
+          "url": "https://x.com/elespanolcom/status/2127202646809329830",
+          "title": "EL ESPAÑOL relaie la félicitation de Giorgia Meloni à Feijóo et Abascal pour la victoire de la droite",
           "platform": "X"
         },
         {
-          "url": "https://x.com/franceinfo/status/2120986448979505332",
-          "title": "Franceinfo annonce le procès de Pierre-Édouard Stérin pour son refus de venir devant les députés",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/publicsenat/status/2061763971103813951",
-          "title": "Public Sénat présente l'audition de Pierre-Édouard Stérin devant les sénateurs en juin",
+          "url": "https://x.com/EFEnoticias/status/2127188232127266824",
+          "title": "EFE Noticias publie une vidéo : Feijóo félicite expressément Santiago Abascal pour le résultat de Vox",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=Pierre-%C3%89douard%20St%C3%A9rin&f=live",
-        "news": "https://news.google.com/search?q=Pierre-%C3%89douard%20St%C3%A9rin&hl=fr"
+        "x": "https://x.com/search?q=%C3%89lections%20g%C3%A9n%C3%A9rales%20espagnoles%20de%202026&f=live",
+        "news": "https://news.google.com/search?q=%C3%89lections%20g%C3%A9n%C3%A9rales%20espagnoles%20de%202026&hl=fr"
       }
     },
     {
       "rank": 6,
-      "title": "Sophie Marceau",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sophie Marceau</span></span>",
-      "description": "actrice française",
-      "extract": "Sophie Marceau, née le 17 novembre 1966 dans le 15e arrondissement de Paris, est une actrice, réalisatrice et autrice française.",
-      "views": 19401,
-      "url": "https://fr.wikipedia.org/wiki/Sophie_Marceau",
+      "title": "Teddy Riner",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Teddy Riner</span></span>",
+      "description": "judoka français",
+      "extract": "Teddy Riner, né le 7 avril 1989 à Pointe-à-Pitre (Guadeloupe), est un judoka français. Avec sept médailles olympiques dont cinq en or sur cinq olympiades, cinq titres européens et onze de champion du monde, il est considéré comme l'un des plus grands champions de l'histoire de ce sport.",
+      "views": 39857,
+      "url": "https://fr.wikipedia.org/wiki/Teddy_Riner",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Sophie_Marceau_Cannes_2015_2.jpg/330px-Sophie_Marceau_Cannes_2015_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Teddy_Riner_Cannes_2016.jpg/330px-Teddy_Riner_Cannes_2016.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
         "height": 467
       },
-      "summary": "Sophie Marceau attire l'attention surtout parce qu'elle a publié le livre « Warszawa » fin octobre 2026 et qu'elle a fêté ses 60 ans le 17 novembre. Ce texte, présenté comme une longue lettre à son ancien compagnon Andrzej Żuławski, a donné lieu à une série d'entretiens à la télévision et dans la presse. Lors de ces passages, notamment dans l'émission Clique sur Canal+, elle a aussi évoqué les chansons de Julien Clerc et d'Alain Souchon sur son corps et le climat social en France.",
+      "summary": "Teddy Riner est très consulté depuis qu'il a annoncé, le 9 novembre 2026, sa candidature à l'élection présidentielle de 2027. Ses propos sur la guerre en Ukraine, tenus le 25 novembre puis nuancés lors d'une interview sur France 2 le 29 novembre, ont alimenté la polémique. Les réactions du monde politique et du milieu du judo, parfois très critiques, entretiennent aussi l'intérêt pour l'article.",
       "news": [
         {
-          "url": "https://fr.news.yahoo.com/sport/sophie-marceau-propos-dalain-souchon-152000156.html",
-          "title": "Sophie Marceau, ces propos d'Alain Souchon et Julien Clerc à son égard ne sont pas du tout passés",
-          "source": "Yahoo! Actualités",
-          "date": "2026-11-19"
+          "url": "https://www.ouest-france.fr/sport/judo/teddy-riner/il-passe-de-legende-a-clown-pourquoi-la-candidature-de-teddy-riner-a-la-presidentielle-divise-t-elle-le-monde-du-judo-d0599714-eb28-11f1-bb2d-c71dc7920c2a",
+          "title": "« Il passe de légende à clown » : pourquoi la candidature de Teddy Riner à la présidentielle divise-t-elle le monde du judo ?",
+          "source": "Ouest-France",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.purepeople.com/article/je-peux-le-comprendre-vraiment-le-climat-social-en-france-ne-laisse-pas-sophie-marceau-de-marbre-elle-prend-position_a556203/1",
-          "title": "« Je peux le comprendre, vraiment » : le climat social en France ne laisse pas Sophie Marceau de marbre",
-          "source": "Purepeople (Ode)",
-          "date": "2026-11-18"
+          "url": "https://www.20min.ch/fr/story/teddy-riner-au-jt-le-monde-il-est-mechant-le-monde-il-est-dangereux-103676408",
+          "title": "Teddy Riner persiste dans sa candidature malgré les critiques",
+          "source": "20 minutes",
+          "date": "2026-11-29"
         },
         {
-          "url": "https://www.parismatch.be/actualites/people/2026/11/17/sophie-marceau-a-60-ans-elle-raconte-la-fois-ou-lex-femme-dandrzej-zulawski-a-debarque-chez-elle-avec-un-couteau-SAPWUCNH2RBYNDQRY76YGEHJQQ/",
-          "title": "Sophie Marceau a 60 ans : elle raconte la fois où l'ex-femme d'Andrzej Żuławski a débarqué chez elle avec un couteau",
-          "source": "Paris Match Belgique",
-          "date": "2026-11-17"
+          "url": "https://actu.orange.fr/politique/guerre-en-ukraine-apres-la-polemique-teddy-riner-fait-machine-arriere-l-express-via-6medias-CNT000002u7zyO.html",
+          "title": "Guerre en Ukraine : après la polémique, Teddy Riner fait machine arrière",
+          "source": "Orange Actualités",
+          "date": "2026-11-29"
         },
         {
-          "url": "https://www.serie-news.com/tnt/tf1/66303-sept-a-huit-du-8-novembre-2026-le-portrait-de-la-semaine-consacre-a-sophie-marceau-07-11-2026/",
-          "title": "Sept à Huit du 8 novembre 2026 : le portrait de la semaine consacré à Sophie Marceau",
-          "source": "Serie-News",
-          "date": "2026-11-07"
+          "url": "https://www.france24.com/fr/france/20261125-notre-guerre-teddy-riner-exhorte-arr%C3%AAter-donner-argent-ukraine-%C3%A9lection-fran%C3%A7aise-pr%C3%A9sidentielle",
+          "title": "« Ce n'est pas notre guerre » : Teddy Riner exhorte à arrêter de donner de l'argent à l'Ukraine",
+          "source": "France 24",
+          "date": "2026-11-25"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/QuelleEpoqueOff/status/2126645344830132575",
-          "title": "Quelle Époque! annonce la venue de Sophie Marceau pour son livre Warszawa sur France 2",
+          "url": "https://x.com/teddyriner/status/2119740524064322005",
+          "title": "Teddy Riner's post announcing his 2027 presidential candidacy, with hashtags #TeddyRiner2027 and #LaFrancequonveut",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Monascope7/status/2121323795596353705",
-          "title": "Monascope7 relaie l'extrait de Clique où Sophie Marceau dénonce le manque de répartition des richesses",
+          "url": "https://x.com/LCP/status/2119748541786583078",
+          "title": "LCP post relaying the announcement that the judoka is running in the 2027 presidential election",
           "platform": "X"
         },
         {
-          "url": "https://x.com/ifru_london/status/2124855932945305634",
-          "title": "Institut français UK salue la soirée où Sophie Marceau a présenté Blue Note et dédicacé Warszawa",
+          "url": "https://x.com/lequipe/status/2119770034415276218",
+          "title": "L'Équipe post noting that Riner is not the first athlete to try politics and listing former sportspeople who entered office",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Footballogue/status/2119750342976127382",
+          "title": "Footballogue post announcing Riner's candidacy for the 2027 presidential election",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=Sophie%20Marceau&f=live",
-        "news": "https://news.google.com/search?q=Sophie%20Marceau&hl=fr"
+        "x": "https://x.com/search?q=Teddy%20Riner&f=live",
+        "news": "https://news.google.com/search?q=Teddy%20Riner&hl=fr"
       }
     },
     {
       "rank": 7,
-      "title": "Jamel Debbouze",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jamel Debbouze</span></span>",
-      "description": "acteur et producteur franco-marocain",
-      "extract": "Jamel Debbouze, né le 18 juin 1975 à Paris 10e, est un humoriste, acteur et producteur franco-marocain.",
-      "views": 19227,
-      "url": "https://fr.wikipedia.org/wiki/Jamel_Debbouze",
+      "title": "Robert Boulin",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Robert Boulin</span></span>",
+      "description": "personnalité politique française",
+      "extract": "Robert Boulin, né le 20 juillet 1920 à Villandraut (Gironde) et mort le 30 octobre 1979 à Saint-Léger-en-Yvelines (Yvelines), est un homme politique français.",
+      "views": 39415,
+      "url": "https://fr.wikipedia.org/wiki/Robert_Boulin",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Festival_des_Vieilles_Charrues_2019_-_Jamel_Debbouze_-_010.jpg/330px-Festival_des_Vieilles_Charrues_2019_-_Jamel_Debbouze_-_010.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Robert-boulin.jpg/330px-Robert-boulin.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 495
+        "height": 428
       },
-      "summary": "Jamel Debbouze est très consulté parce qu'il a annoncé, lors de l'émission « Les Rencontres du Papotin » diffusée le samedi 28 novembre 2026 sur France 2, qu'il écrit un nouveau spectacle et compte remonter sur scène. Au cours de cet entretien avec la rédaction du journal Le Papotin, composée de journalistes autistes, il a aussi évoqué l'accident de train de 1990 à Trappes qui lui a fait perdre l'usage de son bras droit. Aucune date, aucun titre de spectacle ni aucune tournée n'ont encore été annoncés, et son dernier seul-en-scène, « Maintenant ou Jamel », remonte à 2018.",
+      "summary": "Le corps de Robert Boulin, ministre du Travail mort en 1979, a été exhumé le 26 novembre 2026 puis autopsié, une opération annoncée le 29 novembre par le pôle « cold cases » du parquet de Nanterre. Cette annonce relance l'un des grands mystères politico-judiciaires de la Ve République. L'enquête, rouverte en juin 2026 pour enlèvement, séquestration et assassinat, est confiée à trois juges, alors que la justice avait conclu au suicide et que la famille dénonce un assassinat politique. Les résultats des analyses toxicologiques et anatomopathologiques sont attendus dans les prochains mois.",
       "news": [
         {
-          "url": "https://www.cnews.fr/culture/2026-11-29/jamel-debbouze-va-bientot-remonter-sur-scene-1963309",
-          "title": "Jamel Debbouze va bientôt remonter sur scène",
-          "source": "CNews",
+          "url": "https://fr.euronews.com/2026/11/30/affaire-robert-boulin-le-corps-de-lancien-ministre-exhume-47-ans-apres-sa-mort",
+          "title": "Affaire Robert Boulin : le corps de l'ancien ministre exhumé, 47 ans après sa mort",
+          "source": "Euronews",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.bvoltaire.fr/affaire-robert-boulin-47-ans-apres-la-justice-exhume-le-corps-du-ministre/",
+          "title": "Affaire Robert Boulin : 47 ans après, la justice exhume le corps du ministre",
+          "source": "Boulevard Voltaire",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.franceinfo.fr/faits-divers/je-ne-desespere-pas-de-la-justice-c-est-la-derniere-ligne-droite-reagit-la-fille-de-l-ancien-ministre-robert-boulin-apres-une-nouvelle-autopsie_8306040.html",
+          "title": "« Je ne désespère pas de la justice, c'est la dernière ligne droite », réagit la fille de l'ancien ministre Robert Boulin après une nouvelle autopsie",
+          "source": "franceinfo",
           "date": "2026-11-29"
         },
         {
-          "url": "https://fr.style.yahoo.com/j-d%C3%BB-prendre-fille-bras-104035672.html",
-          "title": "« Quand j'ai dû prendre ma fille dans les bras... » : Jamel Debbouze évoque les conséquences de son accident",
-          "source": "Yahoo Style France",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://tv-programme.com/news/jamel-debbouze-bientot-de-retour-sur-scene-ses-confidences-dans-le-papotin-sur-france-2-a07957",
-          "title": "Jamel Debbouze bientôt de retour sur scène ? Ses confidences dans « Le Papotin » sur France 2",
-          "source": "TV-Programme.com",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://mcetv.ouest-france.fr/2026/jamel-debbouze-retour-scene-papotin/",
-          "title": "Jamel Debbouze annonce son retour sur scène lors d'un passage émouvant au « Papotin »",
+          "url": "https://www.ouest-france.fr/societe/justice/affaire-robert-boulin-cinq-questions-autour-de-la-mort-enigmatique-de-lancien-ministre-du-travail-il-y-a-pres-de-50-ans-5dadb8a2-ebf6-11f1-bb2d-c71dc7920c2a",
+          "title": "Affaire Robert Boulin : le corps de l'ancien ministre exhumé, cinq questions autour d'une mort énigmatique survenue il y a 47 ans",
           "source": "Ouest-France",
-          "date": "2026-11-28"
+          "date": "2026-11-29"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/JournalPapotin/status/2125993583610040642",
-          "title": "Le Papotin annonce l'épisode de Jamel Debbouze sur France 2 le 28 novembre",
+          "url": "https://x.com/afpfr/status/2127024799113159115",
+          "title": "Compte de l'AFP annonçant l'exhumation du corps de Robert Boulin pour autopsie, avec réactions de internautes",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/RMCInfo/status/2046819154003472750",
+          "title": "Publication de RMC annonçant le transfert de l'affaire Robert Boulin au pôle « cold case » (avril 2026)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/RTLFrance/status/2046626751988617627",
+          "title": "Publication de RTL France sur le transfert du dossier Boulin au pôle « Cold Case » de Nanterre (avril 2026)",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=Jamel%20Debbouze&f=live",
-        "news": "https://news.google.com/search?q=Jamel%20Debbouze&hl=fr"
+        "x": "https://x.com/search?q=Robert%20Boulin&f=live",
+        "news": "https://news.google.com/search?q=Robert%20Boulin&hl=fr"
       }
     },
     {
       "rank": 8,
-      "title": "Josh Groban",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Josh Groban</span></span>",
-      "description": "auteur, compositeur, interprète",
-      "extract": "Joshua Winslow Groban, né le 27 février 1981 à Los Angeles, est un auteur-compositeur-interprète américain connu pour sa voix chaude de ténor. Son style musical puise ses influences aussi bien dans la musique classique que dans la pop.",
-      "views": 15971,
-      "url": "https://fr.wikipedia.org/wiki/Josh_Groban",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Josh_Groban_%28Cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 297,
-        "height": 407
-      },
-      "summary": "L'intérêt pour la page s'explique très probablement par la sortie, le 20 novembre 2026, de l'édition deluxe de l'album Cinematic de Josh Groban, qui ajoute la reprise de « Je Vole », chanson associée au film français La Famille Bélier. Le titre a été annoncé en octobre avec une précommande CD spécifique pour la France. L'album comprend aussi une nouvelle version de « Take My Breath Away », extraite de Top Gun.",
+      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
+      "description": "page de liste de Wikimédia",
+      "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 18 avril 2027 et 2 mai 2027.",
+      "views": 38471,
+      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+      "thumbnail": null,
+      "researched_on": "2026-11-29",
+      "summary": "La page est très consultée parce que de nouveaux sondages sur la présidentielle de 2027 ont été publiés fin novembre 2026, dont un sondage OpinionWay pour CNews qui place Marine Le Pen en tête avec 33 %. Jean-Luc Mélenchon reste second avec 16 % et David Lisnard progresse jusqu'à la troisième place dans ce même sondage. Le retrait de François Ruffin, le 21 novembre, et l'entrée en lice de nouveaux candidats comme Dominique de Villepin ont aussi alimenté l'attention autour de la course. Le scrutin doit se tenir les 18 avril et 2 mai 2027.",
       "news": [
         {
-          "url": "https://www.billboard.com/music/music-news/josh-groban-new-album-cinematic-classic-film-songs-1236198762/",
-          "title": "Josh Groban Releases Deluxe Edition of His 2026 Album 'Cinematic'",
-          "source": "Billboard",
-          "date": "2026-11-20"
+          "url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
+          "title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
+          "source": "CNews",
+          "date": "2026-11-26"
         },
         {
-          "url": "https://www.broadwayworld.com/article/Josh-Groban-Releases-Deluxe-Edition-of-Cinematic-Album-20261120",
-          "title": "Josh Groban Releases Deluxe Edition of 'Cinematic' Album",
-          "source": "BroadwayWorld",
-          "date": "2026-11-20"
+          "url": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-a-50-chez-les-18-24-ans-contre-5-chez-les-plus-de-65-ans-189843",
+          "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
+          "source": "Le JDD",
+          "date": ""
         },
         {
-          "url": "https://k92radio.com/2026/11/22/josh-groban-expands-cinematic-album-with-two-classic-movie-songs/",
-          "title": "Josh Groban Expands Cinematic Album With Two Classic Movie Songs",
-          "source": "K92 Radio",
-          "date": "2026-11-22"
+          "url": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion",
+          "title": "Sondage : le vainqueur de l'élection présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
+          "source": "Public Sénat",
+          "date": ""
         },
         {
-          "url": "https://www.wnypapers.com/news/article/current/2026/11/23/167594/global-superstar-josh-groban-expands-cinematic-with-deluxe-edition-including-new-rendition-of-take-my-breath-away",
-          "title": "Global superstar Josh Groban expands 'CINEMATIC' with deluxe edition including new rendition of 'Take My Breath Away'",
-          "source": "WNY Papers",
-          "date": "2026-11-23"
+          "url": "https://fr.news.yahoo.com/sport/francois-ruffin-retire-candidature-a-181352223.html",
+          "title": "François Ruffin retire sa candidature à la présidentielle 2027 face à « l'impasse » à gauche",
+          "source": "Yahoo! Actualités",
+          "date": "2026-11-21"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/joshgroban/status/2109721300222533815",
-          "title": "Josh Groban annonce la version deluxe de Cinematic, avec « Je Vole » et précommande CD pour la France",
+          "url": "https://x.com/BFMTV/status/2124738446824706407",
+          "title": "BFM : post sur le sondage où David Lisnard double Édouard Philippe et Marine Le Pen recule",
           "platform": "X"
         },
         {
-          "url": "https://x.com/joshgroban/status/2044177596301328890",
-          "title": "Josh Groban présente la préparation de l'album Cinematic dans un extrait en coulisses",
+          "url": "https://x.com/Europe1/status/2113318798744858930",
+          "title": "Europe 1 : post annonçant un sondage où Marine Le Pen consolide son avance et Lisnard devance Attal",
           "platform": "X"
         },
         {
-          "url": "https://x.com/joshgroban/status/2045541421806145817",
-          "title": "Josh Groban annonce une diffusion en direct d'aperçu de l'album Cinematic",
+          "url": "https://x.com/Cluster_17/status/2111820599001526704",
+          "title": "Cluster17 : post sur le sondage pour Le Point avec David Lisnard à 7 % au premier tour",
           "platform": "X"
         },
         {
-          "url": "https://x.com/joshgroban/status/2042456285954625925",
-          "title": "Josh Groban présente sa version de « As Time Goes By », extraite de Cinematic",
+          "url": "https://x.com/Cluster_17/status/2096897823908262194",
+          "title": "Cluster17 : post sur un sondage Le Point testant une hypothèse avec Philippe, Ruffin et Lisnard",
           "platform": "X"
         }
       ],
       "search_links": {
-        "x": "https://x.com/search?q=Josh%20Groban&f=live",
-        "news": "https://news.google.com/search?q=Josh%20Groban&hl=fr"
+        "x": "https://x.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&f=live",
+        "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
       }
     },
     {
       "rank": 9,
-      "title": "Quasimodo, l'âme de Paris",
-      "display_title": "<i>Quasimodo, l'âme de Paris</i>",
-      "description": "film français sorti en 2026",
-      "extract": "Quasimodo, l’âme de Paris est un film français réalisé par Jean-François Richet et sorti en 2026. Il revient sur la vie de Quasimodo, dont Victor Hugo s'inspirera pour le personnage du même nom de son roman Notre-Dame de Paris. Il est diffusé sur Netflix.",
-      "views": 15292,
-      "url": "https://fr.wikipedia.org/wiki/Quasimodo%2C_l'%C3%A2me_de_Paris",
-      "thumbnail": null,
-      "summary": "Le film « Quasimodo, l'âme de Paris », réalisé par Jean-François Richet avec Vincent Cassel dans le rôle-titre, est sorti le 27 novembre 2026 en exclusivité sur Netflix, ce qui explique l'afflux de lecteurs sur sa page. Le budget annoncé de 30 millions d'euros et la transformation physique de Vincent Cassel, qui passait environ trois heures et demie par jour au maquillage, attirent aussi l'attention. Les premières critiques sont partagées : les prothèses et l'interprétation de Cassel sont saluées, mais le scénario est jugé bancal ou inabouti.",
+      "title": "Championnat des nations",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Championnat des nations</span></span>",
+      "description": "compétition internationale de rugby à XV",
+      "extract": "Le Championnat des nations est une compétition internationale masculine de rugby à XV organisée tous les deux ans et jouée lors des fenêtres internationales de milieu et de fin d'année des années paires, à partir de 2026.",
+      "views": 38388,
+      "url": "https://fr.wikipedia.org/wiki/Championnat_des_nations",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2026_Nations_Championship_pictogram.svg/langfr-330px-2026_Nations_Championship_pictogram.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 352
+      },
+      "summary": "La France a remporté la première édition du Championnat des nations le dimanche 29 novembre 2026 à Twickenham, en battant l'Afrique du Sud 40-34 grâce à un essai de Théo Attissogbe à la dernière action. La compétition, créée par World Rugby, réunit douze équipes et a été disputée pour la première fois en 2026, avec une finale très suivie. La victoire a fait des Bleus les premiers au classement mondial, et une polémique sur une gestuelle d'Antoine Dupont après le coup de sifflet final a fait réagir des joueurs sud-africains. Ces événements expliquent probablement l'afflux de lecteurs vers cet article.",
       "news": [
         {
-          "url": "https://www.nrmagazine.com/quasimodo-lame-de-paris-cassel-salue-le-film-divise-la-critique",
-          "title": "Quasimodo, l'âme de Paris divise la critique",
-          "source": "NR Magazine",
+          "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/au-bout-du-suspense-le-xv-de-france-remporte-le-premier-championnat-des-nations-face-a-l-afrique-du-sud_8306001.html",
+          "title": "Au bout du suspense, le XV de France remporte le premier Championnat des nations face à l'Afrique du Sud",
+          "source": "franceinfo",
           "date": "2026-11-29"
         },
         {
-          "url": "https://www.cineserie.com/news/cinema/quasimodo-lame-de-paris-que-vaut-le-film-netflix-avec-vincent-cassel-8840030/",
-          "title": "Quasimodo, l'âme de Paris : que vaut le film Netflix avec Vincent Cassel ?",
-          "source": "CinéSérie",
-          "date": "2026-11-28"
+          "url": "https://www.eurosport.fr/rugby/nations-championship/2026/nations-championship-exceptionnelle-equipe-de-france-vainqueure-de-lafrique-du-sud-a-la-derniere-seconde_sto23360048/story.shtml",
+          "title": "Nations Championship : exceptionnelle équipe de France, vainqueure de l'Afrique du Sud à la dernière seconde !",
+          "source": "Eurosport",
+          "date": "2026-11-29"
         },
         {
-          "url": "https://leclaireur.fnac.com/article/702286-quasimodo-avec-vincent-cassel-pourquoi-le-film-netflix-est-rate/",
-          "title": "Quasimodo avec Vincent Cassel : pourquoi le film Netflix est raté ?",
-          "source": "Le Claireur (Fnac)",
-          "date": "2026-11-28"
+          "url": "https://www.ouest-france.fr/sport/rugby/championnat-des-nations/en-images-france-afrique-du-sud-revivez-les-moments-forts-de-la-victoire-exceptionnelle-des-bleus-en-finale-du-championnat-des-nations-04a1f82e-ec26-11f1-bb2d-c71dc7920c2a",
+          "title": "VIDÉOS. Le résumé et les temps forts de la victoire en « montagnes russes » du XV de France en finale du Championnat des nations",
+          "source": "Ouest-France",
+          "date": "2026-11-29"
         },
         {
-          "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000234236.html",
-          "title": "On a vu Quasimodo avec Vincent Cassel disponible aujourd'hui sur Netflix, et on ne va pas vous mentir…",
-          "source": "AlloCiné",
-          "date": "2026-11-27"
+          "url": "https://itsrugby.fr/france-afrique-du-sud-40-34-finale-championnat-des-nations-attissogbe/",
+          "title": "France - Afrique du Sud (40-34) : les Bleus gagnent la finale du Nations Championship",
+          "source": "It's Rugby",
+          "date": "2026-11-29"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/whatonnetflix/status/2075589865308057940",
-          "title": "Compte What's on Netflix annonçant le nouveau titre « Quasimodo, the Soul of Paris » (juillet 2026, en anglais)",
+          "url": "https://x.com/CanalplusRugby/status/2127112809045447138",
+          "title": "Canal+ Rugby annonce la victoire des Bleus en finale du Championnat des nations face à l'Afrique du Sud",
           "platform": "X"
         },
         {
-          "url": "https://x.com/DEADLINE/status/1932830402273743066",
-          "title": "Compte Deadline annonçant le casting de Vincent Cassel dans le rôle-titre (juin 2025, en anglais)",
+          "url": "https://x.com/Springboks/status/2126623576891768884",
+          "title": "Les Springboks publient leur équipe pour la finale du Championnat des nations à Londres",
           "platform": "X"
         },
         {
-          "url": "https://x.com/PremiereFR/status/2124918710859452655",
-          "title": "Premiere France : couverture numérique annonçant « Quasimodo, l'âme de Paris » sur Netflix le 27 novembre, avec Jean-François Richet et Vincent Cassel",
+          "url": "https://x.com/ITVRugby/status/2127112884953973132",
+          "title": "ITV Rugby salue la victoire de la France sur le dernier jeu de la finale",
           "platform": "X"
         },
         {
-          "url": "https://x.com/NetflixFR/status/2103167581913768148",
-          "title": "Netflix France : affiche promotionnelle « Derrière chaque grande fresque, se cache une petite histoire » annonçant la sortie du 27 novembre",
+          "url": "https://x.com/FranceRugby/status/2127113461230670320",
+          "title": "France Rugby célèbre le titre des Bleus en finale du Nations Championship",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=Quasimodo%2C%20l%27%C3%A2me%20de%20Paris&f=live",
-        "news": "https://news.google.com/search?q=Quasimodo%2C%20l%27%C3%A2me%20de%20Paris&hl=fr"
+        "x": "https://x.com/search?q=Championnat%20des%20nations&f=live",
+        "news": "https://news.google.com/search?q=Championnat%20des%20nations&hl=fr"
       }
     },
     {
       "rank": 10,
-      "title": "Abdallah Sima",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Abdallah Sima</span></span>",
-      "description": "footballeur sénégalais",
-      "extract": "Abdallah Sima, né le 17 juin 2001 à Dakar au Sénégal, est un footballeur international sénégalais qui évolue au poste d'ailier droit au RC Lens.",
-      "views": 12783,
-      "url": "https://fr.wikipedia.org/wiki/Abdallah_Sima",
+      "title": "David Lisnard",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">David Lisnard</span></span>",
+      "description": "homme politique français",
+      "extract": "David Lisnard, né le 2 février 1969 à Limoges (Haute-Vienne), est un homme politique français.",
+      "views": 35248,
+      "url": "https://fr.wikipedia.org/wiki/David_Lisnard",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sima_asse_sb_2425.png/330px-Sima_asse_sb_2425.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/330px-David_Lisnard_en_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 583
+        "height": 440
       },
-      "summary": "Abdallah Sima est très consulté parce qu'il a inscrit cinq buts lors de la victoire 5-2 du RC Lens à Angers, samedi 28 novembre 2026. Il s'agit du premier quintuplé en Ligue 1 depuis 2014, et il a marqué les cinq buts lensois, dont quatre entre la 64e et la 81e minute. Cet exploit, le premier d'un joueur lensois depuis 1963, a été largement relayé par la presse et les réseaux sociaux.",
+      "researched_on": "2026-11-29",
+      "summary": "David Lisnard, maire de Cannes, est très lu parce qu'il est candidat à l'élection présidentielle de 2027 et que sa popularité a fortement progressé dans les sondages et sur les réseaux sociaux à la fin novembre 2026. Il a été réélu à la présidence de l'Association des maires de France le 25 novembre avec environ 72 % des voix, ce qui a provoqué des débats politiques. Son mouvement Nouvelle Énergie a aussi organisé le « LisnaRun », une course à pied à Paris le 29 novembre, qui a mobilisé plusieurs centaines de sympathisants.",
       "news": [
         {
-          "url": "https://www.france24.com/en/tv-shows/sports/20261129-senegal-s-abdallah-sima-scores-fives-as-heroic-lens-rally-past-angers",
-          "title": "Senegal's Abdallah Sima scores fives as heroic Lens rally past Angers",
-          "source": "France 24",
+          "url": "https://www.cnews.fr/france/2026-11-28/lisnarun-pres-de-500-soutiens-de-david-lisnard-trottent-sur-les-quais-de-seine",
+          "title": "«LisnaRun» : près de 500 soutiens de David Lisnard ont couru ce dimanche à Paris pour soutenir le candidat",
+          "source": "CNEWS",
           "date": "2026-11-29"
         },
         {
-          "url": "https://www.mediasportif.fr/2026/11/29/rc-lens-mercato-florian-sotoca-a-hate-dentamer-une-serie-apres-le-recital-dabdallah-sima-face-a-angers/",
-          "title": "RC Lens – Mercato : Florian Sotoca « a hâte d'entamer une série » après le récital d'Abdallah Sima face à Angers",
-          "source": "Mediasportif",
-          "date": "2026-11-29"
+          "url": "https://entrevue.fr/person/david-lisnard/",
+          "title": "David Lisnard largement réélu à la tête de l'AMF avec 72 % des voix",
+          "source": "Entrevue",
+          "date": "2026-11-25"
         },
         {
-          "url": "https://wiwsport.com/2026/11/28/abdallah-sima-apres-son-quintuple-je-suis-content-davoir-fait-partie-de-lhistoire/",
-          "title": "Abdallah Sima après son quintuplé : « Je suis content d'avoir fait partie de l'histoire »",
-          "source": "Wiwsport",
-          "date": "2026-11-28"
+          "url": "https://www.rts.ch/info/monde/2026/article/presidentielle-francaise-la-percee-surprise-de-david-lisnard-a-11-29429083.html",
+          "title": "Présidentielle française: la percée surprise de David Lisnard à 11%",
+          "source": "RTS",
+          "date": ""
         },
         {
-          "url": "https://www.butfootballclub.fr/1717419-rc-lens-sima-renverse-angers-compteurs/",
-          "title": "RC Lens : Sima renverse Angers et affole les compteurs !",
-          "source": "But! Football Club",
+          "url": "https://www.lessentiel.lu/fr/story/presidentielle-francaise-david-lisnard-le-candidat-inattendu-qui-grimpe-dans-les-sondages-103674423",
+          "title": "David Lisnard grimpe à 11% dans les sondages de la présidentielle française",
+          "source": "L'essentiel",
           "date": ""
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/Eurosport_FR/status/2126740342267371995",
-          "title": "Eurosport France : « Incroyable quintuplé pour Abdallah Sima »",
+          "url": "https://x.com/faureolivier/status/2125685809366073630",
+          "title": "Le président de l'AMF Olivier Faure réagit à la réélection de David Lisnard et demande son retrait de la fonction tant qu'il reste candidat",
           "platform": "X"
         },
         {
-          "url": "https://x.com/ligue1plus/status/2126737980182167635",
-          "title": "L1+ : « Abdallah Sima ne veut plus d'arrêter : quintuplé messieurs, dames ! »",
+          "url": "https://x.com/ALERTES_INFO/status/2125571426115883367",
+          "title": "ALERTES INFO annonce la réélection de David Lisnard à la tête de l'Association des maires de France",
           "platform": "X"
         },
         {
-          "url": "https://x.com/CanalplusFoot/status/2126742083297751232",
-          "title": "Canal+ Foot : annonce du quintuplé et comparaison avec les précédents en Ligue 1",
+          "url": "https://x.com/PaulLarrouturou/status/2125130800639180962",
+          "title": "Paul Larrouturou analyse la hausse de la cote de David Lisnard sur le marché prédictif Polymarket",
           "platform": "X"
         },
         {
-          "url": "https://x.com/_BeFootball/status/2126739956181692523",
-          "title": "BeFootball : Sima devient le 16e joueur de l'histoire de la Ligue 1 à réaliser un quintuplé",
+          "url": "https://x.com/SirAfuera/status/2125182044707934252",
+          "title": "Un compte politique salue la campagne de David Lisnard et sa progression dans les sondages",
           "platform": "X"
         }
       ],
       "search_links": {
-        "x": "https://x.com/search?q=Abdallah%20Sima&f=live",
-        "news": "https://news.google.com/search?q=Abdallah%20Sima&hl=fr"
+        "x": "https://x.com/search?q=David%20Lisnard&f=live",
+        "news": "https://news.google.com/search?q=David%20Lisnard&hl=fr"
       }
     }
   ]

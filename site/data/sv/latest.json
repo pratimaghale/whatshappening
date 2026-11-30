@@ -1,22 +1,129 @@
 {
   "lang": "sv",
-  "date": "2026-11-29",
-  "views_date": "2026-11-28",
-  "generated_at": "2026-11-29T17:38:06-08:00",
+  "date": "2026-11-30",
+  "views_date": "2026-11-29",
+  "generated_at": "2026-11-30T13:45:36-08:00",
   "articles": [
     {
       "rank": 1,
+      "title": "Suzanne Axell",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Suzanne Axell</span></span>",
+      "description": "svensk programledare och journalist",
+      "extract": "Suzanne Axell, född 27 december 1955 i Enskede församling i Stockholm, död 27 november 2026 i Oscars distrikt i Stockholm, var en svensk journalist och programledare. Hon var programledare för SVT:s Fråga doktorn från 2003 till 2021. Våren 2021 deltog Axell i TV4:s Let's Dance. Hon arbetade även på bland annat Expressen, Arbetet, Radio Uppland, Radio Stockholm och Sveriges Radio P4.",
+      "views": 32239,
+      "url": "https://sv.wikipedia.org/wiki/Suzanne_Axell",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Suzanne_Axell_in_Aug_2013.jpg/330px-Suzanne_Axell_in_Aug_2013.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 376
+      },
+      "summary": "Tv-profilen Suzanne Axell, som ledde SVT:s hälsoprogram Fråga doktorn i 18 år, dog hastigt den 27 november 2026 och 70 år gammal, och dödsbeskedet blev offentligt den 29 november, vilket förklarar det ökade intresset. Hon var programledare för Fråga doktorn 2003–2021 och medverkade även i Go'kväll, På spåret och TV4:s Let's Dance 2021. Ingen dödsorsak har offentliggjorts, och kollegor som efterträdaren Sofia Rågenklint, före detta redaktörer och vänner har uttryckt sorg.",
+      "news": [
+        {
+          "url": "https://www.svt.se/kultur/tv-profilen-suzanne-axell-dod",
+          "title": "TV-profilen Suzanne Axell är död",
+          "source": "SVT",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.tv4.se/artikel/amOcEJalxB4CNhmV18ZdG/tv-profilen-suzanne-axell-aer-doed-kommer-bli-otroligt-tomt",
+          "title": "Tv-profilen Suzanne Axell är död: ”Kommer bli otroligt tomt”",
+          "source": "TV4",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.e55.se/halsa/sa-minns-vi-fraga-doktorns-alskade-programledare-suzanne-axell/",
+          "title": "Så minns vi \"Fråga doktorns\" älskade programledare Suzanne Axell",
+          "source": "E55",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://nojeslivet.se/kandisar/sofia-ragenklint-suzanne-axell/",
+          "title": "Sofia Rågenklints ord om Suzanne Axell – efter dödsbeskedet",
+          "source": "Nöjeslivet",
+          "date": "2026-11-29"
+        }
+      ],
+      "discourse": [],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=Suzanne%20Axell&f=live",
+        "news": "https://news.google.com/search?q=Suzanne%20Axell&hl=sv"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "IK Sirius FK",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">IK Sirius FK</span></span>",
+      "description": "fotbollsklubb i Uppsala, Sverige",
+      "extract": "IK Sirius FK är fotbollsklubben inom idrottsklubben IK Sirius från Uppsala. Fotbollssektionens främsta meriter är en SM-titel (2026), 13 säsonger i Allsvenskan samt vinnare av Superettan (2016). Sirius herrlag spelade i Superettan från säsongen 2014 fram till säsongen 2016. Innan dess spelade laget fyra säsonger i Division 1 Norra.",
+      "views": 8132,
+      "url": "https://sv.wikipedia.org/wiki/IK_Sirius_FK",
+      "thumbnail": null,
+      "summary": "IK Sirius blev svenska mästare i fotboll efter en 1–0-seger mot IFK Göteborg i Allsvenskans sista omgång, vilket innebär klubbens första SM-guld. Hammarby låg före inför omgången men förlorade samtidigt mot Västerås, och Sirius gick om dem i tabellen med tre poängs marginal. Intresset förstärks av guldfirandet på Studenternas i Uppsala måndagen den 30 november, dit ungefär 20 000 supportrar hade fått gratisbiljetter, samt av uppmärksamhet även utanför Sverige.",
+      "news": [
+        {
+          "url": "https://www.unt.se/sport/fotboll/artikel/hojer-bucklan-mot-skyn-/rgo5qepj",
+          "title": "Sirius hyllades – så var firandet",
+          "source": "UNT",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.gp.se/sport/sm-guldet-en-varldsnyhet-are-you-sirius.27d982dc-af80-570c-8691-dceed1f2e8e6",
+          "title": "SM-guldet en världsnyhet: ”Are you Sirius?”",
+          "source": "Göteborgs-Posten",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.svt.se/nyheter/lokalt/uppsala/historisk-sm-guld-for-sirius-folj-firandet-har",
+          "title": "Historiskt SM-guld för Sirius – följ firandet här",
+          "source": "SVT",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.fotbollskanalen.se/artiklar/allsvenskan/ifk-goteborg-mot-sirius-i-allsvenskan-2026",
+          "title": "Sirius vinner SM-guld",
+          "source": "Fotbollskanalen",
+          "date": "2026-11-29"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/siriusfotboll/status/2127069416470786209",
+          "title": "Klubben Sirius Fotboll delar bilden och hyllningen om att vara svenska mästare 2026",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/blackveron/status/2127120574040220041",
+          "title": "Abiola Dauda hyllar Sirius titel som en underdog-berättelse efter ett år från mittenskiktet till mästare",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/SwefootballEN/status/2059902587915104302",
+          "title": "Swedish Football News inlägg från maj om Sirius som klara favoriter att vinna Allsvenskan",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=IK%20Sirius%20FK&f=live",
+        "news": "https://news.google.com/search?q=IK%20Sirius%20FK&hl=sv"
+      }
+    },
+    {
+      "rank": 3,
       "title": "Olof Lundh",
       "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Olof Lundh</span></span>",
       "description": "svensk sportjournalist",
       "extract": "Karl Olof Lundh, född 16 oktober 1966 i Lund, är svensk före detta fotbollsjournalist och grundare av TV4:s fotbollssajt Fotbollskanalen. Han har skrivit en rad böcker på temat fotboll, bland annat med granskningar kring makt och ekonomi inom sporten.",
-      "views": 23865,
+      "views": 5738,
       "url": "https://sv.wikipedia.org/wiki/Olof_Lundh",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Olof_Lundh_in_2015.jpg/330px-Olof_Lundh_in_2015.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
         "height": 392
       },
+      "researched_on": "2026-11-29",
       "summary": "Olof Lundh är i fokus eftersom han på lördagen 28 november 2026 berättade i TV4:s Nyhetsmorgon att han är allvarligt sjuk och sannolikt inte kan fortsätta som journalist. Sjukdomen påverkar hjärnans funktion, och han har valt att inte närmare beskriva vilken sjukdom det är. Beskedet har väckt stor uppmärksamhet, med hyllningar från kollegor, tidigare landslagsspelare och personer utanför sportvärlden.",
       "news": [
         {
@@ -57,282 +164,62 @@
       }
     },
     {
-      "rank": 2,
-      "title": "Alf Robertson",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alf Robertson</span></span>",
-      "description": "svensk sångare, kompositör och textförfattare",
-      "extract": "Alf Åke Robertson, född 8 juni 1941 i Göteborg, död 24 december 2008 i Frillesås, var en svensk sångare, kompositör och textförfattare. Han noterades för flera albumframgångar i Sverige.",
-      "views": 6119,
-      "url": "https://sv.wikipedia.org/wiki/Alf_Robertson",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Alf_Robertsson_%282636585799%29.jpg/330px-Alf_Robertsson_%282636585799%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 375
-      },
-      "summary": "Alf Robertson läses mest just nu på grund av SVT:s konsertfilm \"Göteborg sjunger Alf\", som hade premiär på SVT Play den 27 november 2026 och sänds på SVT2 den 28 november. Filmen bygger på Anastasías hyllningskonsert på Pustervik i Göteborg den 16 maj 2026 och hennes debutalbum med samma namn, som släpptes den 7 maj 2026. Gäster i konserten och på skivan är bland andra Ebbot Lundberg, Thomas Stenström, Ina Lundström och Jesper Lindell.",
-      "news": [
-        {
-          "url": "https://via.tt.se/pressmeddelande/4658268/konsert-and-tv-anastasia-goteborg-sjunger-alf-nu-som-konsertfilm-pa-svt?publisherId=3237313&lang=sv",
-          "title": "KONSERT & TV. Anastasía \"Göteborg sjunger Alf\" – nu som konsertfilm på SVT",
-          "source": "TT Via (pressmeddelande)",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://rootsyland.com/news/anastasias-goteborg-sjunger-alf-nu-som-konsertfilm-pa-svt/",
-          "title": "Anastasías \"Göteborg sjunger Alf\" – nu som konsertfilm på SVT",
-          "source": "Rootsyland",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://hurbra.se/goteborg-sjunger-alf/",
-          "title": "Göteborg sjunger Alf – artister, låtar och TV-tider",
-          "source": "Hurbra",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://popmuzik.se/183082/anastasia-berattar-om-hyllningsalbumet-goteborg-sjunger-alf/",
-          "title": "Anastasía berättar om hyllningsalbumet Göteborg sjunger Alf",
-          "source": "Popmuzik",
-          "date": "2026-05-14"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/GoteborgsPosten/status/2041233282650517872",
-          "title": "Göteborgs-Posten om att Göteborgs artister gästar Anastasías Alf Robertson-album",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Alf%20Robertson&f=live",
-        "news": "https://news.google.com/search?q=Alf%20Robertson&hl=sv"
-      }
-    },
-    {
-      "rank": 3,
-      "title": "Marie Fredriksson",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Marie Fredriksson</span></span>",
-      "description": "svensk sångare och låtskrivare",
-      "extract": "Marie Fredriksson, född Gun-Marie Fredriksson den 30 maj 1958 i Össjö församling i Kristianstads län, död 9 december 2019 i Danderyds distrikt i Stockholms län, var en svensk sångerska och låtskrivare. Tillsammans med Per Gessle bildade hon popduon Roxette som sålde drygt 100 miljoner skivor världen över.",
-      "views": 3843,
-      "url": "https://sv.wikipedia.org/wiki/Marie_Fredriksson",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Roxette_2014-04-08_002_%28cropped%29.jpg/330px-Roxette_2014-04-08_002_%28cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 413
-      },
-      "summary": "Marie Fredriksson är i fokus eftersom SVT hade premiär den 19 november 2026 för dokumentärserien ”Per och Marie – historien om Roxette”, där hon medverkar genom äldre intervjuer. Serien bygger på privata filmer och arkivmaterial från Roxettes framgångsår, och veckan innan hade konsertfilmen Roxette – Live in Sydney 1991 världspremiär i Stockholm inför bandets 40-årsjubileum. Hon avled den 9 december 2019 efter en lång sjukdom, och SVT planerar att visa konsertfilmen i TV-version den 17 december.",
-      "news": [
-        {
-          "url": "https://stoppapressarna.se/svenskt/per-gessles-smartsamma-avslojande-om-marie-fredriksson",
-          "title": "Per Gessles smärtsamma avslöjande om Marie Fredriksson",
-          "source": "Stoppa Pressarna",
-          "date": ""
-        },
-        {
-          "url": "https://www.gp.se/kultur/roxette-filmade-sin-egen-succe-gor-serien-unik.d4b3a409-90e3-5938-b8e4-0b7b9df8db96",
-          "title": "Roxette filmade sin egen succé: ”Gör serien unik”",
-          "source": "GP",
-          "date": "2026-11-17"
-        },
-        {
-          "url": "https://www.news55.se/livsstil/celebriteter/marie-fredriksson-trivdes-inte-alltid-med-livet-som-varldsstjarna/",
-          "title": "Marie Fredriksson trivdes inte alltid med livet som världsstjärna",
-          "source": "News55",
-          "date": "2026-11-16"
-        },
-        {
-          "url": "https://www.realitytopp.se/nyhet/svtplay-svt-slapper-ny-dokumentar-om-roxette-visar-tidigare-okant-material",
-          "title": "SVT släpper ny dokumentär om Roxette – visar tidigare okänt material",
-          "source": "Realitytopp",
-          "date": ""
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/DNKultur/status/1204367507798347776",
-          "title": "DN Kultur:s inlägg om Marie Fredrikssons död (2019), äldre men fortfarande delat",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/derspiegel/status/1204378427974918144",
-          "title": "Der Spiegel:s inlägg om Marie Fredrikssons död (2019), äldre inlägg",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/soylrodriguez/status/1928454450546401535",
-          "title": "Leo Rodríguez hyllar Marie Fredriksson på hennes födelsedag (2025), äldre inlägg",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/BoyGeorge/status/1204419062421499904",
-          "title": "Boy George minns Marie Fredriksson efter hennes död (2019), äldre inlägg",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Marie%20Fredriksson&f=live",
-        "news": "https://news.google.com/search?q=Marie%20Fredriksson&hl=sv"
-      }
-    },
-    {
       "rank": 4,
-      "title": "Uje Brandelius",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Uje Brandelius</span></span>",
-      "description": "svensk musiker, sångare, skådespelare och journalist",
-      "extract": "Uje Brandelius, född 24 juli 1971 i Sigtuna församling i Stockholms län, är en svensk musiker, sångare, skådespelare och journalist.",
-      "views": 3246,
-      "url": "https://sv.wikipedia.org/wiki/Uje_Brandelius",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Uje_Brandelius_p%C3%A5_presentationen_Mello_2023_Link%C3%B6ping_4_%28cropped%29.jpg/330px-Uje_Brandelius_p%C3%A5_presentationen_Mello_2023_Link%C3%B6ping_4_%28cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 370
-      },
-      "summary": "Uje Brandelius tävlar i SVT:s frågesport På spåret under säsongen 2026/2027 tillsammans med Amy Deasismont, och programmet sänds i veckorna före vårt mätdatum. Laget förlorade den första matchen mot Johanna Wagrell och Johan Hurtig den 20 november, men vann sedan över KAJ-duon Axel Åhman och Jakob Norrgård med 32–30 den 27 november. Det är också sannolikt att intresset förstärks av hans tidigare verk, bland annat filmen Spring Uje spring och det offentliga berättandet om hans Parkinsondiagnos.",
+      "title": "Lisa Eriksson",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lisa Eriksson</span></span>",
+      "description": "svensk längdskidåkare",
+      "extract": "Lisa Emelia Eriksson, född 2 februari 2003 i Piteå, är en svensk längdskidåkare. Hon tävlar för Piteå Elit. Eriksson fick sitt internationella genombrott när hon vann silver i 15 km klassisk stil i världsmästerskapen för juniorer i Vuokatti 16 februari 2021. Hon åkte också den andra sträckan i det vinnande stafettlaget i världsmästerskapen för juniorer i Vuokatti.",
+      "views": 5075,
+      "url": "https://sv.wikipedia.org/wiki/Lisa_Eriksson",
+      "thumbnail": null,
+      "summary": "Lisa Eriksson är aktuell efter att hon tog sin första pallplats i världscupen när hon blev trea i 20 km masstart i fristil i Ruka, Finland, den 29 november 2026. Hon fick chansen som reserv när Emma Ribom blev sjuk, och Sverige tog alla nio pallplatser på damsidan under världscupens premiärhelg. Hon hade redan uppmärksammats efter två fjärdeplatser i Sverigepremiären i Bruksvallarna, och hennes resultat i Ruka har väckt stor uppmärksamhet i svensk längdskidsport.",
       "news": [
         {
-          "url": "https://nojeslivet.se/tv/nar-amy-deasismont-gor-missen-i-pa-sparet-kan-jag-inte-titta/",
-          "title": "När Amy Deasismont gör missen i ”På spåret” kan jag inte titta",
-          "source": "Nöjesliv",
-          "date": ""
+          "url": "https://www.svt.se/sport/langdskidor/svenska-superskrallen-lisa-eriksson-pa-pallen-i-ruka",
+          "title": "Svenska superskrällen – Lisa Eriksson på pallen i Ruka",
+          "source": "SVT Sport",
+          "date": "2026-11-29"
         },
         {
-          "url": "https://yle.fi/a/7-10109498",
-          "title": "Så här gick det då KAJ-duon debuterade i På spåret",
-          "source": "Yle",
-          "date": "2026-11-27"
+          "url": "https://www.pt.se/sport/langdskidakning/artikel/forsta-pallplatsen-i-varldscupen-for-eriksson-jattestolt/r0en87qj",
+          "title": "Första pallplatsen i världscupen för Eriksson: \"Jättestolt\"",
+          "source": "PT",
+          "date": "2026-11-29"
         },
         {
-          "url": "https://nyheter24.se/noje/tv/1534589-kajs-debut-i-pa-sparet-blir-forst-nagonsin",
-          "title": "KAJ:s debut i ”På spåret” – blir först någonsin",
-          "source": "Nyheter24",
-          "date": "2026-11-27"
+          "url": "https://www.nsd.se/sport/langdskidakning/artikel/jatteskrallen-pa-varldscuppallen-for-forsta-gangen-en-chock/jp98odml",
+          "title": "Jätteskrällen på världscuppallen för första gången: \"En chock\"",
+          "source": "NSD",
+          "date": "2026-11-29"
         },
         {
-          "url": "https://hurbra.se/pa-sparet-resultat-20-november-2026/",
-          "title": "På spåret 20 november 2026: Wagrell och Hurtig vann",
-          "source": "Hurbra",
-          "date": "2026-11-20"
+          "url": "https://www.corren.se/sport/skidor/artikel/svenska-succen-tredje-raka-trippeln/lqp2knpr",
+          "title": "Svenska succén – tredje raka trippeln",
+          "source": "Corren",
+          "date": "2026-11-29"
         }
       ],
       "discourse": [],
+      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=Uje%20Brandelius&f=live",
-        "news": "https://news.google.com/search?q=Uje%20Brandelius&hl=sv"
+        "x": "https://x.com/search?q=Lisa%20Eriksson&f=live",
+        "news": "https://news.google.com/search?q=Lisa%20Eriksson&hl=sv"
       }
     },
     {
       "rank": 5,
-      "title": "Beck – Syndens lön",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Beck – Syndens lön</span></span>",
-      "description": "svensk TV-film från 2026",
-      "extract": "Beck – Syndens lön är en kommande svensk TV-film med premiär 2026. Filmen kommer bli den första delen i elfte säsongen baserad på Sjöwall Wahlöös fiktiva polis Martin Beck. Den är regisserad av Per Hanefjord, med manus av Peter Arrhenius.",
-      "views": 3150,
-      "url": "https://sv.wikipedia.org/wiki/Beck_%E2%80%93_Syndens_l%C3%B6n",
-      "thumbnail": null,
-      "summary": "Artikeln läses mycket eftersom Beck – Syndens lön, den 55:e Beck-filmen, hade premiär på TV4 Play Plus fredagen den 27 november 2026. Filmen är den första i en ny säsong och följer Martin Beck, som bestämmer sig för att säga upp sig, medan Beckgruppen utreder en skjuten ung man med kopplingar till den kriminella världen. Recensionerna är blandade till positiva, och tittarna i Filmtopps Facebook-grupp har övervägande gett positiva omdömen. Nästa film i serien, nummer 56, väntas tidigt under 2027.",
-      "news": [
-        {
-          "url": "https://kulturbloggen.com/?p=212245",
-          "title": "Filmrecension: Beck – Syndens lön – seg gröt",
-          "source": "Kulturbloggen",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.filmtopp.se/nyhet/tv4play-efter-premiaren-sa-tycker-tittarna-om-nya-beck-syndens-lon",
-          "title": "Efter premiären – så tycker tittarna om nya ”Beck: Syndens lön”",
-          "source": "Filmtopp",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.hant.se/tv-serier-och-streaming/rollista-beck-syndens-lon-se-alla-skadespelare/11730717",
-          "title": "Rollista Beck: Syndens lön – här är alla skådespelare i nya thrillern på TV4!",
-          "source": "Hänt",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.moviezine.se/nyheter/ny-beck-film-slapps-idag-och-minst-3-till-ar-pa-gang",
-          "title": "Ny ”Beck”-film släpps idag – och minst 3 till är på gång",
-          "source": "MovieZine",
-          "date": "2026-11-27"
-        }
-      ],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Beck%20%E2%80%93%20Syndens%20l%C3%B6n&f=live",
-        "news": "https://news.google.com/search?q=Beck%20%E2%80%93%20Syndens%20l%C3%B6n&hl=sv"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Oscar Zia",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Oscar Zia</span></span>",
-      "description": "svensk sångare och skådespelare",
-      "extract": "Oscar Zia, född 10 oktober 1996 i Holmeja i Hyby församling i Malmöhus län, är en svensk sångare, låtskrivare, skådespelare och programledare.",
-      "views": 2985,
-      "url": "https://sv.wikipedia.org/wiki/Oscar_Zia",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Oscar_Zia_-_Melodifestivalen_2022%2C_delt%C3%A4vling_2%2C_fredagen_114_%28cropped%29.jpg/330px-Oscar_Zia_-_Melodifestivalen_2022%2C_delt%C3%A4vling_2%2C_fredagen_114_%28cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 520
-      },
-      "summary": "Intresset kopplas sannolikt till att Oscar Zia är aktuell med flera stora projekt, bland annat som programledare för Melodifestivalen 2027 och för Love Island på TV4. Han släppte EP:n Tutto Passa i oktober 2026 och medverkar i SVT-serien Boyfriends, som hade premiär den 4 oktober. Ingen enskild händelse kring den 28 november har kunnat kopplas till sidvisningarna, så det är inte säkert vilket av projekten som driver trafiken just denna dag.",
-      "news": [
-        {
-          "url": "https://hurbra.se/oscar-zia-tutto-passa-live-2027/",
-          "title": "Oscar Zia gör tre konserter 2027 – datum, priser och biljetter",
-          "source": "Hurbra",
-          "date": ""
-        },
-        {
-          "url": "https://popzine.se/nyheter/oscar-zia-vacker-kanslor-med-arliga-nya-singeln-offerkofta-och-bonussparet-kompispris",
-          "title": "Oscar Zia väcker känslor med ärliga nya singeln \"Offerkofta\" och bonusspåret \"Kompispris\"",
-          "source": "Popzine",
-          "date": "2026-10-02"
-        },
-        {
-          "url": "https://www.hant.se/noje/miljonvinsten-oscar-zia-har-salt-sin-lagenhet-avslojar-jatteaffaren/11641629",
-          "title": "Oscar Zia har sålt lägenheten: Avslöjar miljonvinsten",
-          "source": "Hänt",
-          "date": ""
-        },
-        {
-          "url": "https://www.vt.se/kultur/melodifestivalen/artikel/de-leder-melodifestivalen-2027/lzdn8qzr",
-          "title": "De leder Melodifestivalen 2027",
-          "source": "VT",
-          "date": "2026-08-28"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/EuroQuotidien/status/2093241402083709031",
-          "title": "L'Eurovision Au Quotidien (franska) om att Björn Kjellman och Oscar Zia leder Melodifestivalen 2027",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/lachaine12pts/status/2093277793752604895",
-          "title": "la chaine 12 points (franska) om att Björn Kjellman och Oscar Zia presenterar Melodifestivalen 2027",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Oscar%20Zia&f=live",
-        "news": "https://news.google.com/search?q=Oscar%20Zia&hl=sv"
-      }
-    },
-    {
-      "rank": 7,
       "title": "Elisabeth Thand Ringqvist",
       "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elisabeth Thand Ringqvist</span></span>",
       "description": "svensk politiker",
       "extract": "Elisabeth Kristin Thand Ringqvist, ursprungligen Eriksson, född 20 februari 1972 i Sunne församling i Jämtlands län, är en svensk politiker (centerpartist) och företagare. Hon är partiledare för Centerpartiet sedan 13 november 2025 och ordinarie riksdagsledamot sedan 2022, invald för Stockholms kommuns valkrets. Mellan juni 2011 och mars 2015 var hon verkställande direktör för Företagarna.",
-      "views": 2520,
+      "views": 4735,
       "url": "https://sv.wikipedia.org/wiki/Elisabeth_Thand_Ringqvist",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/ElisabethTR2.jpg/330px-ElisabethTR2.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
         "height": 369
       },
+      "researched_on": "2026-11-29",
       "summary": "Elisabeth Thand Ringqvist är i nyheterna efter att Centerpartiets förtroenderåd den 29 november 2026 röstade ja till Ulf Kristersson (M) som statsminister, ett beslut som ledde till stark splittring i partiet. Hon hade i förväg hotat att avgå om rådet sade nej, och omröstningen föll 36 mot 23. Beslutet kom efter kraschade regeringsförhandlingar på den rödgröna sidan och efter att Centerpartiet bytt linje från samtal med Socialdemokraterna till en borgerlig lösning.",
       "news": [
         {
@@ -388,158 +275,310 @@
       }
     },
     {
-      "rank": 8,
-      "title": "Darya Turial",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Darya Turial</span></span>",
-      "description": "svensk sångerska",
-      "extract": "Darya Turial-Klimkevich, född 22 juni 2010 i Hässelby i Stockholm, är en svensk sångerska, känd för sin medverkan i den tjugonde säsongen av TV-programmet Idol på TV4 år 2026.",
-      "views": 2481,
-      "url": "https://sv.wikipedia.org/wiki/Darya_Turial",
+      "rank": 6,
+      "title": "Svenska mästare i fotboll",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Svenska mästare i fotboll</span></span>",
+      "description": "Wikimedia-listartikel",
+      "extract": "Svenska mästare i fotboll (herrar) har korats sedan 1896. Mästarna får under den följande säsongen inneha Lennart Johanssons pokal. Svenska mästare blir det lag som under säsongen vinner Allsvenskan, men sättet att utse mästare har varierat genom åren.",
+      "views": 3624,
+      "url": "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4stare_i_fotboll",
       "thumbnail": null,
-      "summary": "Darya Turial uppmärksammas eftersom hon gick vidare till finalen i Idol 2026 på TV4 efter semifinalen den 28 november. Den 16-åriga sångerskan från Hässelby är säsongens yngsta deltagare och har väckt uppmärksamhet sedan de första lördagsfinalerna med hårdrockinspirerade framträdanden. Finalen sänds lördagen den 5 december på TV4, och intresset väntas därför ligga kvar eller öka fram till dess. Det finns ingen särskild uppgift om varför just den 28 november var en topp, utöver att semifinalens resultat rapporterades samma dag.",
+      "summary": "Sirius blev svenska mästare i herrfotboll efter att ha vunnit 1–0 borta mot IFK Göteborg i Allsvenskans sista omgång den 29 november 2026, samtidigt som Hammarby förlorade mot Västerås SK. Det är klubbens första SM-guld, och listan över svenska mästare uppdaterades därmed med Sirius för säsongen 2026. Hammarby hade inför sista omgången varit favorit och missade guldet på målskillnad, vilket gjorde avgörandet till en stor nyhet även utanför Sverige.",
       "news": [
         {
-          "url": "https://hurbra.se/vilka-gick-till-final-i-idol-2026/",
-          "title": "Vilka gick till final i Idol 2026? Här är finalisterna",
-          "source": "Hurbra",
+          "url": "https://www.unt.se/sport/fotboll/artikel/sm-guldet-en-varldsnyhet-are-you-sirius/jo51z9ql",
+          "title": "”Are you Sirius?” – SM-guldet blir en världsnyhet",
+          "source": "UNT",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://bollsvenskan.se/esk-sirius-rattmatiga-mastare-hammarby-spelade-bast-men-forlorade-de-tyngsta-matcherna/",
+          "title": "Esk: Sirius rättmätiga mästare – Hammarby spelade bäst men förlorade de tyngsta matcherna",
+          "source": "Bollsvenskan",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.svt.se/sport/fotboll/sirius-vag-till-sm-guldet",
+          "title": "Sirius väg till SM-guldet",
+          "source": "SVT Sport",
           "date": "2026-11-29"
         },
         {
-          "url": "https://www.tv4.se/artikel/4BXCbBwGTlCJ0PJfuLAhrw/de-aer-klara-foer-final",
-          "title": "De går till final i Idol 2026",
+          "url": "https://www.tv4.se/artikel/6ihnLhzWnfgPjlXK63aX2P/kalldusch-foer-hammarby-aer-i-underlaege-mot-vsk",
+          "title": "IK Sirius är svenska mästare – för första gången",
           "source": "TV4",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://metromode.se/noje/darya-turial-bligh-walter-och-saga-uvemark-klara-for-idol-finalen/",
-          "title": "Darya Turial, Bligh Walter och Saga Uvemark klara för Idol-finalen",
-          "source": "Metro Mode",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.sverigesradio.se/artikel/darya-turial-16-klar-for-idol-finalerna",
-          "title": "Darya Turial, 16, klar för idol-finalen.",
-          "source": "Sveriges Radio",
-          "date": ""
-        }
-      ],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Darya%20Turial&f=live",
-        "news": "https://news.google.com/search?q=Darya%20Turial&hl=sv"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Elizabeth Holmes",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elizabeth Holmes</span></span>",
-      "description": "amerikansk entreprenör, uppfinnare och dömd bedragare",
-      "extract": "Elizabeth Anne Holmes, född 3 februari 1984 i Washington, D.C., är en amerikansk entreprenör och dömd bedragare, som var grundare och CEO för Theranos. År 2015 var hon enligt tidskriften Time en av de 100 mest inflytelserika personerna i världen. Hennes förmögenhet uppskattades då av Forbes till nio miljarder dollar. Ett år senare uppskattades hennes förmögenhet till noll dollar efter anklagelser om bedrägeri.",
-      "views": 2329,
-      "url": "https://sv.wikipedia.org/wiki/Elizabeth_Holmes",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Elizabeth_Holmes_2014_cropped.jpg/330px-Elizabeth_Holmes_2014_cropped.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 520
-      },
-      "summary": "Elizabeth Holmes är i fokus efter att hennes partner Billy Evans på Tacksägelsedagen, 26 november, publicerade ett långt inlägg på X där han kräver att hon släpps från fängelset. Intresset förstärks av dokumentärfilmen \"You Can See Everything\" av Nathan Fielder och Lance Oppenheim, som hade premiär i oktober och följer familjen i tiden före hennes fängelsevistelse. Holmes är dömd för bedrägeri mot investerare i Theranos, sonar ett straff som kortats med ett år i en federal anstalt i Texas och ska enligt planen flyttas till ett halvvägshus i augusti 2027.",
-      "news": [
-        {
-          "url": "https://fortune.com/2026/11/29/elizabeth-holmes-cover-story-moment-parloff-2014-you-can-see-everything-archives/",
-          "title": "Elizabeth Holmes's Fortune cover star moment",
-          "source": "Fortune",
           "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.inc.com/kevin-haynes/billy-evans-wants-elizabeth-holmes-freed-plea-centers-2-people-paying-price/91443570",
-          "title": "Billy Evans Wants Elizabeth Holmes Freed. His Plea Centers on 2 People Who He Says Are Paying the Price",
-          "source": "Inc.",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.spokesman.com/stories/2026/nov/27/billy-evans-calls-for-elizabeth-holmes-to-be-freed/",
-          "title": "Billy Evans calls for Elizabeth Holmes to be freed from prison in Thanksgiving plea",
-          "source": "The Spokesman-Review",
-          "date": "2026-11-27"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/elizabeth-holmes-billy-evans-thanksgiving-love-letter-1236959067/",
-          "title": "Elizabeth Holmes: Billy Evans Shares Thanksgiving Love Letter",
-          "source": "Variety",
-          "date": "2026-11-26"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/per_asp3ra/status/2125985647173210512",
-          "title": "Billy Evans tacksägelseinlägg från den 26 november där han begär Holmes frigivning",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Kaxemma/status/2126001080148660612",
-          "title": "Svar som kritiserar Evans och Holmes och säger att de valt sina handlingar",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/CollieYimby/status/2126012028217417827",
-          "title": "Kritiskt svar som hänvisar till att Holmes sålde falska testresultat till cancerpatienter",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/aakashgupta/status/2126561980710584537",
-          "title": "Analys av hur strafftiden kortades och varför Evans argument väger tungt",
+          "url": "https://x.com/siriusfotboll/status/2127069416470786209",
+          "title": "Sirius officiella konto firar titeln: ”IK Sirius från Uppsala – Svenska Mästare 2026!”",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=Elizabeth%20Holmes&f=live",
-        "news": "https://news.google.com/search?q=Elizabeth%20Holmes&hl=sv"
+        "x": "https://x.com/search?q=Svenska%20m%C3%A4stare%20i%20fotboll&f=live",
+        "news": "https://news.google.com/search?q=Svenska%20m%C3%A4stare%20i%20fotboll&hl=sv"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Hammarby IF Fotboll",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hammarby IF Fotboll</span></span>",
+      "description": "fotbollsklubb i Stockholm, Sverige",
+      "extract": "Hammarby IF (Bajen) är en fotbollsförening som tillhör alliansföreningen Hammarby IF i Stockholm. Hammarby deltog i den första upplagan av Allsvenskan 1924/1925, och har sammanlagt 55 allsvenska säsonger bakom sig och är sedan 2023 placerad som åtta i den allsvenska maratontabellen. Efter en kort framgångsrik period i början av 1920-talet levde Hammarby en för det mesta relativt undanskymd tillvaro i lägre divisioner fram till säsongen 1953/1954, då man åter tog sig upp i Allsvenskan. Sedan dess har Hammarby spelat i Allsvenskan eller gått upp i Allsvenskan alla säsonger utom åtta. Under sejouren i Sveriges högsta division mellan 1998 och 2009 vann Hammarby Allsvenskan 2001. Hammarby vann Superettan 2014 och har spelat i Allsvenskan sedan säsongen 2015. År 2021 vann Hammarby Svenska cupen.",
+      "views": 3413,
+      "url": "https://sv.wikipedia.org/wiki/Hammarby_IF_Fotboll",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Hammarby1934.jpg/330px-Hammarby1934.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 246
+      },
+      "summary": "Hammarby är en av de mest lästa artiklarna eftersom klubben förlorade SM-guldet i Allsvenskan i den sista omgången den 29 november 2026. Laget hade inför matchen guldet i egna händer men föll 0–1 borta mot Västerås SK, medan IK Sirius vann mot IFK Göteborg och tog sitt första SM-guld. Hammarby slutade tvåa med 61 poäng, och efterspelet med Sirius firande och hån mot klubben har fortsatt att väcka uppmärksamhet.",
+      "news": [
+        {
+          "url": "https://bollsvenskan.se/bank-sirius-fortjanar-guldet-bajen-fortjanar-det-har/",
+          "title": "Bank: ”Sirius förtjänar guldet – Bajen förtjänar det här”",
+          "source": "Bollsvenskan",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.sportbibeln.se/fotboll/sirius-han-mot-hammarby-efter-sm-guldet/",
+          "title": "Sirius klockrena hån mot Hammarby – direkt efter SM-guldet",
+          "source": "Sportbibeln",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.svt.se/sport/fotboll/hammarby-ligger-under-har-tappat-guldgreppet",
+          "title": "Fotboll: Hammarby tappade guldet efter förlust: ”Inte redo”",
+          "source": "SVT Sport",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.fotbollskanalen.se/artiklar/allsvenskan/vasteras-mot-hammarby-i-allsvenskan-2026",
+          "title": "Hammarby missar guldet - efter förlust mot Västerås",
+          "source": "Fotbollskanalen",
+          "date": "2026-11-29"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/fotbollskanal/status/2127068279797883285",
+          "title": "Fotbollskanalen delar artikeln om att Hammarby missar guldet efter förlusten mot Västerås",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/siriusfotboll/status/2127069416470786209",
+          "title": "IK Sirius firar sitt första SM-guld med en bild från firandet",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=Hammarby%20IF%20Fotboll&f=live",
+        "news": "https://news.google.com/search?q=Hammarby%20IF%20Fotboll&hl=sv"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Isak Bjerkebo",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Isak Bjerkebo</span></span>",
+      "description": "svensk fotbollsspelare",
+      "extract": "Kenneth Viktor Isak Bjerkebo, född 19 januari 2003 i Hässleholm, är en svensk fotbollsspelare som spelar för IK Sirius i Allsvenskan.",
+      "views": 3294,
+      "url": "https://sv.wikipedia.org/wiki/Isak_Bjerkebo",
+      "thumbnail": null,
+      "summary": "Isak Bjerkebo är i nyhetsflödet efter att IK Sirius vann sitt första svenska mästerskap den 29 november 2026, och han har själv antytt att matchen mot IFK Göteborg kan ha varit hans sista för klubben. Han var lagets poängbäst under guldsäsongen och har kopplats till flera utländska klubbar, bland annat Sevilla, även om flytten till Sevilla enligt uppgift föll i somras. Samma dag bad han Hammarbytränaren Henrik Rydström om ursäkt för en nidsång som sjöngs på spelarbussen efter guldet.",
+      "news": [
+        {
+          "url": "https://www.fotbollskanalen.se/artiklar/allsvenskan/bjerkebo-flyr-landet-och-stanger-av-mobilen-kommer-borja-grata",
+          "title": "Bjerkebo flyr landet och stänger av mobilen: \"Kommer börja gråta\"",
+          "source": "Fotbollskanalen",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.barometern.se/sport/ratades-av-kff-nu-vann-bjerkebo-sm-guld",
+          "title": "Ratades av KFF – nu vann Bjerkebo SM-guld",
+          "source": "Barometern",
+          "date": ""
+        },
+        {
+          "url": "https://www.svt.se/sport/fotboll/sirius-poang-i-goteborg-gor-dem-just-nu-till-svenska-mastare",
+          "title": "Fotboll: Sirius svenska mästare för första gången: \"Ska festa hela natten\"",
+          "source": "SVT",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://morgonbladet.se/sport/utlandska-medier-reagerar-pa-sirius-sm-guld-are-you-sirius",
+          "title": "Utländska medier reagerar på Sirius SM-guld: \"Are you Sirius?\"",
+          "source": "Morgonbladet",
+          "date": ""
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/siriusfotboll/status/2127069416470786209",
+          "title": "IK Sirius Fotboll gratulerar till SM-guldet 2026 (officiellt klubbinlägg)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/FTalentScout/status/2046167238512685506",
+          "title": "Football Talent Scout om Bjerkebos inledning på säsongen 2026 (6 mål, 5 assist på 8 matcher)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/siriusfotboll/status/2043772634207236156",
+          "title": "IK Sirius Fotboll: fansen röstade fram Bjerkebo till matchens lirare i Sirius Live",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/SwefootballEN/status/2047317782971191606",
+          "title": "Swedish Football News: Bjerkebo möter Malmö FF, klubben som tackat nej till honom",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=Isak%20Bjerkebo&f=live",
+        "news": "https://news.google.com/search?q=Isak%20Bjerkebo&hl=sv"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Anna Borg (företagsledare)",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Anna Borg (företagsledare)</span></span>",
+      "description": "svensk företagsledare",
+      "extract": "Anna Maria Bodotter Borg Sæther, född 10 februari 1971 i Hedvig Eleonora församling i Stockholm, är en svensk företagsledare och sedan 1 november 2020 VD och koncernchef för statsägda Vattenfall.",
+      "views": 3273,
+      "url": "https://sv.wikipedia.org/wiki/Anna_Borg_(f%C3%B6retagsledare)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Anna_Borg_CEO_Vattenfall_AB.png/330px-Anna_Borg_CEO_Vattenfall_AB.png?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 220
+      },
+      "summary": "Anna Borg lästs just nu främst på grund av debatten om hennes lön, efter att Vattenfalls ersättningsrapport för 2025 visade att hon fick drygt 25 miljoner kronor i total ersättning. Grundlönen motsvarar cirka 1,6 miljoner kronor i månaden, vilket har väckt kritik i en tid då hushåll oroar sig för höga elpriser. Debatten har fortsatt i november, bland annat genom skådespelaren Stefan Sauk kritik mot Sveriges Radios Söndagsintervju med Borg, som han anser var för tillrättalagd.",
+      "news": [
+        {
+          "url": "https://nu.se/stefan-sauk-rasar-efter-intervjun-med-vattenfalls-vd-det-vande-sig-i-magen/",
+          "title": "Stefan Sauk rasar efter intervjun med Vattenfalls vd: ”Det vände sig i magen”",
+          "source": "Nyheterna (nu.se)",
+          "date": ""
+        },
+        {
+          "url": "https://www.dagensps.se/pressmeddelande/bagaren-i-ystad-betalar-elbolagens-vdar-kasserar-in/",
+          "title": "Bagaren i Ystad betalar – elbolagens vd:ar kasserar in",
+          "source": "Dagens PS",
+          "date": ""
+        },
+        {
+          "url": "https://www.gp.se/asikt-och-debatt/debatt/ar-de-statliga-cheferna-verkligen-varda-sina-miljonloner.ab7c4650-9176-568b-ab52-c8359da8fb08",
+          "title": "Är de statliga cheferna verkligen värda sina miljonlöner?",
+          "source": "Göteborgs-Posten",
+          "date": ""
+        },
+        {
+          "url": "https://www.borskollen.se/nyheter/27/hon-tjanar-1-6-miljoner-i-manaden-men-gor-det-din-elrakning-hogre",
+          "title": "Hon tjänar 1,6 miljoner i månaden – men gör det din elräkning högre?",
+          "source": "Borskollen",
+          "date": ""
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/DanielTill8751/status/1957163432064479242",
+          "title": "Sheriffen i Skyrup kritiserar Borgs lön på cirka 1,5 miljoner i månaden som ett statligt bolag",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Aftonbladet/status/1625369798447190016",
+          "title": "Aftonbladet lyfter Borgs månadslön på 1,8 miljoner kronor mot en pensionärs elräkning",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/MariaLarsdotte1/status/1606331160421859331",
+          "title": "Maria Larsdotter ifrågasätter Borgs bostad och livvakt",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Vattenfall_Se/status/1674462054210580493",
+          "title": "Vattenfall Sverige gratulerar Anna Borg till utnämningen som Årets Energimäktigaste",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=Anna%20Borg%20%28f%C3%B6retagsledare%29&f=live",
+        "news": "https://news.google.com/search?q=Anna%20Borg%20%28f%C3%B6retagsledare%29&hl=sv"
       }
     },
     {
       "rank": 10,
-      "title": "Amy Deasismont",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Amy Deasismont</span></span>",
-      "description": "svensk sångare och skådespelare",
-      "extract": "Amy Linnéa Deasismont, tidigare känd som Amy Diamond, född 15 april 1992 i Norrköping i Östergötlands län, är en svensk sångerska, skådespelare, programledare och manusförfattare. Hennes genombrott kom i början av 2005, då hon var 12 år gammal, med låten \"What's in It for Me\". Låten blev en stor hit i Skandinavien 2005 och höll sig på topplistorna i fyra månader. Hon har givit ut fem album, och har också gjort många TV-framträdanden.",
-      "views": 2218,
-      "url": "https://sv.wikipedia.org/wiki/Amy_Deasismont",
+      "title": "Andreas Almgren",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andreas Almgren</span></span>",
+      "description": "svensk medel- och långdistanslöpare",
+      "extract": "Karl Andreas Almgren, född 12 juni 1995 i Sollentuna församling, är en svensk medeldistanslöpare och långdistanslöpare. Han håller svenskt rekord på 3 000, 5 000, 10 000 meter, 5 km väglöpning, 10 km väglöpning och halvmaraton. 2025 och 2026 slog han europarekord på 5 000 respektive 10 000 meter.",
+      "views": 3060,
+      "url": "https://sv.wikipedia.org/wiki/Andreas_Almgren",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Amy_Diamond_closeup_Ume%C3%A5_Kulturnatta_2011.jpg/330px-Amy_Diamond_closeup_Ume%C3%A5_Kulturnatta_2011.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Andreas_Almgren_in_2023.jpg/330px-Andreas_Almgren_in_2023.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 497
+        "height": 359
       },
-      "summary": "Amy Deasismont är aktuell främst för sin medverkan i SVT:s frågesport På spåret, där hon tävlar i lag med Uje Brandelius under säsongen 2026/2027. Duon vann med 32–30 mot KAJ-duon Axel Åhman och Jakob Norrgård i avsnittet den 27 november, och deras debut i programmet har fått viss uppmärksamhet. Hon är också manusförfattare och regissör för SVT-serien Svärtan, som hade premiär i juli 2026 och som kan bidra till intresset.",
+      "summary": "Andreas Almgren är i nyheterna efter sin seger i New York Marathon den 1 november 2026, där han vann i sin maratondebut på 2:06:01. Under 2026 har han även tagit EM-guld på 10 000 meter och VM-guld på halvmaraton, med europarekord på flera distanser. Han är nominerad till Jerringpriset och betraktas av flera medier som huvudfavorit till Bragdguldet, vilket sannolikt bidrar till att intresset fortsätter.",
       "news": [
         {
-          "url": "https://nyheter24.se/noje/tv/1534589-kajs-debut-i-pa-sparet-blir-forst-nagonsin",
-          "title": "KAJ:s debut i ”På spåret” – blir först någonsin",
-          "source": "Nyheter24",
+          "url": "https://www.tv4.se/artikel/6yE5AFY2gndc4xfHZoXFeS/almgrens-kaxiga-svar-efter-guldet-spurtade-inte-ens-i-slutet",
+          "title": "Almgren om segern i New York: Jag gick de sista tio kilometerna",
+          "source": "TV4",
           "date": "2026-11-27"
         },
         {
-          "url": "https://hurbra.se/pa-sparet-27-november-2026/",
-          "title": "På spåret 27 november 2026 – KAJ debuterar när Amy och Uje måste vinna",
+          "url": "https://hurbra.se/bragdguldet-2026/",
+          "title": "Bragdguldet 2026: Almgren är huvudfavorit",
           "source": "Hurbra",
           "date": "2026-11-27"
         },
         {
-          "url": "https://www.newsminimalist.com/articles/kaj-duon-foll-i-debuten-i-pa-sparet-a0fa4142",
-          "title": "KAJ-duon föll i debuten i På spåret",
-          "source": "Newsminimalist",
-          "date": "2026-11-27"
+          "url": "https://www.friidrott.se/tavling-landslag/nyhetsarkiv-tavling-landslag/mondo-och-almgren-nominerade-till-jerringpriset/",
+          "title": "Mondo och Almgren nominerade till Jerringpriset",
+          "source": "Friidrottsförbundet",
+          "date": "2026-11-20"
         },
         {
-          "url": "https://yle.fi/a/7-10109473",
-          "title": "På spåret kommer att tömma gatorna i Vörå från och med klockan 21 i kväll",
-          "source": "Yle",
-          "date": "2026-11-27"
+          "url": "https://www.gp.se/sport/almgren-kan-prisas-tack-vare-undantag.f82d6b1c-d3a9-5504-a5bb-3c4901d5f5ab",
+          "title": "Almgren kan prisas – tack vare undantag",
+          "source": "Göteborgs-Posten",
+          "date": "2026-11-19"
         }
       ],
-      "discourse": [],
+      "discourse": [
+        {
+          "url": "https://x.com/TrackGazette/status/2116930872305758461",
+          "title": "Track & Field Gazette om Almgrens maratondebut och seger på 2:06:01",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/WSJ/status/2117318411612999910",
+          "title": "The Wall Street Journal om Almgrens seger i New York Marathon",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/aakashgupta/status/2117133101780672909",
+          "title": "Aakash Gupta om Almgrens sista minuter i New York-loppet",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/lachainelequipe/status/2116928086277050739",
+          "title": "L'Équipe om Almgrens seger i sitt första maraton",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=Amy%20Deasismont&f=live",
-        "news": "https://news.google.com/search?q=Amy%20Deasismont&hl=sv"
+        "x": "https://x.com/search?q=Andreas%20Almgren&f=live",
+        "news": "https://news.google.com/search?q=Andreas%20Almgren&hl=sv"
       }
     }
   ]

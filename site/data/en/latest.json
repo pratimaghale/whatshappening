@@ -1,357 +1,91 @@
 {
   "lang": "en",
-  "date": "2026-11-29",
-  "views_date": "2026-11-28",
-  "generated_at": "2026-11-29T17:35:14-08:00",
+  "date": "2026-11-30",
+  "views_date": "2026-11-29",
+  "generated_at": "2026-11-30T13:42:18-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Bronson Reed",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bronson Reed</span></span>",
-      "description": "Australian professional wrestler (1988–2026)",
-      "extract": "Jermaine Haley, better known by his ring name Bronson Reed, was an Australian professional wrestler. He was best known for his two tenures with the American professional wrestling promotion WWE from 2019 to 2021 and 2022 to 2026.",
-      "views": 705423,
-      "url": "https://en.wikipedia.org/wiki/Bronson_Reed",
+      "title": "Mike Love",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mike Love</span></span>",
+      "description": "American singer and lyricist (1941–2026)",
+      "extract": "Michael Edward Love was an American singer and songwriter who co-founded the Beach Boys alongside his cousins Brian, Dennis, and Carl Wilson and their friend Al Jardine. Characterized by his nasal baritone singing voice, he consistently sang lead on their recordings and usually served as their frontman on stage. Drawing inspiration from doo wop, Chuck Berry and Felice and Boudleaux Bryant, Love's lyrics primarily reflected the youth culture of surfing, cars, and romance, which helped fashion pop culture's perception of the \"California Dream\". He is credited with having co-written 15 songs with Brian that reached the U.S. Top 40, including \"Fun, Fun, Fun\", \"I Get Around\", \"Help Me, Rhonda\", \"California Girls\", \"Good Vibrations\", and \"Do It Again\".",
+      "views": 428230,
+      "url": "https://en.wikipedia.org/wiki/Mike_Love",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bronson_Reed_2022.jpg/330px-Bronson_Reed_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Mike_Love_2022_%28cropped%29.jpg/330px-Mike_Love_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 406
+        "height": 495
       },
-      "summary": "Bronson Reed, the Australian-born WWE wrestler whose real name was Jermaine Haley, died on November 27, 2026, at age 38, and WWE announced his death as due to medical complications. He was last seen on screen at WWE Crown Jewel on November 7 in Riyadh, where he reportedly suffered broken ribs and a lacerated kidney, though WWE did not say whether his death was related to those injuries. Tributes from WWE, AEW, TNA and many wrestlers followed on social media, and WWE held a ten-bell salute at Survivor Series: WarGames.",
+      "summary": "Mike Love, co-founder and longtime frontman of the Beach Boys, died on November 28, 2026, at his home in Malibu, which explains the surge of readers. His representative said he died of cardiac arrest, and he had been dealing with serious health problems that forced the band to cancel concerts earlier in the year. Tributes from bandmate Al Jardine, John Stamos, and others have circulated online alongside sharply divided reactions to his legacy.",
       "news": [
         {
-          "url": "https://www.itv.com/news/2026-11-28/wwe-star-bronson-reed-died-of-medical-complications-aged-38",
-          "title": "WWE star Bronson Reed dies of medical complications aged 38",
-          "source": "ITV",
+          "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/",
+          "title": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
+          "source": "Rolling Stone",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.today.com/health/news/mike-love-beach-boys-cause-of-death-rcna611967",
+          "title": "Beach Boys Singer Mike Love's Cause of Death Revealed After 'Serious Health Challenges'",
+          "source": "TODAY",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.nbclosangeles.com/news/local/beach-boys-mike-love-dies/3975957/",
+          "title": "Beach Boys singer and co-founder Mike Love dies in Malibu",
+          "source": "NBC Los Angeles",
           "date": "2026-11-28"
         },
         {
-          "url": "https://www.espn.com/wwe/story/_/id/50617477/wwe-star-jermaine-haley-known-ring-bronson-reed-dies-38",
-          "title": "WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38",
-          "source": "ESPN",
-          "date": "2026-11-27"
-        },
-        {
-          "url": "https://edition.cnn.com/2026/11/27/sport/bronson-reed-wwe-dies",
-          "title": "WWE star Bronson Reed dies at 38 due to 'medical complications'",
-          "source": "CNN",
-          "date": "2026-11-27"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/bronson-reed-dead-jermaine-haley-wwe-wrestler-1236959879/",
-          "title": "Bronson Reed Dead: WWE Wrestler Jermaine Haley Was 38",
+          "url": "https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/",
+          "title": "Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85",
           "source": "Variety",
-          "date": "2026-11-27"
+          "date": "2026-11-28"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/WWE/status/2126469293093314656",
-          "title": "WWE's official announcement of Jermaine Haley's death, known to fans as Bronson Reed",
+          "url": "https://x.com/BillOReilly/status/2127100413862084657",
+          "title": "Bill O'Reilly post saying Love died at 85, defending him against negative press and promising a tribute segment",
           "platform": "X"
         },
         {
-          "url": "https://x.com/WWE/status/2126815331003871281",
-          "title": "WWE post on Michael Cole's emotional tribute and 10-bell salute at Survivor Series: WarGames",
+          "url": "https://x.com/itsMrCross/status/2127115721301778722",
+          "title": "Christopher Cross post mourning his friend Mike Love and praising the Beach Boys' influence",
           "platform": "X"
         },
         {
-          "url": "https://x.com/ThisIsTNA/status/2126489925574967606",
-          "title": "TNA Wrestling's post mourning Jermaine 'Bronson Reed' Haley, who competed there as JONAH",
+          "url": "https://x.com/WillSloanEsq/status/2126894932031950850",
+          "title": "Will Sloan post calling Love a divisive figure whose music he loved, sparking debate about his legacy",
           "platform": "X"
         },
         {
-          "url": "https://x.com/nwa/status/2126486292108296487",
-          "title": "NWA's post remembering Jermaine Haley, known to fans as Bronson Reed",
+          "url": "https://x.com/RollingStone/status/2126892861442621575",
+          "title": "Rolling Stone post announcing Love's death at age 85",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=Bronson%20Reed&f=live",
-        "news": "https://news.google.com/search?q=Bronson%20Reed&hl=en"
+        "x": "https://x.com/search?q=Mike%20Love&f=live",
+        "news": "https://news.google.com/search?q=Mike%20Love&hl=en"
       }
     },
     {
       "rank": 2,
-      "title": "Archaic smile",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Archaic smile</span></span>",
-      "description": "Feature used by Archaic Greek sculptors",
-      "extract": "The archaic smile was used by sculptors in Archaic Greece, especially in the second quarter of the sixth century BCE, possibly to suggest that their subject was alive and infused with a sense of well-being. One of the most famous examples of the archaic smile is the Kroisos Kouros, and the Peplos Kore is another.",
-      "views": 262694,
-      "url": "https://en.wikipedia.org/wiki/Archaic_smile",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Kouros_of_Tenea_560-550_BC%2C_Glyptothek_Munich_168_120292x.jpg/330px-Kouros_of_Tenea_560-550_BC%2C_Glyptothek_Munich_168_120292x.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 330
-      },
-      "summary": "Interest on 28 November 2026 appears to have been driven by a viral X post that linked to this article with a joke that modern smiles are fake, and that post drew about 808,000 views. Replies disputed the claim, and no major news event tied specifically to the archaic smile was reported. Readers may also be following wider coverage of fake smiles, such as a recent study on forced smiling.",
-      "news": [
-        {
-          "url": "https://www.newsweek.com/forcing-a-smile-has-surprising-effect-on-happiness-study-12668924",
-          "title": "Scientists Asked People to Fake Smiles. Something Unexpected Happened",
-          "source": "Newsweek",
-          "date": ""
-        },
-        {
-          "url": "https://theeducationweneverhad.substack.com/p/how-on-earth-do-we-know-how-old-anything",
-          "title": "How on Earth Do We Know How Old Anything Is?",
-          "source": "The Education We Never Had (Substack)",
-          "date": ""
-        },
-        {
-          "url": "https://www.theartnewbie.com/blog/greece/archaic-smile",
-          "title": "What Is the Archaic Smile? Why Greek Statues Smile",
-          "source": "The Art Newbie",
-          "date": ""
-        },
-        {
-          "url": "https://www.yahoo.com/news/science/articles/scientists-had-people-try-happiness-121500279.html",
-          "title": "Scientists had people try a happiness trick—something unexpected happened",
-          "source": "Yahoo News",
-          "date": ""
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/nosilverv/status/2126607710431166497",
-          "title": "Viral post joking that modern smiles are fake, linking to the Archaic smile Wikipedia article (808K views on Nov 28, 2026)",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/archeohistories/status/1959120705880302057?lang=en",
-          "title": "Archaeo - Histories post reproducing the article's opening text about the archaic smile and the Kroisos Kouros",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Dr_TheHistories/status/1824047248423997565",
-          "title": "Dr. M.F. Khan post explaining the archaic smile in Greek sculpture",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/hormeze/status/1404621346877837312",
-          "title": "2021 post suggesting readers try an 'archaic smile' as a meditation tip, linking the Wikipedia article",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Archaic%20smile&f=live",
-        "news": "https://news.google.com/search?q=Archaic%20smile&hl=en"
-      }
-    },
-    {
-      "rank": 3,
-      "title": "Ramayana: Part 1",
-      "display_title": "<i>Ramayana: Part 1</i>",
-      "description": "2026 Indian film by Nitesh Tiwari",
-      "extract": "Ramayana: Part 1 is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the Hindu epic Ramayana by Valmiki. It is the first installment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile. The first part features an ensemble cast that includes Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Anupam Kher, Lara Dutta, Shobana, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi, Kunal Kapoor, Arun Govil, Adinath Kothare.",
-      "views": 248713,
-      "url": "https://en.wikipedia.org/wiki/Ramayana%3A_Part_1",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 283,
-        "height": 354
-      },
-      "summary": "Ramayana: Part 1 is being read heavily because the Nitesh Tiwari epic, released worldwide on 5 November 2026, is still in a record-setting box office run. Reports from the past few days say it has grossed about ₹1,814 crore worldwide in 24 days and has passed Dhurandhar 2 to become India's second-highest global earner. Interest has also been fed by a reported ₹450 crore digital rights deal, which the producer has publicly dismissed, and by a mix of positive and negative reviews that drew wide attention on social media.",
-      "news": [
-        {
-          "url": "https://theoptimist.news/ramayana-part-1-box-office-collection-worldwide/",
-          "title": "Ramayana Part 1 Hits ₹1,814 Cr Worldwide, Beats Dhurandhar 2",
-          "source": "The Optimist",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.archyde.com/nitesh-tiwaris-ramayana-tops-dhurandhar-2-globally-without-china-release/",
-          "title": "Nitesh Tiwari's \"Ramayana\" Tops Dhurandhar 2 Globally Without China Release",
-          "source": "Archyde",
-          "date": ""
-        },
-        {
-          "url": "https://gigantum.net/article/news/culture/c53d36305a5803",
-          "title": "'Ramayana' OTT rights acquired for Rs 450 crore by a leading platform? Producer Namit Malhotra breaks silence",
-          "source": "Gigantum.net",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://andhravilas.net/ramayanam-part-1-shatters-records-dhurandhar-2-second-sunday-surge/",
-          "title": "Ramayanam Part 1 Shatters Records, Surpasses Dhurandhar 2 with Second Sunday Surge!",
-          "source": "Andhravilas.net",
-          "date": ""
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/baradwajrangan/status/2118242260865151047",
-          "title": "Baradwaj Rangan's text review calling the film a solid, respectful retelling that leaves viewers wanting more",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/aavishhkar/status/2117902159371186671",
-          "title": "Aavishkar's 4.5-star review praising Ranbir Kapoor, Sai Pallavi and Yash",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/GabbbarSingh/status/2118714669695479884",
-          "title": "Gabbar's review, with mixed views on the film's faithfulness to the original epic",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/ZoomTV/status/2118366924862304366",
-          "title": "ZoomTV post explaining the Rama and Parshuram encounter, both played by Ranbir Kapoor",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Ramayana%3A%20Part%201&f=live",
-        "news": "https://news.google.com/search?q=Ramayana%3A%20Part%201&hl=en"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "P. J. Gallagher (comedian)",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">P. J. Gallagher (comedian)</span></span>",
-      "description": "Irish comedian (1975–2026)",
-      "extract": "Patrick Joseph Gallagher was an Irish stand-up comedian, actor, radio presenter and co-creator of the television show Naked Camera. His various characters in the programme include a mentally unstable taxi driver, ladies' man Jake Stevens and a \"Dirty Auld One\", an old woman who makes sexual comments.",
-      "views": 156034,
-      "url": "https://en.wikipedia.org/wiki/P._J._Gallagher_(comedian)",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/PJ_Gallagher_2014.jpg/330px-PJ_Gallagher_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 456
-      },
-      "summary": "Irish comedian and broadcaster PJ Gallagher, co-creator of the RTÉ hidden-camera show Naked Camera, died on 27 November 2026 at age 51, and the news has prompted a wave of tributes. His agency announced the death and asked for privacy for his family, and no cause of death has been made public. Tributes came from Taoiseach Micheál Martin and Tánaiste Simon Harris, fellow comedians, his co-stars in The Young Offenders, and his Radio Nova colleagues. Readers are likely looking him up because of this death and his long run on Irish television and radio.",
-      "news": [
-        {
-          "url": "https://www.rte.ie/entertainment/2026/1128/1600976-tributes-pj-gallagher/",
-          "title": "PJ Gallagher remembered as 'powerhouse in entertainment'",
-          "source": "RTÉ",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.irishtimes.com/culture/tv-radio/2026/11/27/broadcaster-and-comedian-pj-gallagher-dies-age-51/",
-          "title": "Broadcaster and comedian PJ Gallagher dies aged 51",
-          "source": "The Irish Times",
-          "date": "2026-11-27"
-        },
-        {
-          "url": "https://www.thejournal.ie/pj-gallagher-dies-7240976-Nov2026/",
-          "title": "Comedian and presenter PJ Gallagher dies aged 51",
-          "source": "TheJournal.ie",
-          "date": "2026-11-27"
-        },
-        {
-          "url": "https://www.irishexaminer.com/news/arid-41943612.html",
-          "title": "PJ Gallagher dies aged 51: Comedian and broadcaster remembered as a 'true treasure'",
-          "source": "Irish Examiner",
-          "date": ""
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/MichealMartinTD/status/2126449979443007786",
-          "title": "Micheál Martin's statement on Gallagher's passing, calling him a gifted comedian, actor and broadcaster",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/corkbeo/status/2126619790802550794",
-          "title": "Cork Beo post remembering Gallagher's Cork roots and his mental health advocacy",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/TodayFM/status/2126451055424676182",
-          "title": "Today FM post announcing Gallagher's death and his Naked Camera breakthrough in 2005",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/thekaraokekinga/status/2126409062417846505",
-          "title": "Early post asking whether the news of Gallagher's death was true, with replies reacting to it",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=P.%20J.%20Gallagher%20%28comedian%29&f=live",
-        "news": "https://news.google.com/search?q=P.%20J.%20Gallagher%20%28comedian%29&hl=en"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "Elizabeth Holmes",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elizabeth Holmes</span></span>",
-      "description": "American businesswoman and fraudster (born 1984)",
-      "extract": "Elizabeth Anne Holmes is an American businesswoman convicted of fraud in connection with her health technology company Theranos. Holmes founded Theranos in 2003, and its valuation soared in the early 2010s after it claimed to have revolutionized blood testing by developing methods that needed only very small volumes of blood, such as from a fingerprick. In 2015, Forbes named Holmes the youngest and wealthiest self-made female billionaire in the United States on the basis of a $9 billion valuation of Theranos. In the following year, as accusations of fraud about Theranos's claims began to surface, Forbes revised its estimate of Holmes's net worth to zero, and Fortune named her in its feature article on \"The World's 19 Most Disappointing Leaders\".",
-      "views": 147420,
-      "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg/330px-Elizabeth_Holmes_2014_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "summary": "Interest is likely driven by the Nathan Fielder and Lance Oppenheim documentary \"You Can See Everything\" and the renewed public debate over Holmes's prison sentence, which her partner Billy Evans amplified with a Thanksgiving 2026 post on X calling for her release. Holmes is serving a reduced 11-year federal sentence for wire fraud, with a scheduled move to a halfway house in August 2027 and release set for February 2030. The film's digital release on November 24 came just before the holiday, and it has reportedly passed $100 million at the global box office. Fortune's November 29 retrospective on her 2014 cover story has added to the coverage.",
-      "news": [
-        {
-          "url": "https://fortune.com/2026/11/29/elizabeth-holmes-cover-story-moment-parloff-2014-you-can-see-everything-archives/",
-          "title": "Elizabeth Holmes's Fortune cover star moment",
-          "source": "Fortune",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.inc.com/kevin-haynes/billy-evans-wants-elizabeth-holmes-freed-plea-centers-2-people-paying-price/91443570",
-          "title": "Billy Evans Wants Elizabeth Holmes Freed. His Plea Centers on 2 People Who He Says Are Paying the Price",
-          "source": "Inc.",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/elizabeth-holmes-partner-met-backlash-171500662.html",
-          "title": "Elizabeth Holmes' Partner Met With Backlash After Asking 'Who Benefits?' As Kids Spend Holiday Without Her",
-          "source": "Yahoo",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://abcnews.com/US/elizabeth-holmes-scheduled-move-halfway-house-august-2027/story?id=136698221",
-          "title": "Elizabeth Holmes scheduled to move to halfway house in August 2027",
-          "source": "ABC News",
-          "date": ""
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/YahooEnt/status/2104919177752387725",
-          "title": "Yahoo Entertainment post on Holmes's mysterious message on X ahead of the documentary's release",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/ElizabethHolmes/status/2023517120743829912",
-          "title": "Holmes's account post with a Theranos 'weirdest demo' throwback photo that drew millions of views",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/ElizabethHolmes/status/2108354278117056723",
-          "title": "Holmes's account reply to a viral website letting users explore her Theranos-era desk and devices",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/celestesangels/status/2113265255300190590",
-          "title": "Reaction video post from a viewer reacting to a Holmes interview clip from the documentary",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Elizabeth%20Holmes&f=live",
-        "news": "https://news.google.com/search?q=Elizabeth%20Holmes&hl=en"
-      }
-    },
-    {
-      "rank": 6,
       "title": "Survivor Series: WarGames (2026)",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Survivor Series: WarGames (2026)</span></span>",
       "description": "WWE professional wrestling event",
       "extract": "The 2026 Survivor Series: WarGames, also promoted as Survivor Series: WarGames Houston, was a professional wrestling premium live event (PLE) produced by WWE, held for wrestlers from the promotion's main roster brands, Raw and SmackDown. It was the 40th annual Survivor Series event, and the fifth annual branded as \"WarGames\", and took place during Thanksgiving weekend in the United States on Saturday, November 28, 2026, at Daikin Park in Houston, Texas. This was the second Survivor Series held in Houston, after 2017. The event also celebrated the 30th anniversary of Dwayne \"The Rock\" Johnson's debut at the 1996 Survivor Series, as well as the final Survivor Series appearance of Rey Mysterio due to his retirement from professional wrestling in June 2027.",
-      "views": 142922,
+      "views": 385037,
       "url": "https://en.wikipedia.org/wiki/Survivor_Series%3A_WarGames_(2026)",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/b/bd/Survivor_Series_2026_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
         "width": 282,
         "height": 353
       },
+      "researched_on": "2026-11-29",
       "summary": "Interest is most likely driven by Dwayne \"The Rock\" Johnson's return to WWE at Survivor Series: WarGames on November 28, 2026, which marked the 30th anniversary of his 1996 debut. The show ended his segment with him leaving his microphone and sunglasses in the ring, which fueled speculation that he had retired. The card also included The Bloodline's win over The 946 in the men's WarGames main event and Team Mexico's comeback victory over Team USA, with Penta as the sole survivor.",
       "news": [
         {
@@ -407,14 +141,219 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 3,
+      "title": "2026 Spanish general election",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">2026 Spanish general election</span></span>",
+      "description": "",
+      "extract": "A general election was held in Spain on 29 November 2026 to elect the members of the 16th Cortes Generales under the Spanish Constitution of 1978. All 350 seats in the Congress of Deputies were up for election, as well as 209 of 267 seats in the Senate.",
+      "views": 275039,
+      "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg/330px-Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 494
+      },
+      "summary": "The 2026 Spanish general election, held on 29 November, is drawing readers because the conservative People's Party (PP) won the most seats and its leader, Alberto Núñez Feijóo, is expected to form a government with the far-right Vox, which would be its first national government role in decades. Reported results give the PP about 132 seats and Vox 52, together clearing the 176-seat majority in the 350-seat Congress, while the Socialists under Pedro Sánchez fell to about 116. Turnout exceeded 78%, the highest since 1982, and Sánchez announced his resignation as Socialist leader the following day, adding to the interest.",
+      "news": [
+        {
+          "url": "https://www.eldiario.es/politica/ultima-hora-dimision-pedro-sanchez-directo_133_13704944.html",
+          "title": "Feijóo asks for 'respect' after Sánchez resigns; PP and Vox expected to govern",
+          "source": "eldiario.es",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+          "title": "Sanchez concedes as Spain's right-wing parties win majority of seats",
+          "source": "France 24",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2026/11/reaction-spains-peoples-party-winning-election",
+          "title": "Reaction to Spain's People's Party winning the election",
+          "source": "Al-Monitor (Reuters)",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.euronews.com/2026/11/29/pp-and-vox-projected-to-secure-narrow-parliamentary-majority-in-poll-as-schools-close-in-s",
+          "title": "PP and Vox projected to secure narrow parliamentary majority in poll as schools close in Spain",
+          "source": "Euronews",
+          "date": "2026-11-29"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/ppopular/status/2127147031387165090",
+          "title": "PP's official account posts that Feijóo will be Spain's prime minister after the vote",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/NunezFeijoo/status/2127368208143598061",
+          "title": "Feijóo responds to Sánchez's resignation: 'España pasa página'",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/vox_es/status/2127377476078678064",
+          "title": "Vox's official account posts Abascal's reaction to the result, claiming Vox was the only national party to grow",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/ppopular/status/2127188808638611596",
+          "title": "PP's official account posts that the party has won the election, 'España ha hablado y ha hablado claro'",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=2026%20Spanish%20general%20election&f=live",
+        "news": "https://news.google.com/search?q=2026%20Spanish%20general%20election&hl=en"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Ramayana (2026 film)",
+      "display_title": "<i>Ramayana</i> (2026 film)",
+      "description": "2026 Indian film by Nitesh Tiwari",
+      "extract": "Ramayana: Part 1 is a 2026 Indian Hindi-language epic mythological film that was directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the Hindu epic Ramayana by Valmiki. It is the first installment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile. The first part features an ensemble cast that includes Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Anupam Kher, Lara Dutta, Shobana, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi, Kunal Kapoor, Arun Govil, Adinath Kothare.",
+      "views": 268932,
+      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 283,
+        "height": 354
+      },
+      "summary": "Ramayana: Part 1 is drawing readers because it is in the middle of a record-breaking theatrical run after its Diwali-season release on 5 November 2026. Box-office reports say it crossed Rs 1,500 crore worldwide in 14 days, becoming the fastest Indian film to reach that mark, and it has since passed Rs 1,600 crore. The film is also Ranbir Kapoor's highest-grossing release to date, and the cast and director Nitesh Tiwari have been discussed widely on social media.",
+      "news": [
+        {
+          "url": "https://www.wionews.com/entertainment/bollywood/ramayana-part-1-box-office-ranbir-kapoor-s-film-crosses-rs-1-600-crore-worldwide-sets-new-record-1795344271880",
+          "title": "Ramayana Part 1 box office: Ranbir Kapoor's film crosses Rs 1,600 crore worldwide, sets new record",
+          "source": "WION",
+          "date": "2026-11-22"
+        },
+        {
+          "url": "https://www.pinkvilla.com/entertainment/box-office/ramayana-part-one-box-office-ranbir-kapoor-and-yash-starrer-holds-well-on-4th-friday-nets-rs-963-crore-in-23-days-1406684",
+          "title": "Ramayana Part One Box Office: Ranbir Kapoor and Yash starrer holds well on 4th Friday, nets Rs 963 crore in 23 days",
+          "source": "Pinkvilla",
+          "date": "2026-11-28"
+        },
+        {
+          "url": "https://www.indiatvnews.com/entertainment/news/ramayana-part-1-release-live-updates-ranbir-yash-s-film-hits-theatres-early-reactions-box-office-updates-1058711",
+          "title": "Ramayana Part 1 Release Highlights: Alia Bhatt, SS Rajamouli praise Ranbir, Yash's film; box office updates",
+          "source": "India TV News",
+          "date": "2026-11-05"
+        },
+        {
+          "url": "https://www.hollywoodreporterindia.com/features/insight/ramayana-part-one-everything-you-need-to-know-about-ranbir-kapoor-yash-and-sai-pallavis-film-before-release",
+          "title": "'Ramayana: Part One': Everything You Need To Know About Ranbir Kapoor, Yash and Sai Pallavi's Film Before Release",
+          "source": "The Hollywood Reporter India",
+          "date": ""
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/niteshtiwari22/status/2111410312012591572",
+          "title": "Nitesh Tiwari thanks S.S. Rajamouli for praise of the Ramayana project ahead of release",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/WorldOfRamayana/status/2111314664932143264",
+          "title": "The World Of Ramayana promotes the November 5 worldwide release with Namit Malhotra, Nitesh Tiwari and Ranbir Kapoor",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/filmfare/status/2041471181854044343",
+          "title": "Filmfare post on Nitesh Tiwari saying Yash's Ravana is a layered character rather than a traditional villain",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/TheReal_Tanmay/status/2112881286742466729",
+          "title": "Tanmay compares Ramanand Sagar's Ramayana with Nitesh Tiwari's film, praising its visual scale",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=Ramayana%20%282026%20film%29&f=live",
+        "news": "https://news.google.com/search?q=Ramayana%20%282026%20film%29&hl=en"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "The Beach Boys",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">The Beach Boys</span></span>",
+      "description": "American rock band",
+      "extract": "The Beach Boys were an American rock band formed in Hawthorne, California, in 1961. The group's founding members were brothers Brian, Dennis, and Carl Wilson, their cousin Mike Love, and their friend Al Jardine. One of the most popular and influential acts of the rock era, they are known for their musical ingenuity, vocal harmonies, and lyrics initially reflecting southern California's youth culture of surfing, cars, and romance dubbed the \"California sound\". The group drew on rock and roll, rhythm and blues, and pre-rock and roll pop vocal groups to create their sound. Under Brian's leadership, they often incorporated classical or jazz elements and unconventional recording techniques in innovative ways.",
+      "views": 216312,
+      "url": "https://en.wikipedia.org/wiki/The_Beach_Boys",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Beach_Boys_1967_%28cropped_and_restored%29.jpg/330px-Beach_Boys_1967_%28cropped_and_restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 226
+      },
+      "summary": "Interest is driven by the death of Beach Boys co-founder Mike Love, who died on November 28, 2026, at age 85, leaving Al Jardine as the last surviving original member. His representative said he died surrounded by family, and a later update attributed the death to cardiac arrest at his Malibu home. Months of cancelled concerts tied to his health, along with tributes from John Stamos, Donald Trump and others, have kept the band in the news and drawn heavy social media attention.",
+      "news": [
+        {
+          "url": "https://www.deseret.com/entertainment/2026/11/30/tributes-for-mike-love-who-died-at-85/",
+          "title": "The world mourns Mike Love: Tributes pour in for The Beach Boys co-founder",
+          "source": "Deseret News",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://hollywoodlife.com/2026/11/30/mike-love-celebrity-tributes/",
+          "title": "Mike Love Dead at 85: Celebrities Pay Tribute, From John Stamos to Flavor Flav",
+          "source": "HollywoodLife",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.kiro7.com/news/trending/mike-love-dies-stars-fans-pay-tribute-beach-boys-icon/3YU6X7QN7VC6HKKILFJIL5LCVE/",
+          "title": "Mike Love dies: Stars, fans pay tribute to Beach Boys icon",
+          "source": "KIRO 7 News Seattle",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740",
+          "title": "Mike Love, Beach Boys frontman who co-wrote 'Good Vibrations' and 'Wouldn't It Be Nice,' dies at 85",
+          "source": "NBC News",
+          "date": ""
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/GeorgeAlderman_/status/2126898736680882250",
+          "title": "George Alderman paying tribute to Mike Love, calling him a critical part of the band's success",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/LeDoctor/status/2127079811231445276",
+          "title": "Frank Marshall, director of the 2025 Beach Boys documentary, mourning Love and recalling interviewing him",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/KariLake/status/2126906130743840979",
+          "title": "Kari Lake paying tribute to Love as an American icon and friend",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/WillSloanEsq/status/2126894932031950850",
+          "title": "Will Sloan's post noting Love's music while describing his personality critically, a view that drew replies",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=The%20Beach%20Boys&f=live",
+        "news": "https://news.google.com/search?q=The%20Beach%20Boys&hl=en"
+      }
+    },
+    {
+      "rank": 6,
       "title": "List of highest-grossing Indian films",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">List of highest-grossing Indian films</span></span>",
       "description": "",
       "extract": "This ranking lists the highest-grossing Indian films produced by Indian cinema, based on conservative global box office estimates as reported by organisations classified as green by Wikipedia. The figures are not adjusted for inflation. However, there is no official tracking of figures and sources publishing data are frequently pressured to increase their estimates.",
-      "views": 140754,
+      "views": 169919,
       "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
       "thumbnail": null,
+      "researched_on": "2026-11-29",
       "summary": "Interest is most likely driven by the record run of Ramayana, the Nitesh Tiwari epic starring Ranbir Kapoor, which on 29 November 2026 passed Dhurandhar 2 to become the highest-grossing Indian film worldwide without a China release. The article's rankings are directly affected by that shift. Tracker Sacnilk put Ramayana's worldwide gross near ₹1,814.5 crore after 24 days, just above Dhurandhar 2's ₹1,813.4 crore, while Dangal, boosted by its Chinese release, still holds the overall top spot. Ramayana's run also follows earlier milestones, including overtaking Pushpa 2 in 27 countries, and comes during what trackers describe as India's biggest box office year.",
       "news": [
         {
@@ -470,200 +409,275 @@
       }
     },
     {
-      "rank": 8,
-      "title": "Jess Wilson",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jess Wilson</span></span>",
-      "description": "Australian politician (born 1990)",
-      "extract": "Jessica Kate Wilson is an Australian politician who is serving as the 51st premier of Victoria since November 2026 and the leader of the Victorian Liberal Party since 2025. She has been the member of Legislative Assembly (MP) for the district of Kew since 2022. She is the youngest Victorian premier since federation, and the first popularly elected female premier in the states history.",
-      "views": 140649,
-      "url": "https://en.wikipedia.org/wiki/Jess_Wilson",
+      "rank": 7,
+      "title": "Archaic smile",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Archaic smile</span></span>",
+      "description": "Feature used by Archaic Greek sculptors",
+      "extract": "The archaic smile was used by sculptors in Archaic Greece, especially in the second quarter of the sixth century BCE, possibly to suggest that their subject was alive and infused with a sense of well-being. One of the most famous examples of the archaic smile is the Kroisos Kouros, and the Peplos Kore is another.",
+      "views": 169086,
+      "url": "https://en.wikipedia.org/wiki/Archaic_smile",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Jess_Wilson_0026_%28cropped%29.png/330px-Jess_Wilson_0026_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Kouros_of_Tenea_560-550_BC%2C_Glyptothek_Munich_168_120292x.jpg/330px-Kouros_of_Tenea_560-550_BC%2C_Glyptothek_Munich_168_120292x.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 437
+        "height": 330
       },
-      "summary": "Jess Wilson is drawing readers because the Liberal-National Coalition she leads won the Victorian state election held on 28 November 2026, making her the state's next premier and its first directly elected female one. She was sworn in as the 51st premier on 30 November and also took the treasury portfolio, with Nationals leader Danny O'Brien as deputy premier. The win ended Labor's 12 years in government, and at 36 she is the youngest Victorian premier since Federation. Congratulations from federal and state political leaders, and commentary on social media, have added to the attention.",
+      "researched_on": "2026-11-29",
+      "summary": "Interest on 28 November 2026 appears to have been driven by a viral X post that linked to this article with a joke that modern smiles are fake, and that post drew about 808,000 views. Replies disputed the claim, and no major news event tied specifically to the archaic smile was reported. Readers may also be following wider coverage of fake smiles, such as a recent study on forced smiling.",
       "news": [
         {
-          "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320",
-          "title": "Jess Wilson to become 51st Victorian premier as Coalition swept to state election victory",
-          "source": "ABC News",
-          "date": "2026-11-28"
+          "url": "https://www.newsweek.com/forcing-a-smile-has-surprising-effect-on-happiness-study-12668924",
+          "title": "Scientists Asked People to Fake Smiles. Something Unexpected Happened",
+          "source": "Newsweek",
+          "date": ""
         },
         {
-          "url": "https://www.abc.net.au/news/2026-11-30/victorian-election-result-jess-wilson-sworn-in-as-premier/107441266",
-          "title": "Victorian election live: Liberal leader Jess Wilson sworn in as premier as Greens, Labor battle for official opposition",
-          "source": "ABC News",
-          "date": "2026-11-30"
+          "url": "https://theeducationweneverhad.substack.com/p/how-on-earth-do-we-know-how-old-anything",
+          "title": "How on Earth Do We Know How Old Anything Is?",
+          "source": "The Education We Never Had (Substack)",
+          "date": ""
         },
         {
-          "url": "https://www.standard.net.au/story/9400210/premier-elect-jess-wilson-to-be-sworn-in-after-win/",
-          "title": "Victoria's first elected female premier sworn in",
-          "source": "The Standard",
-          "date": "2026-11-30"
+          "url": "https://www.theartnewbie.com/blog/greece/archaic-smile",
+          "title": "What Is the Archaic Smile? Why Greek Statues Smile",
+          "source": "The Art Newbie",
+          "date": ""
         },
         {
-          "url": "https://www.theaustraliatoday.com.au/a-fresh-start-for-victoria-as-jess-wilson-makes-history-as-the-states-youngest-elected-female-premier/",
-          "title": "A fresh start for Victoria as Jess Wilson makes history as the state's youngest elected female Premier",
-          "source": "The Australia Today",
-          "date": "2026-11-29"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/AlboMP/status/2126629709161328979",
-          "title": "Anthony Albanese congratulates Jess Wilson on her election as Premier of Victoria and thanks Labor's outgoing team",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/JacintaAllanMP/status/2126898895641076159",
-          "title": "Jacinta Allan's statement congratulating Jess Wilson as the first woman elected to lead Victoria",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/theprojecttv/status/2126606609572913377",
-          "title": "The Project post announcing Wilson will become Victoria's 51st premier and first popularly elected female premier",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/SimonBanksHB/status/2126580928713805966",
-          "title": "Simon Banks comments that Liberal MPs were already briefing against Wilson's plan to privatise Melbourne Water",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Jess%20Wilson&f=live",
-        "news": "https://news.google.com/search?q=Jess%20Wilson&hl=en"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Deaths in 2026",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
-      "description": "",
-      "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
-      "views": 132283,
-      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-      "thumbnail": null,
-      "summary": "Interest is most likely driven by the death of Beach Boys co-founder Mike Love, who died on November 28, 2026, at age 85, and by the death of WWE wrestler Bronson Reed (Jermaine Haley), who died at 38 the same weekend. The article is a running list of notable deaths, so readers are likely checking these recent entries. Tributes to Love came from figures including John Stamos and Donald Trump, and WWE confirmed Reed's death citing medical complications that followed an injury weeks earlier.",
-      "news": [
-        {
-          "url": "https://variety.com/2026/music/news/donald-trump-pays-tribute-beach-boys-mike-love-1236960538/",
-          "title": "Donald Trump Pays Tribute to The Beach Boys' Mike Love",
-          "source": "Variety",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.thewrap.com/creative-content/music/mike-love-dead-john-stamos-more-pay-tribute/",
-          "title": "Mike Love Remembered: John Stamos, Trump and More Pay Tribute to Late Beach Boys Co-Founder",
-          "source": "TheWrap",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://1news.co.nz/2026/11/28/wwe-wrestler-jermaine-haley-known-as-bronson-reed-dies-at-38",
-          "title": "WWE wrestler Jermaine Haley, known as Bronson Reed, dies at 38",
-          "source": "1News",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.billboard.com/music/music-news/mike-love-tributes-john-stamos-beach-boys-1236390600/",
-          "title": "John Stamos, Carnie Wilson and More Remember Beach Boys' Mike Love",
-          "source": "Billboard",
+          "url": "https://www.yahoo.com/news/science/articles/scientists-had-people-try-happiness-121500279.html",
+          "title": "Scientists had people try a happiness trick—something unexpected happened",
+          "source": "Yahoo News",
           "date": ""
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/Variety/status/2126888340381110486",
-          "title": "Variety post announcing Mike Love's death at 85",
+          "url": "https://x.com/nosilverv/status/2126607710431166497",
+          "title": "Viral post joking that modern smiles are fake, linking to the Archaic smile Wikipedia article (808K views on Nov 28, 2026)",
           "platform": "X"
         },
         {
-          "url": "https://x.com/RollingStone/status/2126892861442621575",
-          "title": "Rolling Stone post announcing Mike Love has died at 85",
+          "url": "https://x.com/archeohistories/status/1959120705880302057?lang=en",
+          "title": "Archaeo - Histories post reproducing the article's opening text about the archaic smile and the Kroisos Kouros",
           "platform": "X"
         },
         {
-          "url": "https://x.com/FoxNews/status/2127014784759456035",
-          "title": "Fox News post on Mike Love's death and his legacy",
+          "url": "https://x.com/Dr_TheHistories/status/1824047248423997565",
+          "title": "Dr. M.F. Khan post explaining the archaic smile in Greek sculpture",
           "platform": "X"
         },
         {
-          "url": "https://x.com/AdamZagoria/status/2127015919910064530",
-          "title": "Adam Zagoria post noting Mike Love's death and his NBA-connected family tie",
+          "url": "https://x.com/hormeze/status/1404621346877837312",
+          "title": "2021 post suggesting readers try an 'archaic smile' as a meditation tip, linking the Wikipedia article",
           "platform": "X"
         }
       ],
       "search_links": {
-        "x": "https://x.com/search?q=Deaths%20in%202026&f=live",
-        "news": "https://news.google.com/search?q=Deaths%20in%202026&hl=en"
+        "x": "https://x.com/search?q=Archaic%20smile&f=live",
+        "news": "https://news.google.com/search?q=Archaic%20smile&hl=en"
       }
     },
     {
-      "rank": 10,
-      "title": "Ansel Adams",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ansel Adams</span></span>",
-      "description": "American photographer and environmentalist (1902–1984)",
-      "extract": "Ansel Easton Adams was an American landscape photographer and environmentalist who was known for his black-and-white photographs of the American West. He helped found Group f/64, an association of photographers advocating \"pure\" photography which favored sharp focus and the use of the full tonal range of a photograph. He and Fred Archer developed a system of image-making called the Zone System, a method of achieving a desired final print through a technical understanding of how the tonal range of an image is the result of choices made in exposure, negative development, and printing.",
-      "views": 131013,
-      "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
+      "rank": 8,
+      "title": "Elizabeth Holmes",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elizabeth Holmes</span></span>",
+      "description": "American businesswoman and fraudster (born 1984)",
+      "extract": "Elizabeth Anne Holmes is an American businesswoman convicted of fraud in connection with her health technology company Theranos. Holmes founded Theranos in 2003, and its valuation soared in the early 2010s after it claimed to have revolutionized blood testing by developing methods that needed only very small volumes of blood, such as from a fingerprick. In 2015, Forbes named Holmes the youngest and wealthiest self-made female billionaire in the United States on the basis of a $9 billion valuation of Theranos. In the following year, as accusations of fraud about Theranos's claims began to surface, Forbes revised its estimate of Holmes's net worth to zero, and Fortune named her in its feature article on \"The World's 19 Most Disappointing Leaders\".",
+      "views": 146000,
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ansel_Adams_and_camera.jpg/330px-Ansel_Adams_and_camera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg/330px-Elizabeth_Holmes_2014_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 417
+        "height": 440
       },
-      "summary": "No single news event tied to November 28, 2026 has been reported, so interest is most likely driven by steady seasonal attention to Adams's work. The article has been on the most-read list since early November 2026, and a November 24 feature on his role in protecting the national parks has circulated. His name also stayed in the news through 2026 after the Ansel Adams Publishing Rights Trust publicly objected to an AI-colorized version of his photograph \"Moonrise, Hernandez, New Mexico\" sold at a New York photography fair. Late-November holiday gift-buying, when his calendars and prints are commonly sold, may also contribute, though no source confirms this.",
+      "researched_on": "2026-11-29",
+      "summary": "Interest is likely driven by the Nathan Fielder and Lance Oppenheim documentary \"You Can See Everything\" and the renewed public debate over Holmes's prison sentence, which her partner Billy Evans amplified with a Thanksgiving 2026 post on X calling for her release. Holmes is serving a reduced 11-year federal sentence for wire fraud, with a scheduled move to a halfway house in August 2027 and release set for February 2030. The film's digital release on November 24 came just before the holiday, and it has reportedly passed $100 million at the global box office. Fortune's November 29 retrospective on her 2014 cover story has added to the coverage.",
       "news": [
         {
-          "url": "https://scalarchives.com/ansel-adams-the-master-who-taught-america-to-see-its-wilderness",
-          "title": "Ansel Adams: The Master Who Taught America to See its Wilderness",
-          "source": "Scalar Archives",
-          "date": "2026-11-24"
+          "url": "https://fortune.com/2026/11/29/elizabeth-holmes-cover-story-moment-parloff-2014-you-can-see-everything-archives/",
+          "title": "Elizabeth Holmes's Fortune cover star moment",
+          "source": "Fortune",
+          "date": "2026-11-29"
         },
         {
-          "url": "https://news.bloomberglaw.com/ip-law/ansel-adams-gallery-denied-early-order-in-trade-secrets-case",
-          "title": "Ansel Adams Gallery Denied Early Order in Trade Secrets Case",
-          "source": "Bloomberg Law",
-          "date": "2026-08-03"
+          "url": "https://www.inc.com/kevin-haynes/billy-evans-wants-elizabeth-holmes-freed-plea-centers-2-people-paying-price/91443570",
+          "title": "Billy Evans Wants Elizabeth Holmes Freed. His Plea Centers on 2 People Who He Says Are Paying the Price",
+          "source": "Inc.",
+          "date": "2026-11-28"
         },
         {
-          "url": "https://hyperallergic.com/ansel-adams-trust-decries-dealers-sale-of-photo-colorized-using-ai/",
-          "title": "Ansel Adams Trust Decries Dealer's Sale of Photo Colorized Using AI",
-          "source": "Hyperallergic",
-          "date": "2026-05-26"
+          "url": "https://www.yahoo.com/news/us/articles/elizabeth-holmes-partner-met-backlash-171500662.html",
+          "title": "Elizabeth Holmes' Partner Met With Backlash After Asking 'Who Benefits?' As Kids Spend Holiday Without Her",
+          "source": "Yahoo",
+          "date": "2026-11-28"
         },
         {
-          "url": "https://petapixel.com/2026/05/25/nyc-gallery-sold-an-ai-generated-ansel-adams-photo-without-permission/",
-          "title": "NYC Gallery Sold an AI-Generated Ansel Adams Photo Without Permission",
-          "source": "PetaPixel",
-          "date": "2026-05-25"
+          "url": "https://abcnews.com/US/elizabeth-holmes-scheduled-move-halfway-house-august-2027/story?id=136698221",
+          "title": "Elizabeth Holmes scheduled to move to halfway house in August 2027",
+          "source": "ABC News",
+          "date": ""
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/cosmos4u/status/2058600679099314339",
-          "title": "Daniel Fischer (@cosmos4u) post testing an AI prompt for the colorized Moonrise and linking to the controversy",
+          "url": "https://x.com/YahooEnt/status/2104919177752387725",
+          "title": "Yahoo Entertainment post on Holmes's mysterious message on X ahead of the documentary's release",
           "platform": "X"
         },
         {
-          "url": "https://x.com/kotobakatachi/status/1987825010313228361",
-          "title": "Post by Japanese user (@kotobakatachi) praising the stillness of Adams's photographs, quoting a Nov 2025 image post",
+          "url": "https://x.com/ElizabethHolmes/status/2023517120743829912",
+          "title": "Holmes's account post with a Theranos 'weirdest demo' throwback photo that drew millions of views",
           "platform": "X"
         },
         {
-          "url": "https://x.com/photos4justice/status/1938688039741726957",
-          "title": "David Bacon (@photos4justice) post sharing a Jacobin article on Adams's political shift",
+          "url": "https://x.com/ElizabethHolmes/status/2108354278117056723",
+          "title": "Holmes's account reply to a viral website letting users explore her Theranos-era desk and devices",
           "platform": "X"
         },
         {
-          "url": "https://x.com/USPS/status/1790834762300465261",
-          "title": "U.S. Postal Service (@USPS) post announcing Ansel Adams stamps",
+          "url": "https://x.com/celestesangels/status/2113265255300190590",
+          "title": "Reaction video post from a viewer reacting to a Holmes interview clip from the documentary",
           "platform": "X"
         }
       ],
       "search_links": {
-        "x": "https://x.com/search?q=Ansel%20Adams&f=live",
-        "news": "https://news.google.com/search?q=Ansel%20Adams&hl=en"
+        "x": "https://x.com/search?q=Elizabeth%20Holmes&f=live",
+        "news": "https://news.google.com/search?q=Elizabeth%20Holmes&hl=en"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Al Jardine",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Al Jardine</span></span>",
+      "description": "American musician (born 1942)",
+      "extract": "Alan Charles Jardine is an American musician, singer, and songwriter who co-founded the Beach Boys. He is best known as the band's rhythm guitarist, harmony vocalist, and occasional lead singer on singles such as \"Help Me, Rhonda\" (1965) and \"Then I Kissed Her\" (1965).",
+      "views": 141007,
+      "url": "https://en.wikipedia.org/wiki/Al_Jardine",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/AlJardine2019.jpg/330px-AlJardine2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 466
+      },
+      "summary": "Al Jardine is being read heavily because Beach Boys co-founder Mike Love died on November 28, 2026, which made Jardine the last surviving founding member of the band. Jardine posted a brief tribute to Love on Facebook the next day, despite a long legal and personal feud between them. Coverage also highlights Jardine's own touring, with shows with his Pet Sounds Band scheduled in Florida in early December.",
+      "news": [
+        {
+          "url": "https://www.rollingstone.com/music/music-news/al-jardine-tribute-mike-love-beach-boys-1235666419/",
+          "title": "Al Jardine Pens Moving Tribute to Mike Love: 'So Long, Dear Brother'",
+          "source": "Rolling Stone",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.guitarplayer.com/music/al-jardine-sets-aside-decades-long-feud-as-he-pays-tribute-to-mike-love",
+          "title": "Al Jardine sets aside decades-long feud as he pays tribute to Mike Love",
+          "source": "Guitar Player",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.newsweek.com/entertainment/mike-love-dies-at-85-beach-boys-fans-pay-tribute-12776465",
+          "title": "Mike Love Dies at 85: Beach Boys Fans Pay Tribute",
+          "source": "Newsweek",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.tmz.com/2026/11/28/mike-love-dead/",
+          "title": "Beach Boys' Mike Love Dead at 85",
+          "source": "TMZ",
+          "date": "2026-11-28"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/consequence/status/2127054475105845267",
+          "title": "Consequence post reporting Al Jardine's tribute to Mike Love",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/TMZ/status/2126891987299099119",
+          "title": "TMZ post announcing the death of Mike Love at 85",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/FoxNews/status/2127224032407761180",
+          "title": "Fox News post on new details about Mike Love's cardiac arrest",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/RollingStone/status/2126892861442621575",
+          "title": "Rolling Stone post announcing Mike Love's death at 85",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=Al%20Jardine&f=live",
+        "news": "https://news.google.com/search?q=Al%20Jardine&hl=en"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Bronson Reed",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bronson Reed</span></span>",
+      "description": "Australian professional wrestler (1988–2026)",
+      "extract": "Jermaine Haley, better known by his ring name Bronson Reed, was an Australian professional wrestler. He was best known for his two tenures with the American professional wrestling promotion WWE from 2019 to 2021 and 2022 to 2026.",
+      "views": 133186,
+      "url": "https://en.wikipedia.org/wiki/Bronson_Reed",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bronson_Reed_2022.jpg/330px-Bronson_Reed_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 406
+      },
+      "researched_on": "2026-11-29",
+      "summary": "Bronson Reed, the Australian-born WWE wrestler whose real name was Jermaine Haley, died on November 27, 2026, at age 38, and WWE announced his death as due to medical complications. He was last seen on screen at WWE Crown Jewel on November 7 in Riyadh, where he reportedly suffered broken ribs and a lacerated kidney, though WWE did not say whether his death was related to those injuries. Tributes from WWE, AEW, TNA and many wrestlers followed on social media, and WWE held a ten-bell salute at Survivor Series: WarGames.",
+      "news": [
+        {
+          "url": "https://www.itv.com/news/2026-11-28/wwe-star-bronson-reed-died-of-medical-complications-aged-38",
+          "title": "WWE star Bronson Reed dies of medical complications aged 38",
+          "source": "ITV",
+          "date": "2026-11-28"
+        },
+        {
+          "url": "https://www.espn.com/wwe/story/_/id/50617477/wwe-star-jermaine-haley-known-ring-bronson-reed-dies-38",
+          "title": "WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38",
+          "source": "ESPN",
+          "date": "2026-11-27"
+        },
+        {
+          "url": "https://edition.cnn.com/2026/11/27/sport/bronson-reed-wwe-dies",
+          "title": "WWE star Bronson Reed dies at 38 due to 'medical complications'",
+          "source": "CNN",
+          "date": "2026-11-27"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/bronson-reed-dead-jermaine-haley-wwe-wrestler-1236959879/",
+          "title": "Bronson Reed Dead: WWE Wrestler Jermaine Haley Was 38",
+          "source": "Variety",
+          "date": "2026-11-27"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/WWE/status/2126469293093314656",
+          "title": "WWE's official announcement of Jermaine Haley's death, known to fans as Bronson Reed",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/WWE/status/2126815331003871281",
+          "title": "WWE post on Michael Cole's emotional tribute and 10-bell salute at Survivor Series: WarGames",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/ThisIsTNA/status/2126489925574967606",
+          "title": "TNA Wrestling's post mourning Jermaine 'Bronson Reed' Haley, who competed there as JONAH",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/nwa/status/2126486292108296487",
+          "title": "NWA's post remembering Jermaine Haley, known to fans as Bronson Reed",
+          "platform": "X"
+        }
+      ],
+      "search_links": {
+        "x": "https://x.com/search?q=Bronson%20Reed&f=live",
+        "news": "https://news.google.com/search?q=Bronson%20Reed&hl=en"
       }
     }
   ]

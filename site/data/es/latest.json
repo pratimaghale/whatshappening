@@ -1,491 +1,23 @@
 {
   "lang": "es",
-  "date": "2026-11-29",
-  "views_date": "2026-11-28",
-  "generated_at": "2026-11-29T17:39:04-08:00",
+  "date": "2026-11-30",
+  "views_date": "2026-11-29",
+  "generated_at": "2026-11-30T13:46:31-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Copa Libertadores de América",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Libertadores de América</span></span>",
-      "description": "campeonato sudamericano de fútbol a nivel de clubes",
-      "extract": "La Copa Libertadores de América, denominada oficialmente Conmebol Libertadores desde 2017, y llamada simplemente Copa Libertadores, es el máximo torneo internacional oficial de fútbol a nivel de clubes organizado por la Confederación Sudamericana de Fútbol, creado en 1960 bajo la denominación de Copa de Campeones de América. En 1965 el torneo adoptó el nombre «Libertadores» en honor a los líderes de las guerras de independencia hispanoamericanas y brasileña de América del Sur. Es uno de los más prestigiosos torneos en el mundo y la más prestigiosa competición a nivel de clubes de fútbol en América.",
-      "views": 48686,
-      "url": "https://es.wikipedia.org/wiki/Copa_Libertadores_de_Am%C3%A9rica",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/328-3287452_copa-libertadores-primer-trofeo-hd-png-download.png/330px-328-3287452_copa-libertadores-primer-trofeo-hd-png-download.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 793
-      },
-      "summary": "La final de la Copa Libertadores 2026, disputada el 28 de noviembre en Montevideo, explica el interés: Palmeiras derrotó 1-0 a Estudiantes de La Plata y conquistó su cuarto título continental. El único gol llegó de Ramón Sosa en el minuto 52, y el triunfo iguala a Flamengo como el club brasileño con más coronas en la competición. Además, la victoria prolonga a ocho los títulos consecutivos de clubes brasileños, un dato que sigue generando debate entre los aficionados sudamericanos.",
-      "news": [
-        {
-          "url": "https://www.lanacion.com.ar/deportes/futbol/a-que-hora-juega-hoy-estudiantes-vs-palmeiras-y-por-donde-se-puede-ver-en-vivo-nid28112026/",
-          "title": "Resultado de Estudiantes vs. Palmeiras: quién ganó la final de la Copa Libertadores 2026",
-          "source": "La Nación",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.telemundo.com/deportes/deportes-noticias/palmeiras-es-campeon-de-la-copa-libertadores-2026-tras-vencer-a-estudi-rcna611720",
-          "title": "Palmeiras es campeón de la Copa Libertadores 2026 tras vencer a Estudiantes con gol de Ramón Sosa",
-          "source": "Telemundo",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.elnacional.com/2026/11/palmeiras-conquista-la-libertadores-y-cambia-el-orden-historico-del-futbol-sudamericano/",
-          "title": "Palmeiras conquista la Libertadores y cambia el orden histórico del fútbol sudamericano",
-          "source": "El Nacional",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://espndeportes.espn.com/futbol/copa-libertadores/nota/_/id/17574285/estudiantes-de-la-plata-vs-palmeiras-final-copa-libertadores-tv-en-vivo",
-          "title": "¡Palmeiras campeón de la Libertadores! Con gol de Ramón Sosa, venció en la gran final a Estudiantes",
-          "source": "ESPN Deportes",
-          "date": ""
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/Libertadores/status/2126799549519839636",
-          "title": "CONMEBOL Libertadores anuncia el título de Palmeiras: \"¡LA CUARTA!\"",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/diario_libero/status/2126791927819374969",
-          "title": "Líbero destaca el gol de Ramón Sosa que dio el 1-0 a Palmeiras en la final",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/ESPNmx/status/2126789277786755254",
-          "title": "ESPN México anuncia el gol de Ramón Sosa durante la final en vivo",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/brfootball/status/2126811608890634468",
-          "title": "B/R Football resalta el cuarto título de Palmeiras y la racha brasileña de ocho años",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Copa%20Libertadores%20de%20Am%C3%A9rica&f=live",
-        "news": "https://news.google.com/search?q=Copa%20Libertadores%20de%20Am%C3%A9rica&hl=es"
-      }
-    },
-    {
-      "rank": 2,
-      "title": "Bronson Reed",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bronson Reed</span></span>",
-      "description": "luchador profesional australiano",
-      "extract": "Jermaine Haley fue un luchador profesional australiano. Trabajó para la empresa estadounidense WWE, donde se presentaba en la marca Raw bajo el nombre de Bronson Reed. También trabajó para Pro Wrestling Noah, donde fue parte de The Mighty Don't Kneel.",
-      "views": 47694,
-      "url": "https://es.wikipedia.org/wiki/Bronson_Reed",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bronson_Reed_2022.jpg/330px-Bronson_Reed_2022.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 406
-      },
-      "summary": "El interés se debe a la muerte del luchador australiano Jermaine Haley, conocido en la WWE como Bronson Reed, anunciada por la empresa el 27 de noviembre de 2026 a los 38 años. La WWE atribuyó el fallecimiento a complicaciones médicas, sin ofrecer más detalles. Haley había sufrido lesiones en Crown Jewel, en Arabia Saudita, el 7 de noviembre, aunque no hay una confirmación oficial de que estén relacionadas con su muerte. Las muestras de duelo de compañeros y aficionados en redes sociales han mantenido la atención sobre su figura.",
-      "news": [
-        {
-          "url": "https://es-us.noticias.yahoo.com/deportes/muri%C3%B3-bronson-reed-estrella-lucha-161015499.html",
-          "title": "Murió Bronson Reed, estrella de la lucha libre profesional, a los 38 años",
-          "source": "Yahoo Noticias (La Nación)",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.infobae.com/estados-unidos/2026/11/28/murio-el-luchador-bronson-reed-a-los-38-anos-wwe-confirmo-su-muerte-por-complicaciones-medicas/",
-          "title": "Murió Bronson Reed, luchador de la WWE, a los 38 años (Infobae)",
-          "source": "Infobae",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.elfinanciero.com.mx/deportes/2026/11/27/muere-bronson-reed-luchador-de-la-wwe-a-los-38-anos/",
-          "title": "Muere Bronson Reed, luchador de la WWE, a los 38 años",
-          "source": "El Financiero",
-          "date": "2026-11-27"
-        },
-        {
-          "url": "https://www.biobiochile.cl/noticias/deportes/mas-deportes/2026/11/27/muere-bronson-reed-luchador-de-wwe-a-los-38-anos.shtml",
-          "title": "Muere Bronson Reed, luchador de WWE, a los 38 años",
-          "source": "BioBioChile",
-          "date": "2026-11-27"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/WWE/status/2126469293093314656",
-          "title": "WWE anuncia oficialmente el fallecimiento de Jermaine Haley, conocido como Bronson Reed",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/nypost/status/2126545603719012795",
-          "title": "New York Post comparte las muestras de condolencias de la lucha libre tras la muerte de Bronson Reed",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Fightful/status/2126736428495204545",
-          "title": "Fightful informa del homenaje de Maxxine Dupri a Bronson Reed",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/AustinCreedWins/status/2126494592132399548",
-          "title": "Austin Creed despide a Bronson Reed como \"el Kaiju\"",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Bronson%20Reed&f=live",
-        "news": "https://news.google.com/search?q=Bronson%20Reed&hl=es"
-      }
-    },
-    {
-      "rank": 3,
-      "title": "Ada Colau",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ada Colau</span></span>",
-      "description": "política española",
-      "extract": "Ada Colau Ballano es una activista social y política progresista española. Fue alcaldesa de Barcelona entre 2015 y 2023, convirtiéndose en la primera mujer en ocupar el cargo.",
-      "views": 34369,
-      "url": "https://es.wikipedia.org/wiki/Ada_Colau",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ada-Colau-Encuentro-2024.jpg/330px-Ada-Colau-Encuentro-2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 359
-      },
-      "summary": "Ada Colau es muy consultada porque encabezó la candidatura de Frente Amplio en las elecciones generales del 29 de noviembre de 2026, la víspera de la fecha en que se disparó el interés. Tras la votación, la coalición quedó muy por debajo de su objetivo electoral y Colau criticó la estrategia del PSOE y pidió unir a la izquierda. Antes de la jornada, la atención se centró en su perfil como exalcaldesa de Barcelona y en su campaña en redes sociales.",
-      "news": [
-        {
-          "url": "https://www.pressdigital.es/articulo/politica/2026-11-30/6114112-colau-critica-estrategia-sanchez-llama-toda-izquierda-unirse-armar-alternativa-ilusionante",
-          "title": "Colau critica la estrategia de Sánchez y llama a toda izquierda a unirse para armar una alternativa \"ilusionante\"",
-          "source": "Pressdigital",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.cope.es/programas/herrera-en-cope/noticias/frente-amplio-ada-colau-consigue-10-parlamentarios-mitad-obtuvo-sumar-2023-damnificadas-claras-noche-20261130_3484665.html",
-          "title": "El Frente Amplio de Ada Colau consigue 10 parlamentarios, menos de la mitad de los que obtuvo Sumar en 2023",
-          "source": "COPE",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.noticiasdenavarra.com/elecciones-generales/2026/11/29/elecciones-generales-navarra-directo-apertura-11806716.html",
-          "title": "Así te hemos contado la jornada electoral del 29N",
-          "source": "Noticias de Navarra",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.france24.com/es/europa/20261127-qui%C3%A9n-es-ada-colau-de-la-alcald%C3%ADa-de-barcelona-al-intento-de-reagrupar-a-la-izquierda-espa%C3%B1ola",
-          "title": "¿Quién es Ada Colau? De la alcaldía de Barcelona al intento de reagrupar a la izquierda española",
-          "source": "France 24",
-          "date": "2026-11-27"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/AdaColau/status/2124935742518444426",
-          "title": "Publicación de Colau a una semana de las elecciones pidiendo a sus seguidores que movilicen a su entorno para que Frente Amplio supere el 10 %",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/AdaColau/status/2126106142560629236",
-          "title": "Publicación de Colau del 27 de noviembre con un vídeo de Bad Bunny, cuyas respuestas criticaron su postura sobre el machismo",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/AdaColau/status/2112497616365969531",
-          "title": "Publicación de Colau del 19 de octubre aceptando participar en un debate con candidatos, con respuestas de usuarios sobre su presencia en la campaña",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/AdaColau/status/1381330340590055430",
-          "title": "Publicación antigua de Colau de 2021 anunciando que dejaba Twitter de forma indefinida, con respuestas de seguidores",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Ada%20Colau&f=live",
-        "news": "https://news.google.com/search?q=Ada%20Colau&hl=es"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "Ramón Sosa",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ramón Sosa</span></span>",
-      "description": "futbolista paraguayo",
-      "extract": "Ramón Sosa Acosta es un futbolista paraguayo. Juega como extremo en la Sociedade Esportiva Palmeiras del Campeonato Brasileño de Serie A. Es internacional con la selección de fútbol de Paraguay desde 2022.",
-      "views": 29419,
-      "url": "https://es.wikipedia.org/wiki/Ram%C3%B3n_Sosa",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Ramon_Sosa_France_v_Paraguay_4_July_2026-049_%28cropped%29.jpg/330px-Ramon_Sosa_France_v_Paraguay_4_July_2026-049_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 413
-      },
-      "summary": "Ramón Sosa es noticia tras marcar el único gol con el que Palmeiras venció 1-0 a Estudiantes en la final de la Copa Libertadores 2026, disputada el 28 de noviembre en Montevideo. El delantero paraguayo fue una sorpresa en el once inicial, fue elegido mejor jugador del partido y su tanto dio al club su cuarto título continental. Medios paraguayos destacaron que es el primer compatriota en marcar en una final del torneo desde hace más de doce años.",
-      "news": [
-        {
-          "url": "https://www.lanacion.com.ar/deportes/futbol/ramon-sosa-el-heroe-improbable-con-pasado-en-gimnasia-que-hizo-campeon-de-america-a-palmeiras-ante-nid29112026/",
-          "title": "Ramón Sosa, el \"héroe improbable\" con pasado en Gimnasia que hizo campeón de América a Palmeiras ante Estudiantes",
-          "source": "La Nación",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.rdn.com.py/2026/11/29/palmeiras-gana-la-copa-libertadores-con-gol-de-ramon-sosa",
-          "title": "Palmeiras gana la Copa Libertadores con gol de Ramón Sosa",
-          "source": "RDN",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.vssports.com.py/versus/2026/11/28/ramon-sosa-corto-una-sequia-de-mas-de-12-anos",
-          "title": "Ramón Sosa cortó una sequía de más de 12 años",
-          "source": "Versus",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://espndeportes.espn.com/futbol/copa-libertadores/nota/_/id/17574285/estudiantes-de-la-plata-vs-palmeiras-final-copa-libertadores-tv-en-vivo",
-          "title": "¡Palmeiras campeón de la Libertadores! Con gol de Ramón Sosa, venció en la gran final a Estudiantes",
-          "source": "ESPN Deportes",
-          "date": "2026-11-28"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/futebol_info/status/2126788732502286767",
-          "title": "Planeta do Futebol (@futebol_info) publica el gol de Ramón Sosa en la final de la Libertadores, con video de TV Globo",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/LibertadoresBR/status/2126800125968179592",
-          "title": "CONMEBOL Libertadores (@LibertadoresBR) felicita a Ramón Sosa por el gol del tetra de Palmeiras",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/geglobo/status/2126811802537271311",
-          "title": "ge (@geglobo) anuncia que Ramón Sosa fue elegido mejor jugador de la final de la Libertadores 2026",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Libertadores/status/2126799549519839636",
-          "title": "CONMEBOL Libertadores (@Libertadores) celebra el cuarto título de Palmeiras con Ramón Sosa como protagonista",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Ram%C3%B3n%20Sosa&f=live",
-        "news": "https://news.google.com/search?q=Ram%C3%B3n%20Sosa&hl=es"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "Sociedade Esportiva Palmeiras",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sociedade Esportiva Palmeiras</span></span>",
-      "description": "club deportivo brasileño",
-      "extract": "La Sociedade Esportiva Palmeiras es un club polideportivo brasileño del distrito de Perdizes de la ciudad de São Paulo, capital del estado homónimo. Fue fundado por inmigrantes italianos el 26 de agosto de 1914, como Palestra Italia, pero su nombre fue cambiado al actual el 14 de septiembre de 1942 por razones políticas. Sus colores, presentes en el escudo y la bandera oficiales, son el verde y el blanco. Actualmente disputa el Campeonato Brasileño de Serie A, siendo el máximo ganador con 12 títulos.",
-      "views": 28963,
-      "url": "https://es.wikipedia.org/wiki/Sociedade_Esportiva_Palmeiras",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Sociedade_Esportiva_Palmeiras_logo_%281_red_star%29.svg/langes-330px-Sociedade_Esportiva_Palmeiras_logo_%281_red_star%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 386
-      },
-      "summary": "El interés por el artículo se explica por la reciente conquista de la Copa Libertadores 2026: el Palmeiras venció 1-0 al Estudiantes de La Plata en la final del 28 de noviembre en Montevideo, para lograr su cuarto título continental. El gol del triunfo lo marcó el paraguayo Ramón Sosa a los seis minutos de la segunda parte, tras una alineación sorpresa del técnico Abel Ferreira. Con este título, el club iguala al Flamengo como el brasileño con más conquistas de la competición, y el campeonato se suma a la celebración de la hinchada en São Paulo y a la clasificación del equipo al Mundial de Clubes de Catar.",
-      "news": [
-        {
-          "url": "https://www.telemundo.com/deportes/deportes-noticias/palmeiras-es-campeon-de-la-copa-libertadores-2026-tras-vencer-a-estudi-rcna611720",
-          "title": "Palmeiras es campeón de la Copa Libertadores 2026 tras vencer a Estudiantes con gol de Ramón Sosa",
-          "source": "Telemundo",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://es-us.noticias.yahoo.com/palmeiras-campe%C3%B3n-copa-libertadores-2026-225916709.html",
-          "title": "Palmeiras es campeón de la Copa Libertadores 2026 tras vencer 1-0 a Estudiantes",
-          "source": "Yahoo Noticias",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://espndeportes.espn.com/futbol/copa-libertadores/nota/_/id/17574285/estudiantes-de-la-plata-vs-palmeiras-final-copa-libertadores-tv-en-vivo",
-          "title": "¡Palmeiras campeón de la Libertadores! Con gol de Ramón Sosa, venció en la gran final a Estudiantes",
-          "source": "ESPN Deportes",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://iusport.com/art/152687/el-palmeiras-brasileno-campeon-de-la-copa-libertadores-tras-vencer-al-estudiantes",
-          "title": "El Palmeiras brasileño, campeón de la Copa Libertadores tras vencer al Estudiantes",
-          "source": "iusport (EP)",
-          "date": "2026-11-29"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/LibertadoresBR/status/2126799584320004594",
-          "title": "CONMEBOL Libertadores celebra el cuarto título del Palmeiras con la etiqueta #GloriaEterna",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/LibertadoresBR/status/2126800608166396342",
-          "title": "CONMEBOL Libertadores presenta al Palmeiras como nuevo tetracampeón de la competición",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/futebol_info/status/2126799517895004185",
-          "title": "Planeta do Futebol publica el final del partido Palmeiras 1x0 Estudiantes con el anuncio del tetracampeonato",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Palmeiras/status/2126884412931600757",
-          "title": "El perfil oficial del SE Palmeiras celebra el título con el mensaje \"TETRACAMPEÃO\" y el hashtag #Améric4Verde",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Sociedade%20Esportiva%20Palmeiras&f=live",
-        "news": "https://news.google.com/search?q=Sociedade%20Esportiva%20Palmeiras&hl=es"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Quique Sánchez Flores",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Quique Sánchez Flores</span></span>",
-      "description": "futbolista y entrenador de futbol español",
-      "extract": "Enrique Sánchez Flores, conocido como Quique Flores o simplemente Quique, es un exfutbolista y entrenador español. Actualmente dirige al Deportivo Alavés de la Primera División de España.",
-      "views": 28012,
-      "url": "https://es.wikipedia.org/wiki/Quique_S%C3%A1nchez_Flores",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/150714_Quique_Flores_%28cropped%29.jpg/330px-150714_Quique_Flores_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 480
-      },
-      "summary": "Quique Sánchez Flores es el entrenador del Deportivo Alavés, que venció 2-1 al Real Madrid en el Santiago Bernabéu el sábado 28 de noviembre de 2026, durante la jornada 14 de LaLiga, un resultado que el Madrid no esperaba. Los goles fueron de Toni Martínez y Ángel Pérez, y Mbappé marcó el descuento; además, Jude Bellingham fue expulsado y el triunfo cortó la racha de diez victorias seguidas del equipo blanco. El interés llega también por la notoriedad mediática que rodea al técnico tras la ruptura con la actriz Blanca Romero, cuyas declaraciones en televisión se comentaron mucho en esos mismos días.",
-      "news": [
-        {
-          "url": "https://www.actualidad.es/deportes/2026/11/29/alaves-gana-1-2-al-real-madrid-en-el-bernabeu/",
-          "title": "Alavés gana 1-2 al Real Madrid en el Bernabéu",
-          "source": "Actualidad.es",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.gasteizhoy.com/alaves-gana-realmadrid-laliga-2026/",
-          "title": "El Alavés conquista el Bernabéu en una noche Gloriosa",
-          "source": "Gasteizhoy",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.infobae.com/espana/agencias/2026/11/28/1-2-el-alaves-asalta-el-bernabeu-y-frena-al-real-madrid/",
-          "title": "1-2. El Alavés asalta el Bernabéu y frena al Real Madrid",
-          "source": "Infobae (EFE)",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17574636/real-madrid-vs-alaves-la-liga-2026-2027-fecha-14-tv-en-vivo",
-          "title": "Alavés logró la hazaña y venció a Real Madrid en el Bernabéu",
-          "source": "ESPN",
-          "date": "2026-11-28"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/MadridSports_/status/2126797986130727390",
-          "title": "Madrid Sports: resultado final Real Madrid 1-2 Alavés, primera derrota del Madrid en el Bernabéu esta temporada",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/futbolarena/status/2126795385746153591",
-          "title": "FutbolArena: resumen del minuto 88, penalti anulado y segunda amarilla a Bellingham",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/MisterChiping/status/2126799327741812912",
-          "title": "MisterChip: Quique Sánchez Flores gana en el Bernabéu como entrenador por segunda vez en 11 visitas a Real Madrid",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/SC_ESPN/status/2126796413094826218",
-          "title": "SportsCenter ESPN: doble amarilla por simular y expulsión de Bellingham",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Quique%20S%C3%A1nchez%20Flores&f=live",
-        "news": "https://news.google.com/search?q=Quique%20S%C3%A1nchez%20Flores&hl=es"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Marc Márquez",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Marc Márquez</span></span>",
-      "description": "piloto de motociclismo español",
-      "extract": "Marc Márquez Alentà es un expiloto de motociclismo español. Ha ganado diez Campeonatos del Mundo de Motociclismo en tres categorías diferentes: 125cc (2010), Moto2 (2012), y ocho veces en MotoGP. También fue subcampeón de Moto2 en 2011 y tercero de MotoGP en 2015 y 2024. Entre 2013 y 2023 fue piloto del equipo Repsol Honda, con el que acumuló 59 victorias y 101 podios en 169 Grandes Premios, siendo el piloto más laureado de la marca. En 2024 compitió con el equipo Gresini Racing, junto a su hermano Álex Márquez. En 2025 se incorporó al equipo oficial de Ducati, con el que se proclamó campeón del mundo en dos temporadas, hasta su retirada en 2026.",
-      "views": 27117,
-      "url": "https://es.wikipedia.org/wiki/Marc_M%C3%A1rquez",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Marc_Marquez_at_the_2026_Spanish_Grand_Prix_%28cropped%29.jpg/330px-Marc_Marquez_at_the_2026_Spanish_Grand_Prix_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 458
-      },
-      "summary": "Marc Márquez está muy consultado porque anunció por sorpresa el 27 de noviembre de 2026 que se retira de MotoGP, tras su octavo título mundial en la categoría reina. El interés se mantiene porque el domingo 29 de noviembre disputó en Cheste (Valencia) su última carrera, en la que terminó segundo.",
-      "news": [
-        {
-          "url": "https://www.eurosport.es/motociclismo/gran-premio-de-valencia/2026/marc-marquez-resultado-ultima-carrera-victoria-ganador-clasificacion-mundial-despedida-adios-hoy_sto23359939/story.shtml",
-          "title": "Marc Márquez se despide con un segundo puesto en el Gran Premio de Valencia de MotoGP 2026",
-          "source": "Eurosport",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.que.es/2026/11/29/retirada-marc-marquez-motogp/",
-          "title": "Marc Márquez confirma que su retirada no tiene vuelta atrás: «Se lo prometí a mi abuelo»",
-          "source": "Que.es",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.motorpoint.com/movil/noticia/14600/actualidad/el-ultimo-baile-de-marc-marquez-en-motogp-segundo-en-valencia-y-una-despedida-para-la-historia.html",
-          "title": "El último baile de Marc Márquez en MotoGP: segundo en Valencia y una despedida para la historia",
-          "source": "Motorpoint",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.motogp.com/es/news/2026/11/27/marc-marquez-anuncia-su-retirada-de-motogp/1268528",
-          "title": "Marc Márquez anuncia su retirada de MotoGP",
-          "source": "MotoGP.com",
-          "date": "2026-11-27"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/partidazocope/status/2126252034869637388",
-          "title": "El Partidazo de COPE: anuncio de la retirada de Marc Márquez con la frase de su última carrera en MotoGP",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Nachez98/status/2126257392610648421",
-          "title": "Nachez: la grada de Valencia emocionada al enterarse de la retirada de Márquez en directo",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/MotoGP/status/2126253837455593840",
-          "title": "MotoGP: publicación oficial de agradecimiento por la retirada de Marc Márquez",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/matoxley/status/2126250675147354534",
-          "title": "Mat Oxley: reacción al anuncio de la retirada de Marc Márquez tras el GP de Valencia",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Marc%20M%C3%A1rquez&f=live",
-        "news": "https://news.google.com/search?q=Marc%20M%C3%A1rquez&hl=es"
-      }
-    },
-    {
-      "rank": 8,
       "title": "Elecciones generales de España de 2026",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de 2026</span></span>",
       "description": "elecciones generales en España",
       "extract": "El domingo 29 de noviembre de 2026 se celebraron elecciones generales en España. Fueron las decimoséptimas elecciones democráticas y las sextas con Felipe VI como rey de España. Son conocidas también por el numerónimo 29-N.",
-      "views": 25720,
+      "views": 213882,
       "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2026_Spanish_general_election_map.svg/langes-330px-2026_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
         "height": 239
       },
+      "researched_on": "2026-11-29",
       "summary": "El artículo es muy consultado porque las elecciones generales se celebraron el domingo 29 de noviembre de 2026 y el PP de Alberto Núñez Feijóo ganó con 132 escaños, mientras Vox subió a 52 y ambos partidos suman mayoría absoluta. Las visitas del 28 de noviembre corresponden a la víspera de la jornada, cuando estaba en marcha la campaña de unos comicios adelantados que Pedro Sánchez convocó el 5 de octubre. El PSOE quedó segundo con 116 escaños, y Sánchez reconoció la derrota y llamó a Feijóo para felicitarle. Según el escrutinio provisional, algunas cifras varían ligeramente entre medios (por ejemplo, 132 o 133 escaños para el PP).",
       "news": [
         {
@@ -541,116 +73,607 @@
       }
     },
     {
-      "rank": 9,
-      "title": "Blanca Romero",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Blanca Romero</span></span>",
-      "description": "modelo española",
-      "extract": "Blanca Romero Ezama es una actriz y modelo española con ascendencia peruana y gitana.",
-      "views": 24219,
-      "url": "https://es.wikipedia.org/wiki/Blanca_Romero",
+      "rank": 2,
+      "title": "Alberto Núñez Feijóo",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Núñez Feijóo</span></span>",
+      "description": "político español",
+      "extract": "Alberto Núñez Feijóo es un político y funcionario español, actual presidente del Partido Popular desde 2022. Con anterioridad, fue presidente de la Junta de Galicia desde 2009 hasta 2022 y senador en las Cortes Generales por designación del Parlamento de Galicia, entre 2022 y 2023.",
+      "views": 127763,
+      "url": "https://es.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Goyas_2024_-_Blanca_Romero_%28cropped%29.jpg/330px-Goyas_2024_-_Blanca_Romero_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg/330px-ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 386
+        "height": 495
       },
-      "summary": "Blanca Romero está en el centro de la atención por su entrevista en el programa '¡De Viernes!' del 27 de noviembre de 2026, en la que habló por primera vez de su ruptura con el entrenador Quique Sánchez Flores. Según sus declaraciones, descubrió que él mantenía conversaciones con otras mujeres y negó que los celos fueran el motivo, aunque no descartó una reconciliación. El interés se explica además por el seguimiento mediático de la pareja, que se había hecho pública a finales de 2025, y por la polémica que generaron sus palabras en redes sociales.",
+      "summary": "Alberto Núñez Feijóo está en el centro de la atención porque su Partido Popular ganó las elecciones generales del 29 de noviembre de 2026 y, sumado a Vox, alcanza mayoría absoluta para gobernar. El PP obtuvo 132 escaños frente a los 116 del PSOE, y Pedro Sánchez llamó a Feijóo para felicitarle antes de anunciar su dimisión como secretario general del PSOE el lunes 30 de noviembre. Feijóo todavía debe ser investido presidente del Gobierno, un trámite que se espera en las próximas semanas.",
       "news": [
         {
-          "url": "https://www.que.es/2026/11/29/blanca-romero-quique-sanchez-flores-celos/",
-          "title": "Blanca Romero suelta un dardo a Quique Sánchez Flores y confiesa los celos que marcaron su relación",
-          "source": "Que.es",
+          "url": "https://theobjective.com/espana/politica/2026-11-30/pp-sanchez-dimision/",
+          "title": "Feijóo, sobre la dimisión de Sánchez: «Solo cabe el respeto. Se acabaron los muros»",
+          "source": "The Objective",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/pp-felicita-dimision-pedro-sanchez-feijoo-pide-respeto-espana-pasa-pagina_1_13705071.html",
+          "title": "El PP se felicita por la dimisión de Pedro Sánchez mientras Feijóo pide «respeto»: «España pasa página»",
+          "source": "elDiario.es",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://elprogreso.es/elecciones-generales-29n/feijoo-logra-victoria-29n-podra-gobernar-sumar-mayoria-absoluta-abascal/202611300135202017531.html",
+          "title": "Feijóo logra la victoria este 29N y podrá gobernar al sumar mayoría absoluta con Abascal",
+          "source": "El Progreso",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://cnnespanol.cnn.com/2026/11/29/espana/live-news/elecciones-en-vivo-sanchez-feijoo-abascal-colau-resultados-orix",
+          "title": "Resumen de noticias de las elecciones generales de España 2026 del 29 de noviembre",
+          "source": "CNN en Español",
+          "date": "2026-11-29"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/ppopular/status/2127147031387165090",
+          "title": "Cuenta oficial del PP en X celebrando la victoria electoral y la futura presidencia de Feijóo",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/ManuelVarelaH/status/2127138692867428422",
+          "title": "Usuario que anticipa que Feijóo será presidente del Gobierno y Abascal vicepresidente",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/ladataec/status/2127164580279230525",
+          "title": "Publicación con la etiqueta de tendencia sobre Feijóo asumiendo la presidencia del Gobierno",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/NunezFeijoo/status/2123862945021272198",
+          "title": "Mensaje de Feijóo en X tras el debate electoral, pidiendo ganar las elecciones del 29N",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=Alberto%20N%C3%BA%C3%B1ez%20Feij%C3%B3o&f=live",
+        "news": "https://news.google.com/search?q=Alberto%20N%C3%BA%C3%B1ez%20Feij%C3%B3o&hl=es"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Elecciones generales de España de 2023",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de 2023</span></span>",
+      "description": "elecciones generales en España",
+      "extract": "El domingo 23 de julio de 2023 se celebraron elecciones generales en España. Fueron las decimosextas elecciones generales democráticas, las quintas con Felipe VI como rey y las primeras celebradas en un mes de julio. Son también conocidas con el numerónimo 23-J. Tras estas elecciones, comenzó el 17 de agosto la xv legislatura. Con base en los resultados obtenidos, en noviembre de 2023 el Congreso de los Diputados nombró presidente del Gobierno a Pedro Sánchez, el cual formó su tercer Gobierno consecutivo con el apoyo de una coalición.",
+      "views": 123972,
+      "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2023",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2023_Spanish_general_election_map.svg/langes-330px-2023_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 239
+      },
+      "summary": "El interés se debe a las elecciones generales anticipadas del 29 de noviembre de 2026, que ganó el PP y que, junto a Vox, le dan mayoría absoluta, lo que lleva a comparar los resultados con los comicios de 2023. Sánchez convocó estas elecciones el 5 de octubre tras el fracaso de decretos de vivienda en el Congreso, y el 30 de noviembre anunció su dimisión como secretario general del PSOE. Según el escrutinio publicado, PP y Vox suman unos 184 a 186 escaños frente a los 176 necesarios, mientras el PSOE baja a unos 115 a 117; las cifras varían ligeramente según el recuento consultado.",
+      "news": [
+        {
+          "url": "https://www.infobae.com/espana/2026/11/30/pedro-sanchez-dimite-deja-su-cargo-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29n/",
+          "title": "Pedro Sánchez dimite tras la derrota electoral del 29-N: deja su cargo como secretario general del PSOE y no recogerá su acta como diputado",
+          "source": "Infobae",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://eldiario.com/2026/11/30/dimision-pedro-sanchez/",
+          "title": "Pedro Sánchez dimite como secretario general del PSOE tras derrota electoral",
+          "source": "eldiario.com",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://diariodeavisos.elespanol.com/2026/11/partido-popular-y-vox-logran-la-mayoria-absoluta-en-el-29-n/",
+          "title": "Partido Popular y Vox logran la mayoría absoluta en el 29-N",
+          "source": "Diario de Avisos",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://cnnespanol.cnn.com/2026/11/29/espana/live-news/elecciones-en-vivo-sanchez-feijoo-abascal-colau-resultados-orix",
+          "title": "Resumen de noticias de las elecciones generales de España 2026 del 29 de noviembre",
+          "source": "CNN en Español",
+          "date": "2026-11-29"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/sdpnoticias/status/2127223044338778327",
+          "title": "Cuenta de SDP Noticias que recoge la celebración de Feijóo por la victoria del PP y su promesa de gobernar para todos",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/antena3com/status/2127152372182843437",
+          "title": "Post de Antena 3 anunciando que el PP gana las elecciones generales y que Feijóo podrá gobernar con el apoyo de Vox",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/el_pais/status/2127349409612493307",
+          "title": "Publicación de El País sobre la dimisión de Pedro Sánchez y la llegada de una gestora al frente del PSOE",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/EFEnoticias/status/2127188232127266824",
+          "title": "Publicación de EFE Noticias sobre Feijóo felicitando a Santiago Abascal por los resultados de Vox",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=Elecciones%20generales%20de%20Espa%C3%B1a%20de%202023&f=live",
+        "news": "https://news.google.com/search?q=Elecciones%20generales%20de%20Espa%C3%B1a%20de%202023&hl=es"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Frente Amplio (España)",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Frente Amplio (España)</span></span>",
+      "description": "coalición electoral en España",
+      "extract": "Frente Amplio (FA) es una coalición electoral española de izquierdas formada para concurrir a las elecciones generales del 29 de noviembre de 2026. Su candidata a la presidencia del Gobierno es Ada Colau.",
+      "views": 88173,
+      "url": "https://es.wikipedia.org/wiki/Frente_Amplio_(Espa%C3%B1a)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Frente_AMPLIO.svg/langes-330px-Frente_AMPLIO.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 114
+      },
+      "summary": "Frente Amplio aparece entre los artículos más consultados porque la coalición encabezada por Ada Colau se presentó a las elecciones generales del 29 de noviembre de 2026, y sus resultados se conocieron esa misma noche. La coalición logró unos diez diputados con cerca del 5 % de los votos, muy por debajo del objetivo del 10 % que se había marcado. Colau reconoció el retroceso, atribuyó parte del resultado al voto útil del PSOE y pidió a las fuerzas de izquierda que trabajen juntas.",
+      "news": [
+        {
+          "url": "https://www.noticiasdealava.eus/politica/2026/11/30/frente-amplio-hunde-obtiene-peor-11809810.html",
+          "title": "Frente Amplio se hunde y obtiene el peor resultado de la izquierda alternativa en 15 años",
+          "source": "Noticias de Álava",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.cope.es/programas/herrera-en-cope/noticias/frente-amplio-ada-colau-consigue-10-parlamentarios-mitad-obtuvo-sumar-2023-damnificadas-claras-noche-20261130_3484665.html",
+          "title": "El Frente Amplio de Ada Colau consigue 10 parlamentarios, menos de la mitad de los que obtuvo Sumar en 2023",
+          "source": "COPE",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://theobjective.com/galerias/espana/politica/2026-11-30/diputados-frente-amplio-elecciones/",
+          "title": "Así se reparten los diez escaños de Frente Amplio tras las elecciones del 29-N",
+          "source": "The Objective",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://metropoliabierta.elespanol.com/gran-barcelona/20261129/colau-estrella-catalunya-certifica-fracaso-frente-amplio/1003742816224_0.html",
+          "title": "Colau se estrella en Catalunya y certifica el fracaso de Frente Amplio",
+          "source": "El Español",
+          "date": "2026-11-29"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/rtvenoticias/status/2109707138155020466",
+          "title": "Anuncio de RTVE Noticias de que Ada Colau será la candidata de Frente Amplio para el 29N",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/abc_es/status/2126942957890937100",
+          "title": "ABC.es comparte el programa electoral de Ada Colau con Frente Amplio para el 29N",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/AdaColau/status/2125516465855922588",
+          "title": "Publicación de Ada Colau pidiendo el voto para Frente Amplio el 29N",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/AdaColau/status/2122238525495976040",
+          "title": "Mensaje de campaña de Ada Colau con el lema 'Frente a todos ellos' y llamamiento al voto el 29N",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=Frente%20Amplio%20%28Espa%C3%B1a%29&f=live",
+        "news": "https://news.google.com/search?q=Frente%20Amplio%20%28Espa%C3%B1a%29&hl=es"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Pedro Sánchez",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pedro Sánchez</span></span>",
+      "description": "presidente del Gobierno de España desde 2018",
+      "extract": "Pedro Sánchez Pérez-Castejón es un político y economista español. Miembro del Partido Socialista Obrero Español, es el actual presidente del Gobierno de España desde el 2 de junio de 2018 y reelegido dos veces, el 7 de enero de 2020 y nuevamente el 16 de noviembre de 2023. Fue secretario general del PSOE entre 2014 y 2016 y entre 2017 y 2026.",
+      "views": 51565,
+      "url": "https://es.wikipedia.org/wiki/Pedro_S%C3%A1nchez",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Pedro_S%C3%A1nchez_in_2026.jpg/330px-Pedro_S%C3%A1nchez_in_2026.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 425
+      },
+      "summary": "Pedro Sánchez ha dimitido como secretario general del PSOE el 30 de noviembre de 2026, tras la derrota de su partido en las elecciones generales del 29 de noviembre. Tampoco recogerá su acta de diputado por Madrid ni seguirá al frente de la Internacional Socialista, y una gestora dirigirá el PSOE hasta las elecciones municipales de mayo. Con la victoria de PP y Vox, su Gobierno en funciones pierde el poder, lo que concentra la atención sobre su figura en las horas posteriores al anuncio.",
+      "news": [
+        {
+          "url": "https://www.libertaddigital.com/espana/politica/2026-11-30/ultima-hora-dimite-pedro-sanchez-todas-las-reacciones-politicas-y-sociales-7499626/",
+          "title": "Última hora | Dimite Pedro Sánchez: todas las reacciones políticas y sociales",
+          "source": "Libertad Digital",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.infobae.com/espana/2026/11/30/pedro-sanchez-dimite-deja-su-cargo-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29n/",
+          "title": "Pedro Sánchez dimite tras la derrota electoral del 29-N: deja su cargo como secretario general del PSOE y no recogerá su acta como diputado",
+          "source": "Infobae",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.telecinco.es/noticias/espana/20261130/ultima-hora-analisis-elecciones-generales-espana-2026_18_020848842.html",
+          "title": "Cargos del PSOE miran a Patxi López para presidir la comisión gestora tras la salida de Sánchez",
+          "source": "Telecinco",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.elindependiente.com/espana/2026/11/30/pedro-sanchez-dimite-tras-el-fracaso-electoral-del-psoe/",
+          "title": "Pedro Sánchez dimite como líder del PSOE, no recogerá su acta de diputado y deja el partido en manos de una gestora",
+          "source": "El Independiente",
+          "date": "2026-11-30"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/sanchezcastejon/status/2127363484522258770",
+          "title": "Pedro Sánchez anuncia su dimisión como secretario general del PSOE y su renuncia al acta de diputado",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/NunezFeijoo/status/2127368208143598061",
+          "title": "Alberto Núñez Feijóo: «Ante la dimisión de Sánchez solo cabe el respeto. España pasa página»",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/el_pais/status/2127349409612493307",
+          "title": "EL PAÍS informa de la dimisión de Sánchez y de la gestora que dirigirá el PSOE",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/dw_espanol/status/2127405950025732465",
+          "title": "DW Español informa de la dimisión de Sánchez y de la gestora del PSOE",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=Pedro%20S%C3%A1nchez&f=live",
+        "news": "https://news.google.com/search?q=Pedro%20S%C3%A1nchez&hl=es"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Ada Colau",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ada Colau</span></span>",
+      "description": "política española",
+      "extract": "Ada Colau Ballano es una activista social y política progresista española. Fue alcaldesa de Barcelona entre 2015 y 2023, convirtiéndose en la primera mujer en ocupar el cargo.",
+      "views": 49957,
+      "url": "https://es.wikipedia.org/wiki/Ada_Colau",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ada-Colau-Encuentro-2024.jpg/330px-Ada-Colau-Encuentro-2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 359
+      },
+      "researched_on": "2026-11-29",
+      "summary": "Ada Colau es muy consultada porque encabezó la candidatura de Frente Amplio en las elecciones generales del 29 de noviembre de 2026, la víspera de la fecha en que se disparó el interés. Tras la votación, la coalición quedó muy por debajo de su objetivo electoral y Colau criticó la estrategia del PSOE y pidió unir a la izquierda. Antes de la jornada, la atención se centró en su perfil como exalcaldesa de Barcelona y en su campaña en redes sociales.",
+      "news": [
+        {
+          "url": "https://www.pressdigital.es/articulo/politica/2026-11-30/6114112-colau-critica-estrategia-sanchez-llama-toda-izquierda-unirse-armar-alternativa-ilusionante",
+          "title": "Colau critica la estrategia de Sánchez y llama a toda izquierda a unirse para armar una alternativa \"ilusionante\"",
+          "source": "Pressdigital",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.cope.es/programas/herrera-en-cope/noticias/frente-amplio-ada-colau-consigue-10-parlamentarios-mitad-obtuvo-sumar-2023-damnificadas-claras-noche-20261130_3484665.html",
+          "title": "El Frente Amplio de Ada Colau consigue 10 parlamentarios, menos de la mitad de los que obtuvo Sumar en 2023",
+          "source": "COPE",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.noticiasdenavarra.com/elecciones-generales/2026/11/29/elecciones-generales-navarra-directo-apertura-11806716.html",
+          "title": "Así te hemos contado la jornada electoral del 29N",
+          "source": "Noticias de Navarra",
           "date": "2026-11-29"
         },
         {
-          "url": "https://www.libertaddigital.com/chic/corazon/2026-11-28/blanca-romero-estalla-contra-quique-sanchez-flores-tenia-conversaciones-subidas-de-tono-con-otras-mujeres-7498908/",
-          "title": "Blanca Romero estalla contra Quique Sánchez Flores: \"Tenía conversaciones subidas de tono con otras mujeres\"",
-          "source": "Libertad Digital (Chic)",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.mediasetinfinity.es/noticias/de-viernes/blanca-romero-cuenta-verdad-ruptura-quique-sanchez-flores_MS000001206224_t1jmdu4G5zXb2VwkIKCRfnO",
-          "title": "Blanca Romero cuenta toda la verdad sobre su ruptura con Quique Sánchez Flores: \"Descubrí que tenía contacto con otras mujeres\"",
-          "source": "Mediaset Infinity",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.hola.com/actualidad/20261127937760/blanca-romero-ruptura-quique-sanchez-flores-de-viernes/",
-          "title": "Blanca Romero, un torbellino en '¡De Viernes!': lo que descubrió de Quique Sánchez-Flores con \"otras mujeres\" y su inesperado ataque a Eva González",
-          "source": "¡HOLA!",
+          "url": "https://www.france24.com/es/europa/20261127-qui%C3%A9n-es-ada-colau-de-la-alcald%C3%ADa-de-barcelona-al-intento-de-reagrupar-a-la-izquierda-espa%C3%B1ola",
+          "title": "¿Quién es Ada Colau? De la alcaldía de Barcelona al intento de reagrupar a la izquierda española",
+          "source": "France 24",
           "date": "2026-11-27"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/deviernestv/status/2126443352954392987",
-          "title": "Cuenta oficial de ¡De Viernes! anuncia el repaso de Blanca Romero a sus idas y venidas con Quique Sánchez Flores",
+          "url": "https://x.com/AdaColau/status/2124935742518444426",
+          "title": "Publicación de Colau a una semana de las elecciones pidiendo a sus seguidores que movilicen a su entorno para que Frente Amplio supere el 10 %",
           "platform": "X"
         },
         {
-          "url": "https://x.com/deviernestv/status/2126452727089864859",
-          "title": "¡De Viernes! recoge la frase de Blanca Romero a Quique Sánchez Flores: \"Eres el rey de los celos\"",
+          "url": "https://x.com/AdaColau/status/2126106142560629236",
+          "title": "Publicación de Colau del 27 de noviembre con un vídeo de Bad Bunny, cuyas respuestas criticaron su postura sobre el machismo",
           "platform": "X"
         },
         {
-          "url": "https://x.com/deviernestv/status/2126457493282812195",
-          "title": "¡De Viernes! destaca el cambio de registro de Blanca Romero al recordar la actitud de Quique Sánchez Flores",
+          "url": "https://x.com/AdaColau/status/2112497616365969531",
+          "title": "Publicación de Colau del 19 de octubre aceptando participar en un debate con candidatos, con respuestas de usuarios sobre su presencia en la campaña",
           "platform": "X"
         },
         {
-          "url": "https://x.com/libertaddigital/status/2026529199213748272",
-          "title": "Libertad Digital (febrero de 2026) sobre la reaparición conjunta de la pareja tras rumores de ruptura, como antecedente",
+          "url": "https://x.com/AdaColau/status/1381330340590055430",
+          "title": "Publicación antigua de Colau de 2021 anunciando que dejaba Twitter de forma indefinida, con respuestas de seguidores",
           "platform": "X"
         }
       ],
       "search_links": {
-        "x": "https://x.com/search?q=Blanca%20Romero&f=live",
-        "news": "https://news.google.com/search?q=Blanca%20Romero&hl=es"
+        "x": "https://x.com/search?q=Ada%20Colau&f=live",
+        "news": "https://news.google.com/search?q=Ada%20Colau&hl=es"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Partido Popular",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Partido Popular</span></span>",
+      "description": "partido político de España",
+      "extract": "El Partido Popular (PP) es un partido político español situado entre el centroderecha y la derecha del espectro político. Su actual presidente es Alberto Núñez Feijóo, que accedió al cargo en abril del año 2022 tras la dimisión de su predecesor, Pablo Casado. Fue fundado el 20 de enero de 1989 en sustitución de la antigua Alianza Popular (AP). Entre los años 1996 y 2004, así como entre los años 2011 y hasta 2018, fue el partido que ocupó el Gobierno de España, bajo los mandatos de José María Aznar y Mariano Rajoy, respectivamente. Forma parte del Partido Popular Europeo y tiene representación en el Parlamento Europeo mediante el Grupo del PPE.",
+      "views": 44212,
+      "url": "https://es.wikipedia.org/wiki/Partido_Popular",
+      "thumbnail": null,
+      "summary": "El PP ganó las elecciones generales del 29 de noviembre de 2026, y ese resultado explica el interés por su artículo en Wikipedia. Con el escrutinio casi completo, el partido obtuvo 132 escaños y, sumado a Vox, alcanza la mayoría absoluta en el Congreso. Feijóo convoca este martes a la Junta Directiva Nacional para trazar la hoja de ruta de su proyecto de gobierno, mientras crece la expectativa sobre su investidura.",
+      "news": [
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/11/30/feijoo-reune-este-martes-a-la-plana-mayor-del-pp-para-empezar-a-disenar-la-hoja-de-ruta-de-la-reconstruccion/",
+          "title": "Feijóo reúne este martes a la plana mayor del PP para empezar a diseñar la hoja de ruta de la \"reconstrucción\"",
+          "source": "Infobae",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.vozpopuli.com/espana/politica/resultado-elecciones-2026-feijoo-gana-vox-sube-a-52-escanos-y-sanchez-reune-hoy-a-su-ejecutiva-tras-perder-el-gobierno.html",
+          "title": "Vozpópuli: Resultado elecciones 2026: Feijóo gana, Vox sube a 52 escaños y Sánchez reúne hoy a su Ejecutiva tras perder el Gobierno",
+          "source": "Vozpópuli",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.telecinco.es/noticias/espana/20261129/elecciones-29n-reacciones-victoria-pp-risa-trump-giorgia-meloni_18_020846997.html",
+          "title": "Reacciones a la victoria del PP en las elecciones del 29N: de la risa de Trump por el 'batacazo' de Sánchez a la felicitación de Giorgia Meloni a Feijóo",
+          "source": "Telecinco",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html",
+          "title": "Así te hemos contado la última hora de las elecciones generales 2026",
+          "source": "elDiario.es",
+          "date": "2026-11-29"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/elespanolcom/status/2127171288103895548",
+          "title": "El Español: Feijóo sale eufórico al balcón de la sede del PP a celebrar la victoria",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/sdpnoticias/status/2127223044338778327",
+          "title": "SDP Noticias: Feijóo celebra la victoria del PP y promete gobernar para todos",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/NunezFeijoo/status/2123862945021272198",
+          "title": "Feijóo en X antes de la cita electoral: \"Hemos ganado el debate, pero tenemos que ganar las elecciones el #29N\"",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/NunezFeijoo/status/2121897946975441111",
+          "title": "Feijóo en X: \"Estas elecciones nos jugamos la reconstrucción nacional\", con sus primeras medidas de gobierno",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=Partido%20Popular&f=live",
+        "news": "https://news.google.com/search?q=Partido%20Popular&hl=es"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Santiago Abascal",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Santiago Abascal</span></span>",
+      "description": "político español",
+      "extract": "Santiago Abascal Conde es un sociólogo y político español, líder del partido político Vox desde septiembre de 2014 y presidente del partido político europeo Patriotas.eu desde noviembre de 2024. Ha sido descrito como un político ultraconservador y de extrema derecha. Es miembro del Congreso de los Diputados en representación de Madrid desde 2019. Antes de la creación de Vox, fue durante mucho tiempo miembro del Partido Popular, se desempeñó como legislador en el Parlamento Vasco y ejerció el cargo de director de entidades financiadas con fondos públicos de la Comunidad de Madrid.",
+      "views": 43758,
+      "url": "https://es.wikipedia.org/wiki/Santiago_Abascal",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Santiago_Abascal_%2854349274173%29_%28cropped%29.jpg/330px-Santiago_Abascal_%2854349274173%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 444
+      },
+      "summary": "Santiago Abascal está en el foco porque Vox logró un resultado clave en las elecciones generales del 29 de noviembre de 2026, lo que puede convertirle en pieza decisiva para formar el próximo Gobierno junto al PP. Tras los comicios celebró la salida de Pedro Sánchez y anunció que Vox será una fuerza determinante, aunque sin aclarar si exigirá entrar en un gobierno de coalición. Las crónicas difieren en el número de escaños (51 o 52), y la atención también se ha centrado en su intensa campaña previa y en la polémica por su entrevista en La Revuelta.",
+      "news": [
+        {
+          "url": "https://infobae.com/espana/2026/11/29/santiago-abascal-celebra-el-final-del-gobierno-de-pedro-sanchez-y-asegura-que-vox-iniciara-un-cambio-total-mision-cumplida-se-va",
+          "title": "Santiago Abascal celebra el final del Gobierno de Pedro Sánchez y asegura que Vox iniciará un “cambio total”",
+          "source": "Infobae",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://larazon.bo/mundo/2026/11/30/abascal-vox-sera-una-fuerza-determinante-en-espana/",
+          "title": "Abascal: Vox será 'una fuerza determinante' en España",
+          "source": "La Razón",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://elcomercio.pe/mundo/espana/elecciones-generales-en-espana-2026-29n-en-vivo-a-que-hora-inician-las-votaciones-quienes-son-los-candidatos-y-mas-detalles-de-ultima-hora-pedro-sanchez-alberto-nunez-feijoo-abascal-lbposting-noticia",
+          "title": "Resultados Elecciones Generales en España 2026 (29N) EN VIVO: Resultados entre Pedro Sánchez, Alberto Núñez Feijóo y Santiago Abascal",
+          "source": "El Comercio",
+          "date": ""
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government",
+          "title": "Santiago Abascal: Spain's far-right leader with an 'iron grip' on Vox",
+          "source": "Al Jazeera",
+          "date": "2026-11-30"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/Santi_ABASCAL/status/2127023156359578071",
+          "title": "Abascal anima a votar sin miedo y pide participación masiva el día de las elecciones del 29N",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/rtve/status/2119802310440399235",
+          "title": "RTVE anuncia la entrevista de Abascal en La Revuelta con David Broncano, sobre la que luego hubo polémica",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/comuflauta/status/2120473937150873628",
+          "title": "Publicación sobre Abascal participando en la huelga general y la polémica posterior con La Revuelta",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Santi_ABASCAL/status/2113362563345817775",
+          "title": "Abascal pide movilización masiva en Segovia y advierte sobre las provocaciones de Sánchez",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=Santiago%20Abascal&f=live",
+        "news": "https://news.google.com/search?q=Santiago%20Abascal&hl=es"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Eva Cárdenas",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Eva Cárdenas</span></span>",
+      "description": "empresaria española",
+      "extract": "Eva María de Cárdenas Botas es una empresaria española, exdirectiva de la multinacional Inditex y de Sargadelos.",
+      "views": 43393,
+      "url": "https://es.wikipedia.org/wiki/Eva_C%C3%A1rdenas",
+      "thumbnail": null,
+      "summary": "El interés se debe sobre todo a que Eva Cárdenas, pareja del líder del PP Alberto Núñez Feijóo, acompañó a Feijóo a votar en las elecciones generales del 29 de noviembre de 2026, una aparición poco habitual que han recogido los medios. Tras la jornada, la victoria del PP y la expectativa de que Feijóo acceda a la presidencia del Gobierno han llevado a muchos lectores a buscar quién es ella. Su trayectoria profesional, con quince años en Inditex y la dirección de Zara Home, es el dato que más aparece en esas búsquedas.",
+      "news": [
+        {
+          "url": "https://www.telecinco.es/famosos/20261130/eva-cardenas-pareja-alberto-nunez-feijoo-madre-relacion-anterior-directiva-inditex-hijo-politico_18_020849667.html",
+          "title": "Esta es Eva Cárdenas, la mujer de Feijóo: ex alto cargo de Inditex que abandonó su carrera por la familia",
+          "source": "Telecinco",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.eldebate.com/gente/20261130/feijoo-eva-cardenas-13-anos-amor-hijo-motivo-no-han-casado_486690.html",
+          "title": "Los 13 años de amor de Feijóo y Eva Cárdenas: el día que se conocieron en un avión y su hijo en común",
+          "source": "El Debate",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://theobjective.com/gente/2026-11-30/futuro-laboral-eva-cardenas-primera-dama-carrera-sonsoles-espinosa-viri/",
+          "title": "El futuro laboral de Eva Cárdenas como 'primera dama': así enfocaron su carrera Sonsoles Espinosa o Viri",
+          "source": "The Objective",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.elespanol.com/corazon/famosos/20261129/eva-cardenas-rompe-anos-discrecion-reaparece-junto-feijoo-imagenes-pareja-jornada-electoral/1003744476654_0.html",
+          "title": "Eva Cárdenas rompe dos años de discreción y reaparece junto a Feijóo: las imágenes de la pareja en la jornada electoral",
+          "source": "El Español",
+          "date": "2026-11-29"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/abc_gente/status/2126781681814159634",
+          "title": "Publicación de Gente en ABC sobre la vida de Feijóo más allá de la política, incluida su pareja Eva Cárdenas",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/MalaMalamente/status/2111483484753563884",
+          "title": "Publicación de Malamente que cuestiona el patrimonio inmobiliario de la pareja y cita un reportaje de octubre de 2026",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/cesar_agut/status/2083229194096464230",
+          "title": "Hilo de César Agut con el perfil profesional de Eva Cárdenas: formación, Inditex, Zara Home y Sargadelos",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/_EstradaYolanda/status/2071333980776132879?lang=es",
+          "title": "Publicación de Yolanda Estrada que compara el currículum de Eva Cárdenas con el de Begoña Gómez",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
+      "search_links": {
+        "x": "https://x.com/search?q=Eva%20C%C3%A1rdenas&f=live",
+        "news": "https://news.google.com/search?q=Eva%20C%C3%A1rdenas&hl=es"
       }
     },
     {
       "rank": 10,
-      "title": "Gustavo Meza",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gustavo Meza</span></span>",
-      "description": "actor, dramaturgo y director de teatro chileno",
-      "extract": "Gustavo Adolfo Meza Wevar fue un actor, dramaturgo y director de teatro chileno. En 2007 fue galardonado con el Premio Nacional de Artes de la Representación y Audiovisuales de su país.",
-      "views": 22344,
-      "url": "https://es.wikipedia.org/wiki/Gustavo_Meza",
+      "title": "Adelante Andalucía (partido político)",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Adelante Andalucía (partido político)</span></span>",
+      "description": "partido político español",
+      "extract": "o",
+      "views": 40432,
+      "url": "https://es.wikipedia.org/wiki/Adelante_Andaluc%C3%ADa_(partido_pol%C3%ADtico)",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gustavo_Meza_%282440993681%29.jpg/330px-Gustavo_Meza_%282440993681%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Adelante_Andaluc%C3%ADa_2021_logo.svg/langes-330px-Adelante_Andaluc%C3%ADa_2021_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 248
+        "height": 109
       },
-      "summary": "Gustavo Meza, director teatral, dramaturgo y Premio Nacional de Artes de la Representación 2007, murió a los 88 años, según anunció el Teatro Ictus la noche del viernes 27 de noviembre de 2026. Su fallecimiento ocurrió tres días después del de su exesposa, la actriz Delfina Guzmán, lo que llevó a numerosos colegas y familiares a publicar homenajes. La despedida pública se realizó el sábado 28 en el Teatro Nacional Chileno, y los medios chilenos han recordado su labor como fundador de Teatro Imagen.",
+      "summary": "Adelante Andalucía capta la atención porque logró cuatro escaños en el Congreso de los Diputados en las elecciones generales del 29 de noviembre de 2026, su primera entrada en esa cámara. La formación obtuvo cerca del 1,9 % de los votos en el conjunto del país y más del 10 % en Andalucía, con representación en Sevilla, Cádiz y Málaga. Con cuatro diputados aún no puede formar grupo parlamentario propio, y su portavoz, José Ignacio García, ha centrado el debate político posterior, incluidas críticas del exministro Óscar Puente en X.",
       "news": [
         {
-          "url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/notas-espectaculos-tv/2026/11/29/nicole-block-despide-a-su-exsuegro-y-mentor-gustavo-meza-chile-pierde-a-un-maestro-extraordinario.shtml",
-          "title": "Gustavo Meza: Nicole Block lo despide como su exsuegro y mentor",
-          "source": "BioBioChile",
+          "url": "https://www.elindependiente.com/espana/2026/11/30/puente-carga-contra-jose-ignacio-garcia-de-adelante-andalucia-el-solito-con-sus-4-diputados-va-a-defender-a-andalucia-enternecedor/",
+          "title": "Puente carga contra José Ignacio García de Adelante Andalucía: \"Él solito con sus 4 diputados, va a defender a Andalucía. Enternecedor\"",
+          "source": "El Independiente",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/11/30/adelante-andalucia-planteara-una-oposicion-dura-desde-un-andalucismo-de-izquierdas/",
+          "title": "Adelante Andalucía planteará una oposición \"dura\" desde un andalucismo \"de izquierdas\"",
+          "source": "Infobae (EFE)",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.eldiario.es/andalucia/son-cuatro-diputados-adelante-andalucia-llegan-congreso_1_13694588.html",
+          "title": "Quiénes son los cuatro diputados de Adelante Andalucía que llegan al Congreso",
+          "source": "elDiario.es",
           "date": "2026-11-29"
         },
         {
-          "url": "https://www.emol.com/noticias/Espectaculos/2026/11/28/1218456/gustavo-meza-shenda-roman.html",
-          "title": "A los 88 años muere el actor y dramaturgo Gustavo Meza: Fue Premio Nacional de Artes y exesposo de Delfina Guzmán",
-          "source": "Emol",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.latercera.com/culto/noticia/muere-gustavo-meza-destacado-director-teatral-dramaturgo-y-premio-nacional/",
-          "title": "Muere Gustavo Meza, destacado director teatral, dramaturgo y Premio Nacional",
-          "source": "La Tercera",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.tvn.cl/noticias/fallece-a-los-88-anos-gustavo-meza-destacado-dramaturgo-y-premio-nacional-de-artes",
-          "title": "Fallece a los 88 años Gustavo Meza, destacado dramaturgo y Premio Nacional de Artes",
-          "source": "TVN",
-          "date": "2026-11-28"
+          "url": "https://www.publico.es/politica/adelante-andalucia-entra-primera-vez-congreso-cuatro-escanos.html",
+          "title": "Adelante Andalucía se convierte en uno de los grandes triunfadores del 29N al conseguir cuatro escaños",
+          "source": "Público",
+          "date": "2026-11-29"
         }
       ],
-      "discourse": [],
+      "discourse": [
+        {
+          "url": "https://x.com/AdelanteAND/status/2121144242764472823",
+          "title": "Publicación de @AdelanteAND animando a ser apoderado o apoderada en la jornada del 29N",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/portaldecadiz/status/2120250206759354624/photo/1",
+          "title": "Publicación de Portal de Cádiz con el enlace al programa electoral de Adelante Andalucía para el 29N",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Adelante_GR/status/2117305420213526650",
+          "title": "Publicación de Adelante Andalucía Granada dirigida a la juventud andaluza antes de las elecciones",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/AdelanteAND/status/2112086159694454889",
+          "title": "Publicación de @AdelanteAND sobre la intención de voto de la formación en las encuestas",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=Gustavo%20Meza&f=live",
-        "news": "https://news.google.com/search?q=Gustavo%20Meza&hl=es"
+        "x": "https://x.com/search?q=Adelante%20Andaluc%C3%ADa%20%28partido%20pol%C3%ADtico%29&f=live",
+        "news": "https://news.google.com/search?q=Adelante%20Andaluc%C3%ADa%20%28partido%20pol%C3%ADtico%29&hl=es"
       }
     }
   ]
