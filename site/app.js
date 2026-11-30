@@ -16,7 +16,7 @@
       noSummary: "A summary isn't available for this article today.", lastUpdated: "Last updated {time}",
       footerSource1: "Rankings, descriptions and pictures from the",
       footerSource2: ". Summaries and links are gathered by Claude using web search and may contain mistakes — follow the sources to check.",
-      newHeading: "New", noNew: "No new articles today."
+      newHeading: "New today", noNew: "No new articles today."
     },
     de: {
       tagline: "Die Top 10 auf Wikipedia heute – und warum sie im Trend liegen.", langLabel: "Wikipedia-Sprache",
@@ -30,7 +30,7 @@
       noSummary: "Für diesen Artikel ist heute keine Zusammenfassung verfügbar.", lastUpdated: "Zuletzt aktualisiert: {time}",
       footerSource1: "Ranglisten, Beschreibungen und Bilder stammen aus der",
       footerSource2: ". Zusammenfassungen und Links werden von Claude per Websuche zusammengestellt und können Fehler enthalten – bitte die Quellen prüfen.",
-      newHeading: "Neu", noNew: "Heute keine neuen Artikel."
+      newHeading: "Neu heute", noNew: "Heute keine neuen Artikel."
     },
     fr: {
       tagline: "Le top 10 de Wikipédia aujourd'hui, et pourquoi ces articles font tendance.", langLabel: "Langue de Wikipédia",
@@ -44,7 +44,7 @@
       noSummary: "Aucun résumé n'est disponible aujourd'hui pour cet article.", lastUpdated: "Dernière mise à jour : {time}",
       footerSource1: "Classements, descriptions et images :",
       footerSource2: ". Les résumés et les liens sont rassemblés par Claude à l'aide d'une recherche sur le Web et peuvent contenir des erreurs ; vérifiez les sources.",
-      newHeading: "Nouveau", noNew: "Aucun nouvel article aujourd'hui."
+      newHeading: "Nouveau aujourd'hui", noNew: "Aucun nouvel article aujourd'hui."
     },
     sv: {
       tagline: "Topp 10 på Wikipedia i dag – och varför de trendar.", langLabel: "Wikipediaspråk",
@@ -58,7 +58,7 @@
       noSummary: "Ingen sammanfattning finns för den här artikeln i dag.", lastUpdated: "Senast uppdaterad {time}",
       footerSource1: "Rankningar, beskrivningar och bilder från",
       footerSource2: ". Sammanfattningar och länkar sammanställs av Claude med webbsökning och kan innehålla fel – kontrollera källorna.",
-      newHeading: "Nytt", noNew: "Inga nya artiklar i dag."
+      newHeading: "Nytt i dag", noNew: "Inga nya artiklar i dag."
     },
     es: {
       tagline: "Los 10 más leídos de Wikipedia hoy y por qué son tendencia.", langLabel: "Idioma de Wikipedia",
@@ -72,7 +72,7 @@
       noSummary: "Hoy no hay un resumen disponible para este artículo.", lastUpdated: "Última actualización: {time}",
       footerSource1: "Clasificaciones, descripciones e imágenes de la",
       footerSource2: ". Claude recopila los resúmenes y enlaces mediante búsquedas web y pueden contener errores: consulta las fuentes.",
-      newHeading: "Nuevo", noNew: "No hay artículos nuevos hoy."
+      newHeading: "Nuevo hoy", noNew: "No hay artículos nuevos hoy."
     },
     nl: {
       tagline: "De top 10 op Wikipedia vandaag, en waarom ze trending zijn.", langLabel: "Wikipedia-taal",
@@ -86,7 +86,7 @@
       noSummary: "Voor dit artikel is vandaag geen samenvatting beschikbaar.", lastUpdated: "Laatst bijgewerkt: {time}",
       footerSource1: "Ranglijsten, beschrijvingen en afbeeldingen afkomstig van de",
       footerSource2: ". Samenvattingen en links worden door Claude via zoekopdrachten op het web verzameld en kunnen fouten bevatten – controleer de bronnen.",
-      newHeading: "Nieuw", noNew: "Vandaag geen nieuwe artikelen."
+      newHeading: "Nieuw vandaag", noNew: "Vandaag geen nieuwe artikelen."
     }
   };
   var uiLang = "en";
@@ -424,7 +424,41 @@
         empty.hidden = !!count;
         section.hidden = false;
       })
-      .catch(function () { /* no list from yesterday: leave the section hidden */ });
+      .catch(function () { /* no list from yesterday: leave the section hidden */ })
+      .then(function () {
+        // Only now is the layout above the list final, so a link straight to
+        // an entry (…#article-4) can scroll to the right place.
+        if (token === loadToken) goToHash(false);
+      });
+  }
+
+  // Briefly highlight the entry a link landed on.
+  function flash(el) {
+    el.classList.remove("arrived");
+    void el.offsetWidth; // restart the animation if it ran before
+    el.classList.add("arrived");
+    el.addEventListener("animationend", function () { el.classList.remove("arrived"); }, { once: true });
+  }
+
+  // Scroll to the entry named in the URL (if any) and highlight it once the
+  // scroll has finished, so the highlight is still visible on arrival.
+  function goToHash(smooth) {
+    var id = location.hash.slice(1);
+    var target = /^article-\d+$/.test(id) && document.getElementById(id);
+    if (!target) return;
+    var done = false;
+    function arrive() {
+      if (done) return;
+      done = true;
+      window.removeEventListener("scrollend", arrive);
+      flash(target);
+    }
+    window.addEventListener("scrollend", arrive);
+    setTimeout(arrive, 2500); // browsers without scrollend, or nothing to scroll
+    target.scrollIntoView({ behavior: smooth ? "smooth" : "instant" });
+    // Already in view: no scroll happens, so no scrollend either.
+    var r = target.getBoundingClientRect();
+    if (Math.abs(r.top - 16) < 2) arrive();
   }
 
   var loadToken = 0;
@@ -485,6 +519,15 @@
   }
 
   $("#today").textContent = formatDate(pacificToday());
+
+  $("#new-today").addEventListener("click", function (e) {
+    var link = e.target.closest(".new-item");
+    if (!link) return;
+    e.preventDefault();
+    history.pushState(null, "", link.getAttribute("href"));
+    var smooth = !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
+    goToHash(smooth);
+  });
 
   var picker = $("#lang");
   var current = initialLang();

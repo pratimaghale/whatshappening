@@ -212,6 +212,13 @@ h1 {
 .new-item:hover .new-title { text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 3px; }
 .new-empty { margin: 0 0 0 58px; color: var(--muted); font: 400 15px/1.5 var(--sans); }
 .article { scroll-margin-top: 16px; }
+/* The entry a "New today" link jumps to glows briefly so it's easy to spot. */
+.article .head { border-radius: 10px; }
+.article.arrived .head { animation: arrive 1.8s ease-out; }
+@keyframes arrive {
+  0%, 25% { background: var(--highlight); box-shadow: 0 0 0 10px var(--highlight); }
+  100% { background: transparent; box-shadow: 0 0 0 10px transparent; }
+}
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 .article:last-child .divider { display: none; }
 
