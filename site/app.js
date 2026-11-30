@@ -1,7 +1,105 @@
 (function () {
   "use strict";
 
-  var DATA_URL = "data/latest.json";
+  var LANGS = { en: "English", de: "Deutsch", fr: "Français", sv: "Svenska", es: "Español", nl: "Nederlands" };
+  // Interface text for each language. Arrows ("→") are added in code.
+  var I18N = {
+    en: {
+      tagline: "Top 10 on Wikipedia today, and why they're trending.", langLabel: "Wikipedia language",
+      wikiLink: "Wikipedia article", why: "Why people are interested", more: "More", less: "Less",
+      news: "News", discourse: "Discourse",
+      prevNews: "Previous news stories", nextNews: "Next news stories", newsCarousel: "News coverage",
+      prevPosts: "Previous posts", nextPosts: "Next posts", postsCarousel: "Posts on X",
+      moreNews: "More news coverage", searchNews: "Search news", noNews: "No news coverage was found.",
+      seeMoreX: "See more on X", browseX: "Browse posts on X", viewOnX: "View on X", viewPost: "View post",
+      loading: "Loading today's list…", notPublished: "Today's list hasn't been published yet. Check back soon.",
+      noSummary: "A summary isn't available for this article today.", lastUpdated: "Last updated {time}",
+      footerSource1: "Rankings, descriptions and pictures from the",
+      footerSource2: ". Summaries and links are gathered by Claude using web search and may contain mistakes — follow the sources to check.",
+      sourceCode: "Source code on"
+    },
+    de: {
+      tagline: "Die Top 10 auf Wikipedia heute – und warum sie im Trend liegen.", langLabel: "Wikipedia-Sprache",
+      wikiLink: "Wikipedia-Artikel", why: "Warum sich Leute dafür interessieren", more: "Mehr", less: "Weniger",
+      news: "Nachrichten", discourse: "Diskussion",
+      prevNews: "Vorherige Nachrichten", nextNews: "Nächste Nachrichten", newsCarousel: "Berichterstattung",
+      prevPosts: "Vorherige Beiträge", nextPosts: "Nächste Beiträge", postsCarousel: "Beiträge auf X",
+      moreNews: "Weitere Berichte", searchNews: "Nachrichten suchen", noNews: "Es wurden keine Berichte gefunden.",
+      seeMoreX: "Mehr auf X", browseX: "Beiträge auf X ansehen", viewOnX: "Auf X ansehen", viewPost: "Beitrag ansehen",
+      loading: "Die heutige Liste wird geladen …", notPublished: "Die heutige Liste ist noch nicht veröffentlicht. Bitte später noch einmal vorbeischauen.",
+      noSummary: "Für diesen Artikel ist heute keine Zusammenfassung verfügbar.", lastUpdated: "Zuletzt aktualisiert: {time}",
+      footerSource1: "Ranglisten, Beschreibungen und Bilder stammen aus der",
+      footerSource2: ". Zusammenfassungen und Links werden von Claude per Websuche zusammengestellt und können Fehler enthalten – bitte die Quellen prüfen.",
+      sourceCode: "Quellcode auf"
+    },
+    fr: {
+      tagline: "Le top 10 de Wikipédia aujourd'hui, et pourquoi ces articles font tendance.", langLabel: "Langue de Wikipédia",
+      wikiLink: "Article Wikipédia", why: "Pourquoi le public s'y intéresse", more: "Plus", less: "Moins",
+      news: "Actualités", discourse: "Discussions",
+      prevNews: "Articles précédents", nextNews: "Articles suivants", newsCarousel: "Couverture médiatique",
+      prevPosts: "Publications précédentes", nextPosts: "Publications suivantes", postsCarousel: "Publications sur X",
+      moreNews: "Plus d'actualités", searchNews: "Rechercher dans l'actualité", noNews: "Aucune couverture médiatique n'a été trouvée.",
+      seeMoreX: "Voir plus sur X", browseX: "Parcourir les publications sur X", viewOnX: "Voir sur X", viewPost: "Voir la publication",
+      loading: "Chargement de la liste du jour…", notPublished: "La liste du jour n'a pas encore été publiée. Revenez un peu plus tard.",
+      noSummary: "Aucun résumé n'est disponible aujourd'hui pour cet article.", lastUpdated: "Dernière mise à jour : {time}",
+      footerSource1: "Classements, descriptions et images :",
+      footerSource2: ". Les résumés et les liens sont rassemblés par Claude à l'aide d'une recherche sur le Web et peuvent contenir des erreurs ; vérifiez les sources.",
+      sourceCode: "Code source sur"
+    },
+    sv: {
+      tagline: "Topp 10 på Wikipedia i dag – och varför de trendar.", langLabel: "Wikipediaspråk",
+      wikiLink: "Wikipediaartikel", why: "Varför folk är intresserade", more: "Mer", less: "Mindre",
+      news: "Nyheter", discourse: "Diskussion",
+      prevNews: "Föregående nyheter", nextNews: "Nästa nyheter", newsCarousel: "Nyhetsbevakning",
+      prevPosts: "Föregående inlägg", nextPosts: "Nästa inlägg", postsCarousel: "Inlägg på X",
+      moreNews: "Mer nyhetsbevakning", searchNews: "Sök nyheter", noNews: "Ingen nyhetsbevakning hittades.",
+      seeMoreX: "Se mer på X", browseX: "Bläddra bland inlägg på X", viewOnX: "Visa på X", viewPost: "Visa inlägget",
+      loading: "Dagens lista laddas …", notPublished: "Dagens lista har inte publicerats än. Titta in igen senare.",
+      noSummary: "Ingen sammanfattning finns för den här artikeln i dag.", lastUpdated: "Senast uppdaterad {time}",
+      footerSource1: "Rankningar, beskrivningar och bilder från",
+      footerSource2: ". Sammanfattningar och länkar sammanställs av Claude med webbsökning och kan innehålla fel – kontrollera källorna.",
+      sourceCode: "Källkod på"
+    },
+    es: {
+      tagline: "Los 10 más leídos de Wikipedia hoy y por qué son tendencia.", langLabel: "Idioma de Wikipedia",
+      wikiLink: "Artículo de Wikipedia", why: "Por qué interesa", more: "Más", less: "Menos",
+      news: "Noticias", discourse: "Conversación",
+      prevNews: "Noticias anteriores", nextNews: "Noticias siguientes", newsCarousel: "Cobertura informativa",
+      prevPosts: "Publicaciones anteriores", nextPosts: "Publicaciones siguientes", postsCarousel: "Publicaciones en X",
+      moreNews: "Más cobertura informativa", searchNews: "Buscar noticias", noNews: "No se encontró cobertura informativa.",
+      seeMoreX: "Ver más en X", browseX: "Ver publicaciones en X", viewOnX: "Ver en X", viewPost: "Ver publicación",
+      loading: "Cargando la lista de hoy…", notPublished: "La lista de hoy aún no se ha publicado. Vuelve a consultarla más tarde.",
+      noSummary: "Hoy no hay un resumen disponible para este artículo.", lastUpdated: "Última actualización: {time}",
+      footerSource1: "Clasificaciones, descripciones e imágenes de la",
+      footerSource2: ". Claude recopila los resúmenes y enlaces mediante búsquedas web y pueden contener errores: consulta las fuentes.",
+      sourceCode: "Código fuente en"
+    },
+    nl: {
+      tagline: "De top 10 op Wikipedia vandaag, en waarom ze trending zijn.", langLabel: "Wikipedia-taal",
+      wikiLink: "Wikipedia-artikel", why: "Waarom mensen geïnteresseerd zijn", more: "Meer", less: "Minder",
+      news: "Nieuws", discourse: "Discussie",
+      prevNews: "Vorige nieuwsberichten", nextNews: "Volgende nieuwsberichten", newsCarousel: "Nieuwsberichtgeving",
+      prevPosts: "Vorige berichten", nextPosts: "Volgende berichten", postsCarousel: "Berichten op X",
+      moreNews: "Meer nieuws", searchNews: "Nieuws zoeken", noNews: "Er is geen nieuwsberichtgeving gevonden.",
+      seeMoreX: "Meer op X", browseX: "Berichten op X bekijken", viewOnX: "Bekijken op X", viewPost: "Bericht bekijken",
+      loading: "De lijst van vandaag wordt geladen…", notPublished: "De lijst van vandaag is nog niet gepubliceerd. Kom later nog eens terug.",
+      noSummary: "Voor dit artikel is vandaag geen samenvatting beschikbaar.", lastUpdated: "Laatst bijgewerkt: {time}",
+      footerSource1: "Ranglijsten, beschrijvingen en afbeeldingen afkomstig van de",
+      footerSource2: ". Samenvattingen en links worden door Claude via zoekopdrachten op het web verzameld en kunnen fouten bevatten – controleer de bronnen.",
+      sourceCode: "Broncode op"
+    }
+  };
+  var uiLang = "en";
+  function t(key) { return (I18N[uiLang] && I18N[uiLang][key]) || I18N.en[key] || key; }
+
+  // Fill every [data-i18n] text and [data-i18n-aria] label under root.
+  function translate(root) {
+    root.querySelectorAll("[data-i18n]").forEach(function (e) { e.textContent = t(e.getAttribute("data-i18n")); });
+    root.querySelectorAll("[data-i18n-aria]").forEach(function (e) { e.setAttribute("aria-label", t(e.getAttribute("data-i18n-aria"))); });
+  }
+  var DEFAULT_LANG = "en";
+  var LANG_KEY = "whatshappening.lang";
+  function dataUrl(lang) { return "data/" + lang + "/latest.json"; }
   var X_WIDGETS = "https://platform.twitter.com/widgets.js";
   var TIME_ZONE = "America/Los_Angeles"; // Pacific time, for every date shown
   var MAX_TILES = 4;
@@ -20,7 +118,7 @@
     var parts = String(iso).slice(0, 10).split("-").map(Number);
     var d = new Date(parts[0], parts[1] - 1, parts[2]);
     if (isNaN(d)) return "";
-    return d.toLocaleDateString(undefined, opts || { weekday: "long", year: "numeric", month: "long", day: "numeric" });
+    return d.toLocaleDateString(uiLang, opts || { weekday: "long", year: "numeric", month: "long", day: "numeric" });
   }
 
   // Today's calendar date in Pacific time, as YYYY-MM-DD.
@@ -72,9 +170,9 @@
     if (!valid.length) {
       $(".carousel", section).hidden = true;
       $(".carousel-nav", section).hidden = true;
-      browse.append("No news coverage was found. ");
+      browse.append(t("noNews") + " ");
     }
-    if (s.news && safeUrl(s.news)) browse.append(link(s.news, valid.length ? "More news coverage →" : "Search news →"));
+    if (s.news && safeUrl(s.news)) browse.append(link(s.news, (valid.length ? t("moreNews") : t("searchNews")) + " →"));
     if (valid.length) setupCarousel(section);
   }
 
@@ -99,15 +197,16 @@
     who.append(el("span", "badge", "X"));
     who.append(el("strong", null, info.who));
     bq.append(who);
-    bq.append(el("p", null, item.title || "View post"));
+    bq.append(el("p", null, item.title || t("viewPost")));
 
     bq.classList.add("twitter-tweet");
     bq.setAttribute("data-dnt", "true");
     bq.setAttribute("data-conversation", "none");
     bq.setAttribute("data-width", "340");
+    bq.setAttribute("data-lang", uiLang); // X's own embed text in the same language
     if (isDark()) bq.setAttribute("data-theme", "dark");
     // widgets.js reads the last link in the blockquote as the post URL.
-    bq.append(link(info.url, "View on X →", "open"));
+    bq.append(link(info.url, t("viewOnX") + " →", "open"));
     slide.append(bq);
     return slide;
   }
@@ -155,7 +254,7 @@
       $(".carousel", section).hidden = true;
       $(".carousel-nav", section).hidden = true;
     }
-    if (s.x) browse.append(link(s.x, posts.length ? "See more on X →" : "Browse posts on X →"));
+    if (s.x) browse.append(link(s.x, (posts.length ? t("seeMoreX") : t("browseX")) + " →"));
     if (posts.length) setupCarousel(section);
     return posts.length;
   }
@@ -175,6 +274,11 @@
 
   function watchForEmbeds(sections) {
     if (!sections.length) return;
+    if (embedsLoaded) {
+      // Script already on the page (e.g. after a language switch): embed the new posts.
+      if (window.twttr && window.twttr.widgets) window.twttr.widgets.load($("#articles"));
+      return;
+    }
     if (!("IntersectionObserver" in window)) { loadEmbedScripts(); return; }
     var io = new IntersectionObserver(function (entries) {
       if (entries.some(function (e) { return e.isIntersecting; })) {
@@ -187,8 +291,9 @@
 
   /* ---------- Article ---------- */
 
-  function renderArticle(tpl, a, position) {
+  function renderArticle(tpl, a, position, lang) {
     var node = tpl.content.firstElementChild.cloneNode(true);
+    translate(node); // template text is English until filled in
     // Number by position (1, 2, 3...) rather than trusting the stored rank.
     $(".rank-num", node).textContent = position;
 
@@ -213,8 +318,42 @@
       $(".thumb-wrap", node).classList.add("empty");
     }
 
-    $(".summary", node).textContent = a.summary || "A summary isn't available for this article today.";
+    renderSummary(node, a.summary, lang, position);
     return node;
+  }
+
+  // Split into sentences with the browser's language-aware segmenter, which
+  // copes with abbreviations like "U.S." or "z. B."; fall back to a regex.
+  function splitSentences(text, lang) {
+    if (window.Intl && Intl.Segmenter) {
+      var seg = new Intl.Segmenter(lang, { granularity: "sentence" });
+      return Array.from(seg.segment(text), function (s) { return s.segment; });
+    }
+    return text.match(/[^.!?]+[.!?]+["'”’)]*\s*|[^.!?]+$/g) || [text];
+  }
+
+  function renderSummary(node, summary, lang, position) {
+    var lead = $(".summary-lead", node);
+    var rest = $(".summary-rest", node);
+    var toggle = $(".summary-toggle", node);
+    if (!summary) {
+      lead.textContent = t("noSummary");
+      return;
+    }
+    var parts = splitSentences(summary.trim(), lang);
+    lead.textContent = parts[0].trim();
+    var more = parts.slice(1).join("").trim();
+    if (!more) return; // one sentence: nothing to expand
+    rest.textContent = " " + more;
+    rest.id = "summary-rest-" + position;
+    toggle.setAttribute("aria-controls", rest.id);
+    toggle.hidden = false;
+    toggle.addEventListener("click", function () {
+      var open = toggle.getAttribute("aria-expanded") === "true";
+      toggle.setAttribute("aria-expanded", String(!open));
+      toggle.textContent = open ? t("more") : t("less");
+      rest.hidden = open;
+    });
   }
 
   function showError(msg) {
@@ -223,43 +362,83 @@
     s.hidden = false;
   }
 
+  function initialLang() {
+    var fromUrl = new URLSearchParams(location.search).get("lang");
+    if (fromUrl && LANGS[fromUrl]) return fromUrl;
+    try {
+      var saved = localStorage.getItem(LANG_KEY);
+      if (saved && LANGS[saved]) return saved;
+    } catch (e) { /* storage unavailable: use the default */ }
+    return DEFAULT_LANG;
+  }
+
+  var loadToken = 0;
+  function load(lang) {
+    var token = ++loadToken;
+    var list = $("#articles");
+    var status = $("#status");
+    list.hidden = true;
+    list.textContent = "";
+    $("#generated").textContent = "";
+    uiLang = lang;
+    document.documentElement.lang = lang;
+    translate(document);
+    $("#today").textContent = formatDate(pacificToday());
+    status.textContent = t("loading");
+    status.hidden = false;
+
+    fetch(dataUrl(lang), { cache: "no-cache" })
+      .then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      })
+      .then(function (data) {
+        if (token !== loadToken) return; // a newer language was chosen meanwhile
+        if (!data || !Array.isArray(data.articles) || !data.articles.length) throw new Error("empty");
+
+        $("#today").textContent = formatDate(data.date);
+        $("#today").dateTime = data.date;
+        if (data.generated_at) {
+          try {
+            $("#generated").textContent = t("lastUpdated").replace("{time}", new Date(data.generated_at).toLocaleString(uiLang, {
+              timeZone: TIME_ZONE, month: "short", day: "numeric", year: "numeric",
+              hour: "numeric", minute: "2-digit", timeZoneName: "short"
+            }));
+          } catch (e) { /* a formatting problem must never hide the list */ }
+        }
+
+        var tpl = $("#article-tpl");
+        var withPosts = [];
+        data.articles.forEach(function (a, i) {
+          var node = renderArticle(tpl, a, i + 1, lang);
+          list.append(node);
+          // Carousel setup measures layout, so render it once the card is in the DOM.
+          renderNews($(".news-block", node), a.news, a);
+          var section = $(".discourse-block", node);
+          if (renderDiscourse(section, a.discourse, a)) withPosts.push(section);
+        });
+        list.hidden = false;
+        status.hidden = true;
+        watchForEmbeds(withPosts);
+      })
+      .catch(function () {
+        if (token !== loadToken) return;
+        showError(t("notPublished"));
+      });
+  }
+
   $("#today").textContent = formatDate(pacificToday());
 
-  fetch(DATA_URL, { cache: "no-cache" })
-    .then(function (r) {
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return r.json();
-    })
-    .then(function (data) {
-      if (!data || !Array.isArray(data.articles) || !data.articles.length) throw new Error("empty");
-
-      $("#today").textContent = formatDate(data.date);
-      $("#today").dateTime = data.date;
-      if (data.generated_at) {
-        try {
-          $("#generated").textContent = "Last updated " + new Date(data.generated_at).toLocaleString(undefined, {
-            timeZone: TIME_ZONE, month: "short", day: "numeric", year: "numeric",
-            hour: "numeric", minute: "2-digit", timeZoneName: "short"
-          });
-        } catch (e) { /* a formatting problem must never hide the list */ }
-      }
-
-      var tpl = $("#article-tpl");
-      var list = $("#articles");
-      var withPosts = [];
-      data.articles.forEach(function (a, i) {
-        var node = renderArticle(tpl, a, i + 1);
-        list.append(node);
-        // Carousel setup measures layout, so render it once the card is in the DOM.
-        renderNews($(".news-block", node), a.news, a);
-        var section = $(".discourse-block", node);
-        if (renderDiscourse(section, a.discourse, a)) withPosts.push(section);
-      });
-      list.hidden = false;
-      $("#status").hidden = true;
-      watchForEmbeds(withPosts);
-    })
-    .catch(function () {
-      showError("Today's list hasn't been published yet. Check back soon.");
-    });
+  var picker = $("#lang");
+  var current = initialLang();
+  picker.value = current;
+  picker.addEventListener("change", function () {
+    var lang = picker.value;
+    var url = new URL(location.href);
+    if (lang === DEFAULT_LANG) url.searchParams.delete("lang"); else url.searchParams.set("lang", lang);
+    history.replaceState(null, "", url);
+    try { localStorage.setItem(LANG_KEY, lang); } catch (e) { /* not critical */ }
+    load(lang);
+  });
+  load(current);
 })();

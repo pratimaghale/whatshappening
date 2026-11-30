@@ -57,22 +57,72 @@ def test_main_end_to_end_with_fakes(tmp_path, monkeypatch):
     ]}}
     monkeypatch.setattr(bd, "http_get_json", lambda url: feed)
 
-    def fake_research(client, article, views_date):
+    def fake_research(client, article, views_date, lang):
         if article["rank"] == 2:
             raise RuntimeError("boom")
         return {"summary": f"why {article['title']}", "news": [], "discourse": []}
 
     monkeypatch.setattr(bd, "research", fake_research)
     monkeypatch.setattr(bd.anthropic, "Anthropic", lambda: types.SimpleNamespace())
-    assert bd.main(["--date", "2026-11-29", "--out", str(tmp_path)]) == 0
-    data = json.loads((tmp_path / "latest.json").read_text())
+    assert bd.main(["--date", "2026-11-29", "--langs", "en", "--out", str(tmp_path)]) == 0
+    data = json.loads((tmp_path / "en" / "latest.json").read_text())
     assert data["date"] == "2026-11-29" and data["views_date"] == "2026-11-28"
     assert [a["rank"] for a in data["articles"]] == list(range(1, 11))  # renumbered 1-10
     assert [a["title"] for a in data["articles"]] == [f"T {i}" for i in range(1, 11)]  # order kept
     assert data["articles"][1]["summary"] is None  # failure is isolated
     assert "reddit" not in data["articles"][0]["search_links"]
     assert data["articles"][0]["search_links"]["x"].startswith("https://x.com/search")
-    assert (tmp_path / "archive" / "2026-11-29.json").exists()
+    assert (tmp_path / "en" / "archive" / "2026-11-29.json").exists()
+    assert data["lang"] == "en"
+
+
+def test_all_languages_written_and_one_failure_isolated(tmp_path, monkeypatch):
+    def feed_for(url):
+        lang = url.split("/wikipedia/")[1].split("/")[0]
+        if lang == "sv":
+            raise bd.urllib.error.URLError("feed down")
+        return {"mostread": {"date": "2026-11-28Z", "articles": [
+            {"rank": i, "title": f"{lang}{i}", "titles": {"normalized": f"{lang} {i}"},
+             "content_urls": {"desktop": {"page": f"https://{lang}.wikipedia.org/wiki/{lang}{i}"}}}
+            for i in range(1, 11)]}}
+
+    seen_langs = []
+
+    def fake_research(client, article, views_date, lang):
+        seen_langs.append(lang)
+        return {"summary": f"{lang} summary", "news": [], "discourse": []}
+
+    monkeypatch.setattr(bd, "http_get_json", feed_for)
+    monkeypatch.setattr(bd, "research", fake_research)
+    monkeypatch.setattr(bd.anthropic, "Anthropic", lambda: types.SimpleNamespace())
+    assert bd.main(["--date", "2026-11-29", "--out", str(tmp_path)]) == 0
+    for lang in ("en", "de", "fr", "es", "nl"):
+        d = json.loads((tmp_path / lang / "latest.json").read_text())
+        assert d["lang"] == lang and d["articles"][0]["url"].startswith(f"https://{lang}.wikipedia.org/")
+        assert d["articles"][0]["search_links"]["news"].endswith(f"&hl={lang}")
+    assert not (tmp_path / "sv").exists()  # failed language keeps its old data
+    assert set(seen_langs) == {"en", "de", "fr", "es", "nl"}
+
+
+def test_unknown_language_rejected():
+    import pytest
+    with pytest.raises(SystemExit):
+        bd.main(["--langs", "xx"])
+
+
+def test_research_prompt_asks_for_article_language():
+    calls = []
+    answer = _ns(stop_reason="end_turn", stop_details=None, content=[_ns(type="text", text=json.dumps(
+        {"summary": "Satz eins. Satz zwei.", "news": [], "discourse": []}))])
+
+    def stream(**kw):
+        calls.append(kw)
+        return _FakeStream(answer)
+
+    client = _ns(messages=_ns(stream=stream))
+    bd.research(client, {"title": "T", "description": "", "extract": "", "views": 1, "rank": 1}, "2026-11-28", "de")
+    prompt = calls[0]["messages"][0]["content"]
+    assert "German (de.wikipedia.org)" in prompt and "Write the summary in German" in prompt
 
 
 def _ns(**kw):
@@ -161,3 +211,4 @@ def test_reddit_links_never_used_as_news():
 def test_prompt_forbids_first_person_and_reddit_discourse():
     assert "Never refer to yourself" in bd.SYSTEM_PROMPT
     assert "never Reddit" in bd.SYSTEM_PROMPT
+    assert "first sentence must stand on its own" in bd.SYSTEM_PROMPT

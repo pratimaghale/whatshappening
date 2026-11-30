@@ -34,7 +34,7 @@ jobs:
         run: |
           hour=$(date +%H)
           today=$(date +%F)
-          built=$(python3 -c "import json; print(json.load(open('site/data/latest.json'))['date'])" 2>/dev/null || true)
+          built=$(python3 -c "import json; print(json.load(open('site/data/en/latest.json'))['date'])" 2>/dev/null || true)
           if [ "${{ github.event_name }}" != "schedule" ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           elif [ "$hour" -lt 12 ]; then
