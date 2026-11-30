@@ -466,9 +466,15 @@
     if (Math.abs(r.top - 16) < 2) arrive();
   }
 
+  // The title reloads the page in the current language, with no #article-N.
+  function updateHomeLink(lang) {
+    $("#home").href = location.pathname + (lang === DEFAULT_LANG ? "" : "?lang=" + lang);
+  }
+
   var loadToken = 0;
   function load(lang) {
     var token = ++loadToken;
+    updateHomeLink(lang);
     var list = $("#articles");
     var status = $("#status");
     list.hidden = true;
@@ -541,6 +547,7 @@
     var lang = picker.value;
     var url = new URL(location.href);
     if (lang === DEFAULT_LANG) url.searchParams.delete("lang"); else url.searchParams.set("lang", lang);
+    url.hash = ""; // a different language starts fresh: no jump to an entry by number
     history.replaceState(null, "", url);
     try { localStorage.setItem(LANG_KEY, lang); } catch (e) { /* not critical */ }
     load(lang);
