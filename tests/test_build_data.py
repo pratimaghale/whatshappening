@@ -390,3 +390,32 @@ def test_falls_back_only_while_the_newest_list_is_unpublished(tmp_path, monkeypa
     # 1 PM: now published -> the same day's page moves to Nov 29's list.
     data, _ = _live_run(tmp_path, monkeypatch, "2026-11-30", "2026-11-30", "2026-11-29")
     assert data["views_date"] == "2026-11-29" and data["articles"][0]["title"] == "Top 2026-11-29"
+
+
+# ---------------------------------------------------------------------------
+# Archive retention
+# ---------------------------------------------------------------------------
+
+def test_archive_keeps_at_most_seven_days(tmp_path, monkeypatch):
+    for lang in ("en", "de"):
+        d = tmp_path / lang / "archive"
+        d.mkdir(parents=True)
+        for n in range(1, 13):  # Nov 19 .. Nov 30
+            (d / f"2026-11-{18 + n:02d}.json").write_text("{}")
+        (d / "notes.json").write_text("{}")  # not a dated file: left alone
+
+    def feeds(url):
+        if "/de/" in url:
+            raise bd.urllib.error.URLError("feed down")  # de fails today
+        return _feed(["A"])
+    monkeypatch.setattr(bd, "http_get_json", feeds)
+    monkeypatch.setattr(bd, "research", lambda c, a, v, l: {"summary": "s", "news": [], "discourse": []})
+    monkeypatch.setattr(bd.anthropic, "Anthropic", lambda: types.SimpleNamespace())
+    assert bd.main(["--date", "2026-12-01", "--langs", "en,de", "--out", str(tmp_path)]) == 0
+
+    en = sorted(f.name for f in (tmp_path / "en" / "archive").iterdir())
+    de = sorted(f.name for f in (tmp_path / "de" / "archive").iterdir())
+    # Today (Dec 1) and the 6 days before: Nov 25 .. Dec 1.
+    assert en == [f"2026-11-{n}.json" for n in range(25, 31)] + ["2026-12-01.json", "notes.json"]
+    # A language that failed today is still pruned, keeping Nov 25 .. Nov 30.
+    assert de == [f"2026-11-{n}.json" for n in range(25, 31)] + ["notes.json"]
