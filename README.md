@@ -27,6 +27,11 @@ Wikimedia Feed API ──► scripts/build_data.py ──► site/data/<lang>/la
 - Dates use Pacific time (`America/Los_Angeles`), and articles are numbered 1–10 in order.
 - One article failing does not fail the run; if *every* article fails, the existing
   data is left untouched.
+- Articles that were also in yesterday's list for that language reuse yesterday's
+  summary, news and posts (from `site/data/<lang>/archive/<yesterday>.json`); only new
+  articles, and ones whose research failed, go to Claude. Rank, description and
+  thumbnail always come from today's feed. `researched_on` records when an article's
+  research was done.
 - Each language is built separately into `site/data/<lang>/` (with a dated copy in
   `site/data/<lang>/archive/`); if one language fails, the others are still published.
 - Summaries are written in that Wikipedia's language, preferring news coverage and
