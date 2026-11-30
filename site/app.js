@@ -412,7 +412,11 @@
           link.href = "#article-" + rank;
           link.append(el("span", "rank-num", String(rank)));
           var text = el("span", "new-text");
-          text.append(el("span", "new-title", a.title));
+          var title = el("span", "new-title", a.title);
+          var arrow = el("span", "new-arrow", "↓"); // hints that it jumps down the page
+          arrow.setAttribute("aria-hidden", "true");
+          title.append(arrow);
+          text.append(title);
           if (a.description) text.append(el("span", "new-desc", a.description));
           link.append(text);
           var li = el("li");
