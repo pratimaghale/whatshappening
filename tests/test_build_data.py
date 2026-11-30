@@ -212,3 +212,84 @@ def test_prompt_forbids_first_person_and_reddit_discourse():
     assert "Never refer to yourself" in bd.SYSTEM_PROMPT
     assert "never Reddit" in bd.SYSTEM_PROMPT
     assert "first sentence must stand on its own" in bd.SYSTEM_PROMPT
+
+
+# ---------------------------------------------------------------------------
+# Cache: articles in yesterday's list are not researched again
+# ---------------------------------------------------------------------------
+
+def _feed(titles, lang="en"):
+    return {"mostread": {"date": "2026-11-29Z", "articles": [
+        {"rank": i, "title": t, "titles": {"normalized": t.replace("_", " ")},
+         "description": f"fresh description {t}",
+         "content_urls": {"desktop": {"page": f"https://{lang}.wikipedia.org/wiki/{t}"}}}
+        for i, t in enumerate(titles, start=1)]}}
+
+
+def _write_archive(out, lang, day, articles):
+    d = out / lang / "archive"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"{day}.json").write_text(json.dumps({"lang": lang, "date": day, "articles": articles}))
+
+
+def _run(tmp_path, monkeypatch, titles, day="2026-11-30"):
+    researched = []
+
+    def fake_research(client, article, views_date, lang):
+        researched.append(article["title"])
+        return {"summary": f"new {article['title']}", "news": [], "discourse": []}
+
+    monkeypatch.setattr(bd, "http_get_json", lambda url: _feed(titles))
+    monkeypatch.setattr(bd, "research", fake_research)
+    monkeypatch.setattr(bd.anthropic, "Anthropic", lambda: types.SimpleNamespace())
+    assert bd.main(["--date", day, "--langs", "en", "--out", str(tmp_path)]) == 0
+    return researched, json.loads((tmp_path / "en" / "latest.json").read_text())
+
+
+def test_articles_from_yesterday_are_reused(tmp_path, monkeypatch):
+    news = [{"url": "https://apnews.com/a", "title": "AP", "source": "AP", "date": ""}]
+    _write_archive(tmp_path, "en", "2026-11-29", [
+        {"rank": 3, "title": "Kept A", "url": "https://en.wikipedia.org/wiki/Kept_A",
+         "summary": "old A", "news": news, "discourse": [], "researched_on": "2026-11-27"},
+        {"rank": 7, "title": "Kept B", "url": "https://en.wikipedia.org/wiki/Kept_B",
+         "summary": "old B", "news": [], "discourse": []},
+        {"rank": 1, "title": "Dropped", "url": "https://en.wikipedia.org/wiki/Dropped", "summary": "gone"},
+    ])
+    researched, data = _run(tmp_path, monkeypatch, ["New_1", "Kept_B", "Kept_A", "New_2"])
+
+    assert sorted(researched) == ["New 1", "New 2"]
+    by = {a["title"]: a for a in data["articles"]}
+    # Reused research, fresh feed fields and today's rank.
+    assert by["Kept A"]["summary"] == "old A" and by["Kept A"]["news"] == news
+    assert by["Kept A"]["rank"] == 3 and by["Kept A"]["description"] == "fresh description Kept_A"
+    assert by["Kept B"]["rank"] == 2 and by["Kept B"]["summary"] == "old B"
+    # The original research date carries forward; files without one count as that day's.
+    assert by["Kept A"]["researched_on"] == "2026-11-27"
+    assert by["Kept B"]["researched_on"] == "2026-11-29"
+    assert by["New 1"]["researched_on"] == "2026-11-30"
+    assert by["Kept A"]["search_links"]["x"].startswith("https://x.com/search")
+    assert "Dropped" not in by
+
+
+def test_failed_research_yesterday_is_retried(tmp_path, monkeypatch):
+    _write_archive(tmp_path, "en", "2026-11-29", [
+        {"title": "Failed", "url": "https://en.wikipedia.org/wiki/Failed", "summary": None, "news": [], "discourse": []},
+    ])
+    researched, data = _run(tmp_path, monkeypatch, ["Failed"])
+    assert researched == ["Failed"] and data["articles"][0]["summary"] == "new Failed"
+
+
+def test_no_archive_from_yesterday_researches_everything(tmp_path, monkeypatch):
+    # An older archive (two days ago) is not used: the cache is yesterday's list only.
+    _write_archive(tmp_path, "en", "2026-11-28", [
+        {"title": "Old", "url": "https://en.wikipedia.org/wiki/Old", "summary": "stale", "news": [], "discourse": []},
+    ])
+    researched, _ = _run(tmp_path, monkeypatch, ["Old", "Other"])
+    assert sorted(researched) == ["Old", "Other"]
+
+
+def test_cache_carries_across_several_days(tmp_path, monkeypatch):
+    researched, _ = _run(tmp_path, monkeypatch, ["Steady"], day="2026-11-29")
+    assert researched == ["Steady"]
+    researched, data = _run(tmp_path, monkeypatch, ["Steady"], day="2026-11-30")
+    assert researched == [] and data["articles"][0]["researched_on"] == "2026-11-29"

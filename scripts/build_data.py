@@ -315,19 +315,59 @@ def parse_answer(response) -> dict:
     return extract_json(text)
 
 
-def enrich(client: anthropic.Anthropic, article: dict, views_date: str, lang: str = "en") -> dict:
+def search_links(article: dict, lang: str) -> dict:
+    q = urllib.parse.quote(article["title"])
+    return {
+        "x": f"https://x.com/search?q={q}&f=live",
+        "news": f"https://news.google.com/search?q={q}&hl={lang}",
+    }
+
+
+def enrich(client: anthropic.Anthropic, article: dict, views_date: str, lang: str = "en",
+           day: dt.date | None = None) -> dict:
     try:
         article.update(research(client, article, views_date, lang))
+        article["researched_on"] = (day or dt.datetime.now(PACIFIC).date()).isoformat()
         log.info("Researched #%s %s", article["rank"], article["title"])
     except (anthropic.APIError, ValueError, RuntimeError) as e:
         log.error("Research failed for %s: %s", article["title"], e)
         article.update({"summary": None, "news": [], "discourse": []})
-    q = urllib.parse.quote(article["title"])
-    article["search_links"] = {
-        "x": f"https://x.com/search?q={q}&f=live",
-        "news": f"https://news.google.com/search?q={q}&hl={lang}",
-    }
+    article["search_links"] = search_links(article, lang)
     return article
+
+
+# ---------------------------------------------------------------------------
+# Cache: reuse research for articles that were already in yesterday's list
+# ---------------------------------------------------------------------------
+
+RESEARCH_FIELDS = ("summary", "news", "discourse", "researched_on")
+
+
+def cache_key(article: dict) -> str:
+    """Identify an article across days by its Wikipedia page (falling back to title)."""
+    url = (article.get("url") or "").strip()
+    return normalize_url(url) if url else "title:" + (article.get("title") or "").strip().casefold()
+
+
+def load_cache(out: Path, lang: str, day: dt.date) -> dict[str, dict]:
+    """Research from yesterday's published list for `lang`, keyed by article.
+
+    Only articles whose research succeeded (have a summary) are cached, so a
+    failed article is researched again instead of carrying the failure forward.
+    """
+    yesterday = (day - dt.timedelta(days=1)).isoformat()
+    path = out / lang / "archive" / f"{yesterday}.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    cache = {}
+    for a in data.get("articles") or []:
+        if isinstance(a, dict) and a.get("summary"):
+            # Older files have no researched_on: their research is from that day.
+            cache[cache_key(a)] = {"researched_on": data.get("date") or yesterday,
+                                   **{k: a[k] for k in RESEARCH_FIELDS if k in a}}
+    return cache
 
 
 # ---------------------------------------------------------------------------
@@ -344,8 +384,22 @@ def build_language(client: anthropic.Anthropic, day: dt.date, lang: str, out: Pa
         a["rank"] = i
     log.info("[%s] Fetched %d most-read articles for %s", lang, len(articles), views_date)
 
+    # Articles already in yesterday's list keep yesterday's research; only the
+    # new ones go to Claude. Rank, description and thumbnail stay fresh.
+    cache = load_cache(out, lang, day)
+    todo = []
+    for a in articles:
+        cached = cache.get(cache_key(a))
+        if cached:
+            a.update(cached)
+            a["search_links"] = search_links(a, lang)
+            log.info("[%s] Reused #%s %s (researched %s)", lang, a["rank"], a["title"], a["researched_on"])
+        else:
+            todo.append(a)
+    log.info("[%s] Reusing %d, researching %d", lang, len(articles) - len(todo), len(todo))
+
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
-        articles = list(pool.map(lambda a: enrich(client, a, views_date, lang), articles))
+        list(pool.map(lambda a: enrich(client, a, views_date, lang, day), todo))
 
     if not any(a.get("summary") for a in articles):
         log.error("[%s] Research failed for every article; keeping existing data", lang)
