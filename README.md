@@ -28,8 +28,9 @@ Wikimedia Feed API ──► scripts/build_data.py ──► site/data/<lang>/la
 - One article failing does not fail the run; if *every* article fails, the existing
   data is left untouched.
 - Articles that were also in yesterday's list for that language reuse yesterday's
-  summary, news and posts (from `site/data/<lang>/archive/<yesterday>.json`); only new
-  articles, and ones whose research failed, go to Claude. Rank, description and
+  summary, news and posts (from `site/data/<lang>/archive/<yesterday>.json`, and from
+  today's file on a second run the same day); only new articles, and ones whose
+  research failed, go to Claude. Rank, description and
   thumbnail always come from today's feed. `researched_on` records when an article's
   research was done.
 - Each language is built separately into `site/data/<lang>/` (with a dated copy in
@@ -41,8 +42,10 @@ Wikimedia Feed API ──► scripts/build_data.py ──► site/data/<lang>/la
 
 The site is static and hosted on Cloudflare (Workers static assets, configured by
 `wrangler.jsonc`, which points Cloudflare at the `site/` folder). A GitHub Actions
-workflow (`.github/workflows/update.yml`) runs the research script once a day and
-commits the new `site/data/latest.json`; Cloudflare sees that commit and redeploys.
+workflow (`.github/workflows/update.yml`) runs the research script and commits the new
+data under `site/data/`; Cloudflare sees that commit and redeploys. A small second
+Worker (`cron/`) starts that workflow on schedule, because GitHub's own scheduler
+skipped runs.
 
 **1. Add the Anthropic API key to GitHub** (the script runs in GitHub Actions, so the
 key lives there, not in Cloudflare):
@@ -60,11 +63,36 @@ repository. Use these settings:
 | Build command | *(leave empty)* |
 | Deploy command | `npx wrangler deploy` |
 
-**3. Create the first day's data:** GitHub → Actions → **Update data** → Run workflow.
-After that it runs daily at noon Pacific time (GitHub's schedule is UTC-only, so the
-workflow is scheduled at both 19:07 and 20:07 UTC and a check skips whichever run is
-not the first one at or after noon Pacific). Each run commits new data to `main`, which
-triggers a Cloudflare deployment.
+**3. Set up the schedule (Cloudflare cron Worker in `cron/`):**
+
+- Create a GitHub fine-grained personal access token: Settings → Developer settings →
+  Personal access tokens → Fine-grained tokens. Repository access: only
+  `whatshappening`. Permissions: **Actions: Read and write**. Note its expiry date.
+- In Cloudflare: Workers & Pages → Create → Import a repository, choose this
+  repository again, and set:
+
+  | Setting | Value |
+  |---|---|
+  | Project name | `whatshappening-cron` (must match `name` in `cron/wrangler.jsonc`) |
+  | Root directory | `cron` |
+  | Build command | *(leave empty)* |
+  | Deploy command | `npx wrangler deploy` |
+
+- After the first deploy: Worker → Settings → Variables and Secrets → add a secret
+  named `GITHUB_TOKEN` with the token from above.
+
+The Worker fires at 11:07, 12:07, 20:07 and 21:07 UTC and starts the workflow only at
+the firing that is **4 AM** or **1 PM Pacific** (it handles daylight saving):
+
+- **4 AM** is the main run and builds the day's lists.
+- **1 PM** is a backup: the workflow's gate skips it if today's data already exists,
+  so it only does work when the morning run failed or was missed.
+
+GitHub's own schedule stays as a further backup at the same times; the same gate makes
+repeated starts harmless. **Run workflow** in GitHub (Actions → Update data) always
+runs, regardless of the time.
+
+**4. Create the first day's data:** GitHub → Actions → **Update data** → Run workflow.
 
 ## Running locally
 
@@ -82,7 +110,12 @@ pip install pytest
 python -m pytest tests
 ```
 
-The tests run offline with a fake feed and a fake Claude client.
+The tests run offline with a fake feed and a fake Claude client. The cron Worker has
+its own tests:
+
+```bash
+node --test cron/index.test.mjs
+```
 
 ## Cost
 

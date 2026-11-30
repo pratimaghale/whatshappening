@@ -1,0 +1,23 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  // Separate from the site's Worker: this one only starts the GitHub workflow.
+  "name": "whatshappening-cron",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-29",
+  "workers_dev": false, // no public URL needed: it only runs on its schedule
+  "triggers": {
+    // Cron Triggers run in UTC. These cover 4 AM and 1 PM Pacific in both
+    // PDT (11:07, 20:07 UTC) and PST (12:07, 21:07 UTC); the Worker starts
+    // the workflow only at the firing that is 4 AM or 1 PM in Pacific time.
+    "crons": ["7 11 * * *", "7 12 * * *", "7 20 * * *", "7 21 * * *"]
+  },
+  "vars": {
+    "REPO": "pratimaghale/whatshappening",
+    "WORKFLOW": "update.yml",
+    "REF": "main"
+  }
+  // Secret (not in this file): GITHUB_TOKEN, a fine-grained token for this
+  // repository with "Actions: Read and write". Set it with
+  //   npx wrangler secret put GITHUB_TOKEN
+  // or in the dashboard under Settings > Variables and Secrets.
+}

@@ -1,17 +1,30 @@
 name: Update data
 
-# Runs the research script daily at noon Pacific time and commits
-# site/data/latest.json. Cloudflare is connected to this repository and
-# redeploys the site whenever that commit lands on the production branch.
+# Builds the day's data and commits it under site/data/. Cloudflare is
+# connected to this repository and redeploys the site on each data commit.
+#
+# Runs twice a day, Pacific time:
+#   4 AM  - the main run; builds today's lists
+#   1 PM  - a backup; only does work if today's data is still missing
+#
+# The schedule is started by a Cloudflare Worker (cron/), because GitHub's
+# own scheduler has proved unreliable. GitHub's schedule below is kept as a
+# second backup; the "gate" step makes every scheduled start safe to repeat.
 
 on:
   schedule:
-    # GitHub cron is UTC-only, and noon Pacific is 19:00 UTC in summer (PDT)
-    # but 20:00 UTC in winter (PST). Run at both; the "gate" step below lets
-    # only the first run at or after noon Pacific do the work each day.
-    - cron: "7 19 * * *"
+    # GitHub cron is UTC-only and Pacific time shifts with daylight saving:
+    # 4 AM PT is 11:00 UTC (PDT) or 12:00 UTC (PST); 1 PM PT is 20:00 or 21:00.
+    - cron: "7 11 * * *"
+    - cron: "7 12 * * *"
     - cron: "7 20 * * *"
-  workflow_dispatch: # manual runs always go ahead
+    - cron: "7 21 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run now even if today's data is already built"
+        type: boolean
+        default: true # the Run workflow button; the Cloudflare Worker sends false
 
 permissions:
   contents: write
@@ -29,16 +42,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Gate on noon Pacific
+      - name: Gate on the 4 AM / 1 PM Pacific windows
         id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+          FORCE: ${{ inputs.force }}
         run: |
-          hour=$(date +%H)
+          hour=$((10#$(date +%H)))
           today=$(date +%F)
           built=$(python3 -c "import json; print(json.load(open('site/data/en/latest.json'))['date'])" 2>/dev/null || true)
-          if [ "${{ github.event_name }}" != "schedule" ]; then
+          if [ "$EVENT" = "workflow_dispatch" ] && [ "$FORCE" = "true" ]; then
+            echo "Forced run."
             echo "run=true" >> "$GITHUB_OUTPUT"
-          elif [ "$hour" -lt 12 ]; then
-            echo "Before noon Pacific ($(date)); skipping."
+          elif [ "$hour" -lt 4 ] || [ "$hour" -eq 12 ]; then
+            # Before 4 AM, or 12:xx (a 1 PM slot that lands early in winter).
+            echo "Outside the 4 AM / 1 PM Pacific windows ($(date)); skipping."
             echo "run=false" >> "$GITHUB_OUTPUT"
           elif [ "$built" = "$today" ]; then
             echo "Data for $today already built; skipping."

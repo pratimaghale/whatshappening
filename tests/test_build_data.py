@@ -293,3 +293,12 @@ def test_cache_carries_across_several_days(tmp_path, monkeypatch):
     assert researched == ["Steady"]
     researched, data = _run(tmp_path, monkeypatch, ["Steady"], day="2026-11-30")
     assert researched == [] and data["articles"][0]["researched_on"] == "2026-11-29"
+
+
+def test_same_day_rerun_reuses_todays_research(tmp_path, monkeypatch):
+    researched, _ = _run(tmp_path, monkeypatch, ["A", "B"], day="2026-11-30")
+    assert sorted(researched) == ["A", "B"]
+    # A forced second run the same day only researches what is new since the first.
+    researched, data = _run(tmp_path, monkeypatch, ["A", "B", "C"], day="2026-11-30")
+    assert researched == ["C"]
+    assert {a["title"]: a["summary"] for a in data["articles"]} == {"A": "new A", "B": "new B", "C": "new C"}

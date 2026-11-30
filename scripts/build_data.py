@@ -350,23 +350,25 @@ def cache_key(article: dict) -> str:
 
 
 def load_cache(out: Path, lang: str, day: dt.date) -> dict[str, dict]:
-    """Research from yesterday's published list for `lang`, keyed by article.
+    """Research already done for `lang`, keyed by article.
 
-    Only articles whose research succeeded (have a summary) are cached, so a
-    failed article is researched again instead of carrying the failure forward.
+    Comes from yesterday's published list and, for a second run on the same
+    day (e.g. a forced rerun), today's; today's research wins. Only articles
+    whose research succeeded (have a summary) are cached, so a failed article
+    is researched again instead of carrying the failure forward.
     """
-    yesterday = (day - dt.timedelta(days=1)).isoformat()
-    path = out / lang / "archive" / f"{yesterday}.json"
-    try:
-        data = json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return {}
     cache = {}
-    for a in data.get("articles") or []:
-        if isinstance(a, dict) and a.get("summary"):
-            # Older files have no researched_on: their research is from that day.
-            cache[cache_key(a)] = {"researched_on": data.get("date") or yesterday,
-                                   **{k: a[k] for k in RESEARCH_FIELDS if k in a}}
+    for d in (day - dt.timedelta(days=1), day):  # later days overwrite earlier ones
+        path = out / lang / "archive" / f"{d.isoformat()}.json"
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        for a in data.get("articles") or []:
+            if isinstance(a, dict) and a.get("summary"):
+                # Older files have no researched_on: their research is from that day.
+                cache[cache_key(a)] = {"researched_on": data.get("date") or d.isoformat(),
+                                       **{k: a[k] for k in RESEARCH_FIELDS if k in a}}
     return cache
 
 
