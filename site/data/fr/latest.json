@@ -1,220 +1,143 @@
 {
   "lang": "fr",
-  "date": "2026-11-30",
-  "views_date": "2026-11-29",
-  "generated_at": "2026-11-30T13:44:34-08:00",
+  "date": "2026-12-01",
+  "views_date": "2026-11-30",
+  "generated_at": "2026-12-01T04:09:28-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Robert Oppenheimer",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Robert Oppenheimer</span></span>",
-      "description": "physicien américain",
-      "extract": "Julius Robert Oppenheimer, généralement appelé Robert Oppenheimer ou J. Robert Oppenheimer, est un physicien américain, né le 22 avril 1904 à New York et mort le 18 février 1967 à Princeton. Il s'est distingué en physique théorique puis comme directeur scientifique du projet Manhattan. Par son rôle éminent, il est régulièrement surnommé le « père de la bombe atomique ». Opposé au développement d'armes thermonucléaires, il est discrédité par le gouvernement américain dans les années 1950 à l'époque du maccarthysme. Réhabilité dans les années 1960, il termine brillamment sa carrière universitaire.",
-      "views": 144454,
-      "url": "https://fr.wikipedia.org/wiki/Robert_Oppenheimer",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/JROppenheimer-LosAlamos.jpg/330px-JROppenheimer-LosAlamos.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 454
-      },
-      "summary": "L'article est en tête des consultations sur fr.wikipedia le 29 novembre 2026, principalement parce que TF1 diffuse ce soir-là le film « Oppenheimer » de Christopher Nolan à 21 h 10, en clair et pour la première fois sur la chaîne. Le biopic, qui suit le physicien pendant la direction du laboratoire de Los Alamos puis pendant son audition de sécurité, a remporté sept Oscars en 2024. La diffusion relance aussi le débat sur une scène contestée, que la famille du physicien juge historiquement inexacte.",
+      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
+      "description": "page de liste de Wikimédia",
+      "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 18 avril 2027 et 2 mai 2027.",
+      "views": 59537,
+      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+      "thumbnail": null,
+      "researched_on": "2026-11-29",
+      "summary": "La page est très consultée parce que de nouveaux sondages sur la présidentielle de 2027 ont été publiés fin novembre 2026, dont un sondage OpinionWay pour CNews qui place Marine Le Pen en tête avec 33 %. Jean-Luc Mélenchon reste second avec 16 % et David Lisnard progresse jusqu'à la troisième place dans ce même sondage. Le retrait de François Ruffin, le 21 novembre, et l'entrée en lice de nouveaux candidats comme Dominique de Villepin ont aussi alimenté l'attention autour de la course. Le scrutin doit se tenir les 18 avril et 2 mai 2027.",
       "news": [
         {
-          "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000233880.html",
-          "title": "Oppenheimer avec Cillian Murphy : la famille du physicien juge une scène « mensongère » et aurait voulu la couper",
-          "source": "AlloCiné",
-          "date": "2026-11-30"
+          "url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
+          "title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
+          "source": "CNews",
+          "date": "2026-11-26"
         },
         {
-          "url": "https://www.feminactu.com/2026/11/oppenheimer-ce-soir-sur-tf1/",
-          "title": "Oppenheimer ce soir sur TF1, le film de Nolan qui se joue autant dans les auditions qu'à Los Alamos",
-          "source": "Femin Actu",
-          "date": "2026-11-29"
+          "url": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-a-50-chez-les-18-24-ans-contre-5-chez-les-plus-de-65-ans-189843",
+          "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
+          "source": "Le JDD",
+          "date": ""
         },
         {
-          "url": "https://stephanelarue.com/oppenheimer-ce-soir-sur-tf1-christopher-nolan-filme-la-naissance-de-la-bombe-atomique/",
-          "title": "« Oppenheimer » ce soir sur TF1 : Christopher Nolan filme la naissance de la bombe atomique",
-          "source": "Stéphane Larue",
-          "date": "2026-11-29"
+          "url": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion",
+          "title": "Sondage : le vainqueur de l'élection présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
+          "source": "Public Sénat",
+          "date": ""
         },
         {
-          "url": "https://www.serie-news.com/tnt/tf1/77161-oppenheimer-sur-tf1-la-fin-expliquee-que-dit-le-physicien-a-einstein-au-bord-de-letang-29-11-2026/",
-          "title": "Oppenheimer sur TF1, la fin expliquée : que dit le physicien à Einstein au bord de l'étang ?",
-          "source": "Serie-News",
-          "date": "2026-11-29"
+          "url": "https://fr.news.yahoo.com/sport/francois-ruffin-retire-candidature-a-181352223.html",
+          "title": "François Ruffin retire sa candidature à la présidentielle 2027 face à « l'impasse » à gauche",
+          "source": "Yahoo! Actualités",
+          "date": "2026-11-21"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/NolanAnalyst/status/2017254223789080805",
-          "title": "Compte d'archives consacré à Nolan : Nolan commente l'accueil du public et de la critique envers Oppenheimer (30 janvier 2026, en anglais)",
+          "url": "https://x.com/BFMTV/status/2124738446824706407",
+          "title": "BFM : post sur le sondage où David Lisnard double Édouard Philippe et Marine Le Pen recule",
           "platform": "X"
         },
         {
-          "url": "https://x.com/NolanAnalyst/status/2007264649797046317",
-          "title": "Compte d'archives consacré à Nolan : Nolan décrit le film comme trois films en un (2 janvier 2026, en anglais)",
+          "url": "https://x.com/Europe1/status/2113318798744858930",
+          "title": "Europe 1 : post annonçant un sondage où Marine Le Pen consolide son avance et Lisnard devance Attal",
           "platform": "X"
         },
         {
-          "url": "https://x.com/NolanAnalyst/status/2009168444055330952",
-          "title": "Compte d'archives consacré à Nolan : publication d'extrait du film Oppenheimer (8 janvier 2026, en anglais)",
+          "url": "https://x.com/Cluster_17/status/2111820599001526704",
+          "title": "Cluster17 : post sur le sondage pour Le Point avec David Lisnard à 7 % au premier tour",
           "platform": "X"
         },
         {
-          "url": "https://x.com/TIFF_NET/status/2075626105822716264",
-          "title": "Compte du TIFF : publication annonçant la projection d'Oppenheimer (10 juillet 2026, en anglais)",
+          "url": "https://x.com/Cluster_17/status/2096897823908262194",
+          "title": "Cluster17 : post sur un sondage Le Point testant une hypothèse avec Philippe, Ruffin et Lisnard",
           "platform": "X"
         }
       ],
-      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=Robert%20Oppenheimer&f=live",
-        "news": "https://news.google.com/search?q=Robert%20Oppenheimer&hl=fr"
+        "x": "https://x.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&f=live",
+        "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
       }
     },
     {
       "rank": 2,
-      "title": "Oppenheimer (film)",
-      "display_title": "<i><span lang=\"en\">Oppenheimer</span></i> (film)",
-      "description": "film de Christopher Nolan, sorti en 2023",
-      "extract": "Oppenheimer est un film britannico-américain écrit, produit et réalisé par Christopher Nolan, sorti en 2023.",
-      "views": 59668,
-      "url": "https://fr.wikipedia.org/wiki/Oppenheimer_(film)",
+      "title": "Élections générales espagnoles de 2026",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Élections générales espagnoles de 2026</span></span>",
+      "description": "élections générales du Congrès des députés et Sénat espagnol",
+      "extract": "Les élections générales espagnoles de 2026 ont lieu le 29 novembre 2026 de manière anticipée, afin d'élire les 350 députés ainsi que 209 des 267 sénateurs de la XVIe législature des Cortes Generales.",
+      "views": 40187,
+      "url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_espagnoles_de_2026",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/BFI_IMAX%2C_Waterloo.jpg/330px-BFI_IMAX%2C_Waterloo.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Elections_espagnoles_2026_Congr%C3%A8s_des_d%C3%A9put%C3%A9s.svg/langfr-330px-Elections_espagnoles_2026_Congr%C3%A8s_des_d%C3%A9put%C3%A9s.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 248
+        "height": 193
       },
-      "summary": "L'article attire un grand nombre de lecteurs le 29 novembre 2026 parce que TF1 diffuse le film en clair à 21h10 ce soir-là, en version multilingue, pour sa première diffusion sur la chaîne. Le long-métrage, qui a remporté sept Oscars dont celui du meilleur film, reste accessible en replay sur TF1+. Des médias français ont aussi mis en avant une scène que la famille du physicien juge historiquement inexacte, ce qui nourrit l'intérêt autour du film.",
+      "researched_on": "2026-11-30",
+      "summary": "Les élections générales espagnoles, anticipées et organisées le 29 novembre 2026, ont suscité un fort intérêt, ce qui explique la fréquentation de cet article. Le Parti populaire d'Alberto Núñez Feijóo arrive en tête avec 132 sièges, devant le PSOE de Pedro Sánchez (116 sièges), tandis que Vox progresse à 52 sièges et donne à la droite une majorité absolue avec ses alliés. Pedro Sánchez, qui avait dissous les Cortes le 5 octobre après le rejet de décrets sur le logement, a reconnu sa défaite le soir du scrutin.",
       "news": [
         {
-          "url": "https://www.stars-actu.fr/2026/11/oppenheimer-histoire-et-interpretes-du-film-inedit-ce-soir-sur-tf1-29-novembre-2026/",
-          "title": "« Oppenheimer » : histoire et interprètes du film inédit ce soir sur TF1 (29 novembre 2026)",
-          "source": "Stars Actu",
+          "url": "https://www.lapresse.ca/international/europe/2026-11-30/elections-legislatives-en-espagne/pedro-sanchez-demissionne-apres-sa-defaite-droite-et-extreme-droite-se-preparent-au-pouvoir.php",
+          "title": "Élections législatives en Espagne : Pedro Sánchez démissionne après sa défaite, la droite et l'extrême droite se préparent au pouvoir",
+          "source": "La Presse",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://lcp.fr/actualites/vague-patriote-ou-mauvaise-nouvelle-les-reactions-francaises-a-la-victoire-de-la-droite",
+          "title": "« Vague patriote » ou « mauvaise nouvelle » : les réactions françaises à la victoire de la droite et de l'extrême droite en Espagne",
+          "source": "LCP",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.france24.com/fr/europe/20261129-elections-legislatives-espagne-2026-direct-resultats",
+          "title": "Législatives : les Espagnols ont demandé « un changement radical », estime Alberto Nuñez Feijoo",
+          "source": "France 24",
           "date": "2026-11-29"
         },
         {
-          "url": "https://www.feminactu.com/2026/11/oppenheimer-ce-soir-sur-tf1/",
-          "title": "Oppenheimer ce soir sur TF1, le film de Nolan qui se joue autant dans les auditions qu'à Los Alamos",
-          "source": "Femin Actu",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.serie-news.com/tnt/tf1/77161-oppenheimer-sur-tf1-la-fin-expliquee-que-dit-le-physicien-a-einstein-au-bord-de-letang-29-11-2026/",
-          "title": "Oppenheimer sur TF1, la fin expliquée : que dit le physicien à Einstein au bord de l'étang ?",
-          "source": "Serie-News",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://allocine.fr/article/fichearticle_gen_carticle=1000233880.html",
-          "title": "Oppenheimer avec Cillian Murphy : « C'est du révisionnisme historique... » La famille du physicien aurait voulu couper cette scène polémique",
-          "source": "AlloCiné",
+          "url": "https://ouest-france.fr/europe/espagne/elections-legislatives-en-espagne-alberto-nunez-feijoo-arrive-en-tete-devant-pedro-sanchez-selon-de-premieres-estimations-334a890c-ec0d-11f1-bb2d-c71dc7920c2a",
+          "title": "Élections législatives en Espagne : la droite remporte les élections et devrait diriger le pays avec le soutien de l'extrême droite",
+          "source": "Ouest-France",
           "date": "2026-11-29"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/ARTEfr/status/1766010971913642371",
-          "title": "Post d'ARTE (2024) rappelant la nomination d'Oppenheimer aux Oscars, en français",
+          "url": "https://x.com/EmmanuelMacron/status/2127165576350990479",
+          "title": "Emmanuel Macron félicite Alberto Núñez Feijóo pour sa victoire et salue l'engagement européen de Pedro Sánchez",
           "platform": "X"
         },
         {
-          "url": "https://x.com/nolananalyst/status/1678812387808247810",
-          "title": "Compte Nolan Archive relayant l'avis d'un critique français ayant vu le film (2023)",
+          "url": "https://x.com/elespanolcom/status/2127202646809329830",
+          "title": "EL ESPAÑOL relaie la félicitation de Giorgia Meloni à Feijóo et Abascal pour la victoire de la droite",
           "platform": "X"
         },
         {
-          "url": "https://x.com/NolanAnalyst/status/2017254223789080805",
-          "title": "Compte Nolan Archive citant Christopher Nolan sur l'accueil du public et de la critique, repris de Premiere FR",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/NolanAnalyst/status/2009168444055330952",
-          "title": "Compte Nolan Archive publiant une vidéo du film Oppenheimer (janvier 2026)",
+          "url": "https://x.com/EFEnoticias/status/2127188232127266824",
+          "title": "EFE Noticias publie une vidéo : Feijóo félicite expressément Santiago Abascal pour le résultat de Vox",
           "platform": "X"
         }
       ],
-      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=Oppenheimer%20%28film%29&f=live",
-        "news": "https://news.google.com/search?q=Oppenheimer%20%28film%29&hl=fr"
+        "x": "https://x.com/search?q=%C3%89lections%20g%C3%A9n%C3%A9rales%20espagnoles%20de%202026&f=live",
+        "news": "https://news.google.com/search?q=%C3%89lections%20g%C3%A9n%C3%A9rales%20espagnoles%20de%202026&hl=fr"
       }
     },
     {
       "rank": 3,
-      "title": "L'Amour ouf",
-      "display_title": "<i>L'Amour ouf</i>",
-      "description": "film franco-belge de Gilles Lellouche, sorti en 2024",
-      "extract": "L'Amour ouf est un drame franco-belge co-écrit et réalisé par Gilles Lellouche, sorti en 2024.",
-      "views": 53414,
-      "url": "https://fr.wikipedia.org/wiki/L'Amour_ouf",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/L%27Amour_ouf_%282024_film%29_-_logo.png/330px-L%27Amour_ouf_%282024_film%29_-_logo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 163
-      },
-      "summary": "L'Amour ouf attire l'attention parce que France 2 le diffuse en clair pour la première fois ce dimanche 29 novembre 2026 à 21h10. Sorti en salles en octobre 2024, le film de Gilles Lellouche a dépassé les 4,9 millions de spectateurs et reste visible sept jours en replay sur france.tv. Il avait aussi été diffusé en avant-première sur la RTBF en Belgique le 16 novembre et a obtenu 13 nominations aux César 2025.",
-      "news": [
-        {
-          "url": "https://www.feminactu.com/2026/11/lamour-ouf-ce-soir-sur-france-2/",
-          "title": "« L'Amour ouf » ce soir sur France 2 : un film évènement inédit en clair",
-          "source": "Femin Actu",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.stars-actu.fr/2026/11/lamour-ouf-histoire-et-interpretes-du-film-inedit-ce-soir-sur-france-2-29-novembre-2026/",
-          "title": "« L'Amour ouf » : histoire et interprètes du film inédit ce soir sur France 2 (29 novembre 2026)",
-          "source": "Stars Actu",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.serie-news.com/tnt/france-2/76910-lamour-ouf-sur-france-2-la-fresque-romanesque-de-gilles-lellouche-en-clair-29-11-2026/",
-          "title": "L'Amour ouf sur France 2 : la fresque romanesque de Gilles Lellouche en clair",
-          "source": "Série-News",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.lavenir.net/regions/wallonie-picarde/mouscron/2026/11/16/tourne-a-mouscron-et-a-comines-lamour-ouf-est-diffuse-ce-lundi-soir-sur-la-rtbf-en-avant-premiere-AVGV3YX4C5GVNKKPMCU3C3LCTM/",
-          "title": "Tourné à Mouscron et à Comines, « L'Amour ouf » est diffusé ce lundi soir, sur la RTBF, en avant-première !",
-          "source": "L'Avenir",
-          "date": "2026-11-16"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/larueofficiel/status/2127136480585785534",
-          "title": "Stéphane Larue annonce L'Amour ouf sur France 2 dimanche à 21h10, avec replay sept jours (29 novembre 2026)",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/NetflixFR/status/2012148439929565447",
-          "title": "Netflix France annonce la sortie du film L'Amour ouf sur sa plateforme (janvier 2026)",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/lemondefr/status/1793711218584109378",
-          "title": "Le Monde partage sa couverture de L'Amour ouf à Cannes 2024 (mai 2024)",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Leclubofficiel/status/1846883406774260187",
-          "title": "Le Club relaie l'avis d'Hugues Dayez sur L'Amour ouf (octobre 2024)",
-          "platform": "X"
-        }
-      ],
-      "researched_on": "2026-11-30",
-      "search_links": {
-        "x": "https://x.com/search?q=L%27Amour%20ouf&f=live",
-        "news": "https://news.google.com/search?q=L%27Amour%20ouf&hl=fr"
-      }
-    },
-    {
-      "rank": 4,
       "title": "Le Canon français",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Le Canon français</span></span>",
       "description": "entreprise d'événementiel française",
-      "extract": "Le Canon français est une entreprise d’événementiel française créée en décembre 2020 par Géraud du Fayet de La Tour et Pierre-Alexandre Mortemard de Boisse, qui organise notamment des banquets. L'organisation, que les créateurs présentent comme apolitique, est décrite comme proche de l'extrême droite française. Elle est détenue à 30 % par Odyssée Impact, un fonds d'investissement créé par le milliardaire et militant identitaire Pierre-Édouard Stérin. L'organisation de plusieurs de ces banquets suscite des oppositions et plaintes en raison de propos haineux et possibles saluts nazis accomplis pendant et après les banquets.",
-      "views": 41568,
+      "extract": "Le Canon français est une entreprise d’événementiel française créée en décembre 2020 par Géraud du Fayet de La Tour et Pierre-Alexandre Mortemard de Boisse, qui organise notamment des banquets. L'organisation, que les créateurs présentent comme apolitique, est décrite comme proche de l'extrême droite française. Elle est détenue à 30 % par Odyssée Impact, un fonds d'investissement créé par le milliardaire et militant identitaire Pierre-Édouard Stérin. L'organisation de plusieurs de ces banquets suscite des oppositions et plaintes en raison de propos haineux et possibles saluts nazis accomplis pendant et après les banquets.",
+      "views": 38476,
       "url": "https://fr.wikipedia.org/wiki/Le_Canon_fran%C3%A7ais",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Logo-noir.webp/330px-Logo-noir.webp?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -277,338 +200,279 @@
       }
     },
     {
-      "rank": 5,
-      "title": "Élections générales espagnoles de 2026",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Élections générales espagnoles de 2026</span></span>",
-      "description": "élections générales du Congrès des députés et Sénat espagnol",
-      "extract": "Les élections générales espagnoles de 2026 ont lieu le 29 novembre 2026 de manière anticipée, afin d'élire les 350 députés ainsi que 209 des 267 sénateurs de la XVIe législature des Cortes Generales.",
-      "views": 41444,
-      "url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_espagnoles_de_2026",
+      "rank": 4,
+      "title": "Robert Oppenheimer",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Robert Oppenheimer</span></span>",
+      "description": "physicien américain",
+      "extract": "Julius Robert Oppenheimer, généralement appelé Robert Oppenheimer ou J. Robert Oppenheimer, est un physicien américain, né le 22 avril 1904 à New York et mort le 18 février 1967 à Princeton. Il s'est distingué en physique théorique puis comme directeur scientifique du projet Manhattan. Par son rôle éminent, il est régulièrement surnommé le « père de la bombe atomique ». Opposé au développement d'armes thermonucléaires, il est discrédité par le gouvernement américain dans les années 1950 à l'époque du maccarthysme. Réhabilité dans les années 1960, il termine brillamment sa carrière universitaire.",
+      "views": 37021,
+      "url": "https://fr.wikipedia.org/wiki/Robert_Oppenheimer",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Elections_espagnoles_2026_Congr%C3%A8s_des_d%C3%A9put%C3%A9s.svg/langfr-330px-Elections_espagnoles_2026_Congr%C3%A8s_des_d%C3%A9put%C3%A9s.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/JROppenheimer-LosAlamos.jpg/330px-JROppenheimer-LosAlamos.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 193
+        "height": 454
       },
-      "summary": "Les élections générales espagnoles, anticipées et organisées le 29 novembre 2026, ont suscité un fort intérêt, ce qui explique la fréquentation de cet article. Le Parti populaire d'Alberto Núñez Feijóo arrive en tête avec 132 sièges, devant le PSOE de Pedro Sánchez (116 sièges), tandis que Vox progresse à 52 sièges et donne à la droite une majorité absolue avec ses alliés. Pedro Sánchez, qui avait dissous les Cortes le 5 octobre après le rejet de décrets sur le logement, a reconnu sa défaite le soir du scrutin.",
+      "researched_on": "2026-11-30",
+      "summary": "L'article est en tête des consultations sur fr.wikipedia le 29 novembre 2026, principalement parce que TF1 diffuse ce soir-là le film « Oppenheimer » de Christopher Nolan à 21 h 10, en clair et pour la première fois sur la chaîne. Le biopic, qui suit le physicien pendant la direction du laboratoire de Los Alamos puis pendant son audition de sécurité, a remporté sept Oscars en 2024. La diffusion relance aussi le débat sur une scène contestée, que la famille du physicien juge historiquement inexacte.",
       "news": [
         {
-          "url": "https://www.lapresse.ca/international/europe/2026-11-30/elections-legislatives-en-espagne/pedro-sanchez-demissionne-apres-sa-defaite-droite-et-extreme-droite-se-preparent-au-pouvoir.php",
-          "title": "Élections législatives en Espagne : Pedro Sánchez démissionne après sa défaite, la droite et l'extrême droite se préparent au pouvoir",
-          "source": "La Presse",
+          "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000233880.html",
+          "title": "Oppenheimer avec Cillian Murphy : la famille du physicien juge une scène « mensongère » et aurait voulu la couper",
+          "source": "AlloCiné",
           "date": "2026-11-30"
         },
         {
-          "url": "https://lcp.fr/actualites/vague-patriote-ou-mauvaise-nouvelle-les-reactions-francaises-a-la-victoire-de-la-droite",
-          "title": "« Vague patriote » ou « mauvaise nouvelle » : les réactions françaises à la victoire de la droite et de l'extrême droite en Espagne",
-          "source": "LCP",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.france24.com/fr/europe/20261129-elections-legislatives-espagne-2026-direct-resultats",
-          "title": "Législatives : les Espagnols ont demandé « un changement radical », estime Alberto Nuñez Feijoo",
-          "source": "France 24",
+          "url": "https://www.feminactu.com/2026/11/oppenheimer-ce-soir-sur-tf1/",
+          "title": "Oppenheimer ce soir sur TF1, le film de Nolan qui se joue autant dans les auditions qu'à Los Alamos",
+          "source": "Femin Actu",
           "date": "2026-11-29"
         },
         {
-          "url": "https://ouest-france.fr/europe/espagne/elections-legislatives-en-espagne-alberto-nunez-feijoo-arrive-en-tete-devant-pedro-sanchez-selon-de-premieres-estimations-334a890c-ec0d-11f1-bb2d-c71dc7920c2a",
-          "title": "Élections législatives en Espagne : la droite remporte les élections et devrait diriger le pays avec le soutien de l'extrême droite",
-          "source": "Ouest-France",
+          "url": "https://stephanelarue.com/oppenheimer-ce-soir-sur-tf1-christopher-nolan-filme-la-naissance-de-la-bombe-atomique/",
+          "title": "« Oppenheimer » ce soir sur TF1 : Christopher Nolan filme la naissance de la bombe atomique",
+          "source": "Stéphane Larue",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.serie-news.com/tnt/tf1/77161-oppenheimer-sur-tf1-la-fin-expliquee-que-dit-le-physicien-a-einstein-au-bord-de-letang-29-11-2026/",
+          "title": "Oppenheimer sur TF1, la fin expliquée : que dit le physicien à Einstein au bord de l'étang ?",
+          "source": "Serie-News",
           "date": "2026-11-29"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/EmmanuelMacron/status/2127165576350990479",
-          "title": "Emmanuel Macron félicite Alberto Núñez Feijóo pour sa victoire et salue l'engagement européen de Pedro Sánchez",
+          "url": "https://x.com/NolanAnalyst/status/2017254223789080805",
+          "title": "Compte d'archives consacré à Nolan : Nolan commente l'accueil du public et de la critique envers Oppenheimer (30 janvier 2026, en anglais)",
           "platform": "X"
         },
         {
-          "url": "https://x.com/elespanolcom/status/2127202646809329830",
-          "title": "EL ESPAÑOL relaie la félicitation de Giorgia Meloni à Feijóo et Abascal pour la victoire de la droite",
+          "url": "https://x.com/NolanAnalyst/status/2007264649797046317",
+          "title": "Compte d'archives consacré à Nolan : Nolan décrit le film comme trois films en un (2 janvier 2026, en anglais)",
           "platform": "X"
         },
         {
-          "url": "https://x.com/EFEnoticias/status/2127188232127266824",
-          "title": "EFE Noticias publie une vidéo : Feijóo félicite expressément Santiago Abascal pour le résultat de Vox",
+          "url": "https://x.com/NolanAnalyst/status/2009168444055330952",
+          "title": "Compte d'archives consacré à Nolan : publication d'extrait du film Oppenheimer (8 janvier 2026, en anglais)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/TIFF_NET/status/2075626105822716264",
+          "title": "Compte du TIFF : publication annonçant la projection d'Oppenheimer (10 juillet 2026, en anglais)",
           "platform": "X"
         }
       ],
-      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=%C3%89lections%20g%C3%A9n%C3%A9rales%20espagnoles%20de%202026&f=live",
-        "news": "https://news.google.com/search?q=%C3%89lections%20g%C3%A9n%C3%A9rales%20espagnoles%20de%202026&hl=fr"
+        "x": "https://x.com/search?q=Robert%20Oppenheimer&f=live",
+        "news": "https://news.google.com/search?q=Robert%20Oppenheimer&hl=fr"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Chinatown (film)",
+      "display_title": "<i><span lang=\"en\">Chinatown</span></i> (film)",
+      "description": "film de 1974",
+      "extract": "Chinatown est un film néo-noir américain réalisé par Roman Polanski et produit par Robert Evans, sorti en 1974. Il est originellement distribué par la Paramount Pictures. C'est le dernier film de Polanski aux États-Unis avant son départ pour l'Europe.",
+      "views": 33904,
+      "url": "https://fr.wikipedia.org/wiki/Chinatown_(film)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Chinatown_alpha_logo_ratio.png/330px-Chinatown_alpha_logo_ratio.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 194
+      },
+      "summary": "L'article progresse fortement parce que le film est diffusé sur Arte le lundi 30 novembre 2026 à 20h55, en prime time. Arte consacre la soirée à Jack Nicholson, avec un documentaire à 23h05. La presse relaie aussi des anecdotes de tournage, notamment les tensions entre Roman Polanski et Faye Dunaway. Le film, sorti en 1974, reste un classique du néo-noir, et Arte le propose en streaming jusqu'au 29 décembre.",
+      "news": [
+        {
+          "url": "https://toutelatele.ouest-france.fr/chinatown-faye-dunaway-a-t-elle-vraiment-jete-une-tasse-d-urine-sur-polanski-apres-qu-il-lui-ait-arrache-les-cheveux-191761",
+          "title": "Chinatown : Faye Dunaway a-t-elle vraiment jeté une tasse d'urine sur Polanski après qu'il lui ait arraché les cheveux ?",
+          "source": "Toutelatele (Ouest-France)",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.weculte.com/cinema-cultures/chinatown-de-polanski-les-dessous-sales-de-la-cite-des-anges/",
+          "title": "« Chinatown » de Polanski : les dessous sales de la Cité des anges",
+          "source": "Weculte",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.mediaterranee.com/3012026-chinatown-nomme-onze-oscars-passe-ce-lundi-soir-sur-arte-20-h-55.html",
+          "title": "Chinatown, nommé à onze Oscars, passe ce lundi soir sur Arte à 20 h 55",
+          "source": "Midi Libre (Médiaterranée)",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.kingofgeek.com/2026/11/chinatown-fin-expliquee-polanski-towne-arte/",
+          "title": "Chinatown : la fin expliquée et la conclusion que Robert Towne avait écrite",
+          "source": "King of Geek",
+          "date": "2026-11-30"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/Ebruyldrm_88/status/2010055276280590422",
+          "title": "Ebru Yıldırım, post sur Chinatown (1974, Polanski), directeur de la photographie John A. Alonzo, janvier 2026",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Nostalgia150360/status/1965485233324851235",
+          "title": "Nostalgia, message sur la fin controversée de Chinatown, septembre 2025",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/niallerhbw/status/1951155810446483525",
+          "title": "Karen, critique de Chinatown partagée sur Letterboxd, août 2025",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-01",
+      "search_links": {
+        "x": "https://x.com/search?q=Chinatown%20%28film%29&f=live",
+        "news": "https://news.google.com/search?q=Chinatown%20%28film%29&hl=fr"
       }
     },
     {
       "rank": 6,
-      "title": "Teddy Riner",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Teddy Riner</span></span>",
-      "description": "judoka français",
-      "extract": "Teddy Riner, né le 7 avril 1989 à Pointe-à-Pitre (Guadeloupe), est un judoka français. Avec sept médailles olympiques dont cinq en or sur cinq olympiades, cinq titres européens et onze de champion du monde, il est considéré comme l'un des plus grands champions de l'histoire de ce sport.",
-      "views": 39857,
-      "url": "https://fr.wikipedia.org/wiki/Teddy_Riner",
+      "title": "Nicolas Sarkozy",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nicolas Sarkozy</span></span>",
+      "description": "homme d'État français",
+      "extract": "Nicolas Sarkozy, né le 28 janvier 1955 à Paris 17e (Seine), est un homme d'État français. Il est président de la République française du 16 mai 2007 au 15 mai 2012.",
+      "views": 26295,
+      "url": "https://fr.wikipedia.org/wiki/Nicolas_Sarkozy",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Teddy_Riner_Cannes_2016.jpg/330px-Teddy_Riner_Cannes_2016.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Nicolas_Sarkozy_20220927.jpg/330px-Nicolas_Sarkozy_20220927.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 467
+        "height": 450
       },
-      "summary": "Teddy Riner est très consulté depuis qu'il a annoncé, le 9 novembre 2026, sa candidature à l'élection présidentielle de 2027. Ses propos sur la guerre en Ukraine, tenus le 25 novembre puis nuancés lors d'une interview sur France 2 le 29 novembre, ont alimenté la polémique. Les réactions du monde politique et du milieu du judo, parfois très critiques, entretiennent aussi l'intérêt pour l'article.",
+      "summary": "Nicolas Sarkozy est au cœur de l'actualité ce 30 novembre 2026 parce que la cour d'appel de Paris a confirmé sa condamnation à cinq ans de prison ferme pour association de malfaiteurs dans l'affaire du financement présumé de sa campagne présidentielle de 2007 par la Libye. La cour a écarté un mandat de dépôt immédiat, et ses avocats ont annoncé un pourvoi en cassation, qui suspend la peine. Les juges l'ont relaxé pour les autres délits retenus en première instance, et les réactions politiques sont restées peu nombreuses, avec notamment la critique de l'eurodéputée insoumise Manon Aubry sur X.",
       "news": [
         {
-          "url": "https://www.ouest-france.fr/sport/judo/teddy-riner/il-passe-de-legende-a-clown-pourquoi-la-candidature-de-teddy-riner-a-la-presidentielle-divise-t-elle-le-monde-du-judo-d0599714-eb28-11f1-bb2d-c71dc7920c2a",
-          "title": "« Il passe de légende à clown » : pourquoi la candidature de Teddy Riner à la présidentielle divise-t-elle le monde du judo ?",
-          "source": "Ouest-France",
+          "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs-dans-l-affaire-des-soupcons-de-financement-libyen_8306859.html",
+          "title": "Nicolas Sarkozy condamné en appel à cinq ans de prison ferme pour association de malfaiteurs dans l'affaire du financement libyen",
+          "source": "franceinfo",
           "date": "2026-11-30"
         },
         {
-          "url": "https://www.20min.ch/fr/story/teddy-riner-au-jt-le-monde-il-est-mechant-le-monde-il-est-dangereux-103676408",
-          "title": "Teddy Riner persiste dans sa candidature malgré les critiques",
-          "source": "20 minutes",
-          "date": "2026-11-29"
+          "url": "https://www.boursorama.com/actualite-economique/actualites/condamne-a-cinq-ans-de-prison-ferme-en-appel-dans-le-dossier-libyen-sarkozy-se-pourvoit-en-cassation-2c74734f226f5ba67799d7bd8f6c0e47",
+          "title": "Condamné à cinq ans de prison ferme en appel dans le dossier libyen, Sarkozy se pourvoit en cassation",
+          "source": "Boursorama (Reuters)",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://actu.orange.fr/politique/guerre-en-ukraine-apres-la-polemique-teddy-riner-fait-machine-arriere-l-express-via-6medias-CNT000002u7zyO.html",
-          "title": "Guerre en Ukraine : après la polémique, Teddy Riner fait machine arrière",
-          "source": "Orange Actualités",
-          "date": "2026-11-29"
+          "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case",
+          "title": "French appeals court confirms Sarkozy's 5-year sentence in Libya funds case",
+          "source": "Al Jazeera",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.france24.com/fr/france/20261125-notre-guerre-teddy-riner-exhorte-arr%C3%AAter-donner-argent-ukraine-%C3%A9lection-fran%C3%A7aise-pr%C3%A9sidentielle",
-          "title": "« Ce n'est pas notre guerre » : Teddy Riner exhorte à arrêter de donner de l'argent à l'Ukraine",
-          "source": "France 24",
-          "date": "2026-11-25"
+          "url": "https://www.ouest-france.fr/politique/nicolas-sarkozy/proces-libyen-en-appel-comment-la-cour-a-t-elle-motive-sa-decision-de-condamner-nicolas-sarkozy-97ee42fe-ec99-11f1-bb2d-c71dc7920c2a",
+          "title": "« Extrême gravité des faits » : comment les juges ont motivé leur décision de condamner Nicolas Sarkozy dans l'affaire du financement libyen",
+          "source": "Ouest-France",
+          "date": "2026-11-30"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/teddyriner/status/2119740524064322005",
-          "title": "Teddy Riner's post announcing his 2027 presidential candidacy, with hashtags #TeddyRiner2027 and #LaFrancequonveut",
+          "url": "https://x.com/AlertesInfos/status/2127403247220457921",
+          "title": "AlertesInfos annonce en urgence la condamnation en appel de Nicolas Sarkozy à cinq ans de prison ferme (660 000 vues)",
           "platform": "X"
         },
         {
-          "url": "https://x.com/LCP/status/2119748541786583078",
-          "title": "LCP post relaying the announcement that the judoka is running in the 2027 presidential election",
+          "url": "https://x.com/NicolasSarkozy/status/1991844200778805568",
+          "title": "Post de Nicolas Sarkozy annonçant son livre « Le journal d'un prisonnier », extrait de sa détention à La Santé",
           "platform": "X"
         },
         {
-          "url": "https://x.com/lequipe/status/2119770034415276218",
-          "title": "L'Équipe post noting that Riner is not the first athlete to try politics and listing former sportspeople who entered office",
+          "url": "https://x.com/Slatefr/status/1999193381423952190",
+          "title": "Slate.fr présente « Le journal d'un prisonnier » comme une entrée de Sarkozy en littérature après la prison",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Footballogue/status/2119750342976127382",
-          "title": "Footballogue post announcing Riner's candidacy for the 2027 presidential election",
+          "url": "https://x.com/ArSaint_Martin/status/2002802624694022449",
+          "title": "Arnaud Saint-Martin critique l'indignité de Sarkozy, sous contrôle judiciaire, en moquant le « tome 2 » de son journal de prisonnier",
           "platform": "X"
         }
       ],
-      "researched_on": "2026-11-30",
+      "researched_on": "2026-12-01",
       "search_links": {
-        "x": "https://x.com/search?q=Teddy%20Riner&f=live",
-        "news": "https://news.google.com/search?q=Teddy%20Riner&hl=fr"
+        "x": "https://x.com/search?q=Nicolas%20Sarkozy&f=live",
+        "news": "https://news.google.com/search?q=Nicolas%20Sarkozy&hl=fr"
       }
     },
     {
       "rank": 7,
-      "title": "Robert Boulin",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Robert Boulin</span></span>",
-      "description": "personnalité politique française",
-      "extract": "Robert Boulin, né le 20 juillet 1920 à Villandraut (Gironde) et mort le 30 octobre 1979 à Saint-Léger-en-Yvelines (Yvelines), est un homme politique français.",
-      "views": 39415,
-      "url": "https://fr.wikipedia.org/wiki/Robert_Boulin",
+      "title": "La Comtesse de Monte-Cristo",
+      "display_title": "<i>La Comtesse de Monte-Cristo</i>",
+      "description": "série télévisée française réalisée par Leonardo d'Antoni et Djibril Glissant.",
+      "extract": "La Comtesse de Monte-Cristo est une série télévisée franco-belgo-tchèque réalisée par Leonardo d'Antoni et Djibril Glissant, d'après un scénario de Gaïa Guasti, Clément Peny et Florian Spitzer et Djibril Glissant, diffusée en Belgique à partir du 3 novembre 2026 sur RTBF La Une, en Suisse à partir du 13 novembre 2026 sur RTS 1 et en France à partir du 16 novembre 2026 sur TF1.",
+      "views": 25585,
+      "url": "https://fr.wikipedia.org/wiki/La_Comtesse_de_Monte-Cristo",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Robert-boulin.jpg/330px-Robert-boulin.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Audrey_Fleurot_Cabourg_2013.jpg/330px-Audrey_Fleurot_Cabourg_2013.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 428
+        "height": 467
       },
-      "summary": "Le corps de Robert Boulin, ministre du Travail mort en 1979, a été exhumé le 26 novembre 2026 puis autopsié, une opération annoncée le 29 novembre par le pôle « cold cases » du parquet de Nanterre. Cette annonce relance l'un des grands mystères politico-judiciaires de la Ve République. L'enquête, rouverte en juin 2026 pour enlèvement, séquestration et assassinat, est confiée à trois juges, alors que la justice avait conclu au suicide et que la famille dénonce un assassinat politique. Les résultats des analyses toxicologiques et anatomopathologiques sont attendus dans les prochains mois.",
+      "summary": "La Comtesse de Monte-Cristo est très consultée parce que la mini-série événement de TF1 avec Audrey Fleurot est diffusée depuis le 16 novembre 2026, et qu'elle fait débat, notamment à cause du rajeunissement numérique par IA de plusieurs acteurs. Le premier épisode avait réuni 3,69 millions de téléspectateurs le 16 novembre, puis environ 3,25 millions pour l'épisode diffusé le 30 novembre, date qui correspond à un pic de consultation de la page. La série s'est aussi classée deuxième des contenus les plus regardés sur Netflix en France le 28 novembre.",
       "news": [
         {
-          "url": "https://fr.euronews.com/2026/11/30/affaire-robert-boulin-le-corps-de-lancien-ministre-exhume-47-ans-apres-sa-mort",
-          "title": "Affaire Robert Boulin : le corps de l'ancien ministre exhumé, 47 ans après sa mort",
-          "source": "Euronews",
+          "url": "https://toutelatele.ouest-france.fr/audrey-fleurot-grande-deception-pour-sa-nouvelle-serie-sur-tf1-191814",
+          "title": "Audrey Fleurot : grande déception pour sa nouvelle série sur TF1",
+          "source": "Ouest-France (Toutelatele)",
           "date": "2026-11-30"
         },
         {
-          "url": "https://www.bvoltaire.fr/affaire-robert-boulin-47-ans-apres-la-justice-exhume-le-corps-du-ministre/",
-          "title": "Affaire Robert Boulin : 47 ans après, la justice exhume le corps du ministre",
-          "source": "Boulevard Voltaire",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.franceinfo.fr/faits-divers/je-ne-desespere-pas-de-la-justice-c-est-la-derniere-ligne-droite-reagit-la-fille-de-l-ancien-ministre-robert-boulin-apres-une-nouvelle-autopsie_8306040.html",
-          "title": "« Je ne désespère pas de la justice, c'est la dernière ligne droite », réagit la fille de l'ancien ministre Robert Boulin après une nouvelle autopsie",
+          "url": "https://www.franceinfo.fr/culture/series/on-est-cinq-personnages-a-etre-rajeunis-audrey-fleurot-justifie-le-recours-a-l-ia-dans-la-serie-la-comtesse-de-monte-cristo_8304525.html",
+          "title": "« On est cinq personnages à être rajeunis » : Audrey Fleurot justifie le recours à l'IA dans la série « La Comtesse de Monte-Cristo »",
           "source": "franceinfo",
-          "date": "2026-11-29"
+          "date": ""
         },
         {
-          "url": "https://www.ouest-france.fr/societe/justice/affaire-robert-boulin-cinq-questions-autour-de-la-mort-enigmatique-de-lancien-ministre-du-travail-il-y-a-pres-de-50-ans-5dadb8a2-ebf6-11f1-bb2d-c71dc7920c2a",
-          "title": "Affaire Robert Boulin : le corps de l'ancien ministre exhumé, cinq questions autour d'une mort énigmatique survenue il y a 47 ans",
-          "source": "Ouest-France",
-          "date": "2026-11-29"
+          "url": "https://www.lematin.ch/story/television-rajeunie-par-l-ia-audrey-fleurot-assume-et-s-explique-103675152",
+          "title": "Audrey Fleurot : L'IA dans « La Comtesse de Monte-Cristo » provoque débat",
+          "source": "Le Matin",
+          "date": ""
+        },
+        {
+          "url": "https://ecran-total.fr/2026/11/24/audiences-tv-tf1-simpose-grace-a-la-comtesse-de-monte-cristo-itineraire-productions/",
+          "title": "Audiences TV : TF1 s'impose grâce à « La Comtesse de Monte-Cristo » (Itinéraire Productions)",
+          "source": "Ecran total",
+          "date": "2026-11-24"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/afpfr/status/2127024799113159115",
-          "title": "Compte de l'AFP annonçant l'exhumation du corps de Robert Boulin pour autopsie, avec réactions de internautes",
+          "url": "https://x.com/voici/status/2115466117619868014",
+          "title": "Post de Voici sur les conditions glaciales du tournage de La Comtesse de Monte-Cristo avec Audrey Fleurot à Prague",
           "platform": "X"
         },
         {
-          "url": "https://x.com/RMCInfo/status/2046819154003472750",
-          "title": "Publication de RMC annonçant le transfert de l'affaire Robert Boulin au pôle « cold case » (avril 2026)",
+          "url": "https://x.com/franceinfo/status/2126664838923399603",
+          "title": "Post de franceinfo partageant l'article sur la justification de Fleurot concernant l'IA",
           "platform": "X"
         },
         {
-          "url": "https://x.com/RTLFrance/status/2046626751988617627",
-          "title": "Publication de RTL France sur le transfert du dossier Boulin au pôle « Cold Case » de Nanterre (avril 2026)",
+          "url": "https://x.com/Midilibre/status/2124823759672451479",
+          "title": "Post de Midi Libre sur Audrey Fleurot qui reconnaît l'usage de l'IA pour rajeunir son personnage",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/le_Parisien/status/2122623998387257752",
+          "title": "Post du Parisien sur le rajeunissement numérique de Mercédès et Zabou Breitman",
           "platform": "X"
         }
       ],
-      "researched_on": "2026-11-30",
+      "researched_on": "2026-12-01",
       "search_links": {
-        "x": "https://x.com/search?q=Robert%20Boulin&f=live",
-        "news": "https://news.google.com/search?q=Robert%20Boulin&hl=fr"
+        "x": "https://x.com/search?q=La%20Comtesse%20de%20Monte-Cristo&f=live",
+        "news": "https://news.google.com/search?q=La%20Comtesse%20de%20Monte-Cristo&hl=fr"
       }
     },
     {
       "rank": 8,
-      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
-      "description": "page de liste de Wikimédia",
-      "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 18 avril 2027 et 2 mai 2027.",
-      "views": 38471,
-      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-      "thumbnail": null,
-      "researched_on": "2026-11-29",
-      "summary": "La page est très consultée parce que de nouveaux sondages sur la présidentielle de 2027 ont été publiés fin novembre 2026, dont un sondage OpinionWay pour CNews qui place Marine Le Pen en tête avec 33 %. Jean-Luc Mélenchon reste second avec 16 % et David Lisnard progresse jusqu'à la troisième place dans ce même sondage. Le retrait de François Ruffin, le 21 novembre, et l'entrée en lice de nouveaux candidats comme Dominique de Villepin ont aussi alimenté l'attention autour de la course. Le scrutin doit se tenir les 18 avril et 2 mai 2027.",
-      "news": [
-        {
-          "url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
-          "title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
-          "source": "CNews",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-a-50-chez-les-18-24-ans-contre-5-chez-les-plus-de-65-ans-189843",
-          "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
-          "source": "Le JDD",
-          "date": ""
-        },
-        {
-          "url": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion",
-          "title": "Sondage : le vainqueur de l'élection présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
-          "source": "Public Sénat",
-          "date": ""
-        },
-        {
-          "url": "https://fr.news.yahoo.com/sport/francois-ruffin-retire-candidature-a-181352223.html",
-          "title": "François Ruffin retire sa candidature à la présidentielle 2027 face à « l'impasse » à gauche",
-          "source": "Yahoo! Actualités",
-          "date": "2026-11-21"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/BFMTV/status/2124738446824706407",
-          "title": "BFM : post sur le sondage où David Lisnard double Édouard Philippe et Marine Le Pen recule",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Europe1/status/2113318798744858930",
-          "title": "Europe 1 : post annonçant un sondage où Marine Le Pen consolide son avance et Lisnard devance Attal",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Cluster_17/status/2111820599001526704",
-          "title": "Cluster17 : post sur le sondage pour Le Point avec David Lisnard à 7 % au premier tour",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Cluster_17/status/2096897823908262194",
-          "title": "Cluster17 : post sur un sondage Le Point testant une hypothèse avec Philippe, Ruffin et Lisnard",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&f=live",
-        "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Championnat des nations",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Championnat des nations</span></span>",
-      "description": "compétition internationale de rugby à XV",
-      "extract": "Le Championnat des nations est une compétition internationale masculine de rugby à XV organisée tous les deux ans et jouée lors des fenêtres internationales de milieu et de fin d'année des années paires, à partir de 2026.",
-      "views": 38388,
-      "url": "https://fr.wikipedia.org/wiki/Championnat_des_nations",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2026_Nations_Championship_pictogram.svg/langfr-330px-2026_Nations_Championship_pictogram.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 352
-      },
-      "summary": "La France a remporté la première édition du Championnat des nations le dimanche 29 novembre 2026 à Twickenham, en battant l'Afrique du Sud 40-34 grâce à un essai de Théo Attissogbe à la dernière action. La compétition, créée par World Rugby, réunit douze équipes et a été disputée pour la première fois en 2026, avec une finale très suivie. La victoire a fait des Bleus les premiers au classement mondial, et une polémique sur une gestuelle d'Antoine Dupont après le coup de sifflet final a fait réagir des joueurs sud-africains. Ces événements expliquent probablement l'afflux de lecteurs vers cet article.",
-      "news": [
-        {
-          "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/au-bout-du-suspense-le-xv-de-france-remporte-le-premier-championnat-des-nations-face-a-l-afrique-du-sud_8306001.html",
-          "title": "Au bout du suspense, le XV de France remporte le premier Championnat des nations face à l'Afrique du Sud",
-          "source": "franceinfo",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.eurosport.fr/rugby/nations-championship/2026/nations-championship-exceptionnelle-equipe-de-france-vainqueure-de-lafrique-du-sud-a-la-derniere-seconde_sto23360048/story.shtml",
-          "title": "Nations Championship : exceptionnelle équipe de France, vainqueure de l'Afrique du Sud à la dernière seconde !",
-          "source": "Eurosport",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.ouest-france.fr/sport/rugby/championnat-des-nations/en-images-france-afrique-du-sud-revivez-les-moments-forts-de-la-victoire-exceptionnelle-des-bleus-en-finale-du-championnat-des-nations-04a1f82e-ec26-11f1-bb2d-c71dc7920c2a",
-          "title": "VIDÉOS. Le résumé et les temps forts de la victoire en « montagnes russes » du XV de France en finale du Championnat des nations",
-          "source": "Ouest-France",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://itsrugby.fr/france-afrique-du-sud-40-34-finale-championnat-des-nations-attissogbe/",
-          "title": "France - Afrique du Sud (40-34) : les Bleus gagnent la finale du Nations Championship",
-          "source": "It's Rugby",
-          "date": "2026-11-29"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/CanalplusRugby/status/2127112809045447138",
-          "title": "Canal+ Rugby annonce la victoire des Bleus en finale du Championnat des nations face à l'Afrique du Sud",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Springboks/status/2126623576891768884",
-          "title": "Les Springboks publient leur équipe pour la finale du Championnat des nations à Londres",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/ITVRugby/status/2127112884953973132",
-          "title": "ITV Rugby salue la victoire de la France sur le dernier jeu de la finale",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/FranceRugby/status/2127113461230670320",
-          "title": "France Rugby célèbre le titre des Bleus en finale du Nations Championship",
-          "platform": "X"
-        }
-      ],
-      "researched_on": "2026-11-30",
-      "search_links": {
-        "x": "https://x.com/search?q=Championnat%20des%20nations&f=live",
-        "news": "https://news.google.com/search?q=Championnat%20des%20nations&hl=fr"
-      }
-    },
-    {
-      "rank": 10,
       "title": "David Lisnard",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">David Lisnard</span></span>",
       "description": "homme politique français",
       "extract": "David Lisnard, né le 2 février 1969 à Limoges (Haute-Vienne), est un homme politique français.",
-      "views": 35248,
+      "views": 24567,
       "url": "https://fr.wikipedia.org/wiki/David_Lisnard",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/330px-David_Lisnard_en_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -668,6 +532,138 @@
       "search_links": {
         "x": "https://x.com/search?q=David%20Lisnard&f=live",
         "news": "https://news.google.com/search?q=David%20Lisnard&hl=fr"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Pierre-Édouard Stérin",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pierre-Édouard Stérin</span></span>",
+      "description": "entrepreneur français et militant d'extrême droite",
+      "extract": "Pierre-Édouard Stérin, né le 3 janvier 1974 à Évreux, est un entrepreneur et milliardaire français. Militant, promoteur et financeur de l'extrême droite française, ses convictions s'inscrivent notamment dans le catholicisme identitaire. En juillet 2026, sa fortune est estimée à 1,8 milliard d'euros, faisant de Pierre-Édouard Stérin la 74e fortune française.",
+      "views": 19639,
+      "url": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_St%C3%A9rin",
+      "thumbnail": null,
+      "summary": "L'article gagne en audience surtout à cause des violences survenues le 28 novembre 2026 à Biarritz, autour d'un banquet du Canon français cofinancé par Pierre-Édouard Stérin. Des opposants ont tenté de bloquer l'accès à la halle d'Iraty, ce qui a provoqué des affrontements avec les forces de l'ordre : sept policiers et cinq convives ont été blessés selon les autorités, et quatre personnes ont été placées en garde à vue. Ces faits ont relancé le débat politique, notamment l'appel de Mathilde Panot à interdire ces banquets, tandis que Stérin doit comparaître le 19 janvier 2027 à Paris pour avoir refusé à deux reprises de se présenter devant une commission d'enquête parlementaire.",
+      "news": [
+        {
+          "url": "https://www.ouest-france.fr/societe/faits-divers/banquet-du-canon-francais-policiers-blesses-quatre-interpellations-ce-que-lon-sait-des-violences-qui-se-sont-deroulees-a-biarritz-c0915e60-ec05-11f1-8e4e-f44a9b15a834",
+          "title": "Banquet du « Canon français » : policiers blessés, quatre interpellations… Ce que l'on sait des violences à Biarritz",
+          "source": "Ouest-France",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.europe1.fr/politique/je-prone-linterdiction-mathilde-panot-sattaque-aux-banquets-du-canon-francais-1247254",
+          "title": "« Je prône l'interdiction » : Mathilde Panot s'attaque aux banquets du Canon français",
+          "source": "Europe 1",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.franceinfo.fr/politique/violents-affrontements-sept-policiers-blesses-une-enquete-ouverte-ce-que-l-on-sait-de-la-manifestation-contre-le-banquet-du-canon-francais-a-biarritz_8305512.html",
+          "title": "Violents affrontements, sept policiers blessés, une enquête ouverte... Ce que l'on sait de la manifestation contre le banquet du Canon français à Biarritz",
+          "source": "franceinfo",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261112-st%C3%A9rin-milliardaire-proche-de-l-extr%C3%AAme-droite-jug%C3%A9-en-janvier-pour-son-refus-de-venir-devant-les-d%C3%A9put%C3%A9s",
+          "title": "Stérin, milliardaire proche de l'extrême droite, jugé en janvier pour son refus de venir devant les députés",
+          "source": "France 24",
+          "date": "2026-11-12"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/afpfr/status/2126677558380916776",
+          "title": "AFP relaie le banquet du Canon français à Biarritz, cofinancé par Pierre-Édouard Stérin, et les affrontements qui l'ont accompagné",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/le20hfrancetele/status/2127041783200686193",
+          "title": "France Télévisions (Le 20h) sur les affrontements de Biarritz en marge du banquet cofinancé par Stérin",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/BrunoRetailleau/status/2126721498593235305",
+          "title": "Bruno Retailleau dénonce les « fascistes rouges » visant les participants des banquets du Canon français",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Le_Figaro/status/2126657901842563173",
+          "title": "Le Figaro décrit l'attaque de militants d'ultragauche contre des participants au banquet de Biarritz",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-01",
+      "search_links": {
+        "x": "https://x.com/search?q=Pierre-%C3%89douard%20St%C3%A9rin&f=live",
+        "news": "https://news.google.com/search?q=Pierre-%C3%89douard%20St%C3%A9rin&hl=fr"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Pedro Sánchez",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pedro Sánchez</span></span>",
+      "description": "homme d'État espagnol",
+      "extract": "Pedro Sánchez Pérez-Castejón, né le 29 février 1972 à Madrid, est un homme d'État espagnol, membre du Parti socialiste ouvrier espagnol (PSOE). Il est secrétaire général du PSOE de 2017 à 2026 et président du gouvernement depuis 2018.",
+      "views": 19431,
+      "url": "https://fr.wikipedia.org/wiki/Pedro_S%C3%A1nchez",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Pedro_S%C3%A1nchez_in_2026.jpg/330px-Pedro_S%C3%A1nchez_in_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 425
+      },
+      "summary": "Pedro Sánchez attire l'attention parce qu'il a démissionné, le 30 novembre 2026, de son poste de secrétaire général du PSOE après la défaite de son parti aux élections législatives anticipées du 29 novembre. La droite du Parti populaire (132 sièges) et l'extrême droite de Vox (52 sièges) totalisent 184 sièges sur 350, soit une majorité absolue, et Alberto Núñez Feijóo est en position de devenir le prochain chef du gouvernement. Sánchez a aussi annoncé qu'il ne siégerait pas au Congrès, mettant fin à huit années à la tête de l'exécutif, un changement largement couvert par la presse internationale.",
+      "news": [
+        {
+          "url": "https://fr.euronews.com/2026/11/30/pedro-sanchez-quitte-son-poste-de-secretaire-general-du-psoe-apres-sa-defaite-aux-legislat",
+          "title": "Pedro Sánchez quitte son poste de secrétaire général du PSOE après sa défaite aux législatives",
+          "source": "Euronews",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal",
+          "title": "Élections en Espagne : la droite obtient la majorité absolue avec l'extrême droite de Vox",
+          "source": "France 24",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://fr.hespress.com/498585-espagne-pedro-sanchez-demissionne-de-la-tete-du-psoe-apres-la-defaite-electorale.html",
+          "title": "Espagne : Pedro Sánchez démissionne de la tête du PSOE après la défaite électorale",
+          "source": "Hespress",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.rtbf.be/article/elections-en-espagne-ouverture-des-bureaux-de-vote-pour-les-legislatives-anticipees-11822829",
+          "title": "Espagne : majorité absolue pour la droite et l'extrême droite, « une triste nuit pour notre pays » selon Sanchez",
+          "source": "RTBF Actus",
+          "date": ""
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/sanchezcastejon/status/2127174670109536335",
+          "title": "Message de Pedro Sánchez du 29 novembre : « La España abierta, tolerante y progresista... » après la défaite électorale",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/sanchezcastejon/status/2125863721922687481",
+          "title": "Message de Pedro Sánchez du 26 novembre annonçant une « cita con la historia » avant le scrutin du 29N",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/sanchezcastejon/status/2126231422901833960",
+          "title": "Message de Pedro Sánchez du 27 novembre appelant à une mobilisation historique des électeurs",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/sanchezcastejon/status/2096929217799770461",
+          "title": "Message de Pedro Sánchez de septembre 2026 présentant le projet du PSOE avant la campagne",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-01",
+      "search_links": {
+        "x": "https://x.com/search?q=Pedro%20S%C3%A1nchez&f=live",
+        "news": "https://news.google.com/search?q=Pedro%20S%C3%A1nchez&hl=fr"
       }
     }
   ]

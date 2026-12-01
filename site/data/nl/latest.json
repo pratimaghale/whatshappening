@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "date": "2026-11-30",
-  "views_date": "2026-11-29",
-  "generated_at": "2026-11-30T13:47:00-08:00",
+  "date": "2026-12-01",
+  "views_date": "2026-11-30",
+  "generated_at": "2026-12-01T04:11:19-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ontvoering van Toos van der Valk</span></span>",
       "description": "misdrijf in 1982",
       "extract": "De ontvoering van Toos van der Valk, de vrouw van Gerrit van der Valk, directeur van het Nederlandse Van der Valk-concern, was een geruchtmakend misdrijf in 1982.",
-      "views": 94487,
+      "views": 65874,
       "url": "https://nl.wikipedia.org/wiki/Ontvoering_van_Toos_van_der_Valk",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Tijdens_haar_verklaring_voor_de_pers%2C_Bestanddeelnr_932-4426.jpg/330px-Tijdens_haar_verklaring_voor_de_pers%2C_Bestanddeelnr_932-4426.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -74,11 +74,64 @@
     },
     {
       "rank": 2,
+      "title": "Ward Kerremans",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ward Kerremans</span></span>",
+      "description": "Belgisch acteur",
+      "extract": "Ward Kerremans is een Belgisch acteur.",
+      "views": 18962,
+      "url": "https://nl.wikipedia.org/wiki/Ward_Kerremans",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ward_Kerremans_%282021%29.jpg/330px-Ward_Kerremans_%282021%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 413
+      },
+      "summary": "Ward Kerremans trekt de aandacht vooral omdat hij maandag 30 november 2026 debuteerde in de Vlaamse quiz De Slimste Mens ter Wereld en die aflevering won. In de uitzending versloeg hij onder meer Soukaïna Bennani, en hij kwam als partner van Danira Boukhriss Terkessidis, winnares van de jubileumeditie, in de quiz terecht. Hij sprak er ook over hun eerste date, hun plannen om te trouwen en zijn liefde voor KV Mechelen, wat de belangstelling voor zijn pagina waarschijnlijk heeft aangewakkerd.",
+      "news": [
+        {
+          "url": "https://newsmonkey.be/de-slimste-mens-wie-is-ward-kerremans-en-van-waar-kan-je-hem-kennen/",
+          "title": "'De Slimste Mens': Wie is Ward Kerremans en van waar kan je hem kennen?",
+          "source": "Newsmonkey",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.newsminimalist.com/articles/ward-kerremans-wins-de-slimste-mens-debut-reveals-marriage-plans-with-danira-21adda85",
+          "title": "Ward Kerremans wins 'De Slimste Mens' debut, reveals marriage plans with Danira",
+          "source": "NewsMinimalist",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://world-today-journal.com/danira-is-de-slimste-thuis-ward-kerremans-bijzonder-open-over-eerste-date-trouwplannen-en-gesneuvelde-tvs-in-de-slimste-mens/",
+          "title": "“Danira Is De Slimste Thuis”: Ward Kerremans Bijzonder Open Over Eerste Date, Trouwplannen En Gesneuvelde Tv’s in ‘De Slimste Mens’",
+          "source": "World Today Journal",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.redactie24.be/overig/ward-kerremans-verklapt-het-zo-heb-ik-danira-ten-huwelijk-gevraagd-189076",
+          "title": "Ward Kerremans verklapt het: “Zo heb ik Danira ten huwelijk gevraagd”",
+          "source": "Redactie24",
+          "date": "2026-03-13"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/playsports/status/1955643978361327694",
+          "title": "Play Sports-post met video van Ward Kerremans en Brian Soares Duarte in Manchester (ouder, niet over de quiz)",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-01",
+      "search_links": {
+        "x": "https://x.com/search?q=Ward%20Kerremans&f=live",
+        "news": "https://news.google.com/search?q=Ward%20Kerremans&hl=nl"
+      }
+    },
+    {
+      "rank": 3,
       "title": "Gerrit van der Valk",
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gerrit van der Valk</span></span>",
       "description": "Nederlands ondernemer (1928–2009)",
       "extract": "Gerardus Antonius (Gerrit) van der Valk was een Nederlandse ondernemer. Hij was jarenlang leider van het familiebedrijf Van der Valk. Hij was getrouwd met Toos van der Valk en had zeven kinderen. Zelf kwam hij uit een gezin met elf kinderen.",
-      "views": 23757,
+      "views": 16339,
       "url": "https://nl.wikipedia.org/wiki/Gerrit_van_der_Valk",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Gerrit_van_der_Valk_%281988%29.jpg/330px-Gerrit_van_der_Valk_%281988%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -136,12 +189,12 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "Joep van den Nieuwenhuijzen",
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joep van den Nieuwenhuijzen</span></span>",
       "description": "Nederlands zakenman",
       "extract": "Josephus Antonius Johannes (Joep) van den Nieuwenhuijzen is een Nederlandse zakenman die in 1982 landelijke bekendheid verwierf door te onderhandelen met de ontvoerders tijdens de ontvoering van Toos van der Valk, zijn schoonmoeder. Hierna maakte hij naam door slechtlopende en failliete bedrijven op te kopen en weer winstgevend te maken.",
-      "views": 19196,
+      "views": 13789,
       "url": "https://nl.wikipedia.org/wiki/Joep_van_den_Nieuwenhuijzen",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Joep_van_den_Nieuwenhuizen_%281982%29.jpg/330px-Joep_van_den_Nieuwenhuizen_%281982%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -199,75 +252,80 @@
       }
     },
     {
-      "rank": 4,
-      "title": "Van der Valk (bedrijf)",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Van der Valk (bedrijf)</span></span>",
-      "description": "Nederlandse horecaonderneming",
-      "extract": "Van der Valk Hotels & Restaurants is een Nederlandse hotelketen en horecagroep en is naar aantal vestigingen de grootste hotelketen van Nederland.",
-      "views": 10670,
-      "url": "https://nl.wikipedia.org/wiki/Van_der_Valk_(bedrijf)",
+      "rank": 5,
+      "title": "Tolu Arokodare",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tolu Arokodare</span></span>",
+      "description": "voetballer uit Nigeria",
+      "extract": "Toluwalase Emmanuel Arokodare is een Nigeriaans voetballer die als aanvaller speelt. Hij staat sinds de zomer van 2025 onder contract bij Wolverhampton Wanderers in de Engelse Premier League en werd per seizoen 2026/27 verhuurd aan Ajax. Arokodare maakte in 2025 zijn debuut als international van het Nigeriaans voetbalelftal.",
+      "views": 9916,
+      "url": "https://nl.wikipedia.org/wiki/Tolu_Arokodare",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Van_der_Valk_vlag.JPG/330px-Van_der_Valk_vlag.JPG?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tolu_Arokodare_2026.jpg/330px-Tolu_Arokodare_2026.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 220
+        "height": 495
       },
-      "researched_on": "2026-11-29",
-      "summary": "Het artikel over Van der Valk wordt vooral gelezen vanwege de Netflix-serie Toos: De Van der Valk ontvoering, die op 26 november 2026 wereldwijd verscheen, precies 44 jaar na de ontvoering van Toos van der Valk in 1982. De zesdelige dramaserie met Lies Visschedijk en Frank Lammers gaat over de 21 dagen durende gijzeling die destijds heel Nederland bezighield. Volgens FilmVandaag stond de serie binnen 24 uur bovenaan de Netflix-top-10, en de familie Van der Valk heeft haar goedkeuring aan de productie gegeven.",
+      "summary": "Tolu Arokodare wordt waarschijnlijk veel gelezen omdat de Nigeriaanse spits sinds de zomer op huurbasis bij Ajax speelt en de club een koopoptie heeft, waardoor een definitieve overname een actueel onderwerp is. Recent verscheen hij in de talkshow van Eva Jinek, waar hij zei dat hij graag voor altijd bij Ajax zou blijven en hoopt dat de koopoptie wordt gelicht. Ook trainer Míchel legde uit hoe hij het spel op zijn sterke punten wil afstemmen. De precieze aanleiding voor de piek op 30 november is niet met zekerheid vastgesteld.",
       "news": [
         {
-          "url": "https://www.filmvandaag.nl/nieuws/33765-waargebeurde-nederlandse-thrillerserie-schiet-regelrecht-naar-de-top-op-netflix-hartverscheurend",
-          "title": "Waargebeurde Nederlandse thrillerserie schiet regelrecht naar de top op Netflix: 'Hartverscheurend'",
-          "source": "FilmVandaag.nl",
+          "url": "https://www.voetbalprimeur.nl/nieuws/2164972/tolu-arokodare-hoopt-dat-ajax-koopoptie-van-22-miljoen-licht.html",
+          "title": "Ajax-spits Tolu verrast Eva Jinek in talkshow",
+          "source": "Voetbalprimeur",
           "date": ""
         },
         {
-          "url": "https://www.netflix-nederland.nl/netflix-kijkers-in-de-ban-van-adembenemende-nederlandse-serie/",
-          "title": "Netflix-kijkers in de ban van adembenemende Nederlandse serie",
-          "source": "Netflix Nederland",
+          "url": "https://www.naijanews.com/2026/11/30/ajax-boss-michel-plans-system-around-tolu-arokodares-strengths/",
+          "title": "Ajax-manager Míchel bouwt speelstijl rond Arokodares kwaliteiten",
+          "source": "NaijaNews",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://nos.nl/artikel/2624832-ajax-huurt-nigeriaanse-spits-arokodare-van-wolverhampton-wanderers",
+          "title": "Ajax huurt Nigeriaanse spits Arokodare van Wolverhampton Wanderers",
+          "source": "NOS",
           "date": ""
         },
         {
-          "url": "https://www.moviemeter.nl/nieuws/toos-de-van-der-valk-ontvoering-netflix-23324",
-          "title": "'Toos' nu op Netflix: beklemmend drama over ontvoering Van der Valk",
-          "source": "MovieMeter",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://www.tvgids.nl/nieuws/streaming/de-streamingtip-van-de-week-toos-de-van-der-valk-ontvoering-op-netflix",
-          "title": "De streamingtip van de week: Toos: De Van der Valk Ontvoering op Netflix",
-          "source": "TVgids.nl",
-          "date": "2026-11-24"
+          "url": "https://www.nhnieuws.nl/nieuws/362015/ajax-huurt-spits-tolu-arokodare-voor-een-seizoen-van-wolverhampton-wanderers",
+          "title": "Ajax huurt spits Tolu Arokodare voor één seizoen van Wolverhampton Wanderers",
+          "source": "NH Nieuws",
+          "date": ""
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/KinoAlertPL/status/2125873667150131312",
-          "title": "Kino Alert (Pólen) kondigt aan dat de serie 'Porwanie Toos van der Valk' nu op Netflix staat",
+          "url": "https://x.com/VoetbalPrimeur/status/2127308297497649542",
+          "title": "VoetbalPrimeur meldt dat Arokodare in een Nederlandse talkshow verschijnt",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Mag_ECpe/status/2126768469278396780",
-          "title": "Mag. deelt een Spaanstalig bericht over het echte verhaal achter de Netflix-miniserie",
+          "url": "https://x.com/Ajaxshowtimecom/status/2113371058682093729",
+          "title": "Ajax Showtime deelt de late 1-0 van Arokodare tegen Atalanta",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Mag_ECpe/status/2126768638451442150",
-          "title": "Mag. deelt een tweede Spaanstalig bericht over wat er echt is aan de Netflix-serie",
+          "url": "https://x.com/MikeVerweij/status/2082097370452373736",
+          "title": "Mike Verweij meldt dat Ajax minder betaalt voor Arokodare dan verwacht",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/AQ_10_/status/2113371629807894909",
+          "title": "AQ10 reageert op Arokodares late doelpunt tegen Atalanta",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-01",
       "search_links": {
-        "x": "https://x.com/search?q=Van%20der%20Valk%20%28bedrijf%29&f=live",
-        "news": "https://news.google.com/search?q=Van%20der%20Valk%20%28bedrijf%29&hl=nl"
+        "x": "https://x.com/search?q=Tolu%20Arokodare&f=live",
+        "news": "https://news.google.com/search?q=Tolu%20Arokodare&hl=nl"
       }
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "Gradus Kraus",
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gradus Kraus</span></span>",
       "description": "Nederlands professioneel bokser",
       "extract": "Gradus Kraus is een Nederlands professioneel bokser en zoon van voormalig kickbokser Albert Kraus. Hij is Europees kampioen in de categorie lichtzwaargewichten bij de boksbonden IBF en WBO.",
-      "views": 6165,
+      "views": 7618,
       "url": "https://nl.wikipedia.org/wiki/Gradus_Kraus",
       "thumbnail": null,
       "researched_on": "2026-11-29",
@@ -326,152 +384,20 @@
       }
     },
     {
-      "rank": 6,
-      "title": "Mike Love",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mike Love</span></span>",
-      "description": "Amerikaans singer-songwriter (1941–2026)",
-      "extract": "Michael Edward (Mike) Love was een Amerikaanse singer-songwriter bekend als zanger van The Beach Boys.",
-      "views": 6001,
-      "url": "https://nl.wikipedia.org/wiki/Mike_Love",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Mike_Love_Earth_Day.jpg/330px-Mike_Love_Earth_Day.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "summary": "De Amerikaanse zanger Mike Love, medeoprichter en jarenlang gezicht van The Beach Boys, is op 28 november 2026 op 85-jarige leeftijd overleden, en daarom wordt zijn artikel nu veel gelezen. Volgens zijn vertegenwoordiger overleed hij aan een hartstilstand, na maandenlange zorgen over zijn gezondheid en afgezegde optredens. Love was het enige blijvende bandlid sinds de jaren zestig en schreef mee aan bekende nummers als Surfin' U.S.A. en California Girls. Ook reacties van collega-muzikanten, media en fans op sociale media versterken de belangstelling.",
-      "news": [
-        {
-          "url": "https://www.weekend-online.nl/nieuws/beach-boys-icoon-mike-love-85-overleden-na-ruim-zestig-jaar-op-het-podium/",
-          "title": "Beach Boys-icoon Mike Love (85) overleden na ruim zestig jaar op het podium",
-          "source": "Weekend",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://nieuws.nl/entertainment/beach-boys-zanger-mike-love-stierf-aan-hartstilstand",
-          "title": "Beach Boys-zanger Mike Love stierf aan hartstilstand",
-          "source": "Nieuws.nl",
-          "date": ""
-        },
-        {
-          "url": "https://www.hitzound.com/mike-love-medeoprichter-beach-boys-overleden/",
-          "title": "Mike Love (medeoprichter Beach Boys) overleden",
-          "source": "Hitzound",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://nos.nl/artikel/2641485-beach-boys-oprichter-en-zanger-mike-love-85-overleden",
-          "title": "Beach Boys-oprichter en -zanger Mike Love (85) overleden",
-          "source": "NOS",
-          "date": "2026-11-29"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/itsMrCross/status/2127115721301778722",
-          "title": "Christopher Cross schrijft dat hij rouwt om het verlies van zijn goede vriend Mike Love en de invloed van The Beach Boys op zijn werk",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/consequence/status/2127054475105845267",
-          "title": "CONSEQUENCE meldt dat Al Jardine, het laatste overgebleven oorspronkelijke bandlid, hulde heeft gebracht aan Mike Love",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/BillOReilly/status/2127100413862084657",
-          "title": "Bill O'Reilly laat weten dat Mike Love is overleden en belooft een speciale uitzending als eerbetoon",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/RollingStone/status/2126892861442621575",
-          "title": "Rolling Stone meldt het overlijden van Mike Love op 85-jarige leeftijd",
-          "platform": "X"
-        }
-      ],
-      "researched_on": "2026-11-30",
-      "search_links": {
-        "x": "https://x.com/search?q=Mike%20Love&f=live",
-        "news": "https://news.google.com/search?q=Mike%20Love&hl=nl"
-      }
-    },
-    {
       "rank": 7,
-      "title": "The Beach Boys",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">The Beach Boys</span></span>",
-      "description": "Amerikaanse pop- en rockgroep",
-      "extract": "The Beach Boys was een Amerikaanse rockband die in 1961 is opgericht in Hawthorne door de broers Brian, Dennis en Carl Wilson, hun neef Mike Love en schoolvriend Al Jardine.",
-      "views": 5919,
-      "url": "https://nl.wikipedia.org/wiki/The_Beach_Boys",
+      "title": "Van der Valk (bedrijf)",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Van der Valk (bedrijf)</span></span>",
+      "description": "Nederlandse horecaonderneming",
+      "extract": "Van der Valk Hotels & Restaurants is een Nederlandse hotelketen en horecagroep en is naar aantal vestigingen de grootste hotelketen van Nederland.",
+      "views": 7115,
+      "url": "https://nl.wikipedia.org/wiki/Van_der_Valk_(bedrijf)",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/The_Beach_Boys_%28Logo%29.png/330px-The_Beach_Boys_%28Logo%29.png?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Van_der_Valk_vlag.JPG/330px-Van_der_Valk_vlag.JPG?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 168
+        "height": 220
       },
-      "summary": "Mike Love, medeoprichter en jarenlang frontman van The Beach Boys, is op 28 november 2026 op 85-jarige leeftijd overleden, en dat verklaart de hoge belangstelling voor het artikel. Volgens zijn perswoordvoerster overleed hij in Malibu, omringd door familie, na maanden van zorgen over zijn gezondheid en afgezegde optredens. Reacties kwamen onder meer van bandgenoot Al Jardine, die nu het enige nog levende oorspronkelijke lid is, en van president Donald Trump, terwijl het nieuws zich op X snel verspreidde.",
-      "news": [
-        {
-          "url": "https://www.weekend-online.nl/nieuws/beach-boys-icoon-mike-love-85-overleden-na-ruim-zestig-jaar-op-het-podium/",
-          "title": "Mike Love overleden in Malibu na jarenlange zorgen over zijn gezondheid",
-          "source": "Weekend Online",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.deseret.com/entertainment/2026/11/30/tributes-for-mike-love-who-died-at-85/",
-          "title": "Eerbetuigingen voor Mike Love stromen binnen van collega's en politici",
-          "source": "Deseret News",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/mike-love-beacht-boys-overleden/",
-          "title": "Medeoprichter van The Beach Boys Mike Love op 85-jarige leeftijd overleden",
-          "source": "VRT NWS",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.hitzound.com/mike-love-medeoprichter-beach-boys-overleden/",
-          "title": "Mike Love overleden: het langstzittende lid van The Beach Boys",
-          "source": "Hitzound",
-          "date": "2026-11-29"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/itsMrCross/status/2127115721301778722",
-          "title": "Christopher Cross schrijft over het verlies van zijn 'dierbare vriend' Mike Love",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/BillOReilly/status/2127100413862084657",
-          "title": "Bill O'Reilly kondigt een speciaal eerbetoon aan voor Mike Love en de band",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/TMZ/status/2126891987299099119",
-          "title": "TMZ meldt op X dat Mike Love op 85-jarige leeftijd is overleden",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/WillSloanEsq/status/2126894932031950850",
-          "title": "Will Sloan reageert kritisch op de lofbetuigingen na het overlijden van Mike Love",
-          "platform": "X"
-        }
-      ],
-      "researched_on": "2026-11-30",
-      "search_links": {
-        "x": "https://x.com/search?q=The%20Beach%20Boys&f=live",
-        "news": "https://news.google.com/search?q=The%20Beach%20Boys&hl=nl"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Arie van der Valk",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Arie van der Valk</span></span>",
-      "description": "Nederlands ondernemer (1929–2024)",
-      "extract": "Adrianus (Arie) van der Valk vormde met zijn broer Gerrit de kern van het Van der Valk-concern, dat in Nederland uitgroeide tot een van de grootste horecaconcerns.",
-      "views": 5754,
-      "url": "https://nl.wikipedia.org/wiki/Arie_van_der_Valk",
-      "thumbnail": null,
       "researched_on": "2026-11-29",
-      "summary": "Arie van der Valk wordt vooral opgezocht omdat Netflix op 26 november 2026 de zesdelige dramaserie \"Toos: De Van der Valk ontvoering\" heeft uitgebracht, over de ontvoering van zijn schoonzus Toos in 1982. In de serie wordt Arie gespeeld door Victor Löw, en de reeks stond binnen 24 uur bovenaan de Netflix-top 10. De familie Van der Valk heeft de serie goedgekeurd, en de release viel precies 44 jaar na de ontvoering.",
+      "summary": "Het artikel over Van der Valk wordt vooral gelezen vanwege de Netflix-serie Toos: De Van der Valk ontvoering, die op 26 november 2026 wereldwijd verscheen, precies 44 jaar na de ontvoering van Toos van der Valk in 1982. De zesdelige dramaserie met Lies Visschedijk en Frank Lammers gaat over de 21 dagen durende gijzeling die destijds heel Nederland bezighield. Volgens FilmVandaag stond de serie binnen 24 uur bovenaan de Netflix-top-10, en de familie Van der Valk heeft haar goedkeuring aan de productie gegeven.",
       "news": [
         {
           "url": "https://www.filmvandaag.nl/nieuws/33765-waargebeurde-nederlandse-thrillerserie-schiet-regelrecht-naar-de-top-op-netflix-hartverscheurend",
@@ -480,144 +406,227 @@
           "date": ""
         },
         {
-          "url": "https://www.moviemeter.nl/nieuws/toos-van-der-valk-ontvoering-netflix-verhaal-23349",
-          "title": "Het échte verhaal achter de Netflix-serie: Toos van der Valk redde haar man",
+          "url": "https://www.netflix-nederland.nl/netflix-kijkers-in-de-ban-van-adembenemende-nederlandse-serie/",
+          "title": "Netflix-kijkers in de ban van adembenemende Nederlandse serie",
+          "source": "Netflix Nederland",
+          "date": ""
+        },
+        {
+          "url": "https://www.moviemeter.nl/nieuws/toos-de-van-der-valk-ontvoering-netflix-23324",
+          "title": "'Toos' nu op Netflix: beklemmend drama over ontvoering Van der Valk",
           "source": "MovieMeter",
-          "date": ""
+          "date": "2026-11-26"
         },
         {
-          "url": "https://www.cinema.nl/artikelen/toos-de-van-der-valk-ontvoering-is-met-zorg-gemaakt-en-oprecht-spannend",
-          "title": "Toos: De Van der Valk Ontvoering is met zorg gemaakt en oprecht spannend",
-          "source": "Cinema.nl",
-          "date": ""
-        },
-        {
-          "url": "https://fhm.nl/entertainment/netflix-komt-met-een-bloedstollende-serie-over-de-ontvoering-van-toos-van-der-valk",
-          "title": "Netflix komt met een bloedstollende serie over de ontvoering van Toos van der Valk",
-          "source": "FHM",
-          "date": "2026-11-16"
+          "url": "https://www.tvgids.nl/nieuws/streaming/de-streamingtip-van-de-week-toos-de-van-der-valk-ontvoering-op-netflix",
+          "title": "De streamingtip van de week: Toos: De Van der Valk Ontvoering op Netflix",
+          "source": "TVgids.nl",
+          "date": "2026-11-24"
         }
       ],
       "discourse": [
         {
           "url": "https://x.com/KinoAlertPL/status/2125873667150131312",
-          "title": "Kino Alert (Polish) post announcing the Netflix series is available, framing it as the true story of the 1982 kidnapping of the hotel empire's 'queen'",
+          "title": "Kino Alert (Pólen) kondigt aan dat de serie 'Porwanie Toos van der Valk' nu op Netflix staat",
           "platform": "X"
         },
         {
           "url": "https://x.com/Mag_ECpe/status/2126768469278396780",
-          "title": "Mag. (Spanish) post on the real story behind the Netflix miniseries, noting Toos was held captive for 21 days in 1982",
+          "title": "Mag. deelt een Spaanstalig bericht over het echte verhaal achter de Netflix-miniserie",
           "platform": "X"
         },
         {
           "url": "https://x.com/Mag_ECpe/status/2126768638451442150",
-          "title": "Mag. (Spanish) follow-up post on what is real in the Netflix miniseries about the Van der Valk kidnapping",
+          "title": "Mag. deelt een tweede Spaanstalig bericht over wat er echt is aan de Netflix-serie",
           "platform": "X"
         }
       ],
       "search_links": {
-        "x": "https://x.com/search?q=Arie%20van%20der%20Valk&f=live",
-        "news": "https://news.google.com/search?q=Arie%20van%20der%20Valk&hl=nl"
+        "x": "https://x.com/search?q=Van%20der%20Valk%20%28bedrijf%29&f=live",
+        "news": "https://news.google.com/search?q=Van%20der%20Valk%20%28bedrijf%29&hl=nl"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Vogelmelk",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vogelmelk</span></span>",
+      "description": "geslacht uit de onderfamilie Scilloideae",
+      "extract": "Vogelmelk (Ornithogalum) is een geslacht van bolgewassen uit de aspergefamilie (Asparagaceae). Eerder werd het geslacht bij de hyacintenfamilie (Hyacinthaceae) ingedeeld. De botanische naam Ornithógalum is afkomstig van de Oudgriekse plantennaam ὀρνιθόγαλον, ornithogalon, die vogelmelk betekent.",
+      "views": 4894,
+      "url": "https://nl.wikipedia.org/wiki/Vogelmelk",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Ornithogalum_umbellatum_Vogelmelk.JPG/330px-Ornithogalum_umbellatum_Vogelmelk.JPG?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 248
+      },
+      "summary": "Vogelmelk wordt veel bekeken omdat het Openbaar Ministerie op 30 november 2026 bekendmaakte dat zes honden in Schiedam stierven na het eten van bloembollen van dit geslacht. Het Nederlands Forensisch Instituut vond sporen van de plant in de magen en het braaksel van de honden en in grondmonsters uit de parken waar ze waren uitgelaten. Het OM concludeert dat er geen strafbare feiten zijn gepleegd en dat niemand wordt vervolgd, en dat de gemeente Schiedam niets te verwijten valt.",
+      "news": [
+        {
+          "url": "https://nos.nl/artikel/2641665-raadselachtige-hondensterfte-schiedam-opgelost-dieren-aten-bloembollen",
+          "title": "Raadselachtige hondensterfte Schiedam opgelost: dieren aten bloembollen",
+          "source": "NOS",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.hartvannederland.nl/milieu-gezondheid/dieren/artikelen/schiedam-zes-dode-honden-giftige-bloembollen-vogelmelk",
+          "title": "Mysterie rond dode honden in Schiedam opgelost: giftige bloembollen gevonden",
+          "source": "Hart van Nederland",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.rijnmond.nl/nieuws/2290179/onderzoek-giftige-bloembollen-gevonden-in-braaksel-van-dode-honden-schiedam",
+          "title": "Onderzoek: giftige bloembollen gevonden in braaksel van dode honden Schiedam",
+          "source": "Rijnmond",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.ditistwee.nl/nieuws/26779/doodsoorzaak-honden-bekend-maar-wantrouwen-blijft-waarom-zou-ik-het-vertrouwen",
+          "title": "Doodsoorzaak honden bekend, maar wantrouwen blijft: 'Waarom zou ik het vertrouwen?'",
+          "source": "Twee",
+          "date": "2026-11-30"
+        }
+      ],
+      "discourse": [],
+      "researched_on": "2026-12-01",
+      "search_links": {
+        "x": "https://x.com/search?q=Vogelmelk&f=live",
+        "news": "https://news.google.com/search?q=Vogelmelk&hl=nl"
       }
     },
     {
       "rank": 9,
-      "title": "Frans Halsema",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Frans Halsema</span></span>",
-      "description": "Nederlands zanger en cabaretier (1939–1984)",
-      "extract": "Franciscus Aert Maria (Frans) Halsema was een Nederlands cabaretier en zanger.",
-      "views": 4753,
-      "url": "https://nl.wikipedia.org/wiki/Frans_Halsema",
+      "title": "Quincy Promes",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Quincy Promes</span></span>",
+      "description": "Nederlands voetballer",
+      "extract": "Quincy Anton Promes is een Nederlands profvoetballer, veroordeeld crimineel en rapper. Als aanvaller speelde Promes voor Spartak Moskou, Ajax, Sevilla, Go Ahead Eagles en FC Twente. Hij debuteerde in 2014 in het Nederlands elftal. Promes werd tweemaal veroordeeld tot een celstraf.",
+      "views": 4525,
+      "url": "https://nl.wikipedia.org/wiki/Quincy_Promes",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Frans_Halsema_1980.png/330px-Frans_Halsema_1980.png?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Quincy_Promes_2022_%28KRA-SPA%29.jpg/330px-Quincy_Promes_2022_%28KRA-SPA%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 283
+        "height": 433
       },
-      "summary": "De nieuwe musical 'Voor Haar – de Frans Halsema Musical', met Soy Kroon in de hoofdrol, is de meest waarschijnlijke reden voor de belangstelling, want de voorstelling gaat sinds de première op 11 oktober 2026 in het DeLaMar Theater in Amsterdam op tournee door Nederland. De theaterpers was overwegend lovend over de voorstelling en vooral over Kroons zang en spel. Het tournee loopt tot half maart 2027 en brengt daarmee de carrière en liedjes van Halsema (1939–1984) opnieuw onder de aandacht van een breed publiek.",
+      "summary": "Quincy Promes staat op 30 november 2026 terecht in hoger beroep tegen zijn veroordelingen voor cocaïnesmokkel en het neersteken van zijn neef, en dat trekt de belangstelling naar zijn artikel. Tijdens de zitting erkende hij voor het eerst in het openbaar verantwoordelijkheid te nemen voor 'foute keuzes', al ontkent hij nog steeds dat hij in de drugshandel investeerde. De zaak wordt woensdag 2 december voortgezet, wanneer het Openbaar Ministerie zijn strafeis uitspreekt, en een uitspraak wordt pas begin 2027 verwacht.",
       "news": [
         {
-          "url": "https://www.flevopost.nl/cultuur/soy-kroon-onthult-in-t-voorhuys-de-man-achter-de-liedjes-van-frans-halsema/164676181.html",
-          "title": "Soy Kroon onthult in t Voorhuys de man achter de liedjes van Frans Halsema",
-          "source": "Flevopost",
-          "date": ""
+          "url": "https://nos.nl/artikel/2641663-quincy-promes-zegt-foute-keuzes-te-hebben-gemaakt-en-erkent-betrokkenheid",
+          "title": "Quincy Promes zegt 'foute keuzes' te hebben gemaakt en erkent betrokkenheid",
+          "source": "NOS",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://grazia.nl/artikel/701579/soy-kroon-kinderwens-meer-rust-gevonden",
-          "title": "Soy Kroon openhartig over kinderwens: 'Ik heb er meer rust in gevonden'",
-          "source": "Grazia",
-          "date": ""
+          "url": "https://wnl.tv/2026/11/30/quincy-promes-neemt-verantwoordelijkheid-in-hoger-beroep-ik-heb-foute-keuzes-gemaakt",
+          "title": "Quincy Promes neemt verantwoordelijkheid in hoger beroep: 'Ik heb foute keuzes gemaakt'",
+          "source": "WNL",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.streekbladzoetermeer.nl/nieuws/actueel/173007/soy-kroon-haalt-frans-halsema-uit-de-vergetelheid",
-          "title": "Soy Kroon haalt Frans Halsema uit de vergetelheid",
-          "source": "Streekblad Zoetermeer",
-          "date": ""
+          "url": "https://www.nhnieuws.nl/nieuws/365997/quincy-promes-weer-voor-de-rechter-ik-heb-verkeerde-keuzes-gemaakt",
+          "title": "Quincy Promes weer voor de rechter: 'Ik heb verkeerde keuzes gemaakt'",
+          "source": "NH Nieuws",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.musicalweb.nl/trailer-voor-haar-de-frans-halsema-musical-te-zien-35726",
-          "title": "Trailer Voor Haar – de Frans Halsema Musical te zien",
-          "source": "Musicalweb.nl",
-          "date": "2026-10-08"
+          "url": "https://hartvannederland.nl/entertainment/bners/artikelen/quincy-promes-hoger-beroep-drugssmokkel-steekincident",
+          "title": "'Ik neem mijn verantwoordelijkheid': Promes erkent rol in beide strafzaken",
+          "source": "Hart van Nederland",
+          "date": "2026-11-30"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/Hansbeerekamp/status/1921650528599060952",
-          "title": "Hans Beerekamp over een twitquiz-debriefing met Frans Halsema als vraagonderwerp (ouder bericht, 2025)",
+          "url": "https://x.com/e_deportivo/status/2127437592438116562",
+          "title": "Espanol-talige post van Espacio Deportivo over de erkenning van Promes in hoger beroep en zijn straf van 7,5 jaar (30 nov. 2026)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/ActuFoot_/status/2127416104637067709",
+          "title": "Franstalige post van Actu Foot over Promes die zijn betrokkenheid bij beide zaken erkent (30 nov. 2026)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/leuropefootball/status/2127416473442210174",
+          "title": "Turkstalige post van L'Europe over de bekentenis van Promes in hoger beroep (30 nov. 2026)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/symplyDAPO/status/2060677983795380409",
+          "title": "Engelstalige post die uitlegt waarom Promes weer in het nieuws is, met achtergrond over de steekpartij en de cocaïnezaak (2026)",
           "platform": "X"
         }
       ],
-      "researched_on": "2026-11-30",
+      "researched_on": "2026-12-01",
       "search_links": {
-        "x": "https://x.com/search?q=Frans%20Halsema&f=live",
-        "news": "https://news.google.com/search?q=Frans%20Halsema&hl=nl"
+        "x": "https://x.com/search?q=Quincy%20Promes&f=live",
+        "news": "https://news.google.com/search?q=Quincy%20Promes&hl=nl"
       }
     },
     {
       "rank": 10,
-      "title": "Amber Piddington",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Amber Piddington</span></span>",
-      "description": "Belgisch muzikante",
-      "extract": "Amber Piddington is een Belgisch muzikante.",
-      "views": 4737,
-      "url": "https://nl.wikipedia.org/wiki/Amber_Piddington",
+      "title": "Frans Weekers",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Frans Weekers</span></span>",
+      "description": "Nederlands politicus",
+      "extract": "Frans Hubertus Henricus Weekers is een Nederlands jurist, politicus en bestuurder. Hij is lid van de Volkspartij voor Vrijheid en Democratie (VVD). Hij was onder meer Tweede Kamerlid tussen 1998 en 2010, en staatssecretaris van Financiën in de kabinetten-Rutte I en II.",
+      "views": 4079,
+      "url": "https://nl.wikipedia.org/wiki/Frans_Weekers",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kids_With_Buns-63225.jpg/330px-Kids_With_Buns-63225.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Frans_Weekers_2012.jpg/330px-Frans_Weekers_2012.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 247
+        "height": 330
       },
-      "summary": "Amber Piddington staat in de belangstelling omdat zij op 28 november in De Standaard heeft toegegeven partnergeweld te hebben gepleegd, nadat ze zich eerder had teruggetrokken uit De Slimste Mens ter Wereld. Ze had veertien afleveringen meegespeeld en was een van de opvallendste deelnemers van het seizoen. Ook de indieband Kids With Buns, waarvan zij gitariste is, treedt voorlopig zonder haar op, en zij zegt dat ze met veel schaamte terugkijkt op haar relaties en dat haar traumatische jeugd die niet goedpraat.",
+      "summary": "Oud-staatssecretaris Frans Weekers wil lijsttrekker worden van de VVD voor de Eerste Kamer, tegen de voordracht van de partijtop in, en dat trekt veel aandacht naar zijn pagina. Hij maakte zijn kandidatuur op 8 november bekend in Pauw & De Wit & Moggré, waarna de interne strijd binnen de VVD in het nieuws kwam. Op 24 november stemde VVD Regio Zuid voor zijn voordracht, en de uitslag van de ledenbeslissing wordt op 16 december verwacht. Ook berichtgeving over anonieme kritiek op zijn alcoholgebruik en de steun van oud-VVD-prominenten zoals Halbe Zijlstra en Johan Remkes dragen bij aan de belangstelling.",
       "news": [
         {
-          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/marie-van-uytvanck-van-kids-with-buns-bij-studio-brussel-over-am/",
-          "title": "Marie Van Uytvanck spreekt na stap terug van Amber Piddington bij Kids With Buns",
-          "source": "VRT NWS",
-          "date": "2026-11-30"
+          "url": "https://www.vvd.nl/regio-zuid/nieuws/frans-weekers-voorgedragen-als-kandidaat/",
+          "title": "Weekers voorgedragen als kandidaat (VVD Regio Zuid)",
+          "source": "VVD",
+          "date": "2026-11-25"
         },
         {
-          "url": "https://nos.nl/artikel/2641431-weer-de-slimste-deelnemer-belgie-in-opspraak-amber-piddington-beschuldigd-van-fysiek-geweld",
-          "title": "Weer De Slimste-deelnemer België in opspraak, Amber Piddington beschuldigd van fysiek geweld",
+          "url": "https://wnl.tv/2026/11/10/zijlstra-ontkent-aanval-op-yesilgoz-maar-wil-verandering-binnen-vvd-macht-en-tegenmacht-uit-balans",
+          "title": "VVD-prominenten willen verandering en lanceren tegenkandidaat voor Eerste Kamer",
+          "source": "WNL",
+          "date": "2026-11-10"
+        },
+        {
+          "url": "https://nos.nl/artikel/2638758-vvd-prominenten-steunen-weekers-die-andere-koers-wil-met-de-partij",
+          "title": "VVD-prominenten steunen Weekers, die andere koers wil met de partij",
           "source": "NOS",
-          "date": "2026-11-28"
+          "date": ""
         },
         {
-          "url": "https://www.hagelandactueel.be/aarschot/media/58042/amber-piddington-trekt-zich-terug-uit-de-slimste-mens-na-partnergeweld",
-          "title": "Amber Piddington trekt zich terug uit 'De Slimste Mens' na partnergeweld",
-          "source": "Hageland Actueel",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://focus.knack.be/muziek/amber-piddington-zette-stap-terug-omdat-ze-partnergeweld-heeft-gepleegd/",
-          "title": "Amber Piddington zette stap terug omdat ze partnergeweld heeft gepleegd",
-          "source": "Knack Focus",
-          "date": "2026-11-28"
+          "url": "https://www.nd.nl/nieuws/politiek/1338028/frans-weekers-schuift-zichzelf-naar-voren-als-vvd-lijsttrekke",
+          "title": "Frans Weekers schuift zichzelf naar voren als VVD-lijsttrekker Eerste Kamer",
+          "source": "Nederlands Dagblad",
+          "date": "2026-11-09"
         }
       ],
-      "discourse": [],
-      "researched_on": "2026-11-30",
+      "discourse": [
+        {
+          "url": "https://x.com/telegraaf/status/2125254142398464359",
+          "title": "De Telegraaf post over de machtsstrijd in de VVD rond de kandidatuur van Frans Weekers",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/_MikeMuller/status/2125241933232590906",
+          "title": "Mike Muller over de mogelijke tegenkandidatuur van Weekers in de Eerste Kamer",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/_MikeMuller/status/2125271977791533140",
+          "title": "Mike Muller deelt een plaatje dat binnen de VVD circuleert",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/IngeLengton/status/2125245969654767838",
+          "title": "Inge Lengton deelt het Telegraaf-bericht over de machtsstrijd en 'fnuikend voor partijdemocratie'",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-01",
       "search_links": {
-        "x": "https://x.com/search?q=Amber%20Piddington&f=live",
-        "news": "https://news.google.com/search?q=Amber%20Piddington&hl=nl"
+        "x": "https://x.com/search?q=Frans%20Weekers&f=live",
+        "news": "https://news.google.com/search?q=Frans%20Weekers&hl=nl"
       }
     }
   ]

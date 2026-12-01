@@ -1,158 +1,23 @@
 {
   "lang": "en",
-  "date": "2026-11-30",
-  "views_date": "2026-11-29",
-  "generated_at": "2026-11-30T13:42:18-08:00",
+  "date": "2026-12-01",
+  "views_date": "2026-11-30",
+  "generated_at": "2026-12-01T04:07:59-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Mike Love",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mike Love</span></span>",
-      "description": "American singer and lyricist (1941–2026)",
-      "extract": "Michael Edward Love was an American singer and songwriter who co-founded the Beach Boys alongside his cousins Brian, Dennis, and Carl Wilson and their friend Al Jardine. Characterized by his nasal baritone singing voice, he consistently sang lead on their recordings and usually served as their frontman on stage. Drawing inspiration from doo wop, Chuck Berry and Felice and Boudleaux Bryant, Love's lyrics primarily reflected the youth culture of surfing, cars, and romance, which helped fashion pop culture's perception of the \"California Dream\". He is credited with having co-written 15 songs with Brian that reached the U.S. Top 40, including \"Fun, Fun, Fun\", \"I Get Around\", \"Help Me, Rhonda\", \"California Girls\", \"Good Vibrations\", and \"Do It Again\".",
-      "views": 428230,
-      "url": "https://en.wikipedia.org/wiki/Mike_Love",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Mike_Love_2022_%28cropped%29.jpg/330px-Mike_Love_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 495
-      },
-      "summary": "Mike Love, co-founder and longtime frontman of the Beach Boys, died on November 28, 2026, at his home in Malibu, which explains the surge of readers. His representative said he died of cardiac arrest, and he had been dealing with serious health problems that forced the band to cancel concerts earlier in the year. Tributes from bandmate Al Jardine, John Stamos, and others have circulated online alongside sharply divided reactions to his legacy.",
-      "news": [
-        {
-          "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/",
-          "title": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
-          "source": "Rolling Stone",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.today.com/health/news/mike-love-beach-boys-cause-of-death-rcna611967",
-          "title": "Beach Boys Singer Mike Love's Cause of Death Revealed After 'Serious Health Challenges'",
-          "source": "TODAY",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.nbclosangeles.com/news/local/beach-boys-mike-love-dies/3975957/",
-          "title": "Beach Boys singer and co-founder Mike Love dies in Malibu",
-          "source": "NBC Los Angeles",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/",
-          "title": "Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85",
-          "source": "Variety",
-          "date": "2026-11-28"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/BillOReilly/status/2127100413862084657",
-          "title": "Bill O'Reilly post saying Love died at 85, defending him against negative press and promising a tribute segment",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/itsMrCross/status/2127115721301778722",
-          "title": "Christopher Cross post mourning his friend Mike Love and praising the Beach Boys' influence",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/WillSloanEsq/status/2126894932031950850",
-          "title": "Will Sloan post calling Love a divisive figure whose music he loved, sparking debate about his legacy",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/RollingStone/status/2126892861442621575",
-          "title": "Rolling Stone post announcing Love's death at age 85",
-          "platform": "X"
-        }
-      ],
-      "researched_on": "2026-11-30",
-      "search_links": {
-        "x": "https://x.com/search?q=Mike%20Love&f=live",
-        "news": "https://news.google.com/search?q=Mike%20Love&hl=en"
-      }
-    },
-    {
-      "rank": 2,
-      "title": "Survivor Series: WarGames (2026)",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Survivor Series: WarGames (2026)</span></span>",
-      "description": "WWE professional wrestling event",
-      "extract": "The 2026 Survivor Series: WarGames, also promoted as Survivor Series: WarGames Houston, was a professional wrestling premium live event (PLE) produced by WWE, held for wrestlers from the promotion's main roster brands, Raw and SmackDown. It was the 40th annual Survivor Series event, and the fifth annual branded as \"WarGames\", and took place during Thanksgiving weekend in the United States on Saturday, November 28, 2026, at Daikin Park in Houston, Texas. This was the second Survivor Series held in Houston, after 2017. The event also celebrated the 30th anniversary of Dwayne \"The Rock\" Johnson's debut at the 1996 Survivor Series, as well as the final Survivor Series appearance of Rey Mysterio due to his retirement from professional wrestling in June 2027.",
-      "views": 385037,
-      "url": "https://en.wikipedia.org/wiki/Survivor_Series%3A_WarGames_(2026)",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/b/bd/Survivor_Series_2026_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 282,
-        "height": 353
-      },
-      "researched_on": "2026-11-29",
-      "summary": "Interest is most likely driven by Dwayne \"The Rock\" Johnson's return to WWE at Survivor Series: WarGames on November 28, 2026, which marked the 30th anniversary of his 1996 debut. The show ended his segment with him leaving his microphone and sunglasses in the ring, which fueled speculation that he had retired. The card also included The Bloodline's win over The 946 in the men's WarGames main event and Team Mexico's comeback victory over Team USA, with Penta as the sole survivor.",
-      "news": [
-        {
-          "url": "https://www.espn.com/wwe/story/_/id/50584961/wwe-survivor-series-wargames-2026-live-results-analysis",
-          "title": "WWE Survivor Series 2026 results: The Bloodline, Team Flair win WarGames",
-          "source": "ESPN",
-          "date": ""
-        },
-        {
-          "url": "https://www.si.com/fannation/wrestling/wwe/did-the-rock-retire-at-wwe-survivor-series",
-          "title": "Did The Rock Retire at WWE Survivor Series?",
-          "source": "Sports Illustrated",
-          "date": ""
-        },
-        {
-          "url": "https://www.yardbarker.com/wrestling/articles/the_rock_leaves_sunglasses_in_ring_at_wwe_survivor_series/s1_17899_44633596",
-          "title": "The Rock Leaves Sunglasses In Ring At WWE Survivor Series",
-          "source": "Yardbarker",
-          "date": ""
-        },
-        {
-          "url": "https://sports.yahoo.com/wrestling/articles/details-rocks-planned-segment-wwe-220032430.html",
-          "title": "Details On The Rock's Planned Segment At WWE Survivor Series WarGames",
-          "source": "Yahoo Sports",
-          "date": ""
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/WrestleOps/status/2121435457896776055",
-          "title": "Wrestle Ops post announcing the official Women's WarGames match for Survivor Series 2026, which drew strong view counts",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/WrestleTix/status/2124098076671377602",
-          "title": "WrestleTix post with ticket distribution and sales updates ahead of the Houston show",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/WONF4W/status/2126731930179600699",
-          "title": "Wrestling Observer post sharing its Survivor Series WarGames 2026 predictions card image",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/steviebreech/status/2126807950153175503",
-          "title": "Steven Breech post sharing the full show of WWE Survivor Series: WarGames 2026",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Survivor%20Series%3A%20WarGames%20%282026%29&f=live",
-        "news": "https://news.google.com/search?q=Survivor%20Series%3A%20WarGames%20%282026%29&hl=en"
-      }
-    },
-    {
-      "rank": 3,
       "title": "2026 Spanish general election",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">2026 Spanish general election</span></span>",
       "description": "",
       "extract": "A general election was held in Spain on 29 November 2026 to elect the members of the 16th Cortes Generales under the Spanish Constitution of 1978. All 350 seats in the Congress of Deputies were up for election, as well as 209 of 267 seats in the Senate.",
-      "views": 275039,
+      "views": 320967,
       "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg/330px-Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
         "height": 494
       },
+      "researched_on": "2026-11-30",
       "summary": "The 2026 Spanish general election, held on 29 November, is drawing readers because the conservative People's Party (PP) won the most seats and its leader, Alberto Núñez Feijóo, is expected to form a government with the far-right Vox, which would be its first national government role in decades. Reported results give the PP about 132 seats and Vox 52, together clearing the 176-seat majority in the 350-seat Congress, while the Socialists under Pedro Sánchez fell to about 116. Turnout exceeded 78%, the highest since 1982, and Sánchez announced his resignation as Socialist leader the following day, adding to the interest.",
       "news": [
         {
@@ -202,25 +67,25 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-11-30",
       "search_links": {
         "x": "https://x.com/search?q=2026%20Spanish%20general%20election&f=live",
         "news": "https://news.google.com/search?q=2026%20Spanish%20general%20election&hl=en"
       }
     },
     {
-      "rank": 4,
+      "rank": 2,
       "title": "Ramayana (2026 film)",
       "display_title": "<i>Ramayana</i> (2026 film)",
-      "description": "2026 Indian film by Nitesh Tiwari",
-      "extract": "Ramayana: Part 1 is a 2026 Indian Hindi-language epic mythological film that was directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the Hindu epic Ramayana by Valmiki. It is the first installment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile. The first part features an ensemble cast that includes Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Anupam Kher, Lara Dutta, Shobana, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi, Kunal Kapoor, Arun Govil, Adinath Kothare.",
-      "views": 268932,
+      "description": "Indian film by Nitesh Tiwari",
+      "extract": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu epic Ramayana by Valmiki. It is the first installment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile. The first part features an ensemble cast that includes Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Anupam Kher, Lara Dutta, Shobana, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi, Kunal Kapoor, Arun Govil, Adinath Kothare.",
+      "views": 235094,
       "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
         "width": 283,
         "height": 354
       },
+      "researched_on": "2026-11-30",
       "summary": "Ramayana: Part 1 is drawing readers because it is in the middle of a record-breaking theatrical run after its Diwali-season release on 5 November 2026. Box-office reports say it crossed Rs 1,500 crore worldwide in 14 days, becoming the fastest Indian film to reach that mark, and it has since passed Rs 1,600 crore. The film is also Ranbir Kapoor's highest-grossing release to date, and the cast and director Nitesh Tiwari have been discussed widely on social media.",
       "news": [
         {
@@ -270,87 +135,86 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-11-30",
       "search_links": {
         "x": "https://x.com/search?q=Ramayana%20%282026%20film%29&f=live",
         "news": "https://news.google.com/search?q=Ramayana%20%282026%20film%29&hl=en"
       }
     },
     {
-      "rank": 5,
-      "title": "The Beach Boys",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">The Beach Boys</span></span>",
-      "description": "American rock band",
-      "extract": "The Beach Boys were an American rock band formed in Hawthorne, California, in 1961. The group's founding members were brothers Brian, Dennis, and Carl Wilson, their cousin Mike Love, and their friend Al Jardine. One of the most popular and influential acts of the rock era, they are known for their musical ingenuity, vocal harmonies, and lyrics initially reflecting southern California's youth culture of surfing, cars, and romance dubbed the \"California sound\". The group drew on rock and roll, rhythm and blues, and pre-rock and roll pop vocal groups to create their sound. Under Brian's leadership, they often incorporated classical or jazz elements and unconventional recording techniques in innovative ways.",
-      "views": 216312,
-      "url": "https://en.wikipedia.org/wiki/The_Beach_Boys",
+      "rank": 3,
+      "title": "Mike Love",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mike Love</span></span>",
+      "description": "American singer and lyricist (1941–2026)",
+      "extract": "Michael Edward Love was an American singer and songwriter who co-founded the Beach Boys alongside his cousins Brian, Dennis, and Carl Wilson and their friend Al Jardine. Characterized by his nasal baritone singing voice, he consistently sang lead on their recordings and usually served as their frontman on stage. Drawing inspiration from doo wop, Chuck Berry and Felice and Boudleaux Bryant, Love's lyrics primarily reflected the youth culture of surfing, cars, and romance, which helped fashion pop culture's perception of the \"California Dream\". He is credited with having co-written 15 songs with Brian that reached the U.S. Top 40, including \"Fun, Fun, Fun\", \"I Get Around\", \"Help Me, Rhonda\", \"California Girls\", \"Good Vibrations\", and \"Do It Again\".",
+      "views": 169706,
+      "url": "https://en.wikipedia.org/wiki/Mike_Love",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Beach_Boys_1967_%28cropped_and_restored%29.jpg/330px-Beach_Boys_1967_%28cropped_and_restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Mike_Love_2022_%28cropped%29.jpg/330px-Mike_Love_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 226
+        "height": 495
       },
-      "summary": "Interest is driven by the death of Beach Boys co-founder Mike Love, who died on November 28, 2026, at age 85, leaving Al Jardine as the last surviving original member. His representative said he died surrounded by family, and a later update attributed the death to cardiac arrest at his Malibu home. Months of cancelled concerts tied to his health, along with tributes from John Stamos, Donald Trump and others, have kept the band in the news and drawn heavy social media attention.",
+      "researched_on": "2026-11-30",
+      "summary": "Mike Love, co-founder and longtime frontman of the Beach Boys, died on November 28, 2026, at his home in Malibu, which explains the surge of readers. His representative said he died of cardiac arrest, and he had been dealing with serious health problems that forced the band to cancel concerts earlier in the year. Tributes from bandmate Al Jardine, John Stamos, and others have circulated online alongside sharply divided reactions to his legacy.",
       "news": [
         {
-          "url": "https://www.deseret.com/entertainment/2026/11/30/tributes-for-mike-love-who-died-at-85/",
-          "title": "The world mourns Mike Love: Tributes pour in for The Beach Boys co-founder",
-          "source": "Deseret News",
+          "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/",
+          "title": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
+          "source": "Rolling Stone",
           "date": "2026-11-30"
         },
         {
-          "url": "https://hollywoodlife.com/2026/11/30/mike-love-celebrity-tributes/",
-          "title": "Mike Love Dead at 85: Celebrities Pay Tribute, From John Stamos to Flavor Flav",
-          "source": "HollywoodLife",
+          "url": "https://www.today.com/health/news/mike-love-beach-boys-cause-of-death-rcna611967",
+          "title": "Beach Boys Singer Mike Love's Cause of Death Revealed After 'Serious Health Challenges'",
+          "source": "TODAY",
           "date": "2026-11-30"
         },
         {
-          "url": "https://www.kiro7.com/news/trending/mike-love-dies-stars-fans-pay-tribute-beach-boys-icon/3YU6X7QN7VC6HKKILFJIL5LCVE/",
-          "title": "Mike Love dies: Stars, fans pay tribute to Beach Boys icon",
-          "source": "KIRO 7 News Seattle",
-          "date": "2026-11-30"
+          "url": "https://www.nbclosangeles.com/news/local/beach-boys-mike-love-dies/3975957/",
+          "title": "Beach Boys singer and co-founder Mike Love dies in Malibu",
+          "source": "NBC Los Angeles",
+          "date": "2026-11-28"
         },
         {
-          "url": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740",
-          "title": "Mike Love, Beach Boys frontman who co-wrote 'Good Vibrations' and 'Wouldn't It Be Nice,' dies at 85",
-          "source": "NBC News",
-          "date": ""
+          "url": "https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/",
+          "title": "Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85",
+          "source": "Variety",
+          "date": "2026-11-28"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/GeorgeAlderman_/status/2126898736680882250",
-          "title": "George Alderman paying tribute to Mike Love, calling him a critical part of the band's success",
+          "url": "https://x.com/BillOReilly/status/2127100413862084657",
+          "title": "Bill O'Reilly post saying Love died at 85, defending him against negative press and promising a tribute segment",
           "platform": "X"
         },
         {
-          "url": "https://x.com/LeDoctor/status/2127079811231445276",
-          "title": "Frank Marshall, director of the 2025 Beach Boys documentary, mourning Love and recalling interviewing him",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/KariLake/status/2126906130743840979",
-          "title": "Kari Lake paying tribute to Love as an American icon and friend",
+          "url": "https://x.com/itsMrCross/status/2127115721301778722",
+          "title": "Christopher Cross post mourning his friend Mike Love and praising the Beach Boys' influence",
           "platform": "X"
         },
         {
           "url": "https://x.com/WillSloanEsq/status/2126894932031950850",
-          "title": "Will Sloan's post noting Love's music while describing his personality critically, a view that drew replies",
+          "title": "Will Sloan post calling Love a divisive figure whose music he loved, sparking debate about his legacy",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/RollingStone/status/2126892861442621575",
+          "title": "Rolling Stone post announcing Love's death at age 85",
           "platform": "X"
         }
       ],
-      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=The%20Beach%20Boys&f=live",
-        "news": "https://news.google.com/search?q=The%20Beach%20Boys&hl=en"
+        "x": "https://x.com/search?q=Mike%20Love&f=live",
+        "news": "https://news.google.com/search?q=Mike%20Love&hl=en"
       }
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "List of highest-grossing Indian films",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">List of highest-grossing Indian films</span></span>",
       "description": "",
       "extract": "This ranking lists the highest-grossing Indian films produced by Indian cinema, based on conservative global box office estimates as reported by organisations classified as green by Wikipedia. The figures are not adjusted for inflation. However, there is no official tracking of figures and sources publishing data are frequently pressured to increase their estimates.",
-      "views": 169919,
+      "views": 159702,
       "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
       "thumbnail": null,
       "researched_on": "2026-11-29",
@@ -409,80 +273,270 @@
       }
     },
     {
-      "rank": 7,
-      "title": "Archaic smile",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Archaic smile</span></span>",
-      "description": "Feature used by Archaic Greek sculptors",
-      "extract": "The archaic smile was used by sculptors in Archaic Greece, especially in the second quarter of the sixth century BCE, possibly to suggest that their subject was alive and infused with a sense of well-being. One of the most famous examples of the archaic smile is the Kroisos Kouros, and the Peplos Kore is another.",
-      "views": 169086,
-      "url": "https://en.wikipedia.org/wiki/Archaic_smile",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Kouros_of_Tenea_560-550_BC%2C_Glyptothek_Munich_168_120292x.jpg/330px-Kouros_of_Tenea_560-550_BC%2C_Glyptothek_Munich_168_120292x.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 330
-      },
-      "researched_on": "2026-11-29",
-      "summary": "Interest on 28 November 2026 appears to have been driven by a viral X post that linked to this article with a joke that modern smiles are fake, and that post drew about 808,000 views. Replies disputed the claim, and no major news event tied specifically to the archaic smile was reported. Readers may also be following wider coverage of fake smiles, such as a recent study on forced smiling.",
+      "rank": 5,
+      "title": "Deaths in 2026",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
+      "description": "",
+      "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
+      "views": 134064,
+      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+      "thumbnail": null,
+      "summary": "Interest is most likely driven by a cluster of high-profile deaths reported in late November 2026, most prominently former NFL defensive tackle Haloti Ngata, whose death was announced on November 30. Beach Boys co-founder Mike Love also died on November 28 at age 85, and his death drew wide tributes. Other recent deaths listed on the page include Duran Duran guitarist Andy Taylor, WWE wrestler Bronson Reed, and Nigerian actor Pete Edochie. No source ties the page's traffic directly to these events, so this is an inference from the timing.",
       "news": [
         {
-          "url": "https://www.newsweek.com/forcing-a-smile-has-surprising-effect-on-happiness-study-12668924",
-          "title": "Scientists Asked People to Fake Smiles. Something Unexpected Happened",
-          "source": "Newsweek",
-          "date": ""
+          "url": "https://www.nbcnews.com/sports/nfl/haloti-ngata-super-bowl-champion-dies-age-42-baltimore-ravens-rcna612120",
+          "title": "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion, dies at age 42",
+          "source": "NBC News",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://theeducationweneverhad.substack.com/p/how-on-earth-do-we-know-how-old-anything",
-          "title": "How on Earth Do We Know How Old Anything Is?",
-          "source": "The Education We Never Had (Substack)",
-          "date": ""
+          "url": "https://www.deseret.com/entertainment/2026/11/30/tributes-for-mike-love-who-died-at-85/",
+          "title": "Tributes pour in for Mike Love, The Beach Boys co-founder",
+          "source": "Deseret News",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.theartnewbie.com/blog/greece/archaic-smile",
-          "title": "What Is the Archaic Smile? Why Greek Statues Smile",
-          "source": "The Art Newbie",
-          "date": ""
+          "url": "https://bleacherreport.com/articles/25539836-haloti-ngata-dies-age-42-nfl-legend-won-super-bowl-47-ravens",
+          "title": "Haloti Ngata Dies at Age 42, NFL Legend Won Super Bowl 47 With Ravens",
+          "source": "Bleacher Report",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.yahoo.com/news/science/articles/scientists-had-people-try-happiness-121500279.html",
-          "title": "Scientists had people try a happiness trick—something unexpected happened",
-          "source": "Yahoo News",
+          "url": "https://deadline.com/2026/11/mike-love-tributes-john-stamos-beach-boys-founding-member-1237234865/",
+          "title": "Mike Love Tributes: John Stamos Remembers Beach Boys Founding Member",
+          "source": "Deadline",
           "date": ""
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/nosilverv/status/2126607710431166497",
-          "title": "Viral post joking that modern smiles are fake, linking to the Archaic smile Wikipedia article (808K views on Nov 28, 2026)",
+          "url": "https://x.com/MikeGarafolo/status/2127585018318844391",
+          "title": "Mike Garafolo (NFL reporter) posts that All-Pro DT Haloti Ngata has died at 42, citing his agent",
           "platform": "X"
         },
         {
-          "url": "https://x.com/archeohistories/status/1959120705880302057?lang=en",
-          "title": "Archaeo - Histories post reproducing the article's opening text about the archaic smile and the Kroisos Kouros",
+          "url": "https://x.com/AaronWilson_NFL/status/2127585008236003356",
+          "title": "Aaron Wilson posts a tribute calling Ngata one of the best players and people he covered",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Dr_TheHistories/status/1824047248423997565",
-          "title": "Dr. M.F. Khan post explaining the archaic smile in Greek sculpture",
+          "url": "https://x.com/Schultz_Report/status/2127579720359289338",
+          "title": "Jordan Schultz posts that Ravens legend Ngata has passed away at 42, with RIP message",
           "platform": "X"
         },
         {
-          "url": "https://x.com/hormeze/status/1404621346877837312",
-          "title": "2021 post suggesting readers try an 'archaic smile' as a meditation tip, linking the Wikipedia article",
+          "url": "https://x.com/oregonfootball/status/2127588021868585420",
+          "title": "Oregon Football posts that the program is heartbroken by the passing of Duck legend Ngata",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-01",
       "search_links": {
-        "x": "https://x.com/search?q=Archaic%20smile&f=live",
-        "news": "https://news.google.com/search?q=Archaic%20smile&hl=en"
+        "x": "https://x.com/search?q=Deaths%20in%202026&f=live",
+        "news": "https://news.google.com/search?q=Deaths%20in%202026&hl=en"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Star Wars: Starfighter",
+      "display_title": "<i>Star Wars: Starfighter</i>",
+      "description": "Upcoming film directed by Shawn Levy",
+      "extract": "Star Wars: Starfighter is an upcoming American space opera film directed by Shawn Levy and written by Jonathan Tropper. Produced by Lucasfilm and 21 Laps Entertainment, and set to be distributed by Walt Disney Studios Motion Pictures, it is intended to be an installment in the Star Wars franchise and set five years after the events of the film Star Wars: The Rise of Skywalker (2019). The film stars Ryan Gosling, Matt Smith, Mia Goth, Aaron Pierre, Jamael Westman, Daniel Ings, Flynn Gray, and Amy Adams.",
+      "views": 118726,
+      "url": "https://en.wikipedia.org/wiki/Star_Wars%3A_Starfighter",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/Star_Wars%2C_Starfighter_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 260,
+        "height": 385
+      },
+      "summary": "Star Wars: Starfighter is drawing readers because Lucasfilm and Disney released its first teaser trailer on November 30, 2026, the day of this traffic spike. The teaser introduces Ryan Gosling as a rogue pilot and shows new villains led by Matt Smith and Mia Goth. Interest also reflects the film's May 28, 2027 theatrical date and mixed fan reactions to the footage on X.",
+      "news": [
+        {
+          "url": "https://www.space.com/entertainment/space-movies-shows/star-wars-starfighter-gets-its-1st-teaser-trailer-showing-off-ryan-gosling-in-high-speed-dogfights",
+          "title": "Star Wars: Starfighter gets its 1st teaser trailer, showing off Ryan Gosling in high-speed dogfights",
+          "source": "Space.com",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.cbc.ca/news/entertainment/ryan-gosling-star-wars-9.7442155",
+          "title": "Star Wars: Starfighter trailer features Ryan Gosling, ships, sabers and plenty of speed",
+          "source": "CBC",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://variety.com/2026/film/news/star-wars-starfighter-trailer-ryan-gosling-2-1236855139/",
+          "title": "Star Wars: Starfighter Trailer: Ryan Gosling Is a Hotshot Pilot Racing Around the Galaxy",
+          "source": "Variety",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.thestatesman.com/entertainment/star-wars-starfighter-trailer-ryan-gosling-flies-fast-and-seems-to-own-a-suspiciously-jedi-looking-lightsaber-1503669090.html",
+          "title": "'Star Wars: Starfighter' trailer: Ryan Gosling flies fast and seems to own a suspiciously Jedi-looking Lightsaber",
+          "source": "The Statesman",
+          "date": "2026-12-01"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/Wario64/status/2127447940583358883",
+          "title": "Wario64 posts the teaser trailer link; replies include praise for Gosling and complaints that Disney has hurt the franchise",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/opgalactico/status/2126030623986819354",
+          "title": "Portal Galáctico shares a new behind-the-scenes image of Shawn Levy and Ryan Gosling on the film set",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/starwars/status/2088482478130606482",
+          "title": "Official Star Wars account announces the film's May 28, 2027 release date with Levy and Gosling named",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/cosmic_marvel/status/2089186931464720469",
+          "title": "Cosmic Marvel shares Shawn Levy's description of the film's lawless galaxy setting, drawing heavy engagement",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-01",
+      "search_links": {
+        "x": "https://x.com/search?q=Star%20Wars%3A%20Starfighter&f=live",
+        "news": "https://news.google.com/search?q=Star%20Wars%3A%20Starfighter&hl=en"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Vox (political party)",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vox (political party)</span></span>",
+      "description": "Far-right political party in Spain",
+      "extract": "Vox is a nationalist, far-right and Eurosceptic political party in Spain. Founded in 2013, it is led by party president Santiago Abascal, and vice president and secretary-general Ignacio Garriga.",
+      "views": 113008,
+      "url": "https://en.wikipedia.org/wiki/Vox_(political_party)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/VOX_logo.svg/330px-VOX_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 159
+      },
+      "summary": "Vox is drawing readers because its 52-seat result in Spain's 29 November 2026 snap general election made it the kingmaker for the next government. The party finished third, its best-ever showing, while the conservative People's Party won 132 seats and needs Vox's support to reach a majority. Party leader Santiago Abascal has set out demands including 'national priority' and 'remigration' before coalition talks, and far-right leaders abroad have congratulated the party. Protests against the result were also reported in Madrid and Barcelona.",
+      "news": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government",
+          "title": "Santiago Abascal: Spain's far-right leader with an 'iron grip' on Vox",
+          "source": "Al Jazeera",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://time.com/article/2026/11/30/spain-election-results-conservatives-pp-far-right-vox-sanchez-feijoo-abascal-explainer/",
+          "title": "Spanish Prime Minister Pedro Sánchez Resigns as Socialist Party Leader After Election Defeat",
+          "source": "Time",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://euobserver.com/252513/spains-vox-win-fires-up-far-right-allies-across-europe-and-beyond/",
+          "title": "Spain's Vox win fires up far-right allies across Europe and beyond",
+          "source": "EUobserver",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.theolivepress.es/spain-news/2026/12/01/protests-erupt-in-madrid-and-catalunya-after-pp-vox-election-win/",
+          "title": "Thousands take to streets across Catalunya and Madrid against Vox's 'programme of terror' after right-wing election victory",
+          "source": "The Olive Press",
+          "date": "2026-12-01"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/AJEnglish/status/2127199681771913250",
+          "title": "Al Jazeera English post: Abascal hails Sánchez's election defeat; Vox secured a record 52 seats, possibly paving the way for a PP coalition",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/AFpost/status/2127419845159641387",
+          "title": "AF Post post: Abascal makes remigration a top demand after Vox's 52 seats helped oust Pedro Sánchez",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-01",
+      "search_links": {
+        "x": "https://x.com/search?q=Vox%20%28political%20party%29&f=live",
+        "news": "https://news.google.com/search?q=Vox%20%28political%20party%29&hl=en"
       }
     },
     {
       "rank": 8,
+      "title": "Alberto Núñez Feijóo",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Núñez Feijóo</span></span>",
+      "description": "Spanish politician (born 1961)",
+      "extract": "Alberto Núñez Feijóo is a Spanish politician who is the leader of the Spanish opposition and president of the People's Party since 2022. He is expected to become the next prime minister of Spain following PP's victory in the 2026 Spanish general election.",
+      "views": 109057,
+      "url": "https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg/330px-ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "summary": "Interest is driven by the Popular Party's win in Spain's snap general election on 29 November 2026, which makes leader Alberto Núñez Feijóo the likely next prime minister. The PP won 132 seats, short of a majority on its own, so Feijóo needs an agreement with the far-right Vox, whose position is still undecided and whose votes will determine his investiture. International leaders, including Donald Trump, Emmanuel Macron and Giorgia Meloni, publicly congratulated him, which added to the attention.",
+      "news": [
+        {
+          "url": "https://www.malaymail.com/news/world/2026/12/01/alberto-nunez-feijoo-meet-spains-grey-man-of-politics-who-could-be-its-next-prime-minister/245305",
+          "title": "Alberto Nunez Feijoo: Meet Spain's 'grey man' of politics, who could be its next prime minister",
+          "source": "Malay Mail",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.euronews.com/2026/11/30/alberto-nunez-feijoo-the-galician-conservative-poised-to-lead-spain-after-election-win",
+          "title": "Alberto Núñez Feijóo, the Galician conservative poised to lead Spain after election win",
+          "source": "Euronews",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right",
+          "title": "Trump hails Sanchez's defeat as world reacts to Spain's shift to the right",
+          "source": "Al Jazeera",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl",
+          "title": "Conservatives win Spain's election but need far right to govern, ending 8 years of PM Sánchez",
+          "source": "CNN",
+          "date": "2026-11-29"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/NicusorDanRO/status/2127301343937233022",
+          "title": "Nicușor Dan, Romania's president, congratulates Feijóo on his victory in Spain's general election",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/AndrejBabis/status/2127284488749150290",
+          "title": "Andrej Babiš congratulates Feijóo and Abascal, saying common sense has prevailed in Spain",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/JorgeLiboreiro/status/2127170988572049704",
+          "title": "Ursula von der Leyen congratulates Feijóo on his victory in the general elections; Jorge Liboreiro notes Vox's role",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/IsraeliPM/status/2127383627482681740",
+          "title": "Israeli Prime Minister Benjamin Netanyahu congratulates Feijóo on his huge victory in Spain",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-01",
+      "search_links": {
+        "x": "https://x.com/search?q=Alberto%20N%C3%BA%C3%B1ez%20Feij%C3%B3o&f=live",
+        "news": "https://news.google.com/search?q=Alberto%20N%C3%BA%C3%B1ez%20Feij%C3%B3o&hl=en"
+      }
+    },
+    {
+      "rank": 9,
       "title": "Elizabeth Holmes",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elizabeth Holmes</span></span>",
       "description": "American businesswoman and fraudster (born 1984)",
       "extract": "Elizabeth Anne Holmes is an American businesswoman convicted of fraud in connection with her health technology company Theranos. Holmes founded Theranos in 2003, and its valuation soared in the early 2010s after it claimed to have revolutionized blood testing by developing methods that needed only very small volumes of blood, such as from a fingerprick. In 2015, Forbes named Holmes the youngest and wealthiest self-made female billionaire in the United States on the basis of a $9 billion valuation of Theranos. In the following year, as accusations of fraud about Theranos's claims began to surface, Forbes revised its estimate of Holmes's net worth to zero, and Fortune named her in its feature article on \"The World's 19 Most Disappointing Leaders\".",
-      "views": 146000,
+      "views": 103679,
       "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg/330px-Elizabeth_Holmes_2014_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -545,139 +599,71 @@
       }
     },
     {
-      "rank": 9,
-      "title": "Al Jardine",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Al Jardine</span></span>",
-      "description": "American musician (born 1942)",
-      "extract": "Alan Charles Jardine is an American musician, singer, and songwriter who co-founded the Beach Boys. He is best known as the band's rhythm guitarist, harmony vocalist, and occasional lead singer on singles such as \"Help Me, Rhonda\" (1965) and \"Then I Kissed Her\" (1965).",
-      "views": 141007,
-      "url": "https://en.wikipedia.org/wiki/Al_Jardine",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/AlJardine2019.jpg/330px-AlJardine2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 466
-      },
-      "summary": "Al Jardine is being read heavily because Beach Boys co-founder Mike Love died on November 28, 2026, which made Jardine the last surviving founding member of the band. Jardine posted a brief tribute to Love on Facebook the next day, despite a long legal and personal feud between them. Coverage also highlights Jardine's own touring, with shows with his Pet Sounds Band scheduled in Florida in early December.",
-      "news": [
-        {
-          "url": "https://www.rollingstone.com/music/music-news/al-jardine-tribute-mike-love-beach-boys-1235666419/",
-          "title": "Al Jardine Pens Moving Tribute to Mike Love: 'So Long, Dear Brother'",
-          "source": "Rolling Stone",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.guitarplayer.com/music/al-jardine-sets-aside-decades-long-feud-as-he-pays-tribute-to-mike-love",
-          "title": "Al Jardine sets aside decades-long feud as he pays tribute to Mike Love",
-          "source": "Guitar Player",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.newsweek.com/entertainment/mike-love-dies-at-85-beach-boys-fans-pay-tribute-12776465",
-          "title": "Mike Love Dies at 85: Beach Boys Fans Pay Tribute",
-          "source": "Newsweek",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.tmz.com/2026/11/28/mike-love-dead/",
-          "title": "Beach Boys' Mike Love Dead at 85",
-          "source": "TMZ",
-          "date": "2026-11-28"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/consequence/status/2127054475105845267",
-          "title": "Consequence post reporting Al Jardine's tribute to Mike Love",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/TMZ/status/2126891987299099119",
-          "title": "TMZ post announcing the death of Mike Love at 85",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/FoxNews/status/2127224032407761180",
-          "title": "Fox News post on new details about Mike Love's cardiac arrest",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/RollingStone/status/2126892861442621575",
-          "title": "Rolling Stone post announcing Mike Love's death at 85",
-          "platform": "X"
-        }
-      ],
-      "researched_on": "2026-11-30",
-      "search_links": {
-        "x": "https://x.com/search?q=Al%20Jardine&f=live",
-        "news": "https://news.google.com/search?q=Al%20Jardine&hl=en"
-      }
-    },
-    {
       "rank": 10,
-      "title": "Bronson Reed",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bronson Reed</span></span>",
-      "description": "Australian professional wrestler (1988–2026)",
-      "extract": "Jermaine Haley, better known by his ring name Bronson Reed, was an Australian professional wrestler. He was best known for his two tenures with the American professional wrestling promotion WWE from 2019 to 2021 and 2022 to 2026.",
-      "views": 133186,
-      "url": "https://en.wikipedia.org/wiki/Bronson_Reed",
+      "title": "People's Party (Spain)",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">People&#039;s Party (Spain)</span></span>",
+      "description": "Spanish political party",
+      "extract": "The People's Party, known mostly by its acronym, PP, is a conservative and Christian democratic political party in Spain.",
+      "views": 97698,
+      "url": "https://en.wikipedia.org/wiki/People's_Party_(Spain)",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bronson_Reed_2022.jpg/330px-Bronson_Reed_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Logo_del_PP_%282022%29.svg/330px-Logo_del_PP_%282022%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 406
+        "height": 222
       },
-      "researched_on": "2026-11-29",
-      "summary": "Bronson Reed, the Australian-born WWE wrestler whose real name was Jermaine Haley, died on November 27, 2026, at age 38, and WWE announced his death as due to medical complications. He was last seen on screen at WWE Crown Jewel on November 7 in Riyadh, where he reportedly suffered broken ribs and a lacerated kidney, though WWE did not say whether his death was related to those injuries. Tributes from WWE, AEW, TNA and many wrestlers followed on social media, and WWE held a ten-bell salute at Survivor Series: WarGames.",
+      "summary": "Interest is driven by the Spanish general election held on 29 November 2026, in which the People's Party (PP) came first and, with the far-right Vox, appears set to secure a parliamentary majority and form the next government. Feijóo is expected to become prime minister, which would end Pedro Sánchez's eight years in office. Sánchez conceded defeat and announced on 30 November that he would resign as PSOE leader and give up his seat, while Vox could enter government for the first time since Franco's death. Vote counts varied slightly between outlets, with the PP at roughly 132 to 134 seats and Vox at 52.",
       "news": [
         {
-          "url": "https://www.itv.com/news/2026-11-28/wwe-star-bronson-reed-died-of-medical-complications-aged-38",
-          "title": "WWE star Bronson Reed dies of medical complications aged 38",
-          "source": "ITV",
-          "date": "2026-11-28"
+          "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power",
+          "title": "Spain swings to the right, handing Vox kingmaker role",
+          "source": "Al Jazeera",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.espn.com/wwe/story/_/id/50617477/wwe-star-jermaine-haley-known-ring-bronson-reed-dies-38",
-          "title": "WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38",
-          "source": "ESPN",
-          "date": "2026-11-27"
+          "url": "https://www.washingtonpost.com/world/2026/11/30/what-know-about-spains-likely-new-prime-minister-alberto-nez-feijo/",
+          "title": "What to know about Spain's likely new prime minister, Alberto Núñez Feijóo",
+          "source": "The Washington Post",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://edition.cnn.com/2026/11/27/sport/bronson-reed-wwe-dies",
-          "title": "WWE star Bronson Reed dies at 38 due to 'medical complications'",
+          "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+          "title": "Spain election: Sánchez defeat signals rightward shift",
+          "source": "CNBC",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl",
+          "title": "Conservatives win Spain's election but need far right to govern, ending 8 years of PM Sánchez",
           "source": "CNN",
-          "date": "2026-11-27"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/bronson-reed-dead-jermaine-haley-wwe-wrestler-1236959879/",
-          "title": "Bronson Reed Dead: WWE Wrestler Jermaine Haley Was 38",
-          "source": "Variety",
-          "date": "2026-11-27"
+          "date": "2026-11-29"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/WWE/status/2126469293093314656",
-          "title": "WWE's official announcement of Jermaine Haley's death, known to fans as Bronson Reed",
+          "url": "https://x.com/NunezFeijoo/status/2127368208143598061",
+          "title": "Feijóo's post on Sánchez's resignation: 'Spain is turning the page' and 'only respect is in order'",
           "platform": "X"
         },
         {
-          "url": "https://x.com/WWE/status/2126815331003871281",
-          "title": "WWE post on Michael Cole's emotional tribute and 10-bell salute at Survivor Series: WarGames",
+          "url": "https://x.com/ppopular/status/2127147031387165090",
+          "title": "Partido Popular's election-night post declaring 'Feijóo will be prime minister'",
           "platform": "X"
         },
         {
-          "url": "https://x.com/ThisIsTNA/status/2126489925574967606",
-          "title": "TNA Wrestling's post mourning Jermaine 'Bronson Reed' Haley, who competed there as JONAH",
+          "url": "https://x.com/onlmaps/status/2127326420926189970",
+          "title": "OnlMaps post summarising the 2026 Spanish election results and the PP–Vox combined majority",
           "platform": "X"
         },
         {
-          "url": "https://x.com/nwa/status/2126486292108296487",
-          "title": "NWA's post remembering Jermaine Haley, known to fans as Bronson Reed",
+          "url": "https://x.com/IsraeliPM/status/2127383627482681740",
+          "title": "Israeli Prime Minister Netanyahu congratulating Feijóo on his 'huge victory in Spain'",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-01",
       "search_links": {
-        "x": "https://x.com/search?q=Bronson%20Reed&f=live",
-        "news": "https://news.google.com/search?q=Bronson%20Reed&hl=en"
+        "x": "https://x.com/search?q=People%27s%20Party%20%28Spain%29&f=live",
+        "news": "https://news.google.com/search?q=People%27s%20Party%20%28Spain%29&hl=en"
       }
     }
   ]

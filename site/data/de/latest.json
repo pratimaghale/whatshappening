@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "date": "2026-11-30",
-  "views_date": "2026-11-29",
-  "generated_at": "2026-11-30T13:43:44-08:00",
+  "date": "2026-12-01",
+  "views_date": "2026-11-30",
+  "generated_at": "2026-12-01T04:08:57-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,13 +10,14 @@
       "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juan Amador</span></span>",
       "description": "deutscher Koch (1968–2026)",
       "extract": "Juan de la Cruz Amador Perez war ein deutscher Koch. Seine Restaurants wurden in Langen, Mannheim und Wien – als erstes in Österreich – mit drei Sternen im Guide Michelin ausgezeichnet.",
-      "views": 65508,
+      "views": 47371,
       "url": "https://de.wikipedia.org/wiki/Juan_Amador",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Juan_Amador%2C_2018.jpg/330px-Juan_Amador%2C_2018.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
         "height": 220
       },
+      "researched_on": "2026-11-30",
       "summary": "Der Sternekoch Juan Amador ist am 28. November 2026 im Alter von 57 Jahren in Wien an einem Herzversagen gestorben, weshalb sein Name seit Bekanntwerden des Todes stark gelesen wird. Das Restaurant Amador gab den Tod am Sonntag, dem 29. November, auf Instagram bekannt. Amador hatte als erster Koch in Österreich drei Michelin-Sterne erhalten und war auch durch Fernsehformate wie „Kitchen Impossible“ bekannt. Kolleginnen und Kollegen wie Tim Raue, Eckart Witzigmann und Tim Mälzer haben öffentlich Abschied genommen.",
       "news": [
         {
@@ -56,7 +57,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-11-30",
       "search_links": {
         "x": "https://x.com/search?q=Juan%20Amador&f=live",
         "news": "https://news.google.com/search?q=Juan%20Amador&hl=de"
@@ -64,322 +64,186 @@
     },
     {
       "rank": 2,
-      "title": "Michael Hatzius",
-      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Hatzius</span></span>",
-      "description": "deutscher Schauspieler und Puppenspieler (1982–2026)",
-      "extract": "Michael Hatzius war ein deutscher Puppen- und Schauspieler, der mit der Figur Die Echse bekannt wurde.",
-      "views": 48292,
-      "url": "https://de.wikipedia.org/wiki/Michael_Hatzius",
+      "title": "Chinatown (Film)",
+      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chinatown (Film)</span></span>",
+      "description": "Film von Roman Polański (1974)",
+      "extract": "Chinatown ist ein US-amerikanischer Kriminalfilm des Regisseurs Roman Polański aus dem Jahr 1974. Der Film ist, so Polański in den 1970ern, eine „traditionelle Detektivgeschichte in neuer, moderner Gestalt“. Der Titel bezieht sich auf Chinatown, den in den 1930er Jahren entstandenen Stadtteil von Los Angeles. Robert Towne wurde mit dem Oscar für das beste Originaldrehbuch ausgezeichnet.",
+      "views": 39285,
+      "url": "https://de.wikipedia.org/wiki/Chinatown_(Film)",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2012-01-24_MichaelHatzius.jpg/330px-2012-01-24_MichaelHatzius.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Chinatown_logo.svg/langde-330px-Chinatown_logo.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 218
+        "height": 149
       },
-      "researched_on": "2026-11-29",
-      "summary": "Der Puppenspieler und Comedian Michael Hatzius, bekannt als Erfinder der Figur „Die Echse“, ist im Alter von 44 Jahren gestorben, weshalb sein Artikel derzeit so stark aufgerufen wird. Laut Familie starb er am 25. November 2026 nach kurzer, schwerer Krankheit; die Nachricht wurde am 27. und 28. November öffentlich. Im September hatte er bereits mehrere Auftritte aus gesundheitlichen Gründen abgesagt. Medien und Kollegen, darunter der Bauchredner Sebastian Reich, reagierten mit Trauer auf X und in Kommentaren.",
+      "summary": "Der Film läuft am Montag, 30. November 2026, im Programm von ARTE, was den Anstieg der Seitenaufrufe am wahrscheinlichsten erklärt. Der Sender hat den Abend Jack Nicholson gewidmet und zeigt danach um 23:05 Uhr die Dokumentation „Dr. Jack & Mr. Nicholson“. Die Startzeit des Films wird in den Programmhinweisen unterschiedlich angegeben, nämlich mit 20:15 Uhr oder 20:55 Uhr. Der Neo-Noir von Roman Polański mit Jack Nicholson und Faye Dunaway gilt als Klassiker, und die Suche nach ihm dürfte durch die Ausstrahlung zusätzlich angeregt werden.",
       "news": [
         {
-          "url": "https://www.zdfheute.de/panorama/prominente/michael-hatzius-puppenspieler-echse-tot-100.html",
-          "title": "\"Die Echse\": Puppenspieler Michael Hatzius ist tot",
-          "source": "ZDFheute",
-          "date": "2026-11-28"
+          "url": "https://www.prisma.de/news/filme/Roman-Polanskis-Meisterwerk-Chinatown-Eine-Hommage-an-Film-Noir,58511329",
+          "title": "Roman Polanskis Meisterwerk \"Chinatown\": Eine Hommage an Film Noir",
+          "source": "Prisma",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.weekend.at/promitalk/tcomedian-michael-hatzius-tot-puppenspieler-echse",
-          "title": "Trauer um Kult-Comedian: Michael Hatzius (44) ist tot",
-          "source": "weekend.at",
-          "date": "2026-11-28"
+          "url": "https://moviepilot.de/news/heute-im-tv-chinatown-tipp-1165661",
+          "title": "Heute im TV: Einer der besten Filme aller Zeiten sorgt für 130 Minuten absolute Spannung",
+          "source": "Moviepilot",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.t-online.de/unterhaltung/stars/id_101550468/puppenspieler-michael-hatzius-ist-tot.html",
-          "title": "Puppenspieler Michael Hatzius ist tot",
-          "source": "t-online",
+          "url": "https://www.spielfilm.de/news/104978/klassischer-thriller-chinatown-mit-jack-nicholson-bei-arte",
+          "title": "Klassischer Thriller \"Chinatown\" mit Jack Nicholson bei ARTE",
+          "source": "Spielfilm.de",
           "date": ""
         },
         {
-          "url": "https://www.berliner-kurier.de/article/michael-hatzius-tot-die-echse-erfinder-mit-44-jahren-gestorben-10644577",
-          "title": "Michael Hatzius ist tot: „Die Echse“-Erfinder stirbt mit nur 44 Jahren",
-          "source": "Berliner Kurier",
+          "url": "https://www.tvmovie.de/tv/chinatown-epg-236496924",
+          "title": "Chinatown am 30. November 2026 um 20:15 Uhr auf ARTE",
+          "source": "TV Movie",
           "date": ""
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/sternde/status/2126429871622512919",
-          "title": "stern berichtet, dass der Puppenspieler nach kurzer Krankheit gestorben ist und mit einer Echse bekannt wurde, die Fragen aus dem Publikum beantwortete",
+          "url": "https://x.com/edmcgonigal/status/2045677412898210099",
+          "title": "Ed McGonigal (April 2026): Jack Nicholsons „Chinatown“ als sein bester Film, Fanpost zum Geburtstag des Schauspielers, nicht zur TV-Ausstrahlung",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Blickch/status/2126447231590887629",
-          "title": "Blick meldet den Tod des Puppenspielers, der mit 44 Jahren nach kurzer schwerer Krankheit starb",
+          "url": "https://x.com/BoylanRoger/status/2025932974139580598",
+          "title": "Roger Boylan (Februar 2026): Standbild von Nicholson und Dunaway aus Polańskis „Chinatown“",
           "platform": "X"
         },
         {
-          "url": "https://x.com/zeitonline/status/2126435938720981005",
-          "title": "DIE ZEIT meldet den Tod des Ostberliner Puppenspielers, der mit der Figur „Echse“ bekannt wurde",
+          "url": "https://x.com/CinemaTweets1/status/1967281379491844469",
+          "title": "Cinema Tweets: Lob für eine Schlüsselszene und Nicholsons Leistung in „Chinatown“ (allgemeine Filmdiskussion)",
           "platform": "X"
         },
         {
-          "url": "https://x.com/AfdHannover/status/2126559633431236700",
-          "title": "AfD Hannover postet einen Trauergruß „Ruhe in Frieden Michael Hatzius“ mit Hinweis auf sein Wirken während Corona",
+          "url": "https://x.com/TinseltownTwins/status/1949115040839172168",
+          "title": "The Tinseltown Twins (2025): Nicholson und Dunaway in „Chinatown“ als Klassiker der Woche",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-01",
       "search_links": {
-        "x": "https://x.com/search?q=Michael%20Hatzius&f=live",
-        "news": "https://news.google.com/search?q=Michael%20Hatzius&hl=de"
+        "x": "https://x.com/search?q=Chinatown%20%28Film%29&f=live",
+        "news": "https://news.google.com/search?q=Chinatown%20%28Film%29&hl=de"
       }
     },
     {
       "rank": 3,
-      "title": "Mike Love",
-      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mike Love</span></span>",
-      "description": "US-amerikanischer Musiker (1941–2026)",
-      "extract": "Michael Edward „Mike“ Love war ein US-amerikanischer Musiker. Er war Gründungsmitglied, ältestes Mitglied und Leadsänger der Beach Boys. Love schrieb als Co-Autor Texte zu zahlreichen Stücken der Band.",
-      "views": 36609,
-      "url": "https://de.wikipedia.org/wiki/Mike_Love",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Mike_Love_2022_%28cropped%29.jpg/330px-Mike_Love_2022_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 495
-      },
-      "summary": "Der Beach-Boys-Mitgründer und Leadsänger Mike Love ist am 28. November 2026 im Alter von 85 Jahren gestorben, weshalb sein Artikel derzeit so stark aufgerufen wird. Seine Sprecherin Katie Altman bestätigte den Tod, und laut Berichten war ein Herzstillstand die Todesursache. Nachrufe und Reaktionen von Bandkollegen wie Al Jardine und John Stamos sowie von Prominenten folgen, und in sozialen Netzwerken wird auch über sein umstrittenes Vermächtnis diskutiert.",
+      "title": "Parlamentswahl in Spanien 2026",
+      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Parlamentswahl in Spanien 2026</span></span>",
+      "description": "Parlamentswahl",
+      "extract": "Die Parlamentswahl in Spanien 2026 fand vorgezogen am 29. November 2026 statt, um die Mitglieder der 16. Cortes Generales gemäß der spanischen Verfassung von 1978 zu wählen. Alle 350 Sitze im Abgeordnetenhaus sowie 209 der 267 Sitze im Senat standen zur Wahl.",
+      "views": 35033,
+      "url": "https://de.wikipedia.org/wiki/Parlamentswahl_in_Spanien_2026",
+      "thumbnail": null,
+      "researched_on": "2026-11-30",
+      "summary": "Die Parlamentswahl in Spanien vom 29. November 2026 weckt großes Interesse, weil die konservative Volkspartei PP stärkste Kraft wurde und gemeinsam mit der rechtspopulistischen Vox nach vorläufiger Auszählung eine Mehrheit erreicht, womit Ministerpräsident Pedro Sánchez abgewählt ist. Sánchez räumte die Niederlage ein, ohne jedoch zunächst seinen Rückzug von der Parteispitze anzukündigen. Die vorgezogene Wahl geht auf das Scheitern zweier Wohnungsbau-Dekrete seiner Minderheitsregierung im Parlament zurück. Die Wahlbeteiligung war mit rund 79 Prozent so hoch wie seit 1982 nicht mehr, und internationale Reaktionen, darunter von US-Präsident Donald Trump, haben das Interesse zusätzlich verstärkt.",
       "news": [
         {
-          "url": "https://www.visions.de/news/beach-boys-mike-love-ist-tot/",
-          "title": "Mike Love ist tot",
-          "source": "visions.de",
+          "url": "https://www.zdfheute.de/politik/ausland/spanien-parlamentswahl-richtungs-wahl-rekord-beteiligung-100.html",
+          "title": "Parlamentswahl in Spanien: Absolute Mehrheit für rechtes Lager",
+          "source": "ZDFheute",
           "date": "2026-11-30"
         },
         {
-          "url": "https://www.zdfheute.de/panorama/mike-love-beach-boys-tot-100.html",
-          "title": "Beach-Boys-Sänger Mike Love tot: Nachruf auf die US-Legende",
-          "source": "ZDFheute",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.nzz.ch/feuilleton/musik/nachruf-auf-mike-love-die-tiefe-stimme-der-beach-boys-ld.10077761",
-          "title": "Mike Love: Die Stimme der Beach Boys verstummt mit 85 Jahren",
-          "source": "NZZ",
+          "url": "https://orf.at/stories/3449620/",
+          "title": "Sanchez abgewählt: Feijoo vor Koalition mit rechter Vox",
+          "source": "ORF (news.ORF.at)",
           "date": ""
         },
         {
-          "url": "https://www.rollingstone.de/mike-love-beach-boys-nachruf-widersprueche-3221941/",
-          "title": "Mike Love war unverzichtbar für die Beach Boys – auch wenn er die schlechten Schwingungen mitbrachte",
-          "source": "Rolling Stone Deutschland",
+          "url": "https://www.nzz.ch/international/spanien-hat-gewaehlt-konservative-laut-ersten-prognosen-vorn-wahlbeteiligung-auf-rekordkurs-ld.10076286",
+          "title": "Spanien hat gewählt: Konservative laut ersten Prognosen vorn, Wahlbeteiligung auf Rekordkurs",
+          "source": "Neue Zürcher Zeitung",
+          "date": ""
+        },
+        {
+          "url": "https://www.epochtimes.de/politik/ausland/spanien-wahl-feijoo-siegt-mit-vox-trump-feiert-sanchez-niederlage-a5676920.html",
+          "title": "Spanien-Wahl: Feijóo siegt mit Vox - Trump feiert Sánchez' Niederlage",
+          "source": "Epoch Times",
           "date": ""
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/TMZ/status/2126891987299099119",
-          "title": "TMZ meldet den Tod von Mike Love mit einem Beitrag, der bereits Tausende Aufrufe erreicht hat",
+          "url": "https://x.com/TrumpDailyPosts/status/2127157470770696307",
+          "title": "Trump Daily Posts (Kommentarkonto) zitiert Trump, der Sánchez' Niederlage als 'gute Sache' begrüßt und 'Spain is back' schreibt",
           "platform": "X"
         },
         {
-          "url": "https://x.com/RollingStone/status/2126892861442621575",
-          "title": "Rolling Stone verbreitet die Todesnachricht über den Mitbegründer der Beach Boys",
+          "url": "https://x.com/bundeskanzler/status/2127296610392494392",
+          "title": "Bundeskanzler Merz gratuliert Feijóo zum Wahlsieg und kündigt Zusammenarbeit an",
           "platform": "X"
         },
         {
-          "url": "https://x.com/KariLake/status/2126906130743840979",
-          "title": "Kari Lake würdigt Mike Love als amerikanisches Idol und persönlichen Freund",
+          "url": "https://x.com/el_pais/status/2127349409612493307",
+          "title": "EL PAÍS meldet den Rücktritt Sánchez' als PSOE-Generalsekretär",
           "platform": "X"
         },
         {
-          "url": "https://x.com/DougKyed/status/2126927274884911600",
-          "title": "Doug Kyed schreibt über das gespaltene Verhältnis der Fans zu Mike Loves Vermächtnis",
+          "url": "https://x.com/el_pais/status/2127354267992215607",
+          "title": "EL PAÍS zeigt Sánchez' Auftritt nach seinem Rücktritt als Generalsekretär",
           "platform": "X"
         }
       ],
-      "researched_on": "2026-11-30",
       "search_links": {
-        "x": "https://x.com/search?q=Mike%20Love&f=live",
-        "news": "https://news.google.com/search?q=Mike%20Love&hl=de"
+        "x": "https://x.com/search?q=Parlamentswahl%20in%20Spanien%202026&f=live",
+        "news": "https://news.google.com/search?q=Parlamentswahl%20in%20Spanien%202026&hl=de"
       }
     },
     {
       "rank": 4,
-      "title": "Merlin Rose",
-      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Merlin Rose</span></span>",
-      "description": "deutscher Schauspieler",
-      "extract": "Merlin Rose ist ein deutscher Schauspieler.",
-      "views": 36602,
-      "url": "https://de.wikipedia.org/wiki/Merlin_Rose",
+      "title": "Spuren des Bösen",
+      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Spuren des Bösen</span></span>",
+      "description": "deutsch-österreichische Fernsehfilm-Reihe",
+      "extract": "Spuren des Bösen ist der Titel einer Thrillerreihe, in der Heino Ferch die Hauptrolle des Psychiaters und Verhörspezialisten (Kriminalpsychologen) Richard Brock spielt. Die Koproduktion des ORF und des ZDF unter der Regie von Andreas Prochaska war ursprünglich als einzelner Kriminalfilm angelegt. Aufgrund des Erfolges bei Publikum und Kritik wurde die Ausweitung auf eine Kriminalfilmreihe beschlossen. Die Drehbücher stammen von Martin Ambrosch.",
+      "views": 34223,
+      "url": "https://de.wikipedia.org/wiki/Spuren_des_B%C3%B6sen",
       "thumbnail": null,
-      "summary": "Merlin Rose wird derzeit häufig aufgerufen, weil er am Sonntag, 29. November 2026, um 20:15 Uhr im ZDF die Hauptrolle des Toni im Herzkinofilm „Zwei an Weihnachten“ spielt. Der deutsch-belgische Film eröffnete die Weihnachtssaison des ZDF-Herzkinos zum ersten Advent und stand bereits seit dem 13. November in der ZDF-Mediathek bereit. Die Kritiken fallen gemischt aus: Prisma bemängelt fehlende romantische Tiefe, Film-Rezensionen.de lobt dagegen eine nette Weihnachtsromanze. Rose spielt zudem neben Dominique Devenport, die vielen durch die Serie „Sisi“ bekannt ist.",
+      "summary": "Die Reihe ist derzeit im Gespräch, weil das ZDF am Montag, 30. November 2026, den zehnten Film „Sühne“ mit Heino Ferch als Psychologe Richard Brock zeigt. Es ist die erste neue Folge nach mehr als fünf Jahren Pause. Der Fall um den Tod eines Uhrmachers und eine Millionenschenkung verbindet eine aktuelle Ermittlung mit der NS-Vergangenheit. Der Film lief zuvor im März 2026 auf ORF 2 und ist seit dem 23. November in der ZDF-Mediathek abrufbar, begleitet von Interviews mit Ferch und Kritiken.",
       "news": [
         {
-          "url": "https://www.prisma.de/news/tv/Zwei-an-Weihnachten-Kritik-zur-Liebesgeschichte-im-ZDF-Herzkino,58406706",
-          "title": "Zwei an Weihnachten: Kritik zur Liebesgeschichte im ZDF-Herzkino",
+          "url": "https://www.tvmovie.de/news/spuren-des-boesen-suehne-heino-ferch-fuenf-jahre-pause-rueckkehr-zdf-2026-162995",
+          "title": "„Spuren des Bösen: Sühne“: Warum Heino Ferch die Rückkehr so schwerfiel",
+          "source": "TV Movie",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.prisma.de/news/tv/Spuren-des-Boesen-Suehne-Kritik-zum-ZDF-Krimi-mit-Heino-Ferch,58493578",
+          "title": "„Spuren des Bösen – Sühne“: Kritik zum ZDF-Krimi mit Heino Ferch",
           "source": "Prisma",
-          "date": "2026-11-29"
+          "date": "2026-11-30"
         },
         {
-          "url": "https://ms-aktuell.de/welt/zwei-an-weihnachten-29-11-2026/",
-          "title": "Zwei an Weihnachten mit Merlin Rose und Dominique Devenport heute im ZDF",
-          "source": "ms-aktuell.de",
-          "date": "2026-11-29"
+          "url": "https://www.evangelisch.de/inhalte/261497/30-11-2026/tv-tipp-spuren-des-bosen-suhne",
+          "title": "TV-Tipp: „Spuren des Bösen: Sühne“",
+          "source": "evangelisch.de",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.quotenmeter.de/n/177649/merlin-rose-die-weihnachtszeit-kann-auch-traurig-und-oft-schwer-sein",
-          "title": "Merlin Rose: Die Weihnachtszeit kann auch traurig und oft schwer sein",
-          "source": "Quotenmeter",
-          "date": ""
-        },
-        {
-          "url": "https://www.nacionale.com/de/articles/zwei-an-weihnachten-drehort-wo-gedreht-feldberg-schwarzwald-belgien-zdf",
-          "title": "Feldberg und Belgien: Drehorte von Zwei an Weihnachten",
-          "source": "nacionale.com",
+          "url": "https://www.hitchecker.de/tv-film/neuigkeiten/spuren-des-boesen-suehne.html",
+          "title": "Krimireihe „Spuren des Bösen“ mit Heino Ferch feiert Comeback im ZDF",
+          "source": "hitchecker.de",
           "date": ""
         }
       ],
       "discourse": [],
-      "researched_on": "2026-11-30",
+      "researched_on": "2026-12-01",
       "search_links": {
-        "x": "https://x.com/search?q=Merlin%20Rose&f=live",
-        "news": "https://news.google.com/search?q=Merlin%20Rose&hl=de"
+        "x": "https://x.com/search?q=Spuren%20des%20B%C3%B6sen&f=live",
+        "news": "https://news.google.com/search?q=Spuren%20des%20B%C3%B6sen&hl=de"
       }
     },
     {
       "rank": 5,
-      "title": "Elvis Presley",
-      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elvis Presley</span></span>",
-      "description": "US-amerikanischer Sänger und Schauspieler (1935–1977)",
-      "extract": "Elvis Aaron Presley, häufig nur Elvis genannt, war ein US-amerikanischer Sänger, Musiker und Schauspieler. Er gilt als einer der wichtigsten Vertreter der Rock- und Popkultur des 20. Jahrhunderts und wird oft als „King of Rock ’n’ Roll“ oder einfach als „The King“ bezeichnet. Eine weitere Betitelung war früher auch „Elvis the Pelvis“, was seinem Hüftschwung bei den Auftritten zu verdanken war. Elvis Presley gilt laut Guinness World Records mit rund einer Milliarde verkauften Tonträgern als der erfolgreichste Solokünstler aller Zeiten.",
-      "views": 35268,
-      "url": "https://de.wikipedia.org/wiki/Elvis_Presley",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Elvis_Presley_1970.jpg/330px-Elvis_Presley_1970.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 509
-      },
-      "summary": "Das Interesse hängt vermutlich mit der Weihnachtszeit zusammen, in der Elvis Presleys Anwesen Graceland in Memphis seine Feiertagsdekoration und ein umfangreiches Veranstaltungsprogramm zeigt. Die Saison begann am 19. November 2026 mit dem Holiday Lighting Weekend, und am 30. November berichtete das US-Magazin Parade über eine neue, nur für eine Nacht angebotene Führung durch das Haus. Parallel wurden eine Wiederausstrahlung des TV-Specials „Christmas at Graceland“, eine Theaterfassung des Weihnachtsauftritts „The Elvis Christmas Comeback Special“ in Vancouver und mehrere Weihnachts-Neuveröffentlichungen auf Vinyl angekündigt. Eine spezifisch deutschsprachige Nachricht, die den Anstieg erklärt, wurde nicht gefunden.",
-      "news": [
-        {
-          "url": "https://parade.com/entertainment/graceland-new-behind-the-scenes-experience-tugged-heartstrings-of-elvis-presley-famous-ex",
-          "title": "Graceland's New Behind-the-Scenes Experience 'Tugged' at the 'Heartstrings' of Elvis Presley's Famous Ex",
-          "source": "Parade",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://countryrebel.com/christmas-at-graceland-tv-special-3-years-later/",
-          "title": "“Christmas At Graceland” TV Special Slated To Re-Air 3 Years Later: When Can Elvis Fans Watch It?",
-          "source": "Country Rebel",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.straight.com/arts/elvis-is-back-in-building-for-an-arts-club-christmas",
-          "title": "Elvis is back in the building for an Arts Club Christmas",
-          "source": "The Straight",
-          "date": "2026-11-25"
-        },
-        {
-          "url": "https://www.cadillacnews.com/ap/business/christmas-at-elvis-presley-s-graceland-concerts-special-tours-holiday-lighting-weekend-and-more/article_7423f8ca-ec69-56cb-b602-cd581704b582.html",
-          "title": "Christmas at Elvis Presley's Graceland: Concerts, Special Tours, Holiday Lighting Weekend, and More",
-          "source": "Cadillac News (AP)",
-          "date": ""
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/ElvisPresley/status/1995500679629013137",
-          "title": "Official @ElvisPresley post announcing the '12 Days of Elvis' December giveaways (Dec 1, 2025)",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/ElvisPresley/status/1076160632335011840",
-          "title": "Official @ElvisPresley Season's greetings post mentioning Graceland (Dec 21, 2018)",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/ElvisPresley/status/1876962156316598583",
-          "title": "Official @ElvisPresley birthday post for the King of Rock 'n' Roll, with fan replies (Jan 8, 2025)",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/ElvisPresley/status/2099148877702033847",
-          "title": "Official @ElvisPresley 'Sunday ride with the King' post with fan replies (Sep 13, 2026)",
-          "platform": "X"
-        }
-      ],
-      "researched_on": "2026-11-30",
-      "search_links": {
-        "x": "https://x.com/search?q=Elvis%20Presley&f=live",
-        "news": "https://news.google.com/search?q=Elvis%20Presley&hl=de"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Agit Kabayel",
-      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Agit Kabayel</span></span>",
-      "description": "deutscher Boxer kurdischer Abstammung",
-      "extract": "Agit Kabayel ist ein deutscher Profiboxer im Schwergewicht. Er ist in dieser Gewichtsklasse der aktuelle WBC-Weltmeister und wird vom Ring Magazine auf Platz 3 der Weltrangliste geführt.",
-      "views": 31870,
-      "url": "https://de.wikipedia.org/wiki/Agit_Kabayel",
-      "thumbnail": null,
-      "researched_on": "2026-11-29",
-      "summary": "Agit Kabayel steht derzeit im Fokus, weil er am 28. November 2026 in Düsseldorf seinen WBC-Weltmeistertitel im Schwergewicht erstmals verteidigte und Nelson Hysa durch technischen K.o. in der zweiten Runde besiegte. Hysas Ecke warf nach einer Armverletzung das Handtuch, und der frühe Ausgang sorgte bei Teilen der rund 50.000 Zuschauer in der Merkur Spiel-Arena für Pfiffe. Anschließend kritisierte Kabayel öffentlich, dass Bundeskanzler Friedrich Merz ihm nach dem Titelgewinn im Juni nicht gratuliert habe, und forderte Vereinigungskämpfe mit anderen Schwergewichtsweltmeistern.",
-      "news": [
-        {
-          "url": "https://web.de/magazine/sport/boxen/box-champion-kabayel-erneuert-merz-kritik-wm-sieg-42995860",
-          "title": "Box-Champion Kabayel erneuert Merz-Kritik nach WM-Sieg",
-          "source": "web.de",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.sportschau.de/regional/wdr/wdr-handtuch-fliegt-frueh-kabayel-verteidigt-wm-titel-im-schwergewicht-100.html",
-          "title": "Vor 50.000 Fans in Düsseldorf: Handtuch fliegt früh - Kabayel verteidigt WM-Titel im Schwergewicht",
-          "source": "sportschau.de",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.boxwelt.com/news/kabayel-hysa-ergebnisse-duesseldorf-2026/",
-          "title": "Agit Kabayel besiegt Nelson Hysa: Enttäuschende WM",
-          "source": "boxwelt",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.spox.com/boxen/listen/boxen-live-agit-kabayel-vs-nelson-hysa-heute-im-liveticker/blt58be1db65d95e5f1",
-          "title": "TKO-Sieg in der zweiten Runde! Kabayel schreibt erneut deutsche Box-Geschichte",
-          "source": "SPOX",
-          "date": "2026-11-28"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/DAZNBoxing/status/2126805666732060881",
-          "title": "DAZN Boxing post announcing Kabayel retained the WBC heavyweight title over Hysa (#KabayelHysa)",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Queensberry/status/2125587296137203846",
-          "title": "Queensberry Promotions face-off post for Kabayel vs. Hysa, with fan replies",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/sal__arteaga/status/2126709998046544123",
-          "title": "Sal Arteaga post sharing the Kabayel vs. Hysa bout card (#KabayelHysa)",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/WorldBoxingNews/status/2110124670444089477",
-          "title": "World Boxing News post with an exclusive preview tipping Kabayel to win inside five rounds",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Agit%20Kabayel&f=live",
-        "news": "https://news.google.com/search?q=Agit%20Kabayel&hl=de"
-      }
-    },
-    {
-      "rank": 7,
       "title": "Liste der größten Auslegerbrücken",
       "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste der größten Auslegerbrücken</span></span>",
       "description": "Auslegerbrücken geordnet nach Spannweite",
       "extract": "Die Liste der größten Auslegerbrücken ordnet Auslegerbrücken nach der größten Spannweite; diese muss 750 Fuß oder mehr betragen, um in die Liste aufgenommen zu werden. Demnach ist die größte Auslegerbrücke weltweit die kanadische Pont de Québec, die mit einer Gesamtlänge von 987 Metern den Sankt-Lorenz-Strom überbrückt.",
-      "views": 31746,
+      "views": 31354,
       "url": "https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Auslegerbr%C3%BCcken",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Pont_de_Qu%C3%A9bec%2C_vue_est.jpg/330px-Pont_de_Qu%C3%A9bec%2C_vue_est.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -442,178 +306,282 @@
       }
     },
     {
-      "rank": 8,
-      "title": "Polizeiruf 110: Stalker",
-      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Polizeiruf 110: Stalker</span></span>",
-      "description": "Fernsehfilm aus der Krimireihe Polizeiruf 110",
-      "extract": "Stalker ist ein Fernsehfilm aus der Krimireihe Polizeiruf 110. Der vom rbb produzierte Beitrag ist die 428. Polizeiruf 110-Episode und wurde am 29. November 2026 im Ersten ausgestrahlt.",
-      "views": 28964,
-      "url": "https://de.wikipedia.org/wiki/Polizeiruf_110%3A_Stalker",
-      "thumbnail": null,
-      "summary": "Die Erstausstrahlung des Krimis „Polizeiruf 110: Stalker“ am 29. November 2026 im Ersten erreichte 6,52 Millionen Zuschauer und hat den Artikel vermutlich in den Blick gerückt. Die Handlung dreht sich um die Ermordung einer polnischen Zollbeamtin in Słubice, die zuvor gestalkt wurde und Opfer gefälschter Nacktbilder im Netz war. Das Thema digitale Gewalt und Deepfakes wird in der Berichterstattung als besonders aktuell hervorgehoben, und einige Beobachter zogen Parallelen zum Fall Collien Fernandes. Die Kritiken fallen gemischt aus, in Leserumfragen wurde vor allem die Hintergrundmusik kritisiert.",
+      "rank": 6,
+      "title": "Jack Nicholson",
+      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jack Nicholson</span></span>",
+      "description": "US-amerikanischer Schauspieler",
+      "extract": "John Joseph „Jack“ Nicholson ist ein US-amerikanischer Schauspieler, Drehbuchautor, Regisseur und Produzent. Er zählt zu den bekanntesten und vielseitigsten Darstellern der Gegenwart. Mit drei Oscars sowie zwölf Oscar-Nominierungen ist er einer der erfolgreichsten Schauspieler Hollywoods.",
+      "views": 25574,
+      "url": "https://de.wikipedia.org/wiki/Jack_Nicholson",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Jack_Nicholson_2001.jpg/330px-Jack_Nicholson_2001.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 502
+      },
+      "summary": "Ein falsches Todesgerücht um Jack Nicholson, das Ende November 2026 über soziale Netzwerke verbreitet wurde, dürfte das gestiegene Interesse an seinem Artikel erklären. Laut Mediamass verbreitete ein Tweet die Nachricht seines Todes, der auf die Seite Necropedia verlinkte, während das Umfeld des Schauspielers die Meldung später dementierte. Die Quellen nennen unterschiedliche Zeitpunkte: Eine englischsprachige Quelle datiert die Falschmeldung auf den 21. November und das Dementi auf den 22. November, eine deutsche auf einen Donnerstagabend. Zusätzlich hatte Michael Douglas Ende Oktober erklärt, Nicholson sei „verschwunden“, aber wohlauf, was die Aufmerksamkeit für den zurückgezogen lebenden Schauspieler verstärkt hat.",
       "news": [
         {
-          "url": "https://www.aol.de/articles/tv-quoten-polizeiruf-110-siegt-083606000.html",
-          "title": "TV-Quoten: \"Polizeiruf 110\" siegt, Knossi punktet bei den Jungen",
-          "source": "AOL",
-          "date": "2026-11-30"
+          "url": "https://de.mediamass.net/stars/jack-nicholson/todesgeruchte.html",
+          "title": "Jack Nicholson tot 2026: Schauspieler Opfer eines infamen Gerüchts",
+          "source": "Mediamass",
+          "date": "2026-11-27"
         },
         {
-          "url": "https://www.digitalfernsehen.de/news/inhalte/fernsehen/polizeiruf-110-vorn-wer-stiehlt-mir-die-show-stark-bei-den-juengeren-1192247/",
-          "title": "„Polizeiruf 110“ vorn, „Wer stiehlt mir die Show?“ stark bei den Jüngeren",
-          "source": "DIGITAL FERNSEHEN",
-          "date": "2026-11-29"
+          "url": "https://en.cpost.org/poll/jack-nicholson/deathhoax.html",
+          "title": "Jack Nicholson is dead - Rumors not funny anymore for 92% of voters",
+          "source": "The Celebrity Post",
+          "date": "2026-11-23"
         },
         {
-          "url": "https://www.t-online.de/unterhaltung/tv/id_101553624/-polizeiruf-110-stalker-so-bewerten-zuschauer-den-brandenburg-krimi.html",
-          "title": "\"Polizeiruf 110: Stalker\": So bewerten Zuschauer den Brandenburg-Krimi",
+          "url": "https://www.thenews.com.pk/latest/1422857-michael-douglas-candid-comments-raise-concerns-about-jack-nicholson",
+          "title": "Michael Douglas Says Jack Nicholson 'Has Disappeared' But Is Well",
+          "source": "The News",
+          "date": "2026-11-07"
+        },
+        {
+          "url": "https://www.foxnews.com/entertainment/michael-douglas-says-jack-nicholson-has-disappeared-from-hollywood-spotlight",
+          "title": "Michael Douglas says Jack Nicholson 'has disappeared' from the Hollywood spotlight",
+          "source": "Fox News",
+          "date": "2026-11-01"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/THR/status/2116662485415780410",
+          "title": "The Hollywood Reporter teilt Michael Douglas' Update: Nicholson sei „well“, aber „disappeared“ (31.10.2026)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/donwinslow/status/2117065504355664027",
+          "title": "Don Winslow teilt den Bericht von The Hollywood Reporter über Michael Douglas' Äußerungen zu Nicholson (02.11.2026)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Variety/status/2116601736345669796",
+          "title": "Variety teilt Michael Douglas' Äußerungen: Nicholson sei „well“ und „disappeared“ (31.10.2026)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/ThePopFlop/status/2116602937200022013",
+          "title": "Pop Flop teilt die Meldung, Douglas sage Nicholson sei „disappeared“, aber „well“ (31.10.2026)",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-01",
+      "search_links": {
+        "x": "https://x.com/search?q=Jack%20Nicholson&f=live",
+        "news": "https://news.google.com/search?q=Jack%20Nicholson&hl=de"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Michael Hatzius",
+      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Hatzius</span></span>",
+      "description": "deutscher Schauspieler und Puppenspieler (1982–2026)",
+      "extract": "Michael Hatzius war ein deutscher Puppen- und Schauspieler, der mit der Figur Die Echse bekannt wurde.",
+      "views": 22873,
+      "url": "https://de.wikipedia.org/wiki/Michael_Hatzius",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2012-01-24_MichaelHatzius.jpg/330px-2012-01-24_MichaelHatzius.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 218
+      },
+      "researched_on": "2026-11-29",
+      "summary": "Der Puppenspieler und Comedian Michael Hatzius, bekannt als Erfinder der Figur „Die Echse“, ist im Alter von 44 Jahren gestorben, weshalb sein Artikel derzeit so stark aufgerufen wird. Laut Familie starb er am 25. November 2026 nach kurzer, schwerer Krankheit; die Nachricht wurde am 27. und 28. November öffentlich. Im September hatte er bereits mehrere Auftritte aus gesundheitlichen Gründen abgesagt. Medien und Kollegen, darunter der Bauchredner Sebastian Reich, reagierten mit Trauer auf X und in Kommentaren.",
+      "news": [
+        {
+          "url": "https://www.zdfheute.de/panorama/prominente/michael-hatzius-puppenspieler-echse-tot-100.html",
+          "title": "\"Die Echse\": Puppenspieler Michael Hatzius ist tot",
+          "source": "ZDFheute",
+          "date": "2026-11-28"
+        },
+        {
+          "url": "https://www.weekend.at/promitalk/tcomedian-michael-hatzius-tot-puppenspieler-echse",
+          "title": "Trauer um Kult-Comedian: Michael Hatzius (44) ist tot",
+          "source": "weekend.at",
+          "date": "2026-11-28"
+        },
+        {
+          "url": "https://www.t-online.de/unterhaltung/stars/id_101550468/puppenspieler-michael-hatzius-ist-tot.html",
+          "title": "Puppenspieler Michael Hatzius ist tot",
           "source": "t-online",
+          "date": ""
+        },
+        {
+          "url": "https://www.berliner-kurier.de/article/michael-hatzius-tot-die-echse-erfinder-mit-44-jahren-gestorben-10644577",
+          "title": "Michael Hatzius ist tot: „Die Echse“-Erfinder stirbt mit nur 44 Jahren",
+          "source": "Berliner Kurier",
+          "date": ""
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/sternde/status/2126429871622512919",
+          "title": "stern berichtet, dass der Puppenspieler nach kurzer Krankheit gestorben ist und mit einer Echse bekannt wurde, die Fragen aus dem Publikum beantwortete",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Blickch/status/2126447231590887629",
+          "title": "Blick meldet den Tod des Puppenspielers, der mit 44 Jahren nach kurzer schwerer Krankheit starb",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/zeitonline/status/2126435938720981005",
+          "title": "DIE ZEIT meldet den Tod des Ostberliner Puppenspielers, der mit der Figur „Echse“ bekannt wurde",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/AfdHannover/status/2126559633431236700",
+          "title": "AfD Hannover postet einen Trauergruß „Ruhe in Frieden Michael Hatzius“ mit Hinweis auf sein Wirken während Corona",
+          "platform": "X"
+        }
+      ],
+      "search_links": {
+        "x": "https://x.com/search?q=Michael%20Hatzius&f=live",
+        "news": "https://news.google.com/search?q=Michael%20Hatzius&hl=de"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Siegfried Haag",
+      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Siegfried Haag</span></span>",
+      "description": "deutscher Rechtsanwalt, ehemaliges Mitglied der Rote Armee Fraktion",
+      "extract": "Siegfried Gottlieb Haag ist ein ehemaliger deutscher linksextremistischer Terrorist der Roten Armee Fraktion (RAF). Der Rechtsanwalt von Andreas Baader war eine Führungsperson der zweiten Generation der RAF und von 1976 bis 1987 inhaftiert.",
+      "views": 20827,
+      "url": "https://de.wikipedia.org/wiki/Siegfried_Haag",
+      "thumbnail": null,
+      "summary": "Der 50. Jahrestag der Festnahme von Siegfried Haag am 30. November 1976 auf der A5 bei Butzbach dürfte das Interesse an dem früheren RAF-Anwalt erklären. Haag und Roland Mayer wurden damals bei einer Verkehrskontrolle in einem gestohlenen Opel Admiral gestoppt, und bei ihnen fanden die Ermittler die sogenannten Haag/Mayer-Papiere mit Anschlagsplänen. Mehrere Medien berichteten Ende November 2026 erneut darüber; Haag war 1979 zu 15 Jahren Haft verurteilt worden und wurde im Februar 1987 auf Bewährung entlassen.",
+      "news": [
+        {
+          "url": "https://crimesite.com/de/raf-terrorchef-siegfried-haag-auf-der-a5-verhaftet-der-opel-admiral-verriet-ihn-55965184",
+          "title": "RAF-Terrorchef Siegfried Haag auf der A5 verhaftet – der Opel Admiral verriet ihn",
+          "source": "Crimesite",
           "date": "2026-11-29"
         },
         {
-          "url": "https://www.prisma.de/news/tv/Polizeiruf-110-Stalker-Kritik-zum-ARD-Krimi-mit-Gisa-Flake,58492387",
-          "title": "\"Polizeiruf 110: Stalker\": Kritik zum ARD-Krimi mit Gisa Flake",
-          "source": "Prisma",
-          "date": "2026-11-29"
+          "url": "https://www.bundle.app/de/nachrichten/auf-der-autobahn-so-ging-terroristen-chef-siegfried-haag-ins-netz-der-polizei-AB7B2934-ACA8-5380-B2FB-54800BAFBABF",
+          "title": "Auf der Autobahn: So ging Terroristen-Chef Siegfried Haag ins Netz der Polizei",
+          "source": "Die Welt (via bundle.app)",
+          "date": ""
+        },
+        {
+          "url": "https://www.beloud.com/news/149727816",
+          "title": "Gießener Polizei schnappt RAF-Terroristen",
+          "source": "Beloud",
+          "date": ""
+        },
+        {
+          "url": "https://taz.de/Der-Schluessel-zum-RAF-Code/!453088/",
+          "title": "Der Schlüssel zum RAF-Code",
+          "source": "taz",
+          "date": ""
         }
       ],
       "discourse": [],
-      "researched_on": "2026-11-30",
+      "researched_on": "2026-12-01",
       "search_links": {
-        "x": "https://x.com/search?q=Polizeiruf%20110%3A%20Stalker&f=live",
-        "news": "https://news.google.com/search?q=Polizeiruf%20110%3A%20Stalker&hl=de"
+        "x": "https://x.com/search?q=Siegfried%20Haag&f=live",
+        "news": "https://news.google.com/search?q=Siegfried%20Haag&hl=de"
       }
     },
     {
       "rank": 9,
-      "title": "Parlamentswahl in Spanien 2026",
-      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Parlamentswahl in Spanien 2026</span></span>",
-      "description": "Parlamentswahl",
-      "extract": "Die Parlamentswahl in Spanien 2026 fand vorgezogen am 29. November 2026 statt, um die Mitglieder der 16. Cortes Generales gemäß der spanischen Verfassung von 1978 zu wählen. Alle 350 Sitze im Abgeordnetenhaus sowie 209 der 267 Sitze im Senat standen zur Wahl.",
-      "views": 27388,
-      "url": "https://de.wikipedia.org/wiki/Parlamentswahl_in_Spanien_2026",
-      "thumbnail": null,
-      "summary": "Die Parlamentswahl in Spanien vom 29. November 2026 weckt großes Interesse, weil die konservative Volkspartei PP stärkste Kraft wurde und gemeinsam mit der rechtspopulistischen Vox nach vorläufiger Auszählung eine Mehrheit erreicht, womit Ministerpräsident Pedro Sánchez abgewählt ist. Sánchez räumte die Niederlage ein, ohne jedoch zunächst seinen Rückzug von der Parteispitze anzukündigen. Die vorgezogene Wahl geht auf das Scheitern zweier Wohnungsbau-Dekrete seiner Minderheitsregierung im Parlament zurück. Die Wahlbeteiligung war mit rund 79 Prozent so hoch wie seit 1982 nicht mehr, und internationale Reaktionen, darunter von US-Präsident Donald Trump, haben das Interesse zusätzlich verstärkt.",
+      "title": "Christian Kohlund",
+      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Christian Kohlund</span></span>",
+      "description": "Schweizer Schauspieler",
+      "extract": "Christian Kohlund ist ein Schweizer Schauspieler. Er ist durch die Fernsehserien Die Schwarzwaldklinik, Die Insel, Das Traumhotel und Der Zürich-Krimi bekannt.",
+      "views": 19680,
+      "url": "https://de.wikipedia.org/wiki/Christian_Kohlund",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Maroc_kohlund_2013_cut.jpg/330px-Maroc_kohlund_2013_cut.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 195
+      },
+      "summary": "Christian Kohlund ist am 30. November 2026 als Gast in der ARD-Quizshow „Wer weiß denn sowas?“ aufgetreten, was das Interesse an seiner Person am selben Tag am wahrscheinlichsten erklärt. Er spielte dort gegen Uschi Glas, die Folge lief um 18 Uhr im Ersten. Parallel laufen neue Folgen der Krimireihe „Der Zürich-Krimi“, in der er den Anwalt Thomas Borchert spielt, und die Erstausstrahlung von „Borchert und das bedrohte Paradies“ ist für den 10. Dezember angekündigt.",
       "news": [
         {
-          "url": "https://www.zdfheute.de/politik/ausland/spanien-parlamentswahl-richtungs-wahl-rekord-beteiligung-100.html",
-          "title": "Parlamentswahl in Spanien: Absolute Mehrheit für rechtes Lager",
-          "source": "ZDFheute",
+          "url": "https://ms-aktuell.de/welt/wwds-kohlund-glas-30-11-2026/",
+          "title": "Christian Kohlund und Uschi Glas treten bei Wer weiß denn sowas? an",
+          "source": "MS-Aktuell",
           "date": "2026-11-30"
         },
         {
-          "url": "https://orf.at/stories/3449620/",
-          "title": "Sanchez abgewählt: Feijoo vor Koalition mit rechter Vox",
-          "source": "ORF (news.ORF.at)",
-          "date": ""
+          "url": "https://www.abendzeitung-muenchen.de/promis/uschi-glas-habe-verschiedene-sachen-absagen-muessen-art-1176848",
+          "title": "Uschi Glas: „Habe verschiedene Sachen absagen müssen“",
+          "source": "Abendzeitung München",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.nzz.ch/international/spanien-hat-gewaehlt-konservative-laut-ersten-prognosen-vorn-wahlbeteiligung-auf-rekordkurs-ld.10076286",
-          "title": "Spanien hat gewählt: Konservative laut ersten Prognosen vorn, Wahlbeteiligung auf Rekordkurs",
-          "source": "Neue Zürcher Zeitung",
-          "date": ""
+          "url": "https://www.fernsehserien.de/news/wer-weiss-denn-sowas-vorschau-grossstadtengel-rodel-tobis-und-schauspielikonen",
+          "title": "„Wer weiß denn sowas?“-Vorschau: GroßstadtEngel, Rodel-Tobis und Schauspielikonen",
+          "source": "fernsehserien.de",
+          "date": "2026-11-27"
         },
         {
-          "url": "https://www.epochtimes.de/politik/ausland/spanien-wahl-feijoo-siegt-mit-vox-trump-feiert-sanchez-niederlage-a5676920.html",
-          "title": "Spanien-Wahl: Feijóo siegt mit Vox - Trump feiert Sánchez' Niederlage",
-          "source": "Epoch Times",
-          "date": ""
+          "url": "https://www.joyn.de/bts/serien/der-zuerich-krimi/christian-kohlund-vor50-jahren-dieser-look-liegt-welten-vom-zuerich-krimi-173355",
+          "title": "Vergiss den „Zürich-Krimi“-Look: So anders sah Christian Kohlund vor 50 Jahren aus",
+          "source": "Joyn",
+          "date": "2026-11-13"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/TrumpDailyPosts/status/2127157470770696307",
-          "title": "Trump Daily Posts (Kommentarkonto) zitiert Trump, der Sánchez' Niederlage als 'gute Sache' begrüßt und 'Spain is back' schreibt",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/bundeskanzler/status/2127296610392494392",
-          "title": "Bundeskanzler Merz gratuliert Feijóo zum Wahlsieg und kündigt Zusammenarbeit an",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/el_pais/status/2127349409612493307",
-          "title": "EL PAÍS meldet den Rücktritt Sánchez' als PSOE-Generalsekretär",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/el_pais/status/2127354267992215607",
-          "title": "EL PAÍS zeigt Sánchez' Auftritt nach seinem Rücktritt als Generalsekretär",
+          "url": "https://x.com/OKMagazin/status/1867259448340668880",
+          "title": "OK! Magazin über Kohlunds Ehe mit Elke Best (Post vom Dezember 2024, nicht Teil der aktuellen Diskussion)",
           "platform": "X"
         }
       ],
-      "researched_on": "2026-11-30",
+      "researched_on": "2026-12-01",
       "search_links": {
-        "x": "https://x.com/search?q=Parlamentswahl%20in%20Spanien%202026&f=live",
-        "news": "https://news.google.com/search?q=Parlamentswahl%20in%20Spanien%202026&hl=de"
+        "x": "https://x.com/search?q=Christian%20Kohlund&f=live",
+        "news": "https://news.google.com/search?q=Christian%20Kohlund&hl=de"
       }
     },
     {
       "rank": 10,
-      "title": "The Beach Boys",
-      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">The Beach Boys</span></span>",
-      "description": "US-amerikanische Pop- und Rockband",
-      "extract": "The Beach Boys waren eine US-amerikanische Musikgruppe. Sie wurde 1961 von den Brüdern Brian, Dennis und Carl Wilson, ihrem Cousin Mike Love und dem Schulfreund Alan Jardine im kalifornischen Hawthorne gegründet und entwickelte sich zu einer der erfolgreichsten Pop- und Rockbands der 1960er und frühen 1970er Jahre. Bis Mitte der 1960er Jahre verbuchten die Beach Boys mit Surfmusik zahlreiche Charterfolge, um sich dann, angeleitet von Brian Wilson, komplexeren Kompositionen und Arrangements zuzuwenden.",
-      "views": 26390,
-      "url": "https://de.wikipedia.org/wiki/The_Beach_Boys",
+      "title": "Heino Ferch",
+      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Heino Ferch</span></span>",
+      "description": "deutscher Schauspieler (geb. 1963)",
+      "extract": "Heino Ferch ist ein deutscher Schauspieler. Neben zahlreichen Rollen im Theater und im Fernsehen wurde er auch durch Kinofilme wie Comedian Harmonists, Der Untergang und Der Baader Meinhof Komplex bekannt.",
+      "views": 17468,
+      "url": "https://de.wikipedia.org/wiki/Heino_Ferch",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Beachboyslogo.svg/langde-330px-Beachboyslogo.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/MJK_11955_Heino_Ferch_crop.jpg/330px-MJK_11955_Heino_Ferch_crop.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 165
+        "height": 495
       },
-      "summary": "Die Beach Boys sind derzeit gefragt, weil Mitgründer und Sänger Mike Love am 28. November 2026 im Alter von 85 Jahren in Malibu gestorben ist. Laut Berichten war ein Herzstillstand die unmittelbare Todesursache, nachdem Love seit Monaten gesundheitlich angeschlagen war und Konzerte abgesagt werden mussten. Mit seinem Tod ist Al Jardine das letzte noch lebende Gründungsmitglied der Band. In Medien und auf X geht es um Loves Hits wie „California Girls“, aber auch um seine umstrittene Rolle und den langen Streit mit Brian Wilson.",
+      "summary": "Heino Ferch ist derzeit vor allem wegen seiner Rückkehr in die ZDF-Krimireihe „Spuren des Bösen“ im Gespräch, deren zehnter Film „Sühne“ am 30. November 2026 im ZDF lief. Nach rund fünf Jahren Pause verkörpert er darin wieder den Wiener Kriminalpsychologen Richard Brock. Hinzu kommen die Ende November und Anfang Dezember anlaufende Miniserie „Die falsche Tochter“ und sein Auftritt bei „Wetten, dass..?“ am 5. Dezember, das in den Medien stark diskutiert wird. Für diese Ankündigungen wurden im Netz bisher keine gesonderten X-Beiträge gefunden.",
       "news": [
         {
-          "url": "https://www.vol.at/beach-boys-verlieren-naechste-legende-mitgruender-mit-85-jahren-gestorben/11619596",
-          "title": "Beach Boys verlieren nächste Legende: Mitgründer mit 85 Jahren gestorben",
-          "source": "VOL.AT",
-          "date": "2026-11-29"
+          "url": "https://kulturheute.de/2026/12/01/spuren-des-boesen-im-zdf-die-dunkle-lichtgestalt-die-durch-wien-streift/",
+          "title": "Heino Ferch: Dieser düstere ZDF-Krimi brachte den TV-Star an seelische Grenzen (Analyse zu „Spuren des Bösen“)",
+          "source": "KULTURHEUTE.de",
+          "date": "2026-12-01"
         },
         {
-          "url": "https://www.zdfheute.de/panorama/mike-love-beach-boys-tot-100.html",
-          "title": "Beach-Boys-Sänger Mike Love tot: Nachruf auf die US-Legende",
-          "source": "ZDFheute",
-          "date": "2026-11-29"
+          "url": "https://www.tvmovie.de/news/spuren-des-boesen-suehne-heino-ferch-fuenf-jahre-pause-rueckkehr-zdf-2026-162995",
+          "title": "„Spuren des Bösen: Sühne“: Warum Heino Ferch die Rückkehr so schwerfiel",
+          "source": "TV Movie",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
-          "title": "Beach Boys co-founder Mike Love dies",
-          "source": "NPR",
-          "date": "2026-11-29"
+          "url": "https://ms-aktuell.de/welt/spuren-boesen-suehne-30-11-2026/",
+          "title": "Spuren des Bösen kehrt mit Heino Ferch und einem neuen Fall ins ZDF zurück",
+          "source": "MS-Aktuell",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/",
-          "title": "Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85",
-          "source": "Variety",
-          "date": ""
+          "url": "https://www.prisma.de/news/tv/Heino-Ferch-ist-bei-Wetten-dass-dabei-Die-Wahl-der-Kaulitz-Brueder-findet-er-ziemlich-clever,58493367",
+          "title": "Heino Ferch ist bei „Wetten, dass..?“ dabei: Die Wahl der Kaulitz-Brüder findet er „ziemlich clever“",
+          "source": "Prisma",
+          "date": "2026-11-27"
         }
       ],
-      "discourse": [
-        {
-          "url": "https://x.com/FoxNews/status/2127014784759456035",
-          "title": "Fox News meldet den Tod von Mike Love mit Verweis auf seine Hits und Tributes",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/TMZ/status/2126891987299099119",
-          "title": "TMZ meldet den Tod von Mike Love; Nutzer reagieren mit RIP-Posts und gemischten Kommentaren",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/dannowicki/status/2126953534247915838",
-          "title": "Dan Nowicki verweist auf die New-York-Times-Nachricht „Polarizing and Litigious Beach Boys Singer, Dies at 85“",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/BillOReilly/status/2127100413862084657",
-          "title": "Bill O'Reilly würdigt Mike Love und kündigt eine Sendung über ihn und die Band an",
-          "platform": "X"
-        }
-      ],
-      "researched_on": "2026-11-30",
+      "discourse": [],
+      "researched_on": "2026-12-01",
       "search_links": {
-        "x": "https://x.com/search?q=The%20Beach%20Boys&f=live",
-        "news": "https://news.google.com/search?q=The%20Beach%20Boys&hl=de"
+        "x": "https://x.com/search?q=Heino%20Ferch&f=live",
+        "news": "https://news.google.com/search?q=Heino%20Ferch&hl=de"
       }
     }
   ]
