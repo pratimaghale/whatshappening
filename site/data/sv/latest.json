@@ -2,7 +2,7 @@
   "lang": "sv",
   "date": "2026-12-02",
   "views_date": "2026-12-01",
-  "generated_at": "2026-12-02T04:10:18-08:00",
+  "generated_at": "2026-12-02T13:08:00-08:00",
   "articles": [
     {
       "rank": 1,
@@ -17,6 +17,7 @@
         "width": 330,
         "height": 425
       },
+      "researched_on": "2026-12-02",
       "summary": "Skådespelaren Michael Caine dog den 1 december 2026 i sitt hem i London, 93 år gammal, och hans död är den troligaste förklaringen till att artikeln läses så mycket.\nFamiljen meddelade beskedet i ett uttalande till Deadline, och svensk press lyfter fram hans två Oscarsstatyetter och hans långa filmkarriär.\nHyllningar från kollegor, kungahuset och andra kändisar på X och Instagram har spridit sig snabbt sedan nyheten kom.",
       "news": [
         {
@@ -66,7 +67,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-02",
       "search_links": {
         "x": "https://x.com/search?q=Michael%20Caine&f=live",
         "news": "https://news.google.com/search?q=Michael%20Caine&hl=sv"
@@ -77,7 +77,7 @@
       "title": "Den ofrivillige tomten",
       "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Den ofrivillige tomten</span></span>",
       "description": "Sveriges Televisions julkalender 2026",
-      "extract": "Den ofrivillige tomten är Sveriges Televisions julkalender 2026. Mikael Syrén står för seriens regi efter ett manus av Tord Danielsson. Hampus Nessvold ligger bakom idén till berättelsen. Julkalendern har premiär den 1 december 2026 och pågår till julafton.",
+      "extract": "Den ofrivillige tomten är Sveriges Televisions julkalender 2026. Mikael Syrén står för seriens regi efter ett manus av Tord Danielsson. Hampus Nessvold ligger bakom idén till berättelsen. Julkalendern hade premiär den 1 december 2026 och pågår till julafton.",
       "views": 7983,
       "url": "https://sv.wikipedia.org/wiki/Den_ofrivillige_tomten",
       "thumbnail": {
@@ -85,6 +85,7 @@
         "width": 330,
         "height": 186
       },
+      "researched_on": "2026-12-02",
       "summary": "Den ofrivillige tomten har premiär på SVT och SVT Play den 1 december 2026, vilket förklarar det stora intresset för artikeln samma dag. Serien, med Hampus Nessvold i huvudrollen som advokaten Per som blir ny tomte, har fått mestadels positiva recensioner från kritiker. Den har även väckt debatt, med anklagelser om plagiat från en amerikansk julfilm och en anmälan mot SVT efter premiäravsnittet.",
       "news": [
         {
@@ -113,7 +114,6 @@
         }
       ],
       "discourse": [],
-      "researched_on": "2026-12-02",
       "search_links": {
         "x": "https://x.com/search?q=Den%20ofrivillige%20tomten&f=live",
         "news": "https://news.google.com/search?q=Den%20ofrivillige%20tomten&hl=sv"
@@ -132,6 +132,7 @@
         "width": 330,
         "height": 441
       },
+      "researched_on": "2026-12-02",
       "summary": "Utrikesminister Maria Malmer Stenergard (M) meddelade den 1 december 2026 att hon lämnar politiken, vilket gör henne till ett av dagens största namn i svensk nyhetsbevakning. Beskedet kom i en intervju med Svenska Dagbladet på väg till ett Natomöte i Bryssel och bekräftades i ett inlägg på Instagram. Hon avfärdade spekulationer om att hon petats till förmån för Ebba Busch och säger att hon lovat sig själv att inte stanna i politiken för evigt. Samtidigt presenterar Ulf Kristersson sin nya regering, vilket har riktat ytterligare uppmärksamhet mot ministerposterna.",
       "news": [
         {
@@ -160,7 +161,6 @@
         }
       ],
       "discourse": [],
-      "researched_on": "2026-12-02",
       "search_links": {
         "x": "https://x.com/search?q=Maria%20Malmer%20Stenergard&f=live",
         "news": "https://news.google.com/search?q=Maria%20Malmer%20Stenergard&hl=sv"
@@ -175,6 +175,7 @@
       "views": 6648,
       "url": "https://sv.wikipedia.org/wiki/Julkalendern_i_Sveriges_Television",
       "thumbnail": null,
+      "researched_on": "2026-12-02",
       "summary": "Julkalendern i SVT är i blickfånget eftersom årets serie, Den ofrivillige tomten, hade premiär tisdagen den 1 december 2026. Serien, med Hampus Nessvold i huvudrollen, har fått kritik för likheter med filmen Nu är det jul igen och en tittare har anmält SVT för premiäravsnittets slut. Samtidigt har flera recensenter gett serien positiva omdömen, bland annat betyget fyra i DN och Sydsvenskan.",
       "news": [
         {
@@ -203,7 +204,6 @@
         }
       ],
       "discourse": [],
-      "researched_on": "2026-12-02",
       "search_links": {
         "x": "https://x.com/search?q=Julkalendern%20i%20Sveriges%20Television&f=live",
         "news": "https://news.google.com/search?q=Julkalendern%20i%20Sveriges%20Television&hl=sv"
@@ -265,6 +265,7 @@
       "views": 4224,
       "url": "https://sv.wikipedia.org/wiki/Malin_Persson_(sk%C3%A5despelare)",
       "thumbnail": null,
+      "researched_on": "2026-12-02",
       "summary": "Malin Persson spelar Paula, Ediths mamma, i SVT:s julkalender Den ofrivillige tomten, som hade premiär den 1 december 2026, och det är sannolikt den främsta anledningen till ökad läsning av hennes artikel. Paula är lokalreporter som får i uppdrag att undersöka ett märkligt himlafenomen. Kritikerna har i huvudsak berömt serien, medan tittare på sociala medier har pekat på likheter med en Hollywoodfilm, något som manusförfattaren Tord Danielsson avvisar som plagiat.",
       "news": [
         {
@@ -293,7 +294,6 @@
         }
       ],
       "discourse": [],
-      "researched_on": "2026-12-02",
       "search_links": {
         "x": "https://x.com/search?q=Malin%20Persson%20%28sk%C3%A5despelare%29&f=live",
         "news": "https://news.google.com/search?q=Malin%20Persson%20%28sk%C3%A5despelare%29&hl=sv"
@@ -312,6 +312,7 @@
         "width": 330,
         "height": 440
       },
+      "researched_on": "2026-12-02",
       "summary": "Hampus Nessvold är just nu i fokus eftersom han spelar huvudrollen i SVT:s julkalender Den ofrivillige tomten, som hade premiär den 1 december 2026 och bygger på en idé som han själv tagit fram. Kritikerna har till stor del berömt serien, medan en tittare har anmält SVT efter att första avsnittets slut väckte reaktioner. Hans synlighet har dessutom ökat sedan han i våras programledde Melodifestivalen 2026 tillsammans med Gina Dirawi.",
       "news": [
         {
@@ -340,7 +341,6 @@
         }
       ],
       "discourse": [],
-      "researched_on": "2026-12-02",
       "search_links": {
         "x": "https://x.com/search?q=Hampus%20Nessvold&f=live",
         "news": "https://news.google.com/search?q=Hampus%20Nessvold&hl=sv"
@@ -427,6 +427,7 @@
         "width": 330,
         "height": 220
       },
+      "researched_on": "2026-12-02",
       "summary": "Beata Olsson är i blickfånget efter att hon gjorde Sveriges första mål i VM-kvalets playoff mot Skottland på bortaplan den 1 december 2026, sitt första landslagsmål. Hon fick sin första start i landslaget och gjorde 1–0 före paus, och Matilda Vinberg gjorde 2–0 i slutminuterna. Sverige har därmed ett bra läge inför returmatchen på lördag i Stockholm, och Olsson, som spelar för Liverpool sedan hösten 2025, har fått stor uppmärksamhet i samband med målet.",
       "news": [
         {
@@ -476,7 +477,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-02",
       "search_links": {
         "x": "https://x.com/search?q=Beata%20Olsson&f=live",
         "news": "https://news.google.com/search?q=Beata%20Olsson&hl=sv"
