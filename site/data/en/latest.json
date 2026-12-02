@@ -1,84 +1,488 @@
 {
   "lang": "en",
-  "date": "2026-12-01",
-  "views_date": "2026-11-30",
-  "generated_at": "2026-12-01T13:07:54-08:00",
+  "date": "2026-12-02",
+  "views_date": "2026-12-01",
+  "generated_at": "2026-12-02T04:07:56-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "2026 Spanish general election",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">2026 Spanish general election</span></span>",
-      "description": "",
-      "extract": "A general election was held in Spain on 29 November 2026 to elect the members of the 16th Cortes Generales under the Spanish Constitution of 1978. All 350 seats in the Congress of Deputies were up for election, as well as 209 of 267 seats in the Senate.",
-      "views": 320967,
-      "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+      "title": "Michael Caine",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Caine</span></span>",
+      "description": "English actor (1933–2026)",
+      "extract": "Sir Michael Caine was an English actor. Known for his distinctive Cockney accent, he appeared in more than 130 films over a career that spanned eight decades and was a major figure in modern British culture. He received numerous awards including two Academy Awards, two BAFTA Awards, three Golden Globe Awards, a People's Choice Award, a Satellite Award and a Screen Actors Guild Award. As of 2017, the films in which Caine appeared have grossed over US$7.8 billion worldwide. Caine was one of only five male actors to have been nominated for an Academy Award for acting in five different decades. In 2000, he received a BAFTA Fellowship and was knighted by Queen Elizabeth II.",
+      "views": 2148566,
+      "url": "https://en.wikipedia.org/wiki/Michael_Caine",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg/330px-Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif/lossy-page1-330px-Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 494
+        "height": 413
       },
-      "researched_on": "2026-11-30",
-      "summary": "The 2026 Spanish general election, held on 29 November, is drawing readers because the conservative People's Party (PP) won the most seats and its leader, Alberto Núñez Feijóo, is expected to form a government with the far-right Vox, which would be its first national government role in decades. Reported results give the PP about 132 seats and Vox 52, together clearing the 176-seat majority in the 350-seat Congress, while the Socialists under Pedro Sánchez fell to about 116. Turnout exceeded 78%, the highest since 1982, and Sánchez announced his resignation as Socialist leader the following day, adding to the interest.",
+      "summary": "Sir Michael Caine, the Oscar-winning English actor known for Alfie, The Italian Job and playing Alfred in Christopher Nolan's Batman films, died at his London home on 1 December 2026 at the age of 93. Tributes from fellow actors, the royal family and other public figures followed quickly on social media, which explains the surge in readership. He had retired from acting in 2023 after his final film, The Great Escaper, and his family said he died peacefully at home.",
       "news": [
         {
-          "url": "https://www.eldiario.es/politica/ultima-hora-dimision-pedro-sanchez-directo_133_13704944.html",
-          "title": "Feijóo asks for 'respect' after Sánchez resigns; PP and Vox expected to govern",
-          "source": "eldiario.es",
-          "date": "2026-11-30"
+          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+          "title": "Michael Caine Dead: Oscar-Winning Actor Of 'Hannah And Her Sisters', 'Alfie' Was 93.",
+          "source": "Deadline",
+          "date": "2026-12-01"
         },
         {
-          "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
-          "title": "Sanchez concedes as Spain's right-wing parties win majority of seats",
-          "source": "France 24",
-          "date": "2026-11-29"
+          "url": "https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/",
+          "title": "Michael Caine Dead: Christopher Nolan Regular and Oscar Winner Was 93",
+          "source": "Variety",
+          "date": "2026-12-01"
         },
         {
-          "url": "https://www.al-monitor.com/originals/2026/11/reaction-spains-peoples-party-winning-election",
-          "title": "Reaction to Spain's People's Party winning the election",
-          "source": "Al-Monitor (Reuters)",
-          "date": "2026-11-30"
+          "url": "https://www.cbc.ca/news/entertainment/michael-caine-obituary-9.7443402",
+          "title": "British actor Michael Caine dead at 93",
+          "source": "CBC News",
+          "date": "2026-12-01"
         },
         {
-          "url": "https://www.euronews.com/2026/11/29/pp-and-vox-projected-to-secure-narrow-parliamentary-majority-in-poll-as-schools-close-in-s",
-          "title": "PP and Vox projected to secure narrow parliamentary majority in poll as schools close in Spain",
-          "source": "Euronews",
-          "date": "2026-11-29"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/michael-caine-dead-ipcress-file-alfie-hannah-sisters-batman-1236765878/",
+          "title": "Michael Caine, British Star in a Class All His Own, Dies at 93",
+          "source": "The Hollywood Reporter",
+          "date": "2026-12-01"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/ppopular/status/2127147031387165090",
-          "title": "PP's official account posts that Feijóo will be Spain's prime minister after the vote",
+          "url": "https://x.com/piersmorgan/status/2127814163749806565",
+          "title": "Piers Morgan's RIP post honouring Caine's more than 130 films and two Oscars",
           "platform": "X"
         },
         {
-          "url": "https://x.com/NunezFeijoo/status/2127368208143598061",
-          "title": "Feijóo responds to Sánchez's resignation: 'España pasa página'",
+          "url": "https://x.com/MJMcKean/status/2127824781823373600",
+          "title": "Michael McKean's tribute calling Caine a great film actor and a very good man",
           "platform": "X"
         },
         {
-          "url": "https://x.com/vox_es/status/2127377476078678064",
-          "title": "Vox's official account posts Abascal's reaction to the result, claiming Vox was the only national party to grow",
+          "url": "https://x.com/DreyfusJames/status/2127814144212840816",
+          "title": "James Dreyfus describing Caine as one of the finest actors and the end of an era",
           "platform": "X"
         },
         {
-          "url": "https://x.com/ppopular/status/2127188808638611596",
-          "title": "PP's official account posts that the party has won the election, 'España ha hablado y ha hablado claro'",
+          "url": "https://x.com/danbarker/status/2127846477753888779",
+          "title": "Dan Barker's short RIP post for Michael Caine",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-02",
       "search_links": {
-        "x": "https://x.com/search?q=2026%20Spanish%20general%20election&f=live",
-        "news": "https://news.google.com/search?q=2026%20Spanish%20general%20election&hl=en"
+        "x": "https://x.com/search?q=Michael%20Caine&f=live",
+        "news": "https://news.google.com/search?q=Michael%20Caine&hl=en"
       }
     },
     {
       "rank": 2,
+      "title": "Michael Caine filmography",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Caine filmography</span></span>",
+      "description": "",
+      "extract": "Michael Caine (1933–2026) was an English actor who appeared in over 130 films and had multiple television appearances. Caine's acting career began in the 1950s, when he was cast in many small, often uncredited roles in British films. Caine gained recognition as one of the most famous actors of the 1960s through his breakthrough role in the film Zulu (1964). He then portrayed spy Harry Palmer in the films The Ipcress File (1965), Funeral in Berlin (1966) and Billion Dollar Brain (1967). He also had starring roles in The Italian Job and Battle of Britain.",
+      "views": 501481,
+      "url": "https://en.wikipedia.org/wiki/Michael_Caine_filmography",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Michael_Caine_-_Viennale_2012_b_cropped.jpg/330px-Michael_Caine_-_Viennale_2012_b_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 417
+      },
+      "summary": "English actor Sir Michael Caine died on 1 December 2026 at the age of 93, and readers are turning to his filmography as tributes spread worldwide. His family announced that he died peacefully at his London home, and no cause of death has been disclosed. Colleagues including Christopher Nolan, Sandra Bullock and the royal family have paid tribute, and the Oscar-winner's long run of films, from Zulu and the Harry Palmer series to the Batman trilogy, is drawing renewed attention.",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/michael-caine-dead-ipcress-file-alfie-hannah-sisters-batman-1236765878/",
+          "title": "Michael Caine, British Star in a Class All His Own, Dies at 93",
+          "source": "The Hollywood Reporter",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+          "title": "Michael Caine Dead: Oscar-Winning Actor Of 'Hannah And Her Sisters', 'Alfie' Was 93.",
+          "source": "Deadline",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/",
+          "title": "Michael Caine Dead: Christopher Nolan Regular and Oscar Winner Was 93",
+          "source": "Variety",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.cbc.ca/news/entertainment/michael-caine-obituary-9.7443402",
+          "title": "British actor Michael Caine dead at 93",
+          "source": "CBC News",
+          "date": "2026-12-01"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/piersmorgan/status/2127814163749806565",
+          "title": "Piers Morgan's RIP post calling Caine one of Britain's all-time great movie stars and noting his two Oscars",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Variety/status/2127875426613678337",
+          "title": "Variety's post on Christopher Nolan's 'lucky charm' tribute to Caine after his death",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/MJMcKean/status/2127824781823373600",
+          "title": "Michael McKean's post calling Caine a great film actor and a very good man",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/DreyfusJames/status/2127814144212840816",
+          "title": "James Dreyfus's post calling Caine one of the finest actors and marking the end of an era",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-02",
+      "search_links": {
+        "x": "https://x.com/search?q=Michael%20Caine%20filmography&f=live",
+        "news": "https://news.google.com/search?q=Michael%20Caine%20filmography&hl=en"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Haloti Ngata",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Haloti Ngata</span></span>",
+      "description": "American football player (1984–2026)",
+      "extract": "Etuini Haloti Ngata was an American professional football player who was a defensive tackle in the National Football League (NFL) for thirteen seasons. He played college football for the Oregon Ducks, earning consensus All-American honors. Ngata was selected by the Baltimore Ravens in the first round of the 2006 NFL draft, and was voted to the Pro Bowl five times. Ngata played for the Ravens for nine seasons before being traded to the Detroit Lions before the 2015 NFL season. Ngata was also a member of the Philadelphia Eagles for one season in 2018 before retiring. He was inducted into the College Football Hall of Fame in 2025.",
+      "views": 454711,
+      "url": "https://en.wikipedia.org/wiki/Haloti_Ngata",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Haloti_Ngata_2009_%28cropped%29.jpg/330px-Haloti_Ngata_2009_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 404
+      },
+      "summary": "Haloti Ngata, a former Baltimore Ravens defensive tackle, died on November 30, 2026, at age 42, and his biography is drawing readers because of that news. Authorities in Summit County, Utah, said he suffered a medical emergency at his home and was pronounced dead at the scene, and the Utah medical examiner has yet to determine the cause and manner of death. Tributes from the Ravens, the NFL, the Philadelphia Eagles and the University of Oregon, along with his Super Bowl XLVII title and five Pro Bowl selections, have added to the attention.",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50656993/ngata-suffered-medical-emergency-home-prior-death",
+          "title": "Former Ravens Pro Bowl DT Ngata dies at 42",
+          "source": "ESPN",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.ksl.com/article/51649007/nfl-star-utahn-haloti-ngata-dies-at-42",
+          "title": "NFL star, Utahn Haloti Ngata dies at 42",
+          "source": "KSL",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.deseret.com/sports/2026/12/01/ex-nfl-great-haloti-ngata-suffered-medical-emergency-died-at-utah-home-sheriffs-office-says/",
+          "title": "Ex-NFL great Haloti Ngata suffered medical emergency, died at Utah home, sheriff's office says",
+          "source": "Deseret News",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.baltimoresun.com/2026/11/30/ravens-legend-haloti-ngata-dies/",
+          "title": "Haloti Ngata, a Ravens legend and Super Bowl champion, dead at 42",
+          "source": "The Baltimore Sun",
+          "date": "2026-11-30"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/NFL/status/2127596156373152108",
+          "title": "NFL's post saying the league family is deeply saddened by Ngata's passing",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Ravens/status/2127840071877271920",
+          "title": "Ravens post sharing a tribute video to Ngata",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/AdamSchefter/status/2127589402922602813",
+          "title": "Adam Schefter's post reporting Ngata's death according to his agent",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Eagles/status/2127601139793182723",
+          "title": "Philadelphia Eagles post mourning Ngata, who finished his career with the team",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-02",
+      "search_links": {
+        "x": "https://x.com/search?q=Haloti%20Ngata&f=live",
+        "news": "https://news.google.com/search?q=Haloti%20Ngata&hl=en"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Warren Buffett",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Warren Buffett</span></span>",
+      "description": "American investor and philanthropist (1930–2026)",
+      "extract": "Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. As a result of his success, Buffett was was one of the best-known investors in the world. According to Forbes, Buffett's estimated net worth in 2026 stood at US$157.5 billion, making him the seventh-richest person in the world at the time of his death.",
+      "views": 339423,
+      "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg/330px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "summary": "Warren Buffett died on December 1, 2026, at age 96, and readers are flocking to his article in the wake of that news. Berkshire Hathaway announced that he passed away peacefully and said the family would honor his life at the next annual meeting. Tributes from figures including Bill Gates, Barack Obama, Tim Cook and Mark Cuban spread widely on X, which added to the attention. The article's fourth-place ranking that day reflects this wave of mourning and renewed interest in his career.",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+          "source": "CNBC",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758",
+          "title": "Warren Buffett, legendary investor and philanthropist, dies at 96",
+          "source": "ABC News",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://time.com/article/2026/12/02/warren-buffett-dies/",
+          "title": "Warren Buffett, 'The Rock Star of Capitalism,' Dies",
+          "source": "Time",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/01/business/warren-buffett-death-reactions/",
+          "title": "Warren Buffett's death draws reactions from business and philanthropy worlds",
+          "source": "The Boston Globe",
+          "date": "2026-12-01"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/BillGates/status/2127913487276163509",
+          "title": "Bill Gates post saying he is heartbroken by Buffett's passing and calls him a cherished friend, mentor and father figure",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/WMTWTV/status/2127949679509881247",
+          "title": "WMTW TV post highlighting Bill Gates's reaction to Buffett's death",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/sherwiebp/status/2127937333341098250",
+          "title": "Sherwin Bryce-Pease post sharing Bill Gates's tribute to Buffett",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/tim_cook/status/2127909918565126393",
+          "title": "Tim Cook post calling Buffett one of a kind and saying he believed in Apple when others didn't",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-02",
+      "search_links": {
+        "x": "https://x.com/search?q=Warren%20Buffett&f=live",
+        "news": "https://news.google.com/search?q=Warren%20Buffett&hl=en"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Shakira Caine",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Shakira Caine</span></span>",
+      "description": "Guyanese-British former actress and fashion model (born 1947)",
+      "extract": "Shakira, Lady Caine is a Guyanese and British former actress, fashion model and beauty pageant titleholder who competed at Miss World 1967, where she was second runner-up. She was married to English actor Michael Caine until his death in 2026.",
+      "views": 563786,
+      "url": "https://en.wikipedia.org/wiki/Shakira_Caine",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Shakira_Caine_Allan_Warren_%28cropped%29.jpg/330px-Shakira_Caine_Allan_Warren_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 425
+      },
+      "summary": "Shakira Caine is being read because her husband, Sir Michael Caine, died at his London home on 1 December 2026 at age 93, and she is his widow of more than 53 years. Her name appeared in the family's statement, and coverage of his death has prompted readers to look up her background as a former Miss Guyana, model and actress. Renewed attention to how he first saw her in a 1971 Maxwell House coffee commercial, and to his credit of her for helping him stop heavy drinking, has added to the interest.",
+      "news": [
+        {
+          "url": "https://www.euronews.com/2026/12/02/he-was-a-god-in-my-house-royal-family-and-celebrities-pay-tribute-to-sir-michael-caine",
+          "title": "Sir Michael Caine's death prompts tributes from fellow actors and the Muppets",
+          "source": "Euronews",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93",
+          "title": "Michael Caine, Oscar-winning British actor, dies aged 93",
+          "source": "Al Jazeera",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+          "title": "Michael Caine Dies: Oscar-Winning Star Of 'Hannah And Her Sisters', 'Alfie' And Batman Franchise Was 93",
+          "source": "Deadline",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead",
+          "title": "Michael Caine has died at 93. The British star beguiled audiences for decades",
+          "source": "NPR",
+          "date": "2026-12-01"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/notallbhas/status/2127831434140459381",
+          "title": "Post recalling Caine spotting his future wife in a coffee commercial and the Brazil mix-up",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Dr_TheHistories/status/2127836839289778653",
+          "title": "Post summarising how Caine met Shakira Baksh through the 1971 coffee ad and their 53-year marriage",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/jimmieX07/status/2127821277780230413",
+          "title": "Post sharing Christian Bale's tribute to Caine, his Batman co-star",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/shruutie/status/2127811465398866010",
+          "title": "Post paying tribute to Caine as Batman's Alfred",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-02",
+      "search_links": {
+        "x": "https://x.com/search?q=Shakira%20Caine&f=live",
+        "news": "https://news.google.com/search?q=Shakira%20Caine&hl=en"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Patricia Haines",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patricia Haines</span></span>",
+      "description": "British actress (1932–1977)",
+      "extract": "Patricia Haines was an English actress, best known for her television work. She was married to Michael Caine from 1954 to 1958.",
+      "views": 217496,
+      "url": "https://en.wikipedia.org/wiki/Patricia_Haines",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/4/47/Actress_Patricia_Haines.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 254,
+        "height": 213
+      },
+      "summary": "Patricia Haines is drawing readers because her former husband, Sir Michael Caine, died on 1 December 2026 at the age of 93. His family said he died peacefully at his London home, and tributes from across the film and entertainment world followed within hours. Haines, a television actress, was Caine's first wife, and they had a daughter, Dominique, so readers are likely following the news about Caine to her page.",
+      "news": [
+        {
+          "url": "https://abcnews.com/GMA/Culture/michael-caine-celebrated-oscar-winning-actor-dies-93/story?id=37983666",
+          "title": "Michael Caine, celebrated Oscar-winning actor, dies at 93",
+          "source": "ABC News",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
+          "title": "Michael Caine, Oscar-winning film icon beloved for roguish charisma, dies at 93",
+          "source": "NBC News",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/",
+          "title": "Michael Caine Dead: Christopher Nolan Regular and Oscar Winner Was 93",
+          "source": "Variety",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.washingtonpost.com/obituaries/2026/12/01/michael-caine-oscar-winning-actor-who-appeared-batman-series-dies-93/",
+          "title": "Oscar-winning actor Michael Caine, with roles from Alfie to Alfred, dies at 93",
+          "source": "The Washington Post",
+          "date": "2026-12-01"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/piersmorgan/status/2127814163749806565",
+          "title": "Piers Morgan's X post announcing Caine's death and calling him one of Britain's all-time great movie stars",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Variety/status/2127813507387203686",
+          "title": "Variety's X post reporting that Caine, known for the Dark Knight trilogy and Alfie, had died at 93",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/BAFTA/status/2127818525624738077",
+          "title": "BAFTA's X post saying it was deeply saddened by Caine's death and noting his two BAFTAs",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/DreyfusJames/status/2127814144212840816",
+          "title": "James Dreyfus's X post calling Caine one of the finest actors and marking the end of an era",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-02",
+      "search_links": {
+        "x": "https://x.com/search?q=Patricia%20Haines&f=live",
+        "news": "https://news.google.com/search?q=Patricia%20Haines&hl=en"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Deaths in 2026",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
+      "description": "",
+      "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
+      "views": 171135,
+      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+      "thumbnail": null,
+      "researched_on": "2026-12-01",
+      "summary": "Interest is most likely driven by a cluster of high-profile deaths reported in late November 2026, most prominently former NFL defensive tackle Haloti Ngata, whose death was announced on November 30. Beach Boys co-founder Mike Love also died on November 28 at age 85, and his death drew wide tributes. Other recent deaths listed on the page include Duran Duran guitarist Andy Taylor, WWE wrestler Bronson Reed, and Nigerian actor Pete Edochie. No source ties the page's traffic directly to these events, so this is an inference from the timing.",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/sports/nfl/haloti-ngata-super-bowl-champion-dies-age-42-baltimore-ravens-rcna612120",
+          "title": "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion, dies at age 42",
+          "source": "NBC News",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.deseret.com/entertainment/2026/11/30/tributes-for-mike-love-who-died-at-85/",
+          "title": "Tributes pour in for Mike Love, The Beach Boys co-founder",
+          "source": "Deseret News",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25539836-haloti-ngata-dies-age-42-nfl-legend-won-super-bowl-47-ravens",
+          "title": "Haloti Ngata Dies at Age 42, NFL Legend Won Super Bowl 47 With Ravens",
+          "source": "Bleacher Report",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://deadline.com/2026/11/mike-love-tributes-john-stamos-beach-boys-founding-member-1237234865/",
+          "title": "Mike Love Tributes: John Stamos Remembers Beach Boys Founding Member",
+          "source": "Deadline",
+          "date": ""
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/MikeGarafolo/status/2127585018318844391",
+          "title": "Mike Garafolo (NFL reporter) posts that All-Pro DT Haloti Ngata has died at 42, citing his agent",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/AaronWilson_NFL/status/2127585008236003356",
+          "title": "Aaron Wilson posts a tribute calling Ngata one of the best players and people he covered",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Schultz_Report/status/2127579720359289338",
+          "title": "Jordan Schultz posts that Ravens legend Ngata has passed away at 42, with RIP message",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/oregonfootball/status/2127588021868585420",
+          "title": "Oregon Football posts that the program is heartbroken by the passing of Duck legend Ngata",
+          "platform": "X"
+        }
+      ],
+      "search_links": {
+        "x": "https://x.com/search?q=Deaths%20in%202026&f=live",
+        "news": "https://news.google.com/search?q=Deaths%20in%202026&hl=en"
+      }
+    },
+    {
+      "rank": 8,
       "title": "Ramayana (2026 film)",
       "display_title": "<i>Ramayana</i> (2026 film)",
       "description": "Indian film by Nitesh Tiwari",
       "extract": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu epic Ramayana by Valmiki. It is the first installment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile. The first part features an ensemble cast that includes Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Anupam Kher, Lara Dutta, Shobana, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi, Kunal Kapoor, Arun Govil, Adinath Kothare.",
-      "views": 235094,
+      "views": 202435,
       "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -141,80 +545,12 @@
       }
     },
     {
-      "rank": 3,
-      "title": "Mike Love",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mike Love</span></span>",
-      "description": "American singer and lyricist (1941–2026)",
-      "extract": "Michael Edward Love was an American singer and songwriter who co-founded the Beach Boys alongside his cousins Brian, Dennis, and Carl Wilson and their friend Al Jardine. Characterized by his nasal baritone singing voice, he consistently sang lead on their recordings and usually served as their frontman on stage. Drawing inspiration from doo wop, Chuck Berry and Felice and Boudleaux Bryant, Love's lyrics primarily reflected the youth culture of surfing, cars, and romance, which helped fashion pop culture's perception of the \"California Dream\". He is credited with having co-written 15 songs with Brian that reached the U.S. Top 40, including \"Fun, Fun, Fun\", \"I Get Around\", \"Help Me, Rhonda\", \"California Girls\", \"Good Vibrations\", and \"Do It Again\".",
-      "views": 169706,
-      "url": "https://en.wikipedia.org/wiki/Mike_Love",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Mike_Love_2022_%28cropped%29.jpg/330px-Mike_Love_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 495
-      },
-      "researched_on": "2026-11-30",
-      "summary": "Mike Love, co-founder and longtime frontman of the Beach Boys, died on November 28, 2026, at his home in Malibu, which explains the surge of readers. His representative said he died of cardiac arrest, and he had been dealing with serious health problems that forced the band to cancel concerts earlier in the year. Tributes from bandmate Al Jardine, John Stamos, and others have circulated online alongside sharply divided reactions to his legacy.",
-      "news": [
-        {
-          "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/",
-          "title": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
-          "source": "Rolling Stone",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.today.com/health/news/mike-love-beach-boys-cause-of-death-rcna611967",
-          "title": "Beach Boys Singer Mike Love's Cause of Death Revealed After 'Serious Health Challenges'",
-          "source": "TODAY",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.nbclosangeles.com/news/local/beach-boys-mike-love-dies/3975957/",
-          "title": "Beach Boys singer and co-founder Mike Love dies in Malibu",
-          "source": "NBC Los Angeles",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/",
-          "title": "Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85",
-          "source": "Variety",
-          "date": "2026-11-28"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/BillOReilly/status/2127100413862084657",
-          "title": "Bill O'Reilly post saying Love died at 85, defending him against negative press and promising a tribute segment",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/itsMrCross/status/2127115721301778722",
-          "title": "Christopher Cross post mourning his friend Mike Love and praising the Beach Boys' influence",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/WillSloanEsq/status/2126894932031950850",
-          "title": "Will Sloan post calling Love a divisive figure whose music he loved, sparking debate about his legacy",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/RollingStone/status/2126892861442621575",
-          "title": "Rolling Stone post announcing Love's death at age 85",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Mike%20Love&f=live",
-        "news": "https://news.google.com/search?q=Mike%20Love&hl=en"
-      }
-    },
-    {
-      "rank": 4,
+      "rank": 9,
       "title": "List of highest-grossing Indian films",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">List of highest-grossing Indian films</span></span>",
       "description": "",
       "extract": "This ranking lists the highest-grossing Indian films produced by Indian cinema, based on conservative global box office estimates as reported by organisations classified as green by Wikipedia. The figures are not adjusted for inflation. However, there is no official tracking of figures and sources publishing data are frequently pressured to increase their estimates.",
-      "views": 159702,
+      "views": 126025,
       "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
       "thumbnail": null,
       "researched_on": "2026-11-29",
@@ -273,397 +609,71 @@
       }
     },
     {
-      "rank": 5,
-      "title": "Deaths in 2026",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
-      "description": "",
-      "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
-      "views": 134064,
-      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-      "thumbnail": null,
-      "researched_on": "2026-12-01",
-      "summary": "Interest is most likely driven by a cluster of high-profile deaths reported in late November 2026, most prominently former NFL defensive tackle Haloti Ngata, whose death was announced on November 30. Beach Boys co-founder Mike Love also died on November 28 at age 85, and his death drew wide tributes. Other recent deaths listed on the page include Duran Duran guitarist Andy Taylor, WWE wrestler Bronson Reed, and Nigerian actor Pete Edochie. No source ties the page's traffic directly to these events, so this is an inference from the timing.",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/sports/nfl/haloti-ngata-super-bowl-champion-dies-age-42-baltimore-ravens-rcna612120",
-          "title": "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion, dies at age 42",
-          "source": "NBC News",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.deseret.com/entertainment/2026/11/30/tributes-for-mike-love-who-died-at-85/",
-          "title": "Tributes pour in for Mike Love, The Beach Boys co-founder",
-          "source": "Deseret News",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25539836-haloti-ngata-dies-age-42-nfl-legend-won-super-bowl-47-ravens",
-          "title": "Haloti Ngata Dies at Age 42, NFL Legend Won Super Bowl 47 With Ravens",
-          "source": "Bleacher Report",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://deadline.com/2026/11/mike-love-tributes-john-stamos-beach-boys-founding-member-1237234865/",
-          "title": "Mike Love Tributes: John Stamos Remembers Beach Boys Founding Member",
-          "source": "Deadline",
-          "date": ""
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/MikeGarafolo/status/2127585018318844391",
-          "title": "Mike Garafolo (NFL reporter) posts that All-Pro DT Haloti Ngata has died at 42, citing his agent",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/AaronWilson_NFL/status/2127585008236003356",
-          "title": "Aaron Wilson posts a tribute calling Ngata one of the best players and people he covered",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Schultz_Report/status/2127579720359289338",
-          "title": "Jordan Schultz posts that Ravens legend Ngata has passed away at 42, with RIP message",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/oregonfootball/status/2127588021868585420",
-          "title": "Oregon Football posts that the program is heartbroken by the passing of Duck legend Ngata",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Deaths%20in%202026&f=live",
-        "news": "https://news.google.com/search?q=Deaths%20in%202026&hl=en"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Star Wars: Starfighter",
-      "display_title": "<i>Star Wars: Starfighter</i>",
-      "description": "Upcoming film directed by Shawn Levy",
-      "extract": "Star Wars: Starfighter is an upcoming American space opera film directed by Shawn Levy and written by Jonathan Tropper. Produced by Lucasfilm and 21 Laps Entertainment, and set to be distributed by Walt Disney Studios Motion Pictures, it is intended to be a standalone installment in the Star Wars franchise set five years after the events of the film Star Wars: The Rise of Skywalker (2019). Starfighter stars Ryan Gosling as Kade Auberon alongside Matt Smith, Mia Goth, Aaron Pierre, Jamael Westman, Daniel Ings, Flynn Gray, and Amy Adams. In the film, rogue pilot Kade embarks on a dangerous adventure after he is confronted by his past.",
-      "views": 118726,
-      "url": "https://en.wikipedia.org/wiki/Star_Wars%3A_Starfighter",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/Star_Wars%2C_Starfighter_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 260,
-        "height": 385
-      },
-      "researched_on": "2026-12-01",
-      "summary": "Star Wars: Starfighter is drawing readers because Lucasfilm and Disney released its first teaser trailer on November 30, 2026, the day of this traffic spike. The teaser introduces Ryan Gosling as a rogue pilot and shows new villains led by Matt Smith and Mia Goth. Interest also reflects the film's May 28, 2027 theatrical date and mixed fan reactions to the footage on X.",
-      "news": [
-        {
-          "url": "https://www.space.com/entertainment/space-movies-shows/star-wars-starfighter-gets-its-1st-teaser-trailer-showing-off-ryan-gosling-in-high-speed-dogfights",
-          "title": "Star Wars: Starfighter gets its 1st teaser trailer, showing off Ryan Gosling in high-speed dogfights",
-          "source": "Space.com",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.cbc.ca/news/entertainment/ryan-gosling-star-wars-9.7442155",
-          "title": "Star Wars: Starfighter trailer features Ryan Gosling, ships, sabers and plenty of speed",
-          "source": "CBC",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/star-wars-starfighter-trailer-ryan-gosling-2-1236855139/",
-          "title": "Star Wars: Starfighter Trailer: Ryan Gosling Is a Hotshot Pilot Racing Around the Galaxy",
-          "source": "Variety",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.thestatesman.com/entertainment/star-wars-starfighter-trailer-ryan-gosling-flies-fast-and-seems-to-own-a-suspiciously-jedi-looking-lightsaber-1503669090.html",
-          "title": "'Star Wars: Starfighter' trailer: Ryan Gosling flies fast and seems to own a suspiciously Jedi-looking Lightsaber",
-          "source": "The Statesman",
-          "date": "2026-12-01"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/Wario64/status/2127447940583358883",
-          "title": "Wario64 posts the teaser trailer link; replies include praise for Gosling and complaints that Disney has hurt the franchise",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/opgalactico/status/2126030623986819354",
-          "title": "Portal Galáctico shares a new behind-the-scenes image of Shawn Levy and Ryan Gosling on the film set",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/starwars/status/2088482478130606482",
-          "title": "Official Star Wars account announces the film's May 28, 2027 release date with Levy and Gosling named",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/cosmic_marvel/status/2089186931464720469",
-          "title": "Cosmic Marvel shares Shawn Levy's description of the film's lawless galaxy setting, drawing heavy engagement",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Star%20Wars%3A%20Starfighter&f=live",
-        "news": "https://news.google.com/search?q=Star%20Wars%3A%20Starfighter&hl=en"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Vox (political party)",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vox (political party)</span></span>",
-      "description": "Far-right political party in Spain",
-      "extract": "Vox is a nationalist, far-right and Eurosceptic political party in Spain. Founded in 2013, it is led by party president Santiago Abascal, and vice president and secretary-general Ignacio Garriga.",
-      "views": 113008,
-      "url": "https://en.wikipedia.org/wiki/Vox_(political_party)",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/VOX_logo.svg/330px-VOX_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 159
-      },
-      "researched_on": "2026-12-01",
-      "summary": "Vox is drawing readers because its 52-seat result in Spain's 29 November 2026 snap general election made it the kingmaker for the next government. The party finished third, its best-ever showing, while the conservative People's Party won 132 seats and needs Vox's support to reach a majority. Party leader Santiago Abascal has set out demands including 'national priority' and 'remigration' before coalition talks, and far-right leaders abroad have congratulated the party. Protests against the result were also reported in Madrid and Barcelona.",
-      "news": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government",
-          "title": "Santiago Abascal: Spain's far-right leader with an 'iron grip' on Vox",
-          "source": "Al Jazeera",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://time.com/article/2026/11/30/spain-election-results-conservatives-pp-far-right-vox-sanchez-feijoo-abascal-explainer/",
-          "title": "Spanish Prime Minister Pedro Sánchez Resigns as Socialist Party Leader After Election Defeat",
-          "source": "Time",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://euobserver.com/252513/spains-vox-win-fires-up-far-right-allies-across-europe-and-beyond/",
-          "title": "Spain's Vox win fires up far-right allies across Europe and beyond",
-          "source": "EUobserver",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.theolivepress.es/spain-news/2026/12/01/protests-erupt-in-madrid-and-catalunya-after-pp-vox-election-win/",
-          "title": "Thousands take to streets across Catalunya and Madrid against Vox's 'programme of terror' after right-wing election victory",
-          "source": "The Olive Press",
-          "date": "2026-12-01"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/AJEnglish/status/2127199681771913250",
-          "title": "Al Jazeera English post: Abascal hails Sánchez's election defeat; Vox secured a record 52 seats, possibly paving the way for a PP coalition",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/AFpost/status/2127419845159641387",
-          "title": "AF Post post: Abascal makes remigration a top demand after Vox's 52 seats helped oust Pedro Sánchez",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Vox%20%28political%20party%29&f=live",
-        "news": "https://news.google.com/search?q=Vox%20%28political%20party%29&hl=en"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Alberto Núñez Feijóo",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Núñez Feijóo</span></span>",
-      "description": "Spanish politician (born 1961)",
-      "extract": "Alberto Núñez Feijóo is a Spanish politician who is the leader of the Spanish opposition and president of the People's Party since 2022. He is expected to become the next prime minister of Spain following PP's victory in the 2026 Spanish general election.",
-      "views": 109057,
-      "url": "https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg/330px-ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 495
-      },
-      "researched_on": "2026-12-01",
-      "summary": "Interest is driven by the Popular Party's win in Spain's snap general election on 29 November 2026, which makes leader Alberto Núñez Feijóo the likely next prime minister. The PP won 132 seats, short of a majority on its own, so Feijóo needs an agreement with the far-right Vox, whose position is still undecided and whose votes will determine his investiture. International leaders, including Donald Trump, Emmanuel Macron and Giorgia Meloni, publicly congratulated him, which added to the attention.",
-      "news": [
-        {
-          "url": "https://www.malaymail.com/news/world/2026/12/01/alberto-nunez-feijoo-meet-spains-grey-man-of-politics-who-could-be-its-next-prime-minister/245305",
-          "title": "Alberto Nunez Feijoo: Meet Spain's 'grey man' of politics, who could be its next prime minister",
-          "source": "Malay Mail",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.euronews.com/2026/11/30/alberto-nunez-feijoo-the-galician-conservative-poised-to-lead-spain-after-election-win",
-          "title": "Alberto Núñez Feijóo, the Galician conservative poised to lead Spain after election win",
-          "source": "Euronews",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right",
-          "title": "Trump hails Sanchez's defeat as world reacts to Spain's shift to the right",
-          "source": "Al Jazeera",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl",
-          "title": "Conservatives win Spain's election but need far right to govern, ending 8 years of PM Sánchez",
-          "source": "CNN",
-          "date": "2026-11-29"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/NicusorDanRO/status/2127301343937233022",
-          "title": "Nicușor Dan, Romania's president, congratulates Feijóo on his victory in Spain's general election",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/AndrejBabis/status/2127284488749150290",
-          "title": "Andrej Babiš congratulates Feijóo and Abascal, saying common sense has prevailed in Spain",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/JorgeLiboreiro/status/2127170988572049704",
-          "title": "Ursula von der Leyen congratulates Feijóo on his victory in the general elections; Jorge Liboreiro notes Vox's role",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/IsraeliPM/status/2127383627482681740",
-          "title": "Israeli Prime Minister Benjamin Netanyahu congratulates Feijóo on his huge victory in Spain",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Alberto%20N%C3%BA%C3%B1ez%20Feij%C3%B3o&f=live",
-        "news": "https://news.google.com/search?q=Alberto%20N%C3%BA%C3%B1ez%20Feij%C3%B3o&hl=en"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Elizabeth Holmes",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elizabeth Holmes</span></span>",
-      "description": "American businesswoman and fraudster (born 1984)",
-      "extract": "Elizabeth Anne Holmes is an American businesswoman convicted of fraud in connection with her health technology company Theranos. Holmes founded Theranos in 2003, and its valuation soared in the early 2010s after it claimed to have revolutionized blood testing by developing methods that needed only very small volumes of blood, such as from a fingerprick. In 2015, Forbes named Holmes the youngest and wealthiest self-made female billionaire in the United States on the basis of a $9 billion valuation of Theranos. In the following year, as accusations of fraud about Theranos's claims began to surface, Forbes revised its estimate of Holmes's net worth to zero, and Fortune named her in its feature article on \"The World's 19 Most Disappointing Leaders\".",
-      "views": 103679,
-      "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg/330px-Elizabeth_Holmes_2014_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "researched_on": "2026-11-29",
-      "summary": "Interest is likely driven by the Nathan Fielder and Lance Oppenheim documentary \"You Can See Everything\" and the renewed public debate over Holmes's prison sentence, which her partner Billy Evans amplified with a Thanksgiving 2026 post on X calling for her release. Holmes is serving a reduced 11-year federal sentence for wire fraud, with a scheduled move to a halfway house in August 2027 and release set for February 2030. The film's digital release on November 24 came just before the holiday, and it has reportedly passed $100 million at the global box office. Fortune's November 29 retrospective on her 2014 cover story has added to the coverage.",
-      "news": [
-        {
-          "url": "https://fortune.com/2026/11/29/elizabeth-holmes-cover-story-moment-parloff-2014-you-can-see-everything-archives/",
-          "title": "Elizabeth Holmes's Fortune cover star moment",
-          "source": "Fortune",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.inc.com/kevin-haynes/billy-evans-wants-elizabeth-holmes-freed-plea-centers-2-people-paying-price/91443570",
-          "title": "Billy Evans Wants Elizabeth Holmes Freed. His Plea Centers on 2 People Who He Says Are Paying the Price",
-          "source": "Inc.",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/elizabeth-holmes-partner-met-backlash-171500662.html",
-          "title": "Elizabeth Holmes' Partner Met With Backlash After Asking 'Who Benefits?' As Kids Spend Holiday Without Her",
-          "source": "Yahoo",
-          "date": "2026-11-28"
-        },
-        {
-          "url": "https://abcnews.com/US/elizabeth-holmes-scheduled-move-halfway-house-august-2027/story?id=136698221",
-          "title": "Elizabeth Holmes scheduled to move to halfway house in August 2027",
-          "source": "ABC News",
-          "date": ""
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/YahooEnt/status/2104919177752387725",
-          "title": "Yahoo Entertainment post on Holmes's mysterious message on X ahead of the documentary's release",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/ElizabethHolmes/status/2023517120743829912",
-          "title": "Holmes's account post with a Theranos 'weirdest demo' throwback photo that drew millions of views",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/ElizabethHolmes/status/2108354278117056723",
-          "title": "Holmes's account reply to a viral website letting users explore her Theranos-era desk and devices",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/celestesangels/status/2113265255300190590",
-          "title": "Reaction video post from a viewer reacting to a Holmes interview clip from the documentary",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Elizabeth%20Holmes&f=live",
-        "news": "https://news.google.com/search?q=Elizabeth%20Holmes&hl=en"
-      }
-    },
-    {
       "rank": 10,
-      "title": "People's Party (Spain)",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">People&#039;s Party (Spain)</span></span>",
-      "description": "Spanish political party",
-      "extract": "The People's Party, known mostly by its acronym, PP, is a conservative and Christian democratic political party in Spain.",
-      "views": 97698,
-      "url": "https://en.wikipedia.org/wiki/People's_Party_(Spain)",
+      "title": "Nayirah testimony",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nayirah testimony</span></span>",
+      "description": "False testimony about Iraq's invasion of Kuwait",
+      "extract": "The Nayirah testimony was false testimony given before the United States Congressional Human Rights Caucus on October 10, 1990, by a 15-year-old Kuwaiti girl who was publicly identified only as Nayirah at the time, and presented herself as having been a volunteer nurse at a Kuwaiti hospital at the time of the Iraqi invasion of Kuwait. In her testimony, which took place two months after the invasion, she claimed to have witnessed Iraqi soldiers taking premature babies out of incubators in a maternity ward before looting the incubators and leaving the babies to die on the floor. Nayirah's statements were widely publicized and cited numerous times in the United States Senate and by American president George H. W. Bush to contribute to the rationale for pursuing military action against Iraq. Her portrayal of Iraqi war crimes was aimed at further increasing global support for Kuwait against the Iraqi occupation during the Gulf War, which resulted in the expulsion of Iraqi troops from Kuwait by a 42-country coalition led by the United States.",
+      "views": 124392,
+      "url": "https://en.wikipedia.org/wiki/Nayirah_testimony",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Logo_del_PP_%282022%29.svg/330px-Logo_del_PP_%282022%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/30/Nayirah_%28testimony%29.jpg/330px-Nayirah_%28testimony%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 222
+        "height": 247
       },
-      "researched_on": "2026-12-01",
-      "summary": "Interest is driven by the Spanish general election held on 29 November 2026, in which the People's Party (PP) came first and, with the far-right Vox, appears set to secure a parliamentary majority and form the next government. Feijóo is expected to become prime minister, which would end Pedro Sánchez's eight years in office. Sánchez conceded defeat and announced on 30 November that he would resign as PSOE leader and give up his seat, while Vox could enter government for the first time since Franco's death. Vote counts varied slightly between outlets, with the PP at roughly 132 to 134 seats and Vox at 52.",
+      "summary": "No single breaking news event tied to the Nayirah testimony has been reported in the past few weeks, so interest is most likely driven by renewed commentary linking the 1990 case to current war coverage, such as a November 25, 2026 Press TV piece that compared it to recent Western reporting on Iran. The article covers a 1990 congressional appearance by a Kuwaiti teenager whose claims about Iraqi soldiers removing babies from incubators were later found to be false. Her identity as the daughter of Kuwait's ambassador and the PR firm Hill & Knowlton's role in coaching her were revealed afterward. Social media posts in March 2026 also recirculated the story, and the sources found are mostly commentary and alternative-media pieces rather than mainstream reporting.",
       "news": [
         {
-          "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power",
-          "title": "Spain swings to the right, handing Vox kingmaker role",
-          "source": "Al Jazeera",
-          "date": "2026-11-30"
+          "url": "https://alethonews.com/2026/11/25/how-western-media-weaponizes-unverified-claims-to-justify-military-aggression",
+          "title": "How Western media weaponizes unverified claims to justify military aggression",
+          "source": "Aletho News (Press TV article)",
+          "date": "2026-11-25"
         },
         {
-          "url": "https://www.washingtonpost.com/world/2026/11/30/what-know-about-spains-likely-new-prime-minister-alberto-nez-feijo/",
-          "title": "What to know about Spain's likely new prime minister, Alberto Núñez Feijóo",
-          "source": "The Washington Post",
-          "date": "2026-11-30"
+          "url": "https://theconspiratory.com/theory/nayirah-testimony",
+          "title": "The Nayirah incubator testimony that helped sell the Gulf War was a PR-manufactured atrocity story",
+          "source": "The Conspiratory",
+          "date": "2026-07-18"
         },
         {
-          "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-          "title": "Spain election: Sánchez defeat signals rightward shift",
-          "source": "CNBC",
-          "date": "2026-11-30"
+          "url": "https://red-string.ai/record-nayirah",
+          "title": "The Nayirah Testimony: The PR Lie That Started a War",
+          "source": "Red String",
+          "date": "2026-03-14"
         },
         {
-          "url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl",
-          "title": "Conservatives win Spain's election but need far right to govern, ending 8 years of PM Sánchez",
-          "source": "CNN",
-          "date": "2026-11-29"
+          "url": "https://conspiracytheory.net/theory/nayirah-testimony/",
+          "title": "Nayirah Testimony: How a PR Firm Sold the Gulf War with Fake Testimony",
+          "source": "Conspiracy Theory",
+          "date": ""
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/NunezFeijoo/status/2127368208143598061",
-          "title": "Feijóo's post on Sánchez's resignation: 'Spain is turning the page' and 'only respect is in order'",
+          "url": "https://x.com/BowesChay/status/2036755899461538076",
+          "title": "Chay Bowes post (March 25, 2026) saying Nayirah was the ambassador's daughter and that the incubator testimony was false",
           "platform": "X"
         },
         {
-          "url": "https://x.com/ppopular/status/2127147031387165090",
-          "title": "Partido Popular's election-night post declaring 'Feijóo will be prime minister'",
+          "url": "https://x.com/Partisan_12/status/2037035275608875503",
+          "title": "The Resonance post (March 2026) noting Nayirah was the Kuwaiti ambassador's daughter and had been coached",
           "platform": "X"
         },
         {
-          "url": "https://x.com/onlmaps/status/2127326420926189970",
-          "title": "OnlMaps post summarising the 2026 Spanish election results and the PP–Vox combined majority",
+          "url": "https://x.com/zei_squirrel/status/1629494534546636800",
+          "title": "Post by @zei_squirrel saying the Amnesty-corroborated incubator story was a PR-firm lie used to build support for war",
           "platform": "X"
         },
         {
-          "url": "https://x.com/IsraeliPM/status/2127383627482681740",
-          "title": "Israeli Prime Minister Netanyahu congratulating Feijóo on his 'huge victory in Spain'",
+          "url": "https://x.com/mission_russian/status/1652033705949405207?lang=en",
+          "title": "Russian Mission in Geneva post recounting the Nayirah testimony and its later exposure as a Hill & Knowlton campaign",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-02",
       "search_links": {
-        "x": "https://x.com/search?q=People%27s%20Party%20%28Spain%29&f=live",
-        "news": "https://news.google.com/search?q=People%27s%20Party%20%28Spain%29&hl=en"
+        "x": "https://x.com/search?q=Nayirah%20testimony&f=live",
+        "news": "https://news.google.com/search?q=Nayirah%20testimony&hl=en"
       }
     }
   ]

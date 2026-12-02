@@ -1,75 +1,75 @@
 {
   "lang": "es",
-  "date": "2026-12-01",
-  "views_date": "2026-11-30",
-  "generated_at": "2026-12-01T13:08:01-08:00",
+  "date": "2026-12-02",
+  "views_date": "2026-12-01",
+  "generated_at": "2026-12-02T04:11:14-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Elecciones generales de España de 2026",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de 2026</span></span>",
-      "description": "elecciones generales en España",
-      "extract": "El domingo 29 de noviembre de 2026 se celebraron elecciones generales en España. Fueron las decimoséptimas elecciones democráticas y las sextas con Felipe VI como rey de España. Son conocidas también por el numerónimo 29-N.",
-      "views": 168438,
-      "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026",
+      "title": "Michael Caine",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Caine</span></span>",
+      "description": "actor británico",
+      "extract": "Michael Caine,registrado al nacer como Maurice Joseph Micklewhite Jr. fue un actor británico. Conocido por su particular acento inglés de cockney, apareció en más de 150 películas a lo largo de su carrera y es considerado una leyenda en la industria cinematográfica británica y mundial.",
+      "views": 174925,
+      "url": "https://es.wikipedia.org/wiki/Michael_Caine",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2026_Spanish_general_election_map.svg/langes-330px-2026_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Michael_Caine_-_Viennale_2012_g_%28cropped2%29.jpg/330px-Michael_Caine_-_Viennale_2012_g_%28cropped2%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 239
+        "height": 439
       },
-      "researched_on": "2026-11-29",
-      "summary": "El artículo es muy consultado porque las elecciones generales se celebraron el domingo 29 de noviembre de 2026 y el PP de Alberto Núñez Feijóo ganó con 132 escaños, mientras Vox subió a 52 y ambos partidos suman mayoría absoluta. Las visitas del 28 de noviembre corresponden a la víspera de la jornada, cuando estaba en marcha la campaña de unos comicios adelantados que Pedro Sánchez convocó el 5 de octubre. El PSOE quedó segundo con 116 escaños, y Sánchez reconoció la derrota y llamó a Feijóo para felicitarle. Según el escrutinio provisional, algunas cifras varían ligeramente entre medios (por ejemplo, 132 o 133 escaños para el PP).",
+      "summary": "Michael Caine murió el 1 de diciembre de 2026 a los 93 años, y ese fallecimiento explica el fuerte aumento de lecturas de su biografía. La familia confirmó la noticia en un comunicado y señaló que murió en su casa de Londres, sin revelar la causa. Tras conocerse la noticia llegaron homenajes de la familia real británica, de Christopher Nolan y de otras figuras de Hollywood, y el actor es recordado sobre todo por su papel de Alfred en la trilogía de Batman y por sus dos premios Oscar.",
       "news": [
         {
-          "url": "https://www.lacerca.com/noticias/espana/feijoo-elecciones-generales-29n-campana-derribar-muro-sanchez-839234-1.html",
-          "title": "Feijóo gana las elecciones generales del 29N y abre el camino hacia La Moncloa tras una campaña marcada por su compromiso de «derribar el muro» de Sánchez",
-          "source": "La Cerca",
-          "date": "2026-11-30"
+          "url": "https://www.lanacion.com.ar/espectaculos/de-que-murio-michael-caine-nid01122026/",
+          "title": "Qué se sabe de la muerte de Michael Caine",
+          "source": "La Nación",
+          "date": "2026-12-01"
         },
         {
-          "url": "https://cronicadeandalucia.com/nacional/elecciones-29n-gobierno/",
-          "title": "Feijóo gana las elecciones, pero Vox tendrá la llave del Gobierno: el 29N abre una nueva etapa política",
-          "source": "Crónica de Andalucía",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.infobae.com/espana/2026/11/29/elecciones-generales-en-espana-29-n-en-directo-apertura-de-las-mesas-electorales-y-ultima-hora-de-los-candidatos/",
-          "title": "El resultado de las elecciones generales en España 29-N: con casi el 100% del escrutinio, el PP gana y conseguiría la mayoría absoluta con Vox",
+          "url": "https://www.infobae.com/entretenimiento/2026/12/01/murio-michael-caine-actor-de-batman-y-ganador-de-dos-premios-oscar/",
+          "title": "Murió Michael Caine, actor de 'Batman' y ganador de dos premios Oscar",
           "source": "Infobae",
-          "date": "2026-11-29"
+          "date": "2026-12-01"
         },
         {
-          "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html",
-          "title": "Así te hemos contado la última hora de las elecciones generales 2026",
-          "source": "elDiario.es",
-          "date": ""
+          "url": "https://www.elfinanciero.com.mx/espectaculos/2026/12/01/muere-michael-caine-actor-de-batman-a-los-93-anos/",
+          "title": "¡Adiós, Alfred! Muere Michael Caine, actor de 'Batman', a los 93 años",
+          "source": "El Financiero",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.razon.com.mx/entretenimiento/2026/12/02/adios-a-michael-caine-leyenda-del-cine-britanico/",
+          "title": "Adiós a Michael Caine, leyenda del cine británico",
+          "source": "La Razón",
+          "date": "2026-12-02"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/rtvenoticias/status/2127160893364748642",
-          "title": "Publicación de RTVE Noticias anunciando que el PSOE reconoce la victoria de Feijóo y que Sánchez ha llamado al líder del PP para felicitarle",
+          "url": "https://x.com/piersmorgan/status/2127814163749806565",
+          "title": "Piers Morgan despide a Caine como una de las grandes estrellas de cine británico y recuerda su servicio en la guerra de Corea",
           "platform": "X"
         },
         {
-          "url": "https://x.com/elprogreso_Lugo/status/2127116131773075600",
-          "title": "El Progreso de Lugo sigue el escrutinio en directo de las elecciones generales del 29N",
+          "url": "https://x.com/Variety/status/2127875426613678337",
+          "title": "Variety informa del homenaje de Christopher Nolan, que llama a Caine su 'amuleto de la suerte'",
           "platform": "X"
         },
         {
-          "url": "https://x.com/sdpnoticias/status/2127121270680510692",
-          "title": "SDP Noticias comparte el sondeo de Sigma Dos para RTVE que daba la victoria al PP con Vox",
+          "url": "https://x.com/MadnessNews/status/2127845800378081686?amp=",
+          "title": "La cuenta oficial de Madness despide a Caine citando su canción 'Michael Caine'",
           "platform": "X"
         },
         {
-          "url": "https://x.com/ElElectoral/status/2124313106620789138",
-          "title": "El Electoral comparte la encuesta de Ipsos para La Vanguardia con empate técnico entre PP y PSOE antes de la jornada",
+          "url": "https://x.com/CinemaTweets1/status/2127811905540723012",
+          "title": "Cinema Tweets anuncia la muerte de Caine a los 93 años y destaca su legado",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-02",
       "search_links": {
-        "x": "https://x.com/search?q=Elecciones%20generales%20de%20Espa%C3%B1a%20de%202026&f=live",
-        "news": "https://news.google.com/search?q=Elecciones%20generales%20de%20Espa%C3%B1a%20de%202026&hl=es"
+        "x": "https://x.com/search?q=Michael%20Caine&f=live",
+        "news": "https://news.google.com/search?q=Michael%20Caine&hl=es"
       }
     },
     {
@@ -77,8 +77,8 @@
       "title": "Alberto Núñez Feijóo",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Núñez Feijóo</span></span>",
       "description": "político español",
-      "extract": "Alberto Núñez Feijóo es un político y funcionario español, actual presidente del Partido Popular desde 2022. Con anterioridad, fue presidente de la Junta de Galicia desde 2009 hasta 2022 y senador en las Cortes Generales por designación del Parlamento de Galicia, entre 2022 y 2023.",
-      "views": 139863,
+      "extract": "Alberto Núñez Feijoo es un político y funcionario español, actual presidente del Partido Popular desde 2022. Con anterioridad, fue presidente de la Junta de Galicia desde 2009 hasta 2022 y senador en las Cortes Generales por designación del Parlamento de Galicia, entre 2022 y 2023.",
+      "views": 61226,
       "url": "https://es.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg/330px-ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -142,11 +142,211 @@
     },
     {
       "rank": 3,
+      "title": "Eva Cárdenas",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Eva Cárdenas</span></span>",
+      "description": "empresaria española",
+      "extract": "Eva María de Cárdenas Botas es una empresaria española, exdirectiva de la multinacional Inditex y de Sargadelos.",
+      "views": 42540,
+      "url": "https://es.wikipedia.org/wiki/Eva_C%C3%A1rdenas",
+      "thumbnail": null,
+      "researched_on": "2026-11-30",
+      "summary": "El interés se debe sobre todo a que Eva Cárdenas, pareja del líder del PP Alberto Núñez Feijóo, acompañó a Feijóo a votar en las elecciones generales del 29 de noviembre de 2026, una aparición poco habitual que han recogido los medios. Tras la jornada, la victoria del PP y la expectativa de que Feijóo acceda a la presidencia del Gobierno han llevado a muchos lectores a buscar quién es ella. Su trayectoria profesional, con quince años en Inditex y la dirección de Zara Home, es el dato que más aparece en esas búsquedas.",
+      "news": [
+        {
+          "url": "https://www.telecinco.es/famosos/20261130/eva-cardenas-pareja-alberto-nunez-feijoo-madre-relacion-anterior-directiva-inditex-hijo-politico_18_020849667.html",
+          "title": "Esta es Eva Cárdenas, la mujer de Feijóo: ex alto cargo de Inditex que abandonó su carrera por la familia",
+          "source": "Telecinco",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.eldebate.com/gente/20261130/feijoo-eva-cardenas-13-anos-amor-hijo-motivo-no-han-casado_486690.html",
+          "title": "Los 13 años de amor de Feijóo y Eva Cárdenas: el día que se conocieron en un avión y su hijo en común",
+          "source": "El Debate",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://theobjective.com/gente/2026-11-30/futuro-laboral-eva-cardenas-primera-dama-carrera-sonsoles-espinosa-viri/",
+          "title": "El futuro laboral de Eva Cárdenas como 'primera dama': así enfocaron su carrera Sonsoles Espinosa o Viri",
+          "source": "The Objective",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.elespanol.com/corazon/famosos/20261129/eva-cardenas-rompe-anos-discrecion-reaparece-junto-feijoo-imagenes-pareja-jornada-electoral/1003744476654_0.html",
+          "title": "Eva Cárdenas rompe dos años de discreción y reaparece junto a Feijóo: las imágenes de la pareja en la jornada electoral",
+          "source": "El Español",
+          "date": "2026-11-29"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/abc_gente/status/2126781681814159634",
+          "title": "Publicación de Gente en ABC sobre la vida de Feijóo más allá de la política, incluida su pareja Eva Cárdenas",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/MalaMalamente/status/2111483484753563884",
+          "title": "Publicación de Malamente que cuestiona el patrimonio inmobiliario de la pareja y cita un reportaje de octubre de 2026",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/cesar_agut/status/2083229194096464230",
+          "title": "Hilo de César Agut con el perfil profesional de Eva Cárdenas: formación, Inditex, Zara Home y Sargadelos",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/_EstradaYolanda/status/2071333980776132879?lang=es",
+          "title": "Publicación de Yolanda Estrada que compara el currículum de Eva Cárdenas con el de Begoña Gómez",
+          "platform": "X"
+        }
+      ],
+      "search_links": {
+        "x": "https://x.com/search?q=Eva%20C%C3%A1rdenas&f=live",
+        "news": "https://news.google.com/search?q=Eva%20C%C3%A1rdenas&hl=es"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Elecciones generales de España de 2026",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de 2026</span></span>",
+      "description": "elecciones generales en España",
+      "extract": "El domingo 29 de noviembre de 2026 se celebraron elecciones generales en España. Fueron las decimoséptimas elecciones democráticas y las sextas con Felipe VI como rey de España. Son conocidas también por el numerónimo 29-N.",
+      "views": 37387,
+      "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2026_Spanish_general_election_map.svg/langes-330px-2026_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 239
+      },
+      "researched_on": "2026-11-29",
+      "summary": "El artículo es muy consultado porque las elecciones generales se celebraron el domingo 29 de noviembre de 2026 y el PP de Alberto Núñez Feijóo ganó con 132 escaños, mientras Vox subió a 52 y ambos partidos suman mayoría absoluta. Las visitas del 28 de noviembre corresponden a la víspera de la jornada, cuando estaba en marcha la campaña de unos comicios adelantados que Pedro Sánchez convocó el 5 de octubre. El PSOE quedó segundo con 116 escaños, y Sánchez reconoció la derrota y llamó a Feijóo para felicitarle. Según el escrutinio provisional, algunas cifras varían ligeramente entre medios (por ejemplo, 132 o 133 escaños para el PP).",
+      "news": [
+        {
+          "url": "https://www.lacerca.com/noticias/espana/feijoo-elecciones-generales-29n-campana-derribar-muro-sanchez-839234-1.html",
+          "title": "Feijóo gana las elecciones generales del 29N y abre el camino hacia La Moncloa tras una campaña marcada por su compromiso de «derribar el muro» de Sánchez",
+          "source": "La Cerca",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://cronicadeandalucia.com/nacional/elecciones-29n-gobierno/",
+          "title": "Feijóo gana las elecciones, pero Vox tendrá la llave del Gobierno: el 29N abre una nueva etapa política",
+          "source": "Crónica de Andalucía",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.infobae.com/espana/2026/11/29/elecciones-generales-en-espana-29-n-en-directo-apertura-de-las-mesas-electorales-y-ultima-hora-de-los-candidatos/",
+          "title": "El resultado de las elecciones generales en España 29-N: con casi el 100% del escrutinio, el PP gana y conseguiría la mayoría absoluta con Vox",
+          "source": "Infobae",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html",
+          "title": "Así te hemos contado la última hora de las elecciones generales 2026",
+          "source": "elDiario.es",
+          "date": ""
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/rtvenoticias/status/2127160893364748642",
+          "title": "Publicación de RTVE Noticias anunciando que el PSOE reconoce la victoria de Feijóo y que Sánchez ha llamado al líder del PP para felicitarle",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/elprogreso_Lugo/status/2127116131773075600",
+          "title": "El Progreso de Lugo sigue el escrutinio en directo de las elecciones generales del 29N",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/sdpnoticias/status/2127121270680510692",
+          "title": "SDP Noticias comparte el sondeo de Sigma Dos para RTVE que daba la victoria al PP con Vox",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/ElElectoral/status/2124313106620789138",
+          "title": "El Electoral comparte la encuesta de Ipsos para La Vanguardia con empate técnico entre PP y PSOE antes de la jornada",
+          "platform": "X"
+        }
+      ],
+      "search_links": {
+        "x": "https://x.com/search?q=Elecciones%20generales%20de%20Espa%C3%B1a%20de%202026&f=live",
+        "news": "https://news.google.com/search?q=Elecciones%20generales%20de%20Espa%C3%B1a%20de%202026&hl=es"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Shakira Caine",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Shakira Caine</span></span>",
+      "description": "modelo y actriz guyanés-británica",
+      "extract": "Shakira Caine –nacida Shakira Baksh– es una modelo guyanés-británica. Es también conocida como Shakira y Lady Micklewhite.",
+      "views": 35166,
+      "url": "https://es.wikipedia.org/wiki/Shakira_Caine",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Shakira_Caine_Allan_Warren.jpg/330px-Shakira_Caine_Allan_Warren.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 372
+      },
+      "summary": "El actor británico Michael Caine murió el 1 de diciembre de 2026 a los 93 años, y su esposa Shakira Baksh, con quien estuvo casado unos 53 años, ha pasado a ocupar gran parte de la atención por esa razón. La familia comunicó la muerte en un comunicado en el que la menciona entre las personas que acompañaron al actor en su casa de Londres. Shakira Caine, exmodelo y actriz nacida en la entonces Guayana Británica y exmiss Guyana, aparece en el artículo como la biografía de la persona que hoy más se busca.",
+      "news": [
+        {
+          "url": "https://www.fayerwayer.com/entretenimiento/2026/12/01/quien-es-la-esposa-de-michael-caine-shakira-baksh-su-historia-de-amor/",
+          "title": "¿Quién es la esposa de Michael Caine, Shakira Baksh? Su historia",
+          "source": "Fayerwayer",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://es-us.vida-estilo.yahoo.com/michael-caine-muere-93-a%C3%B1os-192240410.html",
+          "title": "Michael Caine muere a los 93 años con su esposa a su lado y su familia emite comunicado",
+          "source": "Yahoo Vida y Estilo",
+          "date": ""
+        },
+        {
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
+          "title": "Michael Caine, Oscar-winning film icon beloved for roguish charisma, dies at 93",
+          "source": "NBC News",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/",
+          "title": "Michael Caine, double Oscar winner, dies aged 93",
+          "source": "RTÉ",
+          "date": "2026-12-01"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/NangoCine/status/2127815829622345849",
+          "title": "Post en español de NangoCine anunciando la muerte de Michael Caine a los 93 años, con tono de homenaje",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/TMZ/status/2127810198098079974",
+          "title": "Publicación de TMZ informando que el actor británico, ganador del Oscar, murió a los 93 años",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/DiscussingFilm/status/2127808258614383063",
+          "title": "Publicación de DiscussingFilm con el anuncio del fallecimiento y las reacciones de los seguidores",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/consequence/status/2127809690142748989",
+          "title": "Anuncio de CONSEQUENCE con la noticia de última hora de la muerte de Michael Caine",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-02",
+      "search_links": {
+        "x": "https://x.com/search?q=Shakira%20Caine&f=live",
+        "news": "https://news.google.com/search?q=Shakira%20Caine&hl=es"
+      }
+    },
+    {
+      "rank": 6,
       "title": "Pedro Sánchez",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pedro Sánchez</span></span>",
       "description": "presidente del Gobierno de España desde 2018",
-      "extract": "Pedro Sánchez Pérez-Castejón es un político y economista español. Miembro del Partido Socialista Obrero Español, es el actual presidente del Gobierno de España desde el 2 de junio de 2018 y reelegido dos veces, el 7 de enero de 2020 y nuevamente el 16 de noviembre de 2023. Fue secretario general del PSOE entre 2014 y 2016 y entre 2017 y 2026.",
-      "views": 93232,
+      "extract": "Pedro Sánchez Pérez-Castejón es un político y economista español. Miembro del Partido Socialista Obrero Español, es el actual presidente del Gobierno de España desde el 2 de junio de 2018 y reelegido dos veces, en 2020 y nuevamente en 2023. Fue secretario general del PSOE durante dos periodos diferenciados: 2014-2016 y 2017-2026.",
+      "views": 31585,
       "url": "https://es.wikipedia.org/wiki/Pedro_S%C3%A1nchez",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Pedro_S%C3%A1nchez_in_2026.jpg/330px-Pedro_S%C3%A1nchez_in_2026.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -209,139 +409,12 @@
       }
     },
     {
-      "rank": 4,
-      "title": "Eva Cárdenas",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Eva Cárdenas</span></span>",
-      "description": "empresaria española",
-      "extract": "Eva María de Cárdenas Botas es una empresaria española, exdirectiva de la multinacional Inditex y de Sargadelos.",
-      "views": 59592,
-      "url": "https://es.wikipedia.org/wiki/Eva_C%C3%A1rdenas",
-      "thumbnail": null,
-      "researched_on": "2026-11-30",
-      "summary": "El interés se debe sobre todo a que Eva Cárdenas, pareja del líder del PP Alberto Núñez Feijóo, acompañó a Feijóo a votar en las elecciones generales del 29 de noviembre de 2026, una aparición poco habitual que han recogido los medios. Tras la jornada, la victoria del PP y la expectativa de que Feijóo acceda a la presidencia del Gobierno han llevado a muchos lectores a buscar quién es ella. Su trayectoria profesional, con quince años en Inditex y la dirección de Zara Home, es el dato que más aparece en esas búsquedas.",
-      "news": [
-        {
-          "url": "https://www.telecinco.es/famosos/20261130/eva-cardenas-pareja-alberto-nunez-feijoo-madre-relacion-anterior-directiva-inditex-hijo-politico_18_020849667.html",
-          "title": "Esta es Eva Cárdenas, la mujer de Feijóo: ex alto cargo de Inditex que abandonó su carrera por la familia",
-          "source": "Telecinco",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.eldebate.com/gente/20261130/feijoo-eva-cardenas-13-anos-amor-hijo-motivo-no-han-casado_486690.html",
-          "title": "Los 13 años de amor de Feijóo y Eva Cárdenas: el día que se conocieron en un avión y su hijo en común",
-          "source": "El Debate",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://theobjective.com/gente/2026-11-30/futuro-laboral-eva-cardenas-primera-dama-carrera-sonsoles-espinosa-viri/",
-          "title": "El futuro laboral de Eva Cárdenas como 'primera dama': así enfocaron su carrera Sonsoles Espinosa o Viri",
-          "source": "The Objective",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.elespanol.com/corazon/famosos/20261129/eva-cardenas-rompe-anos-discrecion-reaparece-junto-feijoo-imagenes-pareja-jornada-electoral/1003744476654_0.html",
-          "title": "Eva Cárdenas rompe dos años de discreción y reaparece junto a Feijóo: las imágenes de la pareja en la jornada electoral",
-          "source": "El Español",
-          "date": "2026-11-29"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/abc_gente/status/2126781681814159634",
-          "title": "Publicación de Gente en ABC sobre la vida de Feijóo más allá de la política, incluida su pareja Eva Cárdenas",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/MalaMalamente/status/2111483484753563884",
-          "title": "Publicación de Malamente que cuestiona el patrimonio inmobiliario de la pareja y cita un reportaje de octubre de 2026",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/cesar_agut/status/2083229194096464230",
-          "title": "Hilo de César Agut con el perfil profesional de Eva Cárdenas: formación, Inditex, Zara Home y Sargadelos",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/_EstradaYolanda/status/2071333980776132879?lang=es",
-          "title": "Publicación de Yolanda Estrada que compara el currículum de Eva Cárdenas con el de Begoña Gómez",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Eva%20C%C3%A1rdenas&f=live",
-        "news": "https://news.google.com/search?q=Eva%20C%C3%A1rdenas&hl=es"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "Karla Sofía Gascón",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Karla Sofía Gascón</span></span>",
-      "description": "actriz española",
-      "extract": "Karla Sofía Gascón Ruiz, anteriormente conocida como Juan Carlos Gascón Ruiz, es una actriz española de cine y televisión.",
-      "views": 58132,
-      "url": "https://es.wikipedia.org/wiki/Karla_Sof%C3%ADa_Gasc%C3%B3n",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Malaga_Film_Festival_2025_-_Karla_Sof%C3%ADa_Gasc%C3%B3n-1.jpg/330px-Malaga_Film_Festival_2025_-_Karla_Sof%C3%ADa_Gasc%C3%B3n-1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 495
-      },
-      "researched_on": "2026-12-01",
-      "summary": "Karla Sofía Gascón está en el centro de la atención tras su visita del 30 de noviembre de 2026 a El Hormiguero, donde habló de la polémica que la dejó fuera de la promoción de los Óscar de 2025 y presentó el wéstern Trinidad. Su frase sobre que \"los racistas eran ellos\" se ha vuelto un tema de conversación en X. La película se estrena en los cines el 4 de diciembre, lo que también impulsa el interés por la actriz. Las consultas han crecido desde que en enero de 2025 salieron a la luz antiguos tuits suyos, un episodio que marcó su campaña por Emilia Pérez.",
-      "news": [
-        {
-          "url": "https://www.hola.com/actualidad/20261201938217/karla-sofia-gascon-tajante-polemica-oscar/",
-          "title": "Karla Sofía Gascón: \"A mí me la han hecho, pero mundial. Los tengo a todos enfiladitos\"",
-          "source": "Hola",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.que.es/2026/12/01/karla-sofia-gascon-oscar-cancelacion/",
-          "title": "Karla Sofía Gascón ajusta cuentas tras su cancelación en los Óscar: \"Demostrar que los racistas eran ellos\"",
-          "source": "Que.es",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://celebrity.land/articulo/el-regreso-de-karla-sofia-gascon-al-plato-de-television/",
-          "title": "El regreso de Karla Sofía Gascón al plató de televisión",
-          "source": "Celebrity Land",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a74569138/karla-sofia-gascon-ajusta-cuentas-los-racistas-eran-ellos-el-hormiguero/",
-          "title": "Karla Sofía Gascón ajusta cuentas dos años después de su cancelación en los Óscar",
-          "source": "Diez Minutos",
-          "date": "2026-11-30"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/El_Hormiguero/status/2127304389505188033",
-          "title": "Cuenta de El Hormiguero anunciando a Karla Sofía Gascón como invitada del lunes en la programación de la semana",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/El_Hormiguero/status/1906968523143860334",
-          "title": "Publicación de El Hormiguero con la visita de Karla Sofía Gascón para presentar su libro, con el hashtag #KarlaEH",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/QuimMonzo/status/1885410144848138307",
-          "title": "Publicación de Quim Monzó con el nombre de Karla Sofía Gascón, de enero de 2025, con más de 260.000 visualizaciones",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Karla%20Sof%C3%ADa%20Gasc%C3%B3n&f=live",
-        "news": "https://news.google.com/search?q=Karla%20Sof%C3%ADa%20Gasc%C3%B3n&hl=es"
-      }
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "title": "Santiago Abascal",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Santiago Abascal</span></span>",
       "description": "político español",
-      "extract": "Santiago Abascal Conde es un sociólogo y político español, líder del partido político Vox desde septiembre de 2014 y presidente del partido político europeo Patriotas.eu desde noviembre de 2024. Ha sido descrito como un político ultraconservador y de extrema derecha. Es miembro del Congreso de los Diputados en representación de Madrid desde 2019. Antes de la creación de Vox, fue durante mucho tiempo miembro del Partido Popular, se desempeñó como legislador en el Parlamento Vasco y ejerció el cargo de director de entidades financiadas con fondos públicos de la Comunidad de Madrid.",
-      "views": 51268,
+      "extract": "Santiago Abascal Conde es un sociólogo y político español, líder del partido político Vox desde septiembre de 2014 y presidente del partido político europeo Patriotas.eu desde noviembre de 2024. De tendencia derecha conservadora, sus rivales políticos lo describen como un político ultraconservador y de extrema derecha. Es miembro del Congreso de los Diputados en representación de Madrid desde 2019. Antes de la creación de Vox, fue durante mucho tiempo miembro del Partido Popular, se desempeñó como legislador en el Parlamento Vasco y ejerció el cargo de director de entidades financiadas con fondos públicos de la Comunidad de Madrid.",
+      "views": 25476,
       "url": "https://es.wikipedia.org/wiki/Santiago_Abascal",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Santiago_Abascal_%2854349274173%29_%28cropped%29.jpg/330px-Santiago_Abascal_%2854349274173%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -404,271 +477,203 @@
       }
     },
     {
-      "rank": 7,
-      "title": "Elecciones generales de España de 2023",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de 2023</span></span>",
-      "description": "elecciones generales en España",
-      "extract": "El domingo 23 de julio de 2023 se celebraron elecciones generales en España. Fueron las decimosextas elecciones generales democráticas, las quintas con Felipe VI como rey y las primeras celebradas en un mes de julio. Son también conocidas con el numerónimo 23-J. Tras estas elecciones, comenzó el 17 de agosto la xv legislatura. Con base en los resultados obtenidos, en noviembre de 2023 el Congreso de los Diputados nombró presidente del Gobierno a Pedro Sánchez, el cual formó su tercer Gobierno consecutivo con el apoyo de una coalición.",
-      "views": 42751,
-      "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2023",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2023_Spanish_general_election_map.svg/langes-330px-2023_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 239
-      },
-      "researched_on": "2026-11-30",
-      "summary": "El interés se debe a las elecciones generales anticipadas del 29 de noviembre de 2026, que ganó el PP y que, junto a Vox, le dan mayoría absoluta, lo que lleva a comparar los resultados con los comicios de 2023. Sánchez convocó estas elecciones el 5 de octubre tras el fracaso de decretos de vivienda en el Congreso, y el 30 de noviembre anunció su dimisión como secretario general del PSOE. Según el escrutinio publicado, PP y Vox suman unos 184 a 186 escaños frente a los 176 necesarios, mientras el PSOE baja a unos 115 a 117; las cifras varían ligeramente según el recuento consultado.",
-      "news": [
-        {
-          "url": "https://www.infobae.com/espana/2026/11/30/pedro-sanchez-dimite-deja-su-cargo-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29n/",
-          "title": "Pedro Sánchez dimite tras la derrota electoral del 29-N: deja su cargo como secretario general del PSOE y no recogerá su acta como diputado",
-          "source": "Infobae",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://eldiario.com/2026/11/30/dimision-pedro-sanchez/",
-          "title": "Pedro Sánchez dimite como secretario general del PSOE tras derrota electoral",
-          "source": "eldiario.com",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://diariodeavisos.elespanol.com/2026/11/partido-popular-y-vox-logran-la-mayoria-absoluta-en-el-29-n/",
-          "title": "Partido Popular y Vox logran la mayoría absoluta en el 29-N",
-          "source": "Diario de Avisos",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://cnnespanol.cnn.com/2026/11/29/espana/live-news/elecciones-en-vivo-sanchez-feijoo-abascal-colau-resultados-orix",
-          "title": "Resumen de noticias de las elecciones generales de España 2026 del 29 de noviembre",
-          "source": "CNN en Español",
-          "date": "2026-11-29"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/sdpnoticias/status/2127223044338778327",
-          "title": "Cuenta de SDP Noticias que recoge la celebración de Feijóo por la victoria del PP y su promesa de gobernar para todos",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/antena3com/status/2127152372182843437",
-          "title": "Post de Antena 3 anunciando que el PP gana las elecciones generales y que Feijóo podrá gobernar con el apoyo de Vox",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/el_pais/status/2127349409612493307",
-          "title": "Publicación de El País sobre la dimisión de Pedro Sánchez y la llegada de una gestora al frente del PSOE",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/EFEnoticias/status/2127188232127266824",
-          "title": "Publicación de EFE Noticias sobre Feijóo felicitando a Santiago Abascal por los resultados de Vox",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Elecciones%20generales%20de%20Espa%C3%B1a%20de%202023&f=live",
-        "news": "https://news.google.com/search?q=Elecciones%20generales%20de%20Espa%C3%B1a%20de%202023&hl=es"
-      }
-    },
-    {
       "rank": 8,
-      "title": "Partido Popular",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Partido Popular</span></span>",
-      "description": "partido político de España",
-      "extract": "El Partido Popular (PP) es un partido político español situado entre el centroderecha y la derecha del espectro político. Su actual presidente es Alberto Núñez Feijóo, que accedió al cargo en abril del año 2022 tras la dimisión de su predecesor, Pablo Casado. Fue fundado el 20 de enero de 1989 en sustitución de la antigua Alianza Popular (AP). Entre los años 1996 y 2004, así como entre los años 2011 y hasta 2018, fue el partido que ocupó el Gobierno de España, bajo los mandatos de José María Aznar y Mariano Rajoy, respectivamente. Forma parte del Partido Popular Europeo y tiene representación en el Parlamento Europeo mediante el Grupo del PPE.",
-      "views": 36028,
-      "url": "https://es.wikipedia.org/wiki/Partido_Popular",
-      "thumbnail": null,
-      "researched_on": "2026-11-30",
-      "summary": "El PP ganó las elecciones generales del 29 de noviembre de 2026, y ese resultado explica el interés por su artículo en Wikipedia. Con el escrutinio casi completo, el partido obtuvo 132 escaños y, sumado a Vox, alcanza la mayoría absoluta en el Congreso. Feijóo convoca este martes a la Junta Directiva Nacional para trazar la hoja de ruta de su proyecto de gobierno, mientras crece la expectativa sobre su investidura.",
+      "title": "Cayetana Álvarez de Toledo",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cayetana Álvarez de Toledo</span></span>",
+      "description": "política, periodista y aristócrata española",
+      "extract": "Cayetana Álvarez de Toledo y Peralta-Ramos, xv Marquesa de Casa Fuerte, es doctora en Historia y política española. También posee nacionalidad argentina y francesa. Militante del Partido Popular, diputada en el Congreso por Madrid en las ix y x legislaturas de las Cortes Generales, por Barcelona en la xiv legislatura y desde 2023 es diputada por Madrid en la xv legislatura. Es directora del Área Internacional de la FAES y fue portavoz en el Congreso de los Diputados del Grupo Parlamentario Popular hasta su cese en agosto de 2020. Fue vicepresidenta segunda de la Comisión de Hacienda durante la xiv legislatura. Actualmente, es portavoz adjunta del Grupo Parlamentario Popular en el Congreso y portavoz en la Comisión Constitucional.",
+      "views": 19243,
+      "url": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%28Cayetana_%C3%81lvarez_de_Toledo%29_Presentaci%C3%B3n_de_los_n%C3%BAmero_1_al_congreso_por_cada_provincia._%2846489997335%29_%28cropped%29.jpg/330px-%28Cayetana_%C3%81lvarez_de_Toledo%29_Presentaci%C3%B3n_de_los_n%C3%BAmero_1_al_congreso_por_cada_provincia._%2846489997335%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "summary": "El interés probablemente se debe a su papel destacado en la campaña de las elecciones generales del 29 de noviembre de 2026, como número dos del PP por Madrid, y a la cobertura posterior a esos comicios. Durante la campaña criticó duramente a Pedro Sánchez con la expresión «era de la indecencia» y chocó con Santiago Abascal por la «identidad catalana», polémica que Vox le respondió. Tras la jornada electoral publicó mensajes en X celebrando la noticia de la dimisión de Sánchez como secretario general del PSOE tras la derrota, y medios valencianos destacaron que el PP ganó en varios municipios donde ella había hecho campaña.",
       "news": [
         {
-          "url": "https://www.infobae.com/espana/agencias/2026/11/30/feijoo-reune-este-martes-a-la-plana-mayor-del-pp-para-empezar-a-disenar-la-hoja-de-ruta-de-la-reconstruccion/",
-          "title": "Feijóo reúne este martes a la plana mayor del PP para empezar a diseñar la hoja de ruta de la \"reconstrucción\"",
+          "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261201/cayetana-alvarez-toledo-efecto-electoral-pp-arrasa-municipios-hizo-campana_487141.html",
+          "title": "Cayetana Álvarez de Toledo y su efecto electoral: el PP arrasa en los municipios en los que hizo campaña",
+          "source": "El Debate",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.infobae.com/espana/2026/11/26/cayetana-alvarez-de-toledo-achaca-la-ruptura-entre-espana-y-argentina-a-la-beligerancia-de-pedro-sanchez-promueve-una-grieta-deliberada-en-la-sociedad-para-perpetuarse/",
+          "title": "Álvarez de Toledo achaca la ruptura entre España y Argentina a «la beligerancia» de Sánchez",
           "source": "Infobae",
-          "date": "2026-11-30"
+          "date": "2026-11-26"
         },
         {
-          "url": "https://www.vozpopuli.com/espana/politica/resultado-elecciones-2026-feijoo-gana-vox-sube-a-52-escanos-y-sanchez-reune-hoy-a-su-ejecutiva-tras-perder-el-gobierno.html",
-          "title": "Vozpópuli: Resultado elecciones 2026: Feijóo gana, Vox sube a 52 escaños y Sánchez reúne hoy a su Ejecutiva tras perder el Gobierno",
-          "source": "Vozpópuli",
-          "date": "2026-11-30"
+          "url": "https://www.libertaddigital.com/espana/politica/2026-11-25/cayetana-alvarez-de-toledo-afirma-que-no-es-suficiente-mandar-a-sanchez-a-la-oposicion-7497163/",
+          "title": "Cayetana Álvarez de Toledo afirma que «no es suficiente mandar a Sánchez a la oposición»",
+          "source": "Libertad Digital",
+          "date": "2026-11-25"
         },
         {
-          "url": "https://www.telecinco.es/noticias/espana/20261129/elecciones-29n-reacciones-victoria-pp-risa-trump-giorgia-meloni_18_020846997.html",
-          "title": "Reacciones a la victoria del PP en las elecciones del 29N: de la risa de Trump por el 'batacazo' de Sánchez a la felicitación de Giorgia Meloni a Feijóo",
-          "source": "Telecinco",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html",
-          "title": "Así te hemos contado la última hora de las elecciones generales 2026",
-          "source": "elDiario.es",
-          "date": "2026-11-29"
+          "url": "https://www.eldiario.es/politica/cayetana-alvarez-toledo-acusa-santiago-abascal-comprar-parte-discurso-nacionalista-catalan_1_13674057.html",
+          "title": "Cayetana Álvarez de Toledo acusa a Santiago Abascal de comprar «parte del discurso nacionalista catalán»",
+          "source": "eldiario.es",
+          "date": "2026-11-18"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/elespanolcom/status/2127171288103895548",
-          "title": "El Español: Feijóo sale eufórico al balcón de la sede del PP a celebrar la victoria",
+          "url": "https://x.com/cayetanaAT/status/2127350221307085226",
+          "title": "Publicación en la que celebra que Sánchez dimita como secretario general del PSOE tras la derrota electoral",
           "platform": "X"
         },
         {
-          "url": "https://x.com/sdpnoticias/status/2127223044338778327",
-          "title": "SDP Noticias: Feijóo celebra la victoria del PP y promete gobernar para todos",
+          "url": "https://x.com/cayetanaAT/status/2127022544481923391",
+          "title": "Mensaje tras el 29N: «Por la decencia, la convivencia y la esperanza. Por España»",
           "platform": "X"
         },
         {
-          "url": "https://x.com/NunezFeijoo/status/2123862945021272198",
-          "title": "Feijóo en X antes de la cita electoral: \"Hemos ganado el debate, pero tenemos que ganar las elecciones el #29N\"",
+          "url": "https://x.com/cayetanaAT/status/2107022641420775916",
+          "title": "Lista de acusaciones contra Pedro Sánchez de cara a las elecciones del 29 de noviembre",
           "platform": "X"
         },
         {
-          "url": "https://x.com/NunezFeijoo/status/2121897946975441111",
-          "title": "Feijóo en X: \"Estas elecciones nos jugamos la reconstrucción nacional\", con sus primeras medidas de gobierno",
+          "url": "https://x.com/cayetanaAT/status/2114666131289952280",
+          "title": "Mensaje durante la campaña pidiendo una mayoría muy fuerte para recuperar la decencia y la democracia",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-02",
       "search_links": {
-        "x": "https://x.com/search?q=Partido%20Popular&f=live",
-        "news": "https://news.google.com/search?q=Partido%20Popular&hl=es"
+        "x": "https://x.com/search?q=Cayetana%20%C3%81lvarez%20de%20Toledo&f=live",
+        "news": "https://news.google.com/search?q=Cayetana%20%C3%81lvarez%20de%20Toledo&hl=es"
       }
     },
     {
       "rank": 9,
-      "title": "Irene Montero",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Irene Montero</span></span>",
-      "description": "política española",
-      "extract": "Irene María Montero Gil es una expolítica y psicóloga española, secretaria política de Podemos entre 2023 y 2026 y eurodiputada por esa misma formación entre 2024 y 2026. Entre 2020 y 2023, ejerció como ministra de Igualdad del Gobierno de España.",
-      "views": 32768,
-      "url": "https://es.wikipedia.org/wiki/Irene_Montero",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Irene_Montero_Gil%2C_2024_%28cropped%29.jpg/330px-Irene_Montero_Gil%2C_2024_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 439
-      },
-      "researched_on": "2026-12-01",
-      "summary": "Irene Montero aparece entre las páginas más leídas porque anunció que abandona la política institucional tras el fracaso electoral de Podemos en las elecciones generales del 29 de noviembre de 2026, en las que no logró escaño por Madrid. La exministra de Igualdad también renunció a su escaño en el Parlamento Europeo y dijo que seguirá militando en Podemos. La noticia se difundió la noche de la votación y en las horas siguientes, con gran repercusión en medios y en redes sociales.",
+      "title": "Copa Mundial de Fútbol Sub-17 de 2026",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol Sub-17 de 2026</span></span>",
+      "description": "XXI edición de la Copa Mundial de Fútbol Sub-17 de la FIFA",
+      "extract": "La Copa Mundial Sub-17 de la FIFA Catar 2026 es la vigésimo primera edición de la Copa Mundial de Fútbol Sub-17 organizada por la FIFA y se lleva a cabo del 19 de noviembre al 13 de diciembre de 2026 en Catar. En el campeonato participarán jugadores de la categoría sub-17; en este caso, nacidos desde el 1 de enero de 2009.",
+      "views": 16879,
+      "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_Sub-17_de_2026",
+      "thumbnail": null,
+      "summary": "El Mundial Sub-17 de Catar 2026 está en plena fase eliminatoria, lo que explica el interés creciente por su artículo en la Wikipedia en español. Los dieciseisavos de final se jugaron entre el 30 de noviembre y el 1 de diciembre, y los octavos están programados para el 3 y el 4 de diciembre, con 16 selecciones todavía en competencia. El cruce entre México y Argentina, ganado 4-1 por la albiceleste, y la presencia de cuatro equipos sudamericanos en octavos han generado gran atención en medios y redes sociales.",
       "news": [
         {
-          "url": "https://www.eldiariodemadrid.es/politica/irene-montero-deja-politica-institucional-29n-escano-madrid-eurodiputada/20261130121727148366.html",
-          "title": "Irene Montero deja la política institucional tras el 29N: sin escaño por Madrid y con renuncia anunciada al Parlamento Europeo",
-          "source": "El Diario de Madrid",
+          "url": "https://www.eluniversal.com.co/deportes/2026/12/01/el-cuadro-de-los-16-mejores-asi-se-jugaran-los-octavos-de-final-del-mundial-sub-17-en-catar/",
+          "title": "El cuadro de los 16 mejores: así se jugarán los octavos de final del Mundial Sub-17 en Catar",
+          "source": "El Universal",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.365scores.com/es/news/mundial-s17-sorpresas-seleccion-16vos/",
+          "title": "Mundial Sub 17: las sorpresas que dejaron los dieciseisavos en Catar 2026",
+          "source": "365Scores",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.espn.com.ar/futbol/mundial/nota/_/id/17581846/mexico-vs-argentina-16avos-de-final-mundial-sub-17-equipo-fecha-hora-y-tv-en-vivo",
+          "title": "Argentina goleó a México y pasó a octavos de final en el Mundial Sub 17",
+          "source": "ESPN",
           "date": "2026-11-30"
         },
         {
-          "url": "https://www.actualidad.es/politica/2026/11/30/irene-montero-partido-estudios-y-salida-de-la-politica/",
-          "title": "Irene Montero: partido, estudios y salida de la política",
-          "source": "Actualidad.es",
+          "url": "https://www.elfinanciero.com.mx/deportes/2026/11/30/mexico-vs-argentina-en-vivo-resultado-del-partido-de-dieciseisavos-mundial-sub-17-2026/",
+          "title": "Se acaba el sueño mundialista: México Sub-17 pierde con goleada ante Argentina en dieciseisavos",
+          "source": "El Financiero",
           "date": "2026-11-30"
-        },
-        {
-          "url": "https://theobjective.com/gente/2026-11-30/a-irene-montero-se-la-acaba-el-chollo-a-los-38-anos-tras-mas-de-diez-anos-cobrando-dinero-publico-pero-quiza-no-del-todo-puede-recibir-esta-cuantiosa-indemnizacion-tras-su-fracaso/",
-          "title": "A Irene Montero se le acaba el chollo a los 38 años tras más de una década cobrando dinero público",
-          "source": "The Objective",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.infobae.com/espana/2026/11/29/irene-montero-se-queda-sin-escano-y-podemos-firma-la-cronica-de-una-muerte-anunciada-no-tendra-sin-diputados-con-sus-siglas-en-el-congreso/",
-          "title": "Irene Montero se queda sin escaño y Podemos firma la crónica de una muerte anunciada",
-          "source": "Infobae",
-          "date": "2026-11-29"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/elmundoes/status/2127170841813168247",
-          "title": "EL MUNDO informa de que Irene Montero abandona la política institucional tras los resultados del 29N",
+          "url": "https://x.com/fifaworldcup_es/status/2127349419649417617",
+          "title": "Copa Mundial FIFA (@fifaworldcup_es) anuncia los dieciseisavos de final en Catar con el hashtag #U17WC",
           "platform": "X"
         },
         {
-          "url": "https://x.com/rtvenoticias/status/2127169196152828410",
-          "title": "RTVE Noticias: Montero abandona la política institucional y deja su escaño en el Parlamento Europeo",
+          "url": "https://x.com/LaRoja/status/2127409568368009331",
+          "title": "Selección Chilena (@LaRoja) publica la formación de Chile para enfrentar a Marruecos en dieciseisavos",
           "platform": "X"
         },
         {
-          "url": "https://x.com/TheObjective_es/status/2127179106337067293",
-          "title": "THE OBJECTIVE recoge la declaración de Montero sobre el «muy mal resultado» de Podemos",
+          "url": "https://x.com/Futbol__Sudamer/status/2126446495037567130",
+          "title": "Fútbol Sudamericano Oficial publica las llaves de octavos con México y República Dominicana como representantes de Concacaf",
           "platform": "X"
         },
         {
-          "url": "https://x.com/elespanolcom/status/2127168221031591953",
-          "title": "EL ESPAÑOL anuncia con alerta urgente que Montero abandona la política institucional tras no conseguir escaño",
+          "url": "https://x.com/TyCSports/status/2127447374637244733",
+          "title": "TyC Sports comparte el golazo de Tobías Goytía para el 4-1 de Argentina ante México",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-02",
       "search_links": {
-        "x": "https://x.com/search?q=Irene%20Montero&f=live",
-        "news": "https://news.google.com/search?q=Irene%20Montero&hl=es"
+        "x": "https://x.com/search?q=Copa%20Mundial%20de%20F%C3%BAtbol%20Sub-17%20de%202026&f=live",
+        "news": "https://news.google.com/search?q=Copa%20Mundial%20de%20F%C3%BAtbol%20Sub-17%20de%202026&hl=es"
       }
     },
     {
       "rank": 10,
-      "title": "Elecciones generales de España de noviembre de 2019",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de noviembre de 2019</span></span>",
-      "description": "elecciones generales de España",
-      "extract": "El domingo 10 de noviembre de 2019 se celebraron elecciones generales en España. Fueron las decimoquintas elecciones democráticas, y las cuartas con Felipe VI como rey de España.",
-      "views": 27695,
-      "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_noviembre_de_2019",
+      "title": "Warren Buffett",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Warren Buffett</span></span>",
+      "description": "inversionista, emprendedor y empresario estadounidense (1930-2026)",
+      "extract": "Warren Edward Buffett fue un inversor, empresario y magnate financiero estadounidense. Considerado uno de los inversores más grandes del mundo, además de haber sido el mayor accionista, presidente y director ejecutivo de Berkshire Hathaway. En 2008 ocupó el primer puesto en la lista de personas más ricas del mundo elaborada por la revista Forbes, en el 2017 ocupó la tercera posición por detrás de Bill Gates y del fundador de Amazon Jeff Bezos. Su fortuna estimada en abril de 2024 era de 133 000 millones de dólares.",
+      "views": 14057,
+      "url": "https://es.wikipedia.org/wiki/Warren_Buffett",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/November_2019_Spanish_general_election_map.svg/langes-330px-November_2019_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg/330px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 239
+        "height": 440
       },
-      "researched_on": "2026-12-01",
-      "summary": "El artículo aparece entre los más leídos porque el 29 de noviembre de 2026 se celebraron nuevas elecciones generales en España, y los lectores buscan contexto y comparaciones con la convocatoria de noviembre de 2019. Según los resultados provisionales, el PP de Alberto Núñez Feijóo ganó con 132 escaños, por delante del PSOE (116) y de Vox (52), cifra que iguala su mejor resultado, el de noviembre de 2019. PP y Vox suman 184 escaños, por encima de la mayoría absoluta de 176, y la participación superó el 78 %. Varios medios informan de que Pedro Sánchez anunció su dimisión tras la derrota.",
+      "summary": "Warren Buffett murió el 1 de diciembre de 2026 a los 96 años, según anunció Berkshire Hathaway, y ese es el motivo del aumento de consultas a su artículo. La noticia se difundió rápidamente en medios y redes sociales, con homenajes de figuras como Tim Cook, Bill Gates y Barack Obama. Según Bloomberg, su fortuna rondaba los 160.000 millones de dólares, y su muerte llegó poco después de dejar la presidencia de Berkshire en septiembre.",
       "news": [
         {
-          "url": "https://theobjective.com/espana/politica/2026-11-30/resultados-elecciones-generales-espana/directo/",
-          "title": "Así te hemos contado el día después del 29-N: la dimisión de Sánchez y todas las reacciones",
-          "source": "The Objective",
-          "date": "2026-11-30"
+          "url": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/muere-warren-buffett-el-legendario-inversor-y-filantropo-conocido-como-rcna612269",
+          "title": "Murió Warren Buffett a los 96 años",
+          "source": "Telemundo",
+          "date": "2026-12-01"
         },
         {
-          "url": "https://vozpopuli.com/espana/politica/resultado-elecciones-2026-feijoo-gana-vox-sube-a-52-escanos-y-sanchez-reune-hoy-a-su-ejecutiva-tras-perder-el-gobierno.html",
-          "title": "Resultado elecciones 2026: Feijóo gana, Vox sube a 52 escaños y Sánchez reúne hoy a su Ejecutiva tras perder el Gobierno",
-          "source": "Vozpópuli",
-          "date": ""
+          "url": "https://www.infobae.com/estados-unidos/2026/12/01/murio-warren-buffett-uno-de-los-inversores-mas-exitosos-de-la-historia/",
+          "title": "Murió Warren Buffett, uno de los inversores más exitosos de la historia",
+          "source": "Infobae",
+          "date": "2026-12-01"
         },
         {
-          "url": "https://cnnespanol.cnn.com/2026/11/29/espana/live-news/elecciones-en-vivo-sanchez-feijoo-abascal-colau-resultados-orix",
-          "title": "Resumen de noticias de las elecciones generales de España 2026 del 29 de noviembre",
-          "source": "CNN en Español",
-          "date": "2026-11-29"
+          "url": "https://eleconomista.com.ar/internacional/un-arquitecto-paciencia-conquisto-wall-street-n100105",
+          "title": "Murió Warren Buffett a los 96 años: un arquitecto de la paciencia que conquistó Wall Street",
+          "source": "El Economista",
+          "date": "2026-12-01"
         },
         {
-          "url": "https://www.elespanol.com/elecciones/generales/",
-          "title": "Resultados Elecciones Generales España 2026: Encuestas, sondeos, diputados y resultado del 29-N en directo",
-          "source": "El Español",
-          "date": ""
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+          "source": "CNBC",
+          "date": "2026-12-01"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/okdiario/status/2127109572447891895",
-          "title": "Okdiario comparte una selección de los mejores memes de las elecciones generales de 2026",
+          "url": "https://x.com/Forbes/status/2127945190199742577",
+          "title": "Forbes anuncia en X la muerte de Warren Buffett a los 96 años",
           "platform": "X"
         },
         {
-          "url": "https://x.com/informativost5/status/2127117558771769531",
-          "title": "Informativos Telecinco informa en directo de los primeros sondeos que dan la victoria al PP",
+          "url": "https://x.com/FT/status/2127906604414582997",
+          "title": "Financial Times informa en X del fallecimiento del inversor, a los 96 años",
           "platform": "X"
         },
         {
-          "url": "https://x.com/sdpnoticias/status/2127121270680510692",
-          "title": "SDP Noticias difunde el sondeo de Sigma Dos para RTVE que daba mayoría absoluta al PP con Vox",
+          "url": "https://x.com/KobeissiLetter/status/2127901740410478810",
+          "title": "The Kobeissi Letter publica en X que Buffett falleció y lo llama el mayor inversor de todos los tiempos",
           "platform": "X"
         },
         {
-          "url": "https://x.com/EmbSpainUK/status/2127115250424009144",
-          "title": "Embajada de España en Reino Unido remite a la web del Ministerio del Interior para seguir los resultados del 29N",
+          "url": "https://x.com/RT_com/status/2127903209041621025",
+          "title": "RT anuncia en X que Warren Buffett murió a los 96 años",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-02",
       "search_links": {
-        "x": "https://x.com/search?q=Elecciones%20generales%20de%20Espa%C3%B1a%20de%20noviembre%20de%202019&f=live",
-        "news": "https://news.google.com/search?q=Elecciones%20generales%20de%20Espa%C3%B1a%20de%20noviembre%20de%202019&hl=es"
+        "x": "https://x.com/search?q=Warren%20Buffett&f=live",
+        "news": "https://news.google.com/search?q=Warren%20Buffett&hl=es"
       }
     }
   ]
