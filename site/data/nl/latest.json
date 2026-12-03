@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "date": "2026-12-02",
-  "views_date": "2026-12-01",
-  "generated_at": "2026-12-02T13:08:06-08:00",
+  "date": "2026-12-03",
+  "views_date": "2026-12-02",
+  "generated_at": "2026-12-03T04:11:41-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ontvoering van Toos van der Valk</span></span>",
       "description": "misdrijf in 1982",
       "extract": "De ontvoering van Toos van der Valk, de vrouw van Gerrit van der Valk, directeur van het Nederlandse Van der Valk-concern, was een geruchtmakend misdrijf in 1982.",
-      "views": 56381,
+      "views": 52142,
       "url": "https://nl.wikipedia.org/wiki/Ontvoering_van_Toos_van_der_Valk",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Tijdens_haar_verklaring_voor_de_pers%2C_Bestanddeelnr_932-4426.jpg/330px-Tijdens_haar_verklaring_voor_de_pers%2C_Bestanddeelnr_932-4426.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -74,11 +74,79 @@
     },
     {
       "rank": 2,
+      "title": "Warren Buffett",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Warren Buffett</span></span>",
+      "description": "Amerikaans ondernemer en investeerder",
+      "extract": "Warren Edward Buffett was een Amerikaans zakenman en investeerder, die tevens bekendstond om zijn filantropie. Hij was directeur en met een belang van 38% grootaandeelhouder van Berkshire Hathaway. Buffett stond al enkele decennia op de lijst van rijkste mensen ter wereld met in juni 2025 een geschat vermogen van 152 miljard dollar.",
+      "views": 20956,
+      "url": "https://nl.wikipedia.org/wiki/Warren_Buffett",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg/330px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "summary": "Warren Buffett is trending omdat de Amerikaanse belegger op 1 december 2026 op 96-jarige leeftijd is overleden, wat wereldwijd veel belangstelling trok. Berkshire Hathaway meldde dat hij vredig is overleden, en hij had het voorzitterschap in september al aan zijn zoon Howard overgedragen. Reacties van zakenlieden, politici en beroemdheden op X en de discussie over zijn fortuin van ongeveer 160 miljard dollar en zijn belofte om vrijwel alles aan goede doelen te geven, houden de belangstelling hoog.",
+      "news": [
+        {
+          "url": "https://www.srherald.com/buitenland/2026/12/03/beleggingslegende-warren-buffett-96-overleden-bijna-us-160-miljard-aan-vermogen/",
+          "title": "Beleggingslegende Warren Buffett (96) overleden, bijna US$ 160 miljard aan vermogen",
+          "source": "SRHerald",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.washingtonpost.com/business/2026/12/02/what-happens-warren-buffetts-vast-wealth/",
+          "title": "What happens to Warren Buffett's vast wealth?",
+          "source": "The Washington Post",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death",
+          "title": "What happens to Warren Buffett's $160bn fortune after his death?",
+          "source": "Al Jazeera",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/amerikaanse-zakenman-en-investeerder-warren-buffet-96-overlede/",
+          "title": "Amerikaanse beursgoeroe Warren Buffett (96) overleden",
+          "source": "VRT NWS",
+          "date": "2026-12-02"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/KobeissiLetter/status/2127901740410478810",
+          "title": "The Kobeissi Letter announces Buffett's death and pays tribute (Dec 1, 2026)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/nytimes/status/2127908133548790098",
+          "title": "The New York Times breaking news post on Buffett's death (Dec 1, 2026)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/CNBC/status/2127904434046857310",
+          "title": "CNBC post announcing Buffett has died at 96 (Dec 1, 2026)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/SteveForbesCEO/status/2127909213284507804",
+          "title": "Steve Forbes reacts to Buffett's passing (Dec 1, 2026)",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-03",
+      "search_links": {
+        "x": "https://x.com/search?q=Warren%20Buffett&f=live",
+        "news": "https://news.google.com/search?q=Warren%20Buffett&hl=nl"
+      }
+    },
+    {
+      "rank": 3,
       "title": "Michael Caine",
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Caine</span></span>",
       "description": "Brits acteur (1933–2026)",
       "extract": "Sir Michael Caine, geboren als Maurice Joseph Micklewhite, was een Brits filmacteur.",
-      "views": 40809,
+      "views": 20523,
       "url": "https://nl.wikipedia.org/wiki/Michael_Caine",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Michael_Caine_-_Viennale_2012_g_%28cropped%29.jpg/330px-Michael_Caine_-_Viennale_2012_g_%28cropped%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -141,12 +209,12 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "Gerrit van der Valk",
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gerrit van der Valk</span></span>",
       "description": "Nederlands ondernemer (1928–2009)",
       "extract": "Gerardus Antonius (Gerrit) van der Valk was een Nederlandse ondernemer. Hij was jarenlang leider van het familiebedrijf Van der Valk. Hij was getrouwd met Toos van der Valk en had zeven kinderen. Zelf kwam hij uit een gezin met elf kinderen.",
-      "views": 16269,
+      "views": 15527,
       "url": "https://nl.wikipedia.org/wiki/Gerrit_van_der_Valk",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Gerrit_van_der_Valk_%281988%29.jpg/330px-Gerrit_van_der_Valk_%281988%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -204,65 +272,61 @@
       }
     },
     {
-      "rank": 4,
-      "title": "Ward Kerremans",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ward Kerremans</span></span>",
-      "description": "Belgisch acteur",
-      "extract": "Ward Kerremans is een Belgisch acteur.",
-      "views": 13596,
-      "url": "https://nl.wikipedia.org/wiki/Ward_Kerremans",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ward_Kerremans_%282021%29.jpg/330px-Ward_Kerremans_%282021%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 413
-      },
-      "researched_on": "2026-12-01",
-      "summary": "Ward Kerremans trekt de aandacht vooral omdat hij maandag 30 november 2026 debuteerde in de Vlaamse quiz De Slimste Mens ter Wereld en die aflevering won. In de uitzending versloeg hij onder meer Soukaïna Bennani, en hij kwam als partner van Danira Boukhriss Terkessidis, winnares van de jubileumeditie, in de quiz terecht. Hij sprak er ook over hun eerste date, hun plannen om te trouwen en zijn liefde voor KV Mechelen, wat de belangstelling voor zijn pagina waarschijnlijk heeft aangewakkerd.",
+      "rank": 5,
+      "title": "Jean Claude Ledegen",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jean Claude Ledegen</span></span>",
+      "description": "",
+      "extract": "Jean Claude Ledegen was een Belgische man die in de jaren 1987-1990 en in 2000 enkele keren veroordeeld, en ook geïnterneerd werd, voor zedenfeiten, en eenmaal wegens slagen en verwondingen. Een DNA-match eind 2026, na zijn dood, bracht hem bovendien in beeld als hoofdverdachte van een reeks onopgeloste moord- en zware zedenzaken uit de jaren 1990.",
+      "views": 10875,
+      "url": "https://nl.wikipedia.org/wiki/Jean_Claude_Ledegen",
+      "thumbnail": null,
+      "summary": "Jean Claude Ledegen wordt veel gelezen omdat zijn DNA na zijn zelfdoding in juli 2026 gekoppeld werd aan vier onopgeloste zaken uit de jaren 90, waaronder de verdwijning van Kim en Ken Heyrman en de moord op Tania Van Kerkhoven. De koppeling werd op 1 en 2 december 2026 openbaar gemaakt door het Antwerpse parket en de media. Het parket onderzoekt ook een mogelijke link met de moord op Katrien De Cuyper en heeft het publiek om getuigenissen gevraagd, waarop al tientallen tips binnenkwamen.",
       "news": [
         {
-          "url": "https://newsmonkey.be/de-slimste-mens-wie-is-ward-kerremans-en-van-waar-kan-je-hem-kennen/",
-          "title": "'De Slimste Mens': Wie is Ward Kerremans en van waar kan je hem kennen?",
-          "source": "Newsmonkey",
-          "date": "2026-11-30"
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/jean-claude-ledegen/",
+          "title": "Gerechtelijk verleden voor zedenfeiten waar nu nog 4 loodzware cold cases bijkomen: dit weten we over Jean Claude Ledegen (73)",
+          "source": "VRT NWS",
+          "date": "2026-12-02"
         },
         {
-          "url": "https://www.newsminimalist.com/articles/ward-kerremans-wins-de-slimste-mens-debut-reveals-marriage-plans-with-danira-21adda85",
-          "title": "Ward Kerremans wins 'De Slimste Mens' debut, reveals marriage plans with Danira",
-          "source": "NewsMinimalist",
-          "date": "2026-11-30"
+          "url": "https://www.nieuwskoppen.be/2026/12/02/exclusief-dit-is-jean-claude-ledegen-73-de-man-die-vermoedelijk-kim-11-ken-8-en-tania-van-kerkhoven-17-vermoordde/",
+          "title": "EXCLUSIEF. Dit is Jean Claude Ledegen (73), de man die vermoedelijk Kim (11), Ken (8) en Tania Van Kerkhoven (17) vermoordde",
+          "source": "Nieuwskoppen",
+          "date": "2026-12-02"
         },
         {
-          "url": "https://world-today-journal.com/danira-is-de-slimste-thuis-ward-kerremans-bijzonder-open-over-eerste-date-trouwplannen-en-gesneuvelde-tvs-in-de-slimste-mens/",
-          "title": "“Danira Is De Slimste Thuis”: Ward Kerremans Bijzonder Open Over Eerste Date, Trouwplannen En Gesneuvelde Tv’s in ‘De Slimste Mens’",
-          "source": "World Today Journal",
-          "date": "2026-11-30"
+          "url": "https://crime.headliner.nl/item/verdachte-moorden-kim-ken-en-tania-komt-ook-voor-in-onderzoek-naar-vierde-kindermoordzaak-crimesite-20649",
+          "title": "Verdachte moorden Kim, Ken en Tania komt ook voor in onderzoek naar vierde kindermoordzaak",
+          "source": "Crimesite (Headliner)",
+          "date": "2026-12-02"
         },
         {
-          "url": "https://www.redactie24.be/overig/ward-kerremans-verklapt-het-zo-heb-ik-danira-ten-huwelijk-gevraagd-189076",
-          "title": "Ward Kerremans verklapt het: “Zo heb ik Danira ten huwelijk gevraagd”",
-          "source": "Redactie24",
-          "date": "2026-03-13"
+          "url": "https://www.indegazette.be/dna-spoor-brengt-vier-cold-cases-samen-politie-zoekt-informatie-over-overleden-jean-claude-ledegen-uit-borgerhout/",
+          "title": "DNA-spoor brengt vier cold cases samen: politie zoekt informatie over overleden Jean Claude Ledegen uit Borgerhout",
+          "source": "Indegazette",
+          "date": "2026-12-01"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/playsports/status/1955643978361327694",
-          "title": "Play Sports-post met video van Ward Kerremans en Brian Soares Duarte in Manchester (ouder, niet over de quiz)",
+          "url": "https://x.com/rtlinfo/status/2128149488086691977",
+          "title": "RTL Info vraagt op X wie Jean Claude Ledegen was, de vermoedelijke seriemoordenaar uit Verviers, na de cold cases in Antwerpen",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-03",
       "search_links": {
-        "x": "https://x.com/search?q=Ward%20Kerremans&f=live",
-        "news": "https://news.google.com/search?q=Ward%20Kerremans&hl=nl"
+        "x": "https://x.com/search?q=Jean%20Claude%20Ledegen&f=live",
+        "news": "https://news.google.com/search?q=Jean%20Claude%20Ledegen&hl=nl"
       }
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "Joep van den Nieuwenhuijzen",
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joep van den Nieuwenhuijzen</span></span>",
       "description": "Nederlands zakenman",
       "extract": "Josephus Antonius Johannes (Joep) van den Nieuwenhuijzen is een Nederlandse zakenman die in 1982 landelijke bekendheid verwierf door te onderhandelen met de ontvoerders tijdens de ontvoering van Toos van der Valk, zijn schoonmoeder. Hierna maakte hij naam door slechtlopende en failliete bedrijven op te kopen en weer winstgevend te maken.",
-      "views": 11557,
+      "views": 10425,
       "url": "https://nl.wikipedia.org/wiki/Joep_van_den_Nieuwenhuijzen",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Joep_van_den_Nieuwenhuizen_%281982%29.jpg/330px-Joep_van_den_Nieuwenhuizen_%281982%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -320,176 +384,192 @@
       }
     },
     {
-      "rank": 6,
-      "title": "Menno de Boer",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Menno de Boer</span></span>",
-      "description": "Nederlands radio-dj",
-      "extract": "Menno de Boer is een Nederlands mediaproducent en voormalig radio-dj. Hij verwierf landelijke bekendheid doordat hij lange tijd programma's presenteerde op Radio 538.",
-      "views": 8817,
-      "url": "https://nl.wikipedia.org/wiki/Menno_de_Boer",
+      "rank": 7,
+      "title": "Hoax LeBeau",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hoax LeBeau</span></span>",
+      "description": "Nederlands dragqueen, acteur, DJ, stylist, visagist en presentator",
+      "extract": "Joost Gimbel, bekend onder de artiestennaam Hoax LeBeau, is een Nederlandse dragqueen, acteur, DJ, stylist, visagist en presentator. LeBeau is bekend van het BNN/VARA programma De Diva In Mij, waarin zij onzekere vrouwen helpt sterker in hun schoenen te staan. In het programma vormt zij een duo met bekende drag collega's Lady Galore en Drag Race Holland winnares Envy Peru.",
+      "views": 8803,
+      "url": "https://nl.wikipedia.org/wiki/Hoax_LeBeau",
       "thumbnail": null,
-      "researched_on": "2026-12-02",
-      "summary": "Menno de Boer is op 1 december 2026 in het nieuws gekomen omdat de NPO bekendmaakte dat de samenwerking met hem is beëindigd, enkele maanden nadat hij was geschorst na meldingen dat hij een dickpic in een werkgroepsapp zou hebben verstuurd. De Boer was contentmanager Nieuwe Generaties bij de NPO en eerder zendermanager van 3FM, en hij werd landelijk bekend als presentator op Radio 538. Het onderzoek van een extern bureau is afgerond, maar de uitkomsten worden niet openbaar gemaakt, en zijn werkzaamheden worden tijdelijk intern opgevangen.",
+      "summary": "Hoax LeBeau is deelnemer aan De Grote Top 2000 Quiz op NPO 1, waar zij op woensdag 2 december 2026 tegen Hanna Bervoets en Marwan Magroun speelt. De quiz loopt van 30 november tot en met 25 december op werkdagen om 21.30 uur en is dit jaar vernieuwd, met Merel Westrik en Leo Blokhuis als presentatoren en individuele deelname in plaats van teams. Daarnaast is Hoax LeBeau bekend van het BNNVARA-programma De Diva in Mij en als dj bij Club NYX, wat de belangstelling voor het artikel mogelijk verder verklaart.",
       "news": [
         {
-          "url": "https://nos.nl/artikel/2641821-npo-manager-menno-de-boer-weg-bij-npo-na-versturen-dickpic-in-werk-groepsapp",
-          "title": "NPO-manager Menno de Boer weg bij NPO na versturen dickpic in werk-groepsapp",
-          "source": "NOS",
+          "url": "https://www.ziggo.nl/entertainment/series/top-2000/top-2000-quiz/deelnemers",
+          "title": "De Grote Top 2000 Quiz: deelnemers 2026 (aflevering 3, Hoax LeBeau)",
+          "source": "Ziggo",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://ntr.nl/Top-2000/80/detail/De-Grote-Top-2000-quiz/VPWON_1374453",
+          "title": "De grote Top 2000 quiz: Hanna Bervoets, Hoax LeBeau en Marwan Magroun (woensdag 2 december 2026)",
+          "source": "NTR",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.tvgids.nl/nieuws/gemist/de-tv-van-gisteren-nieuwe-opzet-de-grote-top-2000-quiz-houdt-kijkers-bezig",
+          "title": "De TV van gisteren: Nieuwe opzet De Grote Top 2000 Quiz houdt kijkers bezig",
+          "source": "TVgids.nl",
           "date": "2026-12-01"
         },
         {
-          "url": "https://nieuws.nl/algemeen/menno-de-boer-weg-bij-npo-na-ophef-over-dickpic-fM94Uw",
-          "title": "Menno de Boer weg bij NPO na ophef over dickpic",
-          "source": "nieuws.nl (ANP)",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://radiowereld.nl/medianieuws/2026/12/menno-de-boer-alsnog-weg-bij-de-npo-na-versturen-dickpic/",
-          "title": "Menno de Boer alsnog weg bij de NPO na versturen dickpic",
-          "source": "RadioWereld",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.villamedia.nl/artikel/contentmanager-menno-de-boer-weg-bij-npo-na-berichtgeving-over-dickpic",
-          "title": "Contentmanager Menno de Boer weg bij NPO na berichtgeving over dickpic",
-          "source": "Villamedia",
-          "date": "2026-12-01"
+          "url": "https://www.veronicasuperguide.nl/muziekprogrammas/de-grote-top-2000-quiz-npo1~4023113",
+          "title": "Verhuizing én nieuwe opzet: Alles over De Grote Top 2000 Quiz",
+          "source": "Veronica Superguide",
+          "date": "2026-11-30"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/NUnl/status/2127795291986289076",
-          "title": "NU.nl deelt het bericht over het vertrek van De Boer bij de NPO na de ophef over de dickpic; een reactie van journalist The Brinkster bekritiseert de framing",
+          "url": "https://x.com/bnr/status/1221850514427711489",
+          "title": "Oud bericht (2020) van BNR Nieuwsradio over Joost Gimbel, alias Hoax LeBeau, als gast over het financiële kant van het dragqueen-bestaan; geen recent bericht over de quiz gevonden",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Top2000agogoNTR/status/1068224046972710912",
+          "title": "Post van Top 2000 a Gogo (NTR) uit 2018 over de start van de Top 2000 Quiz; oud, niet over Hoax LeBeau",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Top2000agogoNTR/status/1854966101509390584",
+          "title": "Post van Top 2000 a Gogo (NTR) uit 2024 over een live quiz; oud, niet over Hoax LeBeau",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-03",
       "search_links": {
-        "x": "https://x.com/search?q=Menno%20de%20Boer&f=live",
-        "news": "https://news.google.com/search?q=Menno%20de%20Boer&hl=nl"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Rob Trip",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rob Trip</span></span>",
-      "description": "Nederlands televisiepresentator",
-      "extract": "Rob Trip is een Nederlands radio- en televisiepresentator.",
-      "views": 7870,
-      "url": "https://nl.wikipedia.org/wiki/Rob_Trip",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Rob_Trip.jpg/330px-Rob_Trip.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 265
-      },
-      "researched_on": "2026-12-02",
-      "summary": "Rob Trip staat in de belangstelling omdat de NOS op 1 december bekendmaakte dat de nieuwslezer met pensioen gaat. Op 9 december presenteert hij voor het laatst het radioprogramma Met het Oog op Morgen, en op 18 december volgt zijn laatste uitzending van het NOS Journaal van 20.00 uur. Hij presenteerde dat journaal sinds januari 2010 en deelt met Joop van Zijl het record als langst zittende presentator van het programma. Trip zegt zelf blij te zijn dat hij gezond met pensioen kan.",
-      "news": [
-        {
-          "url": "https://actueel365.nl/rob-trip-met-pensioen-laatste-nos-journaal-18-december",
-          "title": "Rob Trip gaat met pensioen: laatste NOS Journaal op 18 december",
-          "source": "Actueel365",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://radiowereld.nl/medianieuws/2026/12/rob-trip-neemt-na-35-jaar-afscheid-van-de-nos/",
-          "title": "Rob Trip neemt na 35 jaar afscheid van de NOS en gaat met pensioen",
-          "source": "Radiowereld",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://nos.nl/artikel/2641791-nos-journaal-van-20-uur-neemt-afscheid-van-rob-trip-presentator-gaat-met-pensioen",
-          "title": "NOS Journaal van 20 uur neemt afscheid van Rob Trip: presentator gaat met pensioen",
-          "source": "NOS",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.villamedia.nl/artikel/rob-trip-gaat-met-pensioen-en-presenteert-zijn-laatste-nos-journaal",
-          "title": "Rob Trip gaat met pensioen en presenteert zijn laatste NOS Journaal",
-          "source": "Villamedia",
-          "date": "2026-12-01"
-        }
-      ],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Rob%20Trip&f=live",
-        "news": "https://news.google.com/search?q=Rob%20Trip&hl=nl"
+        "x": "https://x.com/search?q=Hoax%20LeBeau&f=live",
+        "news": "https://news.google.com/search?q=Hoax%20LeBeau&hl=nl"
       }
     },
     {
       "rank": 8,
-      "title": "Peter Aerts",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Peter Aerts</span></span>",
-      "description": "Nederlands kickbokser",
-      "extract": "Peter Aerts is een Nederlands kickbokser die het K-1 World Grand Prix-toernooi in Japan drie keer heeft gewonnen. Ook in 2006, 2008 en 2010 bereikte hij de finale.",
-      "views": 7616,
-      "url": "https://nl.wikipedia.org/wiki/Peter_Aerts",
+      "title": "Ward Kerremans",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ward Kerremans</span></span>",
+      "description": "Belgisch acteur",
+      "extract": "Ward Kerremans is een Belgisch acteur.",
+      "views": 8552,
+      "url": "https://nl.wikipedia.org/wiki/Ward_Kerremans",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Peter-Aerts.jpg/330px-Peter-Aerts.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ward_Kerremans_%282021%29.jpg/330px-Ward_Kerremans_%282021%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 248
+        "height": 413
       },
-      "researched_on": "2026-12-02",
-      "summary": "Peter Aerts trends omdat de voormalige kickbokser op 1 december 2026 te gast was bij het talkprogramma Vandaag Inside, waar hij over zijn carrière en zijn jaren in Japan vertelde. In dezelfde uitzending gaf hij zijn mening over bokser Gradus Kraus, en op 2 december verscheen een terugblik op zijn optreden in de rubriek In de Wandelgangen. Daarnaast liep eerder dit jaar een publieke uitdaging aan GLORY-kampioen Mory Kromah, al is er nog geen datum voor een mogelijk gevecht bekendgemaakt.",
+      "researched_on": "2026-12-01",
+      "summary": "Ward Kerremans trekt de aandacht vooral omdat hij maandag 30 november 2026 debuteerde in de Vlaamse quiz De Slimste Mens ter Wereld en die aflevering won. In de uitzending versloeg hij onder meer Soukaïna Bennani, en hij kwam als partner van Danira Boukhriss Terkessidis, winnares van de jubileumeditie, in de quiz terecht. Hij sprak er ook over hun eerste date, hun plannen om te trouwen en zijn liefde voor KV Mechelen, wat de belangstelling voor zijn pagina waarschijnlijk heeft aangewakkerd.",
       "news": [
         {
-          "url": "https://www.vandaaginside.nl/interviews/in-de-wandelgangen/artikelen/wilfred-genee-speelt-met-vuur-en-geeft-kickbokslegende-peter-aerts-een-duw",
-          "title": "Wilfred Genee speelt met vuur en geeft kickbokslegende Peter Aerts een duw",
-          "source": "Vandaag Inside",
-          "date": "2026-12-02"
+          "url": "https://newsmonkey.be/de-slimste-mens-wie-is-ward-kerremans-en-van-waar-kan-je-hem-kennen/",
+          "title": "'De Slimste Mens': Wie is Ward Kerremans en van waar kan je hem kennen?",
+          "source": "Newsmonkey",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.kijk.nl/programmas/vandaag-inside/lacUGsSpFyzxIp",
-          "title": "Kickbokslegende Peter Aerts heeft er zin in en steelt de show bij Vandaag Inside!",
-          "source": "Kijk",
-          "date": "2026-12-01"
+          "url": "https://www.newsminimalist.com/articles/ward-kerremans-wins-de-slimste-mens-debut-reveals-marriage-plans-with-danira-21adda85",
+          "title": "Ward Kerremans wins 'De Slimste Mens' debut, reveals marriage plans with Danira",
+          "source": "NewsMinimalist",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://amsterdamlokaal.nl/peter-aerts-daagt-glory-kampioen-kromah-uit-amsterdamse-gymwereld-volgt/",
-          "title": "Peter Aerts daagt GLORY-kampioen Kromah uit",
-          "source": "Amsterdam Lokaal",
-          "date": ""
+          "url": "https://world-today-journal.com/danira-is-de-slimste-thuis-ward-kerremans-bijzonder-open-over-eerste-date-trouwplannen-en-gesneuvelde-tvs-in-de-slimste-mens/",
+          "title": "“Danira Is De Slimste Thuis”: Ward Kerremans Bijzonder Open Over Eerste Date, Trouwplannen En Gesneuvelde Tv’s in ‘De Slimste Mens’",
+          "source": "World Today Journal",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.vechtsportinfo.nl/mory-kromah",
-          "title": "Opvolger Rico Verhoeven, Kromah slaat handen ineen met legende Aerts",
-          "source": "Vechtsportinfo",
-          "date": ""
+          "url": "https://www.redactie24.be/overig/ward-kerremans-verklapt-het-zo-heb-ik-danira-ten-huwelijk-gevraagd-189076",
+          "title": "Ward Kerremans verklapt het: “Zo heb ik Danira ten huwelijk gevraagd”",
+          "source": "Redactie24",
+          "date": "2026-03-13"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/PeterAertsK1/status/1694826542335942923",
-          "title": "Officiële account van Aerts over de herdenking van zijn broer Andy Hug (2023, ouder bericht)",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/PeterAertsK1/status/1651149429632802816",
-          "title": "Officiële account van Aerts over zijn deelname aan Breaking Down (2023, ouder bericht)",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/PeterAertsK1/status/1703683375100256579",
-          "title": "Officiële account van Aerts met een video over Europese vechters bij het Meiji-schrijn (2023, ouder bericht)",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/GLORY_WS/status/1881810341203701895",
-          "title": "GLORY-thread met compilatie van Aerts' beste head-kick-knockouts (januari 2025, ouder bericht)",
+          "url": "https://x.com/playsports/status/1955643978361327694",
+          "title": "Play Sports-post met video van Ward Kerremans en Brian Soares Duarte in Manchester (ouder, niet over de quiz)",
           "platform": "X"
         }
       ],
       "search_links": {
-        "x": "https://x.com/search?q=Peter%20Aerts&f=live",
-        "news": "https://news.google.com/search?q=Peter%20Aerts&hl=nl"
+        "x": "https://x.com/search?q=Ward%20Kerremans&f=live",
+        "news": "https://news.google.com/search?q=Ward%20Kerremans&hl=nl"
       }
     },
     {
       "rank": 9,
+      "title": "Pommelien Thijs",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pommelien Thijs</span></span>",
+      "description": "Belgisch actrice, presentatrice en zangeres",
+      "extract": "Pommelien Thijs is een Belgische actrice en zangeres. Ze werd bekend als actrice, met hoofdrollen in de Ketnet-serie #LikeMe en de VRT-Netflixserie Knokke Off. Naast haar carrière als actrice, is ze ook actief als zangeres en staat ze bekend om haar publieke verschijningen in zelf ontworpen, vaak geüpcyclede, kledij. Met haar nummer Erop of Eronder en Atlas won ze de VRT Zomerhit, en met Atlas stond ze 22 weken op 1 in de Ultratop 50: de langste nummer 1 hit ooit in Vlaanderen.",
+      "views": 6059,
+      "url": "https://nl.wikipedia.org/wiki/Pommelien_Thijs",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Pommelien_Thijs_%282025%29_C.png/330px-Pommelien_Thijs_%282025%29_C.png?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 566
+      },
+      "summary": "Pommelien Thijs trekt op 2 december 2026 aandacht doordat Spotify Wrapped 2026 haar album Gedoe als het best beluisterde album van België noemt. Het album verscheen in oktober 2025, en de single Atlas droeg in 2026 verder bij aan haar populariteit. Op 4 december verschijnt de luxe versie Wachten op Gedoe met zes nieuwe nummers, waaronder de single Onomatopee.",
+      "news": [
+        {
+          "url": "https://vrt.be/vrtnws/nl/2026/12/02/spotify-wrapped-2026",
+          "title": "Bad Bunny, Pommelien Thijs en oude hit van Justin Bieber: dit heb jij dit jaar beluisterd op Spotify",
+          "source": "VRT NWS",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.rtv.be/cultuur/spotify-wrapped-gedoe-meest-beluisterde-album-belgie-2026",
+          "title": "Spotify Wrapet: \"Gedoe\" is meest beluisterde album in België in 2026",
+          "source": "RTV",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://p-magazine.com/nl/articles/spotify-wrapped-legt-belgische-muzieksmaak-bloot-pommelien-thijs-troeft-bad-bunny-af",
+          "title": "Spotify Wrapped legt Belgische muzieksmaak bloot: Pommelien Thijs troeft Bad Bunny af",
+          "source": "P-magazine",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.belgiummusicagenda.com/post/new-music-friday-3-december-2026",
+          "title": "New Music Friday: Pommelien Thijs, Axelle Red, Anna Winkin, Glam and more",
+          "source": "Belgium Music Agenda",
+          "date": "2026-12-03"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/vrtnws/status/2072996540801560959",
+          "title": "VRT NWS-post: Pommelien Thijs als special guest bij Mumford & Sons, zingt Atlas (juli 2026)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/RTBFinfo/status/2019155511279489205",
+          "title": "RTBF info-post: Pommelien Thijs wint de Mia's-prijs voor beste Nederlandstalige artiest",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/AFASLive/status/1906587841305432324",
+          "title": "AFAS Live-post: aankondiging van Pommelien Thijs' concert in AFAS Live op 27 februari 2026",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/TVVisie/status/1961539944494583957",
+          "title": "TVVisie-post: Pommelien Thijs trekt 25.000 fans naar het Q-Beach House in Oostende (augustus 2025)",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-03",
+      "search_links": {
+        "x": "https://x.com/search?q=Pommelien%20Thijs&f=live",
+        "news": "https://news.google.com/search?q=Pommelien%20Thijs&hl=nl"
+      }
+    },
+    {
+      "rank": 10,
       "title": "Van der Valk (bedrijf)",
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Van der Valk (bedrijf)</span></span>",
       "description": "Nederlandse horecaonderneming",
       "extract": "Van der Valk Hotels & Restaurants is een Nederlandse hotelketen en horecagroep en is naar aantal vestigingen de grootste hotelketen van Nederland.",
-      "views": 6421,
+      "views": 5980,
       "url": "https://nl.wikipedia.org/wiki/Van_der_Valk_(bedrijf)",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Van_der_Valk_vlag.JPG/330px-Van_der_Valk_vlag.JPG?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -544,74 +624,6 @@
       "search_links": {
         "x": "https://x.com/search?q=Van%20der%20Valk%20%28bedrijf%29&f=live",
         "news": "https://news.google.com/search?q=Van%20der%20Valk%20%28bedrijf%29&hl=nl"
-      }
-    },
-    {
-      "rank": 10,
-      "title": "Goedele Liekens",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Goedele Liekens</span></span>",
-      "description": "Belgisch presentatrice",
-      "extract": "Goedele Maria Gertrude Liekens is een Belgische psycholoog en seksuoloog. De voormalige Miss België en goodwillambassadeur voor de VN is daarnaast bekend geworden door haar optreden in televisieprogramma's, waarin ze aanvankelijk seksuologische onderwerpen besprak. Later presenteerde ze ook talkshows en debatprogramma's over maatschappelijke onderwerpen. Ze is ook parlementslid voor het liberale Anders, voorheen Open Vld.",
-      "views": 6397,
-      "url": "https://nl.wikipedia.org/wiki/Goedele_Liekens",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Goedele_liekens_675.jpg/330px-Goedele_liekens_675.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 496
-      },
-      "researched_on": "2026-12-02",
-      "summary": "Goedele Liekens trekt belangstelling omdat ze op dinsdag 1 december 2026 te gast was in het VRT-programma Het huis bij Eric Goens, waarin ze openhartig sprak over huidkanker, verlegenheid en haar moeder. Ze vertelde dat de periode na haar kankerbehandeling voor haar zwaarder was dan de behandeling zelf, en dat ze soms nog vreest dat haar lichaam blijvend beschadigd is. Eerder, eind oktober, kwam ze in Vandaag Inside naar buiten met het verhaal dat haar ex-partner haar zeker twaalf keer bedroog.",
-      "news": [
-        {
-          "url": "https://tvvisie.be/inhoud/belgie/goedele-liekens-in-het-huis-mijn-farse-teut-is-een-scherm-om-mijn-verlegenheid-te-verstoppen_143702/",
-          "title": "Goedele Liekens in 'Het Huis': 'Mijn farse teut is een scherm om mijn verlegenheid te verstoppen'",
-          "source": "TVVisie",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.belg.be/artikel/goedele-liekens-het-huis-eric-goens-vrt~83895",
-          "title": "Goedele Liekens in Het huis over verlegenheid en huidkanker",
-          "source": "Belg.be",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.vrt.be/vrtnws/nl/2026/11/09/goedele-liekens-het-huis/",
-          "title": "'Ik denk nu soms nog dat mijn lijf voorgoed kapot is': Goedele Liekens in 'Het huis' openhartig over leven na kanker",
-          "source": "VRT NWS",
-          "date": "2026-11-09"
-        },
-        {
-          "url": "https://www.tvgids.nl/nieuws/gemist/goedele-liekens-ex-partner-vreemdgaan-vandaag-inside",
-          "title": "Goedele Liekens vertelt in Vandaag Inside over ex-partner die zeker twaalf keer vreemdging",
-          "source": "TVgids.nl",
-          "date": "2026-10-30"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/RTLBoulevard/status/1955917562484551842",
-          "title": "RTL Boulevard post over Liekens die het leven na huidkanker viert ('Voel me jonger dan ik ben')",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/goedeleliekens/status/1926969788779086279",
-          "title": "Liekens' eigen post van mei 2025 met dank aan WPL en Fortune Magazine",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/dirtyh44/status/2021128287930478666",
-          "title": "Kritische post van februari 2026 over een studio-optreden van Liekens, met verwijzing naar de Stevaert-zaak",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/goedeleliekens/status/808821484064014336",
-          "title": "Liekens' oudere post met #MyBodyisMine over lichamelijke autonomie (2016)",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Goedele%20Liekens&f=live",
-        "news": "https://news.google.com/search?q=Goedele%20Liekens&hl=nl"
       }
     }
   ]

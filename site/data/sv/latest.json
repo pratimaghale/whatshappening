@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "date": "2026-12-02",
-  "views_date": "2026-12-01",
-  "generated_at": "2026-12-02T13:08:00-08:00",
+  "date": "2026-12-03",
+  "views_date": "2026-12-02",
+  "generated_at": "2026-12-03T04:10:22-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Caine</span></span>",
       "description": "brittisk skådespelare (1933—2026)",
       "extract": "Michael Caine, CBE, ursprungligen Maurice Joseph Micklewhite, född 14 mars 1933 i Southwark i London, död 1 december 2026 i London, var en brittisk skådespelare. Caine medverkade i filmer som Zulu (1964), Fallet Ipcress (1965), Fallet Alfie (1966), Slaget om England (1969), Ta fast Carter! (1971), Mannen som ville bli kung (1975), En bro för mycket (1977) och Hannah och hennes systrar (1986).",
-      "views": 32987,
+      "views": 14875,
       "url": "https://sv.wikipedia.org/wiki/Michael_Caine",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped%29_%282%29.tif/lossy-page1-330px-Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped%29_%282%29.tif.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -74,11 +74,79 @@
     },
     {
       "rank": 2,
+      "title": "Warren Buffett",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Warren Buffett</span></span>",
+      "description": "amerikansk investerare och affärsman",
+      "extract": "Warren Edward Buffett, född 30 augusti 1930 i Omaha, Nebraska, död 1 december 2026 i Omaha, var en amerikansk investerare och affärsman. \nHan var av många ansedd som den bästa investeraren någonsin. \nHan byggde upp en förmögenhet på omkring 100,3 miljarder dollar, främst via Berkshire Hathaway som han ägde 32,4 procent av. Tidskriften Forbes rankade Buffett som den rikaste personen i världen 2008.",
+      "views": 14120,
+      "url": "https://sv.wikipedia.org/wiki/Warren_Buffett",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg/330px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "summary": "Warren Buffett, en av världens mest kända investerare, dog den 1 december 2026 i en ålder av 96 år, vilket är den troliga anledningen till att artikeln läses så mycket. Berkshire Hathaway meddelade dödsfallet och uppgav att han dog fredligt. Han hade lämnat posten som styrelseordförande i september 2026, och efter dödsbudet har finansvärlden, politiker och kända personer hyllat honom.",
+      "news": [
+        {
+          "url": "https://placera.se/nyheter/sa-slog-warren-buffett-borsen-i-60-ar-2026-12-02",
+          "title": "Så slog Warren Buffett börsen i 60 år",
+          "source": "Placera",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://yle.fi/a/7-10109722",
+          "title": "Legendariska mångmiljardären Warren Buffett död",
+          "source": "Yle",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.finansavisen.no/samfunn/2026/12/02/8400121/warren-buffett-er-dod",
+          "title": "Warren Buffett er død",
+          "source": "Finansavisen",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.wlky.com/article/warren-buffett-bi-dies-at-96/74581698",
+          "title": "Warren Buffett, businessman and billionaire philanthropist known as the 'Oracle of Omaha,' dies at 96",
+          "source": "WLKY",
+          "date": "2026-12-02"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/FoxNews/status/2127904186196980027",
+          "title": "Fox News meddelar på X att investeraren Warren Buffett har avlidit, 96 år gammal",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/spectatorindex/status/2127903588487991553",
+          "title": "The Spectator Index meddelar på X att Warren Buffett har avlidit, 96 år gammal",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/KobeissiLetter/status/2127901740410478810",
+          "title": "The Kobeissi Letter meddelar på X att Warren Buffett har avlidit, 96 år gammal",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/globalnews/status/2127910624755900610",
+          "title": "Globalnews.ca meddelar på X att Warren Buffett har avlidit, 96 år gammal",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-03",
+      "search_links": {
+        "x": "https://x.com/search?q=Warren%20Buffett&f=live",
+        "news": "https://news.google.com/search?q=Warren%20Buffett&hl=sv"
+      }
+    },
+    {
+      "rank": 3,
       "title": "Den ofrivillige tomten",
       "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Den ofrivillige tomten</span></span>",
       "description": "Sveriges Televisions julkalender 2026",
       "extract": "Den ofrivillige tomten är Sveriges Televisions julkalender 2026. Mikael Syrén står för seriens regi efter ett manus av Tord Danielsson. Hampus Nessvold ligger bakom idén till berättelsen. Julkalendern hade premiär den 1 december 2026 och pågår till julafton.",
-      "views": 7983,
+      "views": 7627,
       "url": "https://sv.wikipedia.org/wiki/Den_ofrivillige_tomten",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/F%C3%B6rhandsvisning_av_Den_ofrivillige_tomten_p%C3%A5_Sk%C3%A4risbiografen_08.jpg/330px-F%C3%B6rhandsvisning_av_Den_ofrivillige_tomten_p%C3%A5_Sk%C3%A4risbiografen_08.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -120,12 +188,12 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "Maria Malmer Stenergard",
       "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Maria Malmer Stenergard</span></span>",
       "description": "Sveriges utrikesminister 2024–",
       "extract": "Eva Maria Louise Malmer Stenergard, född Malmer 23 mars 1981 i Kristianstad, är en svensk jurist och politiker (moderat). Sedan 10 september 2024 är hon Sveriges utrikesminister och chef för Utrikesdepartementet i regeringen Kristersson I. Innan dess var hon från 18 oktober 2022 Sveriges migrationsminister och statsråd i Justitiedepartementet i samma regering.",
-      "views": 7293,
+      "views": 6981,
       "url": "https://sv.wikipedia.org/wiki/Maria_Malmer_Stenergard",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Maria_Malmer_Stenergard_2025_%28cropped%29.jpg/330px-Maria_Malmer_Stenergard_2025_%28cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -167,12 +235,153 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "title": "Carl Bernadotte",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Carl Bernadotte</span></span>",
+      "description": "prins av Sverige och hertig av Östergötland, inblandad i Husebyaffären",
+      "extract": "Carl Gustaf Oscar Fredrik Christian Bernadotte, född 10 januari 1911 i Stockholm, död 27 juni 2003 i Benalmádena i Spanien, var fram till 1937 prins av Sverige och hertig av Östergötland. Han var bror till drottning Astrid av Belgien och kronprinsessan Märtha av Norge.",
+      "views": 5274,
+      "url": "https://sv.wikipedia.org/wiki/Carl_Bernadotte",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Prinz-Carl-Bernadotte-%28von-Schweden%29.jpg/330px-Prinz-Carl-Bernadotte-%28von-Schweden%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 512
+      },
+      "summary": "Artikeln lästes mycket troligen för att SVT1 visade dokumentären Skandalen på Huseby onsdagen den 2 december 2026 klockan 20.00, en repris av en film från 2021 där prins Carl Bernadotte är en av huvudpersonerna. Dokumentären handlar om godsägaren Florence Stephens och Husebyaffären, en rättsskandal på 1950- och 60-talen. Bernadotte åtalades för grovt ocker men frikändes trots att han erkänt oegentligheter, och affären bidrog till att han flyttade till Spanien. Inga X-inlägg om dokumentären kunde hittas i sökningarna.",
+      "news": [
+        {
+          "url": "https://hurbra.se/skandalen-pa-huseby/",
+          "title": "Skandalen på Huseby i SVT – historien bakom dokumentären",
+          "source": "Hurbra",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.sverigesradio.se/avsnitt/skandalen-pa-huseby",
+          "title": "Skandalen på Huseby (P1 Dokumentär)",
+          "source": "Sveriges Radio",
+          "date": "2024-06-21"
+        },
+        {
+          "url": "https://www.svt.se/nyheter/lokalt/smaland/ny-dokumentar-om-husebyskandalen-visas-pa-svt",
+          "title": "”Husebyskandalen” skildras i ny dokumentär",
+          "source": "SVT Nyheter",
+          "date": "2021-12-16"
+        },
+        {
+          "url": "https://www.st.nu/artikel/bok-husebyaffaren-daliga-radgivare-lurade-arvtagerskan-och-la-beslag-pa-en-formogenhet",
+          "title": "Bok: Husebyaffären - dåliga rådgivare lurade arvtagerskan och la beslag på en förmögenhet",
+          "source": "Sveriges Tidningar för Nationalsocialister",
+          "date": ""
+        }
+      ],
+      "discourse": [],
+      "researched_on": "2026-12-03",
+      "search_links": {
+        "x": "https://x.com/search?q=Carl%20Bernadotte&f=live",
+        "news": "https://news.google.com/search?q=Carl%20Bernadotte&hl=sv"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Plura Jonsson",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Plura Jonsson</span></span>",
+      "description": "svensk sångare, låtskrivare, gitarrist och författare",
+      "extract": "Per Malte Lennart \"Plura\" Jonsson, född 10 augusti 1951 i Norrköpings Sankt Olai församling, Östergötlands län, är en svensk låtskrivare, sångare, gitarrist och författare. Han var med och grundade bandet Eldkvarn och har varit programledare i TV.",
+      "views": 5021,
+      "url": "https://sv.wikipedia.org/wiki/Plura_Jonsson",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Plura_Jonsson_2011.jpg/330px-Plura_Jonsson_2011.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 289
+      },
+      "summary": "Plura Jonsson är i blickfånget eftersom han på onsdagen den 2 december 2026 meddelade att han lägger ner sin artistkarriär efter en diagnos av den obotliga sjukdomen PSP, en ovanlig form av parkinsonism. Enligt hans presskontakt är sjukdomen långt framskriden, och han tänker inte ge några intervjuer eftersom han och familjen vill ha avskildhet. Beskedet har spridits brett i svensk media och bland kollegor, eftersom han är en av frontfigurerna bakom Eldkvarn och även känd som tv-profil genom Pluras kök.",
+      "news": [
+        {
+          "url": "https://www.sverigesradio.se/artikel/plura-avslutar-sin-karriar-efter-att-ha-drabbats-av-parkinson",
+          "title": "Plura avslutar sin karriär efter att ha drabbats av Parkinson",
+          "source": "Sveriges Radio",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.gp.se/kultur/plura-jonsson-avslutar-karriaren-har-parkinson.96fc23db-760e-58fa-a3f8-763bb2623792",
+          "title": "Plura Jonsson avslutar karriären – har Parkinsons sjukdom",
+          "source": "GP",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://nu.se/pluras-sorgliga-besked-drabbad-av-obotlig-sjukdom/",
+          "title": "Pluras sorgliga besked – drabbad av obotlig sjukdom",
+          "source": "Nu",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.bt.se/kultur/det-finns-bara-en-sak-att-saga-tack-plura",
+          "title": "Det finns bara en sak att säga: Tack, Plura!",
+          "source": "BT",
+          "date": "2026-12-02"
+        }
+      ],
+      "discourse": [],
+      "researched_on": "2026-12-03",
+      "search_links": {
+        "x": "https://x.com/search?q=Plura%20Jonsson&f=live",
+        "news": "https://news.google.com/search?q=Plura%20Jonsson&hl=sv"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Asta Kamma August",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asta Kamma August</span></span>",
+      "description": "svensk skådespelare",
+      "extract": "Asta Kamma August, född 5 november 1991 i Danderyd, är en svensk-dansk skådespelare.",
+      "views": 4809,
+      "url": "https://sv.wikipedia.org/wiki/Asta_Kamma_August",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Asta_Kamma_August_in_2023.jpg/330px-Asta_Kamma_August_in_2023.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 392
+      },
+      "summary": "Asta Kamma August uppmärksammas just nu i samband med den svenska premiären av den danska filmen Dubbelfel, där hon spelar en av tre mammor i huvudrollerna. Recensioner och förhandstips publicerades i början av december 2026, och Cineville anger visning från den 4 december. Tidigare i höst fick hon Silver Shell för bästa huvudroll vid filmfestivalen i San Sebastián för Markens grøde.",
+      "news": [
+        {
+          "url": "https://www.unt.se/kultur/recension/artikel/medelklassens-fasad-ramnar-nar-pojkstreck-sparar-ur/lyxnxe6r",
+          "title": "Medelklassens fasad rämnar när pojkstreck spårar ur",
+          "source": "UNT",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://swedenherald.com/article/this-weeks-movies-and-series-jonssonligan-is-back",
+          "title": "This week's movies and series - Jönssonligan is back",
+          "source": "Sweden Herald",
+          "date": ""
+        },
+        {
+          "url": "https://kulturbloggen.com/?p=212373",
+          "title": "Filmrecension: Dubbelfel – en väckarklocka för viktiga frågor",
+          "source": "Kulturbloggen",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.mynewsdesk.com/svenska-filminstitutet/pressreleases/silver-shells-to-amanda-kernell-and-asta-kamma-august-3469380",
+          "title": "Silver Shells to Amanda Kernell and Asta Kamma August",
+          "source": "Svenska Filminstitutet",
+          "date": "2026-09-26"
+        }
+      ],
+      "discourse": [],
+      "researched_on": "2026-12-03",
+      "search_links": {
+        "x": "https://x.com/search?q=Asta%20Kamma%20August&f=live",
+        "news": "https://news.google.com/search?q=Asta%20Kamma%20August&hl=sv"
+      }
+    },
+    {
+      "rank": 8,
       "title": "Julkalendern i Sveriges Television",
       "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Julkalendern i Sveriges Television</span></span>",
       "description": "årligen, inför jul, återkommande TV-serie för barn i SVT",
       "extract": "Julkalendern i Sveriges Television, fram till 1971 Adventskalendern, är en, inför jul, årligen återkommande TV-serie i SVT. Det har kommit en ny serie varje år sedan 1960 och varje år utkommer en papperskalender i anknytning till årets serie.",
-      "views": 6648,
+      "views": 4589,
       "url": "https://sv.wikipedia.org/wiki/Julkalendern_i_Sveriges_Television",
       "thumbnail": null,
       "researched_on": "2026-12-02",
@@ -210,334 +419,118 @@
       }
     },
     {
-      "rank": 5,
-      "title": "Musikhjälpen",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Musikhjälpen</span></span>",
-      "description": "svenskt radio- och TV-program med syfte att samla in pengar till välgörande ändamål",
-      "extract": "Musikhjälpen, även förkortat MH, är ett svenskt radio- och TV-program med syfte att engagera lyssnare och tittare till att samla in pengar till välgörande ändamål, samt uppmärksamma olika världsproblem.",
-      "views": 4488,
-      "url": "https://sv.wikipedia.org/wiki/Musikhj%C3%A4lpen",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Musikhj%C3%A4lpen_2022_logotype.png/330px-Musikhj%C3%A4lpen_2022_logotype.png?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 213
-      },
-      "researched_on": "2026-12-01",
-      "summary": "Musikhjälpen är i gång just nu: den 144 timmar långa insamlingssändningen från Linköping startade den 30 november 2026 och pågår till den 6 december, vilket förklarar det ökade intresset för artikeln. Programledarna Hampus Hedström, Assia Dahir och Farah Abadi låstes in i glasburen på Stora torget på måndagskvällen. Farah Abadi hoppade in med kort varsel efter att David Druid lämnat uppdraget. Årets tema är psykisk hälsa i krig och kris.",
-      "news": [
-        {
-          "url": "https://nyheter24.se/noje/tv/1535362-farah-tvingades-lamna-svt-programmet-efter-druids-avhopp",
-          "title": "Farah tvingades lämna SVT-programmet – efter Druids avhopp",
-          "source": "Nyheter24",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.hant.se/noje/farah-abadi-tvingas-hoppa-av-berattar-om-beslutet-infor-musikhjalpen/11735924",
-          "title": "Farah Abadi tvingas hoppa av! Berättar om beslutet inför Musikhjälpen",
-          "source": "Hänt",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.vk.se/2026-11-30/musikhjalpen-startar-i-linkoping-superlugnt-7251c",
-          "title": "”Musikhjälpen” startar i Linköping: ”Superlugnt”",
-          "source": "Västerbottens-Kuriren",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.sverigesradio.se/artikel/musikhjalpen-2026-ar-igang-fran-linkoping",
-          "title": "Musikhjälpen 2026 är igång: ”Jättemysig stämning”",
-          "source": "Sveriges Radio",
-          "date": "2026-11-30"
-        }
-      ],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Musikhj%C3%A4lpen&f=live",
-        "news": "https://news.google.com/search?q=Musikhj%C3%A4lpen&hl=sv"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Malin Persson (skådespelare)",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Malin Persson (skådespelare)</span></span>",
-      "description": "svensk skådespelare",
-      "extract": "Malin Carolina Christina Persson, född 28 februari 1992 i Bromma församling i Stockholm, är en svensk skådespelare.",
-      "views": 4224,
-      "url": "https://sv.wikipedia.org/wiki/Malin_Persson_(sk%C3%A5despelare)",
-      "thumbnail": null,
-      "researched_on": "2026-12-02",
-      "summary": "Malin Persson spelar Paula, Ediths mamma, i SVT:s julkalender Den ofrivillige tomten, som hade premiär den 1 december 2026, och det är sannolikt den främsta anledningen till ökad läsning av hennes artikel. Paula är lokalreporter som får i uppdrag att undersöka ett märkligt himlafenomen. Kritikerna har i huvudsak berömt serien, medan tittare på sociala medier har pekat på likheter med en Hollywoodfilm, något som manusförfattaren Tord Danielsson avvisar som plagiat.",
-      "news": [
-        {
-          "url": "https://nyheter24.se/noje/tv/1535799-kanner-du-igen-paula-i-julkalendern-dok-upp-i-leif-billy",
-          "title": "Känner du igen Paula i julkalendern? Här har du sett henne förut",
-          "source": "Nyheter24",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://www.sverigesradio.se/artikel/julkalendern-anklagas-for-plagiat",
-          "title": "Julkalendern anklagas för plagiat: ”Julen är stulen – igen!”",
-          "source": "Sveriges Radio",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://morgonbladet.se/noje-kultur/manusforfattaren-julkalendern-den-ofrivillige-tomten-ar-inte-plagiat",
-          "title": "Manusförfattaren: Julkalendern ”Den ofrivillige tomten” är inte plagiat",
-          "source": "Morgonbladet",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.filmtopp.se/nyhet/svtplay-arets-julkalender-pa-svt-hyllas-av-landets-kritiker-allt-klaffar",
-          "title": "Årets julkalender på SVT hyllas av landets kritiker: ”Allt klaffar”",
-          "source": "Filmtopp",
-          "date": "2026-12-01"
-        }
-      ],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Malin%20Persson%20%28sk%C3%A5despelare%29&f=live",
-        "news": "https://news.google.com/search?q=Malin%20Persson%20%28sk%C3%A5despelare%29&hl=sv"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Hampus Nessvold",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hampus Nessvold</span></span>",
-      "description": "svensk skådespelare, manusförfattare och sångare",
-      "extract": "Hampus Erik Nessvold, född 9 maj 1996 i Lanna i Värnamo kommun i Jönköpings län, är en svensk skådespelare, manusförfattare och artist.",
-      "views": 3387,
-      "url": "https://sv.wikipedia.org/wiki/Hampus_Nessvold",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Melodifestivalen_2026%2C_delt%C3%A4vling_2%2C_G%C3%B6teborg%2C_presskonferens_l%C3%B6rdag%2C_Hampus_Nessvold.jpg/330px-Melodifestivalen_2026%2C_delt%C3%A4vling_2%2C_G%C3%B6teborg%2C_presskonferens_l%C3%B6rdag%2C_Hampus_Nessvold.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "researched_on": "2026-12-02",
-      "summary": "Hampus Nessvold är just nu i fokus eftersom han spelar huvudrollen i SVT:s julkalender Den ofrivillige tomten, som hade premiär den 1 december 2026 och bygger på en idé som han själv tagit fram. Kritikerna har till stor del berömt serien, medan en tittare har anmält SVT efter att första avsnittets slut väckte reaktioner. Hans synlighet har dessutom ökat sedan han i våras programledde Melodifestivalen 2026 tillsammans med Gina Dirawi.",
-      "news": [
-        {
-          "url": "https://nyheter24.se/noje/kultur/1535815-svt-anmals-efter-julkalenderns-premiar-pappan",
-          "title": "SVT anmäls efter julkalenderns premiär: \"Pappan...\"",
-          "source": "Nyheter24",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.oskarshamns-nytt.se/nu-drar-arets-julkalender-i-gang-tyck-till-om-forsta-avsnittet/",
-          "title": "Nu drar årets julkalender i gång - tyck till om första avsnittet",
-          "source": "Oskarshamns-Nytt",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.filmtopp.se/nyhet/svtplay-arets-julkalender-pa-svt-hyllas-av-landets-kritiker-allt-klaffar",
-          "title": "Årets julkalender på SVT hyllas av landets kritiker: ”Allt klaffar”",
-          "source": "Filmtopp",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.sverigesradio.se/artikel/recension-julkalendern-den-ofrivillige-tomten-2026",
-          "title": "Recension: Julkalendern ”Den ofrivillige tomten” (2026)",
-          "source": "Sveriges Radio",
-          "date": "2026-11-29"
-        }
-      ],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Hampus%20Nessvold&f=live",
-        "news": "https://news.google.com/search?q=Hampus%20Nessvold&hl=sv"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Elisabeth Thand Ringqvist",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elisabeth Thand Ringqvist</span></span>",
-      "description": "svensk politiker",
-      "extract": "Elisabeth Kristin Thand Ringqvist, ursprungligen Eriksson, född 20 februari 1972 i Sunne församling i Jämtlands län, är en svensk politiker (centerpartist) och företagare. Hon är partiledare för Centerpartiet sedan 13 november 2025 och ordinarie riksdagsledamot sedan 2022, invald för Stockholms kommuns valkrets. Mellan juni 2011 och mars 2015 var hon verkställande direktör för Företagarna.",
-      "views": 3374,
-      "url": "https://sv.wikipedia.org/wiki/Elisabeth_Thand_Ringqvist",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/ElisabethTR2.jpg/330px-ElisabethTR2.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 369
-      },
-      "researched_on": "2026-11-29",
-      "summary": "Elisabeth Thand Ringqvist är i nyheterna efter att Centerpartiets förtroenderåd den 29 november 2026 röstade ja till Ulf Kristersson (M) som statsminister, ett beslut som ledde till stark splittring i partiet. Hon hade i förväg hotat att avgå om rådet sade nej, och omröstningen föll 36 mot 23. Beslutet kom efter kraschade regeringsförhandlingar på den rödgröna sidan och efter att Centerpartiet bytt linje från samtal med Socialdemokraterna till en borgerlig lösning.",
-      "news": [
-        {
-          "url": "https://www.mvt.se/nyheter/inrikes/politik/artikel/thand-ringqvist-avgar-vid-forlust/r0en3p0j",
-          "title": "Thand Ringqvist avgår vid förlust",
-          "source": "Mvt (TT)",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://www.tv4.se/artikel/64V6iN5NtXwEnOM23JaOw8/c-roestar-ja-till-kristersson-nu-kan-sverige-komma-vidare",
-          "title": "Centerpartiet röstar ja till Kristersson som statsminister",
-          "source": "TV4",
-          "date": ""
-        },
-        {
-          "url": "https://www.svt.se/nyheter/inrikes/c-ledningen-sager-ja-till-ulf-kristersson",
-          "title": "C-ledningen säger ja till Ulf Kristersson",
-          "source": "SVT Nyheter",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://www.sverigesradio.se/artikel/thand-ringqvist-vill-att-centerpartiet-rostar-ja-till-kristersson",
-          "title": "Thand Ringqvist vill att Centerpartiet röstar ja till Kristersson",
-          "source": "Sveriges Radio",
-          "date": ""
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/elisabethtr/status/2124988403376607261",
-          "title": "Thand Ringqvist om att C återupptar samtal med M, KD och L efter Vänsterpartiets besked (23 nov)",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Existenzse/status/2125233437778772099",
-          "title": "Existenz.se om Centerpartiets stormöte och partiledarens besked om att förhandla med båda sidor",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/8bdrssss/status/2126043243871982014",
-          "title": "Inlägg som diskuterar förtroenderådets sammansättning och röstläget inför omröstningen om Kristersson",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/elisabethtr/status/2100276411365798099",
-          "title": "Thand Ringqvist efter valet om Centerpartiets mandat och vägen till en regering i mitten (16 sep)",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Elisabeth%20Thand%20Ringqvist&f=live",
-        "news": "https://news.google.com/search?q=Elisabeth%20Thand%20Ringqvist&hl=sv"
-      }
-    },
-    {
       "rank": 9,
-      "title": "Beata Olsson",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Beata Olsson</span></span>",
-      "description": "svensk fotbollsspelare",
-      "extract": "Beata Karin Eleonora Olsson, född den 31 januari 2001, är en svensk fotbollsspelare. Sedan hösten 2025 spelar hon klubbfotboll för Liverpool WFC.",
-      "views": 3107,
-      "url": "https://sv.wikipedia.org/wiki/Beata_Olsson",
+      "title": "Florence Stephens",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Florence Stephens</span></span>",
+      "description": "svensk godsägare",
+      "extract": "Florence Elisabet Stephens, född 5 oktober 1881 i Skatelövs församling, Kronobergs län, död 2 april 1979, känd som Fröken på Huseby, var en svensk godsägare på Huseby Bruk. Hon blev känd som offer för de bedrägerier som kallats Husebyaffären, en av de stora mediahändelserna under svenskt 1950- och tidigt 1960-tal.",
+      "views": 4518,
+      "url": "https://sv.wikipedia.org/wiki/Florence_Stephens",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/IK_Uppsala_-_Link%C3%B6pings_FC_-_2020-09-27_Beata_Olsson_3.jpg/330px-IK_Uppsala_-_Link%C3%B6pings_FC_-_2020-09-27_Beata_Olsson_3.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 220
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Florence_Stephens_%281957%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 106,
+        "height": 142
       },
-      "researched_on": "2026-12-02",
-      "summary": "Beata Olsson är i blickfånget efter att hon gjorde Sveriges första mål i VM-kvalets playoff mot Skottland på bortaplan den 1 december 2026, sitt första landslagsmål. Hon fick sin första start i landslaget och gjorde 1–0 före paus, och Matilda Vinberg gjorde 2–0 i slutminuterna. Sverige har därmed ett bra läge inför returmatchen på lördag i Stockholm, och Olsson, som spelar för Liverpool sedan hösten 2025, har fått stor uppmärksamhet i samband med målet.",
+      "summary": "Artikeln får sannolikt extra uppmärksamhet eftersom SVT1 visar dokumentären Skandalen på Huseby om Florence Stephens onsdagen den 2 december 2026 klockan 20.00, enligt en TV-guide. Dokumentären är från 2021, cirka 57 minuter lång, och skildrar Husebyaffären, en rättsskandal på 1950- och 1960-talen som ledde till att Stephens omyndigförklarades 1957. Hon blev myndig igen 1976 men fick aldrig tillbaka kontrollen över godset, som hon testamenterade till svenska staten.",
       "news": [
         {
-          "url": "https://www.svenskfotboll.se/nyheter/landslag/2026/12/damlandslaget",
-          "title": "Sverige har kopplat greppet",
-          "source": "Svensk fotboll",
-          "date": "2026-12-01"
+          "url": "https://hurbra.se/skandalen-pa-huseby/",
+          "title": "Skandalen på Huseby i SVT – historien bakom dokumentären",
+          "source": "Hurbra",
+          "date": "2026-12-02"
         },
         {
-          "url": "https://www.corren.se/sport/fotboll/artikel/sverige-tog-ett-stort-kliv-mot-vm-jatteskont/lyxp9p9r",
-          "title": "Sverige tog ett stort kliv mot VM: ”Jätteskönt”",
-          "source": "Corren",
-          "date": "2026-12-01"
+          "url": "https://www.sverigesradio.se/avsnitt/skandalen-pa-huseby",
+          "title": "Skandalen på Huseby – P1 Dokumentär",
+          "source": "Sveriges Radio",
+          "date": "2024-06-21"
         },
         {
-          "url": "https://www.tv4.se/artikel/tt-261201-vmkvalsverige1-0aea1081/doldisen-ger-sverige-ledningen-mot-skottland",
-          "title": "Doldisen ger Sverige ledningen mot Skottland",
-          "source": "TV4",
-          "date": "2026-12-01"
+          "url": "https://www.svt.se/nyheter/lokalt/smaland/ny-dokumentar-om-husebyskandalen-visas-pa-svt",
+          "title": "”Husebyskandalen” skildras i ny dokumentär",
+          "source": "SVT Nyheter",
+          "date": "2021-12-16"
         },
         {
-          "url": "https://www.na.se/sport/doldisen-far-chansen-for-sverige-i-vm-kvalet",
-          "title": "Sverige tog ett stort kliv mot VM: ”Jätteskönt”",
-          "source": "Nya Av (NA)",
-          "date": "2026-12-01"
+          "url": "https://dolt.se/husebyskandalen-florence-stephens/",
+          "title": "Husebyskandalen – Huseby bruk, skandalen och Florence Stephens sista vilja",
+          "source": "Dolt.se",
+          "date": ""
         }
       ],
-      "discourse": [
-        {
-          "url": "https://x.com/LiverpoolFCW/status/1963588104830554552",
-          "title": "Liverpool FC Women (@LiverpoolFCW) meddelar Olssons övergång från Kristianstad, 4 september 2025",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/LiverpoolFCW/status/2033168972296654941",
-          "title": "Liverpool FC Women (@LiverpoolFCW) med videoklipp där Olsson gör mål, 15 mars 2026",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/chris_brookes/status/1963587866400874520",
-          "title": "Chris Brookes (@chris_brookes) om Olssons värvning från Kristianstad och hennes collegebakgrund, 4 september 2025",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/SkySportsWSL/status/1963588654669963387",
-          "title": "Sky Sports WSL (@SkySportsWSL) om att Liverpool har värvat Olsson från Kristianstads DFF, 4 september 2025",
-          "platform": "X"
-        }
-      ],
+      "discourse": [],
+      "researched_on": "2026-12-03",
       "search_links": {
-        "x": "https://x.com/search?q=Beata%20Olsson&f=live",
-        "news": "https://news.google.com/search?q=Beata%20Olsson&hl=sv"
+        "x": "https://x.com/search?q=Florence%20Stephens&f=live",
+        "news": "https://news.google.com/search?q=Florence%20Stephens&hl=sv"
       }
     },
     {
       "rank": 10,
-      "title": "Ulf Kristersson",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ulf Kristersson</span></span>",
-      "description": "Sveriges statsminister 2022–",
-      "extract": "Ulf Hjalmar Ed Kristersson, född 29 december 1963 i Lunds domkyrkoförsamling, är en svensk moderat politiker som är Sveriges statsminister sedan den 18 oktober 2022. Han är partiledare för Moderaterna sedan den 1 oktober 2017 och ledde partiet genom riksdagsvalen 2018, 2022 och 2026. Efter riksdagsvalet 2026 meddelade Kristersson sin avgång som statsminister och ledde därefter en övergångsregering fram tills att han den 30 november 2026 valdes till statsminister igen.",
-      "views": 2370,
-      "url": "https://sv.wikipedia.org/wiki/Ulf_Kristersson",
+      "title": "Elizabeth Holmes",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elizabeth Holmes</span></span>",
+      "description": "amerikansk entreprenör, uppfinnare och dömd bedragare",
+      "extract": "Elizabeth Anne Holmes, född 3 februari 1984 i Washington, D.C., är en amerikansk entreprenör och dömd bedragare, som var grundare och CEO för Theranos. År 2015 var hon enligt tidskriften Time en av de 100 mest inflytelserika personerna i världen. Hennes förmögenhet uppskattades då av Forbes till nio miljarder dollar. Ett år senare uppskattades hennes förmögenhet till noll dollar efter anklagelser om bedrägeri.",
+      "views": 4390,
+      "url": "https://sv.wikipedia.org/wiki/Elizabeth_Holmes",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ulf_Kristersson_June_2025_%28cropped2%29.jpg/330px-Ulf_Kristersson_June_2025_%28cropped2%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Elizabeth_Holmes_2014_cropped.jpg/330px-Elizabeth_Holmes_2014_cropped.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 440
+        "height": 520
       },
-      "researched_on": "2026-12-01",
-      "summary": "Ulf Kristersson (M) valdes på nytt till Sveriges statsminister av riksdagen den 30 november 2026, vilket förklarar det stora intresset för artikeln. Riksdagen godkände talmannens förslag med 127 ja-röster, 158 nej-röster och 63 avstående. Kristersson hade avgått efter att den borgerliga sidan förlorat riksdagsvalet i september 2026, och hans nya regering bygger på ett samarbete mellan M, C, KD och L efter att Centerpartiet ändrat ståndpunkt.",
+      "summary": "Elizabeth Holmes är i fokus främst på grund av dokumentärfilmen „You Can See Everything“ av Nathan Fielder och Lance Oppenheim, som blivit en internationell succé och nu når nya marknader, bland annat Tyskland där den har premiär den 3 december. Filmen följer Holmes och hennes partner Billy Evans under de 34 dagar innan hon påbörjade sitt fängelsestraff 2023, och har väckt debatt om hennes skuld och om vem som i praktiken har skött hennes X-konto. Under de senaste veckorna har även Madonnas kommentarer om Holmes och Evans konflikt med Amanda Seyfried bidragit till ökad uppmärksamhet.",
       "news": [
         {
-          "url": "https://www.riksdagen.se/sv/aktuellt/aktuelltnotiser/2026/nov/30/ulf-kristersson-m-godkandes-som-statsminister_cmsf4457cab-d100-459b-a560-e21975e5b7e2sv/",
-          "title": "Ulf Kristersson (M) godkändes som statsminister",
-          "source": "Riksdagen",
-          "date": "2026-11-30"
+          "url": "https://orf.at/stories/3448760/",
+          "title": "Gehypte Doku: Auf Wahrheitssuche mit Betrügerin Holmes",
+          "source": "ORF",
+          "date": "2026-12-02"
         },
         {
-          "url": "https://www.tn.se/article/50297/kristersson-vald-till-statsminister/",
-          "title": "Kristersson vald till statsminister",
-          "source": "TN",
-          "date": "2026-11-30"
+          "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/doku-theranos-betruegerin-elizabeth-holmes-43006854",
+          "title": "\"You Can See Everything\": Doku über Theranos-Betrügerin Elizabeth Holmes: Was ist das?",
+          "source": "web.de",
+          "date": "2026-12-02"
         },
         {
-          "url": "https://www.tv4.se/artikel/7Isg4WQwVkQS0qFccouvAd/klart-kristersson-vald-till-statsminister",
-          "title": "Klart: Kristersson vald till statsminister",
-          "source": "TV4",
-          "date": "2026-11-30"
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/madonna-calls-elizabeth-holmes-sociopath-010424381.html",
+          "title": "Madonna Calls Elizabeth Holmes a 'Sociopath' After Asking If the Theranos Founder Is in Jail",
+          "source": "Yahoo",
+          "date": "2026-12-01"
         },
         {
-          "url": "https://www.unt.se/nyheter/inrikes/politik/artikel/kristersson-vald-till-statsminister/l78z660j",
-          "title": "Kristersson vald till statsminister",
-          "source": "UNT",
-          "date": "2026-11-30"
+          "url": "https://www.forbes.com/sites/timlammers/2026/11/24/you-can-see-everything-passes-100-million-mark-as-doc-goes-digital-this-week/",
+          "title": "'You Can See Everything' Passes $100 Million Mark As Doc Goes Digital",
+          "source": "Forbes",
+          "date": "2026-11-24"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/fouadyoucefi/status/2127390097096208605",
-          "title": "Fouad Youcefi publicerade röstresultatet från omröstningen om Kristersson som statsminister (JA 127, NEJ 158, avstår 63)",
+          "url": "https://x.com/A24/status/2096757842435084301",
+          "title": "A24 announces the documentary 'You Can See Everything' featuring Elizabeth Holmes, with a teaser conversation involving Holmes's own account",
           "platform": "X"
         },
         {
-          "url": "https://x.com/TEPettersson/status/2114984102470517107",
-          "title": "Petterssonsblogg.se delade en socialdemokrat som trodde att Kristersson skulle bli statsminister igen, med hänvisning till kraven från V och C",
+          "url": "https://x.com/FilmUpdates/status/2096759719704887445",
+          "title": "Film Updates shares the teaser for 'You Can See Everything' and the first reactions it drew",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Variety/status/2104568513138446713",
+          "title": "Variety embeds Holmes's September 28 X post, in which she says her loved ones have managed her account",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/per_asp3ra/status/2117541082858656018",
+          "title": "Billy Evans's November 3 X post saying he is 'not some controlling monster' is not in this post; instead he writes that being in love with Holmes is more socially unacceptable than being gay",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-03",
       "search_links": {
-        "x": "https://x.com/search?q=Ulf%20Kristersson&f=live",
-        "news": "https://news.google.com/search?q=Ulf%20Kristersson&hl=sv"
+        "x": "https://x.com/search?q=Elizabeth%20Holmes&f=live",
+        "news": "https://news.google.com/search?q=Elizabeth%20Holmes&hl=sv"
       }
     }
   ]
