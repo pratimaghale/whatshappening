@@ -2,7 +2,7 @@
   "lang": "de",
   "date": "2026-12-03",
   "views_date": "2026-12-02",
-  "generated_at": "2026-12-03T04:08:44-08:00",
+  "generated_at": "2026-12-03T13:07:51-08:00",
   "articles": [
     {
       "rank": 1,
@@ -17,6 +17,7 @@
         "width": 330,
         "height": 440
       },
+      "researched_on": "2026-12-03",
       "summary": "Warren Buffett ist am 1. Dezember 2026 im Alter von 96 Jahren gestorben, weshalb sein Artikel derzeit so stark aufgerufen wird. Berkshire Hathaway gab den Tod nach US-Börsenschluss bekannt; Buffett hatte den Chefposten bereits Ende 2025 an Greg Abel übergeben und den Verwaltungsratsvorsitz im September 2026 abgegeben. Auf Nachrichtenseiten und in sozialen Netzwerken gab es zahlreiche Nachrufe und Reaktionen aus Wirtschaft und Politik, darunter von Barack Obama, Bill Gates und Greg Abel.",
       "news": [
         {
@@ -66,7 +67,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-03",
       "search_links": {
         "x": "https://x.com/search?q=Warren%20Buffett&f=live",
         "news": "https://news.google.com/search?q=Warren%20Buffett&hl=de"
@@ -213,10 +213,11 @@
       "title": "Slumdog Millionär",
       "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Slumdog Millionär</span></span>",
       "description": "Film von Danny Boyle (2008)",
-      "extract": "Slumdog Millionär ist ein mit acht Oscars ausgezeichneter britischer Kinofilm von Danny Boyle aus dem Jahr 2008. Er wurde von Fox Searchlight Pictures produziert und basiert auf dem 2005 erschienenen Roman Q & A von Vikas Swarup, dessen Übersetzung unter dem deutschen Titel Rupien! Rupien! erschienen ist. Der Film kam am 12. November 2008 in die US-amerikanischen Kinos, es folgten am 5. Dezember 2008 der Kinostart in Italien, am 21. Januar 2009 in der Schweiz, am 19. März 2009 in Deutschland und am 20. März 2009 in Österreich.",
+      "extract": "Slumdog Millionär ist ein britischer Kinofilm unter Regie von Danny Boyle und basiert auf Vikas Swarups Roman Rupien! Rupien! Der Film erschien 2008, entwickelte sich zum Erfolg bei Kritik wie Publikum und wurde mit acht Oscars ausgezeichnet.",
       "views": 28155,
       "url": "https://de.wikipedia.org/wiki/Slumdog_Million%C3%A4r",
       "thumbnail": null,
+      "researched_on": "2026-12-03",
       "summary": "Der Film läuft am 2. Dezember 2026 um 20:15 Uhr im Fernsehen auf ARTE, was das starke Interesse an dem Artikel am ehesten erklärt. Eine Wiederholung ist für Samstag, den 5. Dezember, um 14 Uhr angesetzt, und die ARTE-Mediathek bietet den Film bis zum Jahresende zum Abruf an. Mehrere Medien haben den Termin mit Vorschauen und Hintergrundartikeln begleitet, unter anderem mit dem Hinweis, dass Regisseur Danny Boyle den Film heute nicht mehr so drehen würde.",
       "news": [
         {
@@ -266,7 +267,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-03",
       "search_links": {
         "x": "https://x.com/search?q=Slumdog%20Million%C3%A4r&f=live",
         "news": "https://news.google.com/search?q=Slumdog%20Million%C3%A4r&hl=de"
@@ -353,6 +353,7 @@
         "width": 330,
         "height": 176
       },
+      "researched_on": "2026-12-03",
       "summary": "Das Interesse dürfte vor allem mit dem 25. Jahrestag des Unfalls zusammenhängen, der sich am 2. Dezember 2001 ereignete. Ein konkretes aktuelles Ereignis wurde nicht gemeldet. Drei Männer aus dem Dorf Lia fanden im Wald ungekennzeichnete sowjetische Strontium-90-Quellen und nutzten sie zum Wärmen, wodurch alle drei schwere Strahlenschäden erlitten; einer starb 2004. Das Bundesamt für Strahlenschutz hat den Fall auf seiner Website als weiteren radiologischen Notfall aufgeführt, und in englischsprachigen Hintergrundtexten aus den letzten Monaten wird er ebenfalls erklärt.",
       "news": [
         {
@@ -387,7 +388,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-03",
       "search_links": {
         "x": "https://x.com/search?q=Radiologischer%20Unfall%20von%20Lia&f=live",
         "news": "https://news.google.com/search?q=Radiologischer%20Unfall%20von%20Lia&hl=de"
@@ -402,6 +402,7 @@
       "views": 18633,
       "url": "https://de.wikipedia.org/wiki/Younes_Ebnoutalib",
       "thumbnail": null,
+      "researched_on": "2026-12-03",
       "summary": "Younes Ebnoutalib steht im Fokus, weil er am 2. Dezember 2026 im DFB-Pokal-Achtelfinale beim 5:2 von Eintracht Frankfurt gegen Borussia Dortmund drei Tore erzielte. Der Frankfurter Stürmer, der im September 2026 erstmals in den DFB-Kader berufen wurde, erzielte seine Treffer vor eigenem Publikum und zog damit ins Viertelfinale ein. Zuvor war er mit Wechselgerüchten zu Borussia Dortmund und dem FC Bayern in Verbindung gebracht worden, zu denen er erklärte, er fühle sich in Frankfurt sehr wohl.",
       "news": [
         {
@@ -451,7 +452,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-03",
       "search_links": {
         "x": "https://x.com/search?q=Younes%20Ebnoutalib&f=live",
         "news": "https://news.google.com/search?q=Younes%20Ebnoutalib&hl=de"
@@ -466,6 +466,7 @@
       "views": 16642,
       "url": "https://de.wikipedia.org/wiki/Berkshire_Hathaway",
       "thumbnail": null,
+      "researched_on": "2026-12-03",
       "summary": "Der Investor Warren Buffett, der Berkshire Hathaway über sechs Jahrzehnte geprägt hat, ist am 1. Dezember 2026 im Alter von 96 Jahren gestorben, was das ungewöhnlich starke Interesse an diesem Artikel erklärt. Das Unternehmen hatte seinen Tod bekanntgegeben, und Buffett war seit Januar 2026 nur noch Ehrenvorsitzender, nachdem Greg Abel den Chefposten übernommen hatte. Die Aktie reagierte zum Handelsstart am 2. Dezember kaum, und Buffetts Anteile sollen laut Berichten vollständig für wohltätige Zwecke verwendet werden.",
       "news": [
         {
@@ -515,7 +516,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-03",
       "search_links": {
         "x": "https://x.com/search?q=Berkshire%20Hathaway&f=live",
         "news": "https://news.google.com/search?q=Berkshire%20Hathaway&hl=de"
@@ -534,6 +534,7 @@
         "width": 330,
         "height": 799
       },
+      "researched_on": "2026-12-03",
       "summary": "Die Schauspielerin Ursula Hinrichs ist im Alter von 91 Jahren gestorben, und ihr Tod wurde am 2. Dezember 2026 öffentlich bekannt, weshalb ihr Artikel derzeit stark aufgerufen wird. Das Ohnsorg-Theater in Hamburg teilte mit, dass sie bereits am 21. November starb, und würdigte sie als langjähriges Ensemblemitglied und Publikumsliebling. Bekannt wurde sie vor allem als Oma Brendel in „Neues vom Süderhof“ sowie durch ihre Rolle in „Die Kinder vom Alstertal“.",
       "news": [
         {
@@ -562,7 +563,6 @@
         }
       ],
       "discourse": [],
-      "researched_on": "2026-12-03",
       "search_links": {
         "x": "https://x.com/search?q=Ursula%20Hinrichs&f=live",
         "news": "https://news.google.com/search?q=Ursula%20Hinrichs&hl=de"
@@ -573,7 +573,7 @@
       "title": "Yazid Ichemrahen",
       "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Yazid Ichemrahen</span></span>",
       "description": "französischer Chefpâtissier, Weltmeister für Desserts",
-      "extract": "Yazid Ichemrahen ist ein französischer Chefpâtissier, Konditormeister und Unternehmer. Er gewann 2014 in Rimini den Titel Weltmeister der Eisdesserts des Gelato World Cups.",
+      "extract": "Yazid Ichemrahen ist ein französischer Chefpâtissier, Konditormeister und Unternehmer. Er gewann 2014 in Rimini den Titel Weltmeister der Eisdesserts des Gelato World Cup.",
       "views": 14566,
       "url": "https://de.wikipedia.org/wiki/Yazid_Ichemrahen",
       "thumbnail": {
@@ -581,6 +581,7 @@
         "width": 330,
         "height": 415
       },
+      "researched_on": "2026-12-03",
       "summary": "Yazid Ichemrahen wird derzeit häufiger gelesen, weil das Londoner Hotel Raffles London at The OWO ihn Ende November 2026 als neuen Head Pâtissier vorgestellt hat. Er soll dort das gesamte Süßwarenangebot des Hauses leiten, darunter die Festtagskollektion, die er gemeinsam mit dem französischen Silberhersteller Christofle entwickelt hat. Der Wechsel folgt auf seine Tätigkeit im Le Royal Monceau – Raffles Paris seit April 2024. Frühere Schlagzeilen betrafen seinen Weltmeistertitel für Eisdesserts von 2014 sowie einen Rechtsstreit mit einem früheren Mitarbeiter im August 2026.",
       "news": [
         {
@@ -630,7 +631,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-03",
       "search_links": {
         "x": "https://x.com/search?q=Yazid%20Ichemrahen&f=live",
         "news": "https://news.google.com/search?q=Yazid%20Ichemrahen&hl=de"

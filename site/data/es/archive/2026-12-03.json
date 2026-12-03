@@ -2,7 +2,7 @@
   "lang": "es",
   "date": "2026-12-03",
   "views_date": "2026-12-02",
-  "generated_at": "2026-12-03T04:11:08-08:00",
+  "generated_at": "2026-12-03T13:07:54-08:00",
   "articles": [
     {
       "rank": 1,
@@ -76,8 +76,8 @@
       "rank": 2,
       "title": "Michael Caine",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Caine</span></span>",
-      "description": "actor británico (1933–2026)",
-      "extract": "Michael Caine,registrado al nacer como Maurice Joseph Micklewhite Jr. fue un actor británico. Conocido por su particular acento inglés de cockney, apareció en más de 150 películas a lo largo de su carrera y es considerado una leyenda en la industria cinematográfica británica y mundial.",
+      "description": "actor británico (1933-2026)",
+      "extract": "Michael Caine, registrado al nacer como Maurice Joseph Micklewhite Jr., fue un actor británico. Conocido por su particular acento inglés de cockney, apareció en más de 150 películas a lo largo de su carrera y es considerado una leyenda en la industria cinematográfica británica y mundial.",
       "views": 115280,
       "url": "https://es.wikipedia.org/wiki/Michael_Caine",
       "thumbnail": {
@@ -153,6 +153,7 @@
         "width": 330,
         "height": 397
       },
+      "researched_on": "2026-12-03",
       "summary": "Isabel Díaz Ayuso está en el foco porque el 2 de diciembre de 2026 salió a la venta 'Íntimo', su primer libro de memorias, editado por Planeta. El libro repasa su infancia, su carrera política, las pérdidas de embarazo que sufrió y su relación con el empresario Alberto González Amador, además de incluir duras críticas a Pablo Casado y Pedro Sánchez. La promoción incluyó una entrevista en El Hormiguero y coincide con la actualidad posterior a las elecciones generales del 29 de noviembre.",
       "news": [
         {
@@ -197,7 +198,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-03",
       "search_links": {
         "x": "https://x.com/search?q=Isabel%20D%C3%ADaz%20Ayuso&f=live",
         "news": "https://news.google.com/search?q=Isabel%20D%C3%ADaz%20Ayuso&hl=es"
@@ -279,7 +279,12 @@
       "extract": "Borja Jesús Sanjuán Roca es un político y profesor universitario español, miembro del Partido Socialista del País Valenciano-PSOE (PSPV-PSOE). Es concejal del Ayuntamiento de Valencia desde 2020 y portavoz del grupo municipal socialista desde julio de 2024. Entre 2020 y 2023 fue concejal de Hacienda y, desde 2022, cuarto teniente de alcalde de Valencia, durante el mandato de Joan Ribó.",
       "views": 27993,
       "url": "https://es.wikipedia.org/wiki/Borja_Sanju%C3%A1n",
-      "thumbnail": null,
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Borja_Sanjuan.png/330px-Borja_Sanjuan.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 280
+      },
+      "researched_on": "2026-12-03",
       "summary": "Borja Sanjuán, portavoz del PSPV en el Ayuntamiento de Valencia, se ha vuelto viral tras un breve discurso del 30 de noviembre sobre las elecciones del 29N, y muchos usuarios de redes lo proponen como sucesor de Pedro Sánchez. El vídeo de su intervención superó los dos millones de reproducciones en X, y su frase final, «Gallo rojo no se rinde», se ha convertido en lema entre simpatizantes socialistas. Sánchez dimitió como secretario general del PSOE en esas mismas fechas, lo que ha puesto el foco en Sanjuán, aunque él no ha anunciado ninguna candidatura.",
       "news": [
         {
@@ -324,7 +329,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-03",
       "search_links": {
         "x": "https://x.com/search?q=Borja%20Sanju%C3%A1n&f=live",
         "news": "https://news.google.com/search?q=Borja%20Sanju%C3%A1n&hl=es"
@@ -335,7 +339,7 @@
       "title": "Alberto Núñez Feijóo",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Núñez Feijóo</span></span>",
       "description": "político español",
-      "extract": "Alberto Núñez Feijóo es un político y funcionario español, actual presidente del Partido Popular desde 2022. Con anterioridad, fue presidente de la Junta de Galicia desde 2009 hasta 2022 y senador en las Cortes Generales por designación del Parlamento de Galicia, entre 2022 y 2023.",
+      "extract": "Alberto Núñez Feijóo es un político y funcionario español, actual presidente del Partido Popular desde 2022y diputado a Cortes Generales desde 2023. Con anterioridad, fue presidente de la Junta de Galicia desde 2009 hasta 2022 y senador en las Cortes Generales por designación del Parlamento de Galicia, entre 2022 y 2023.",
       "views": 24795,
       "url": "https://es.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o",
       "thumbnail": {
@@ -411,6 +415,7 @@
         "width": 296,
         "height": 423
       },
+      "researched_on": "2026-12-03",
       "summary": "El término «Anotop At» vuelve a estar en el centro de la atención tras las elecciones generales del 29 de noviembre, en las que el PP lo usó como reclamo de campaña y el propio Feijóo lo repitió en su primer discurso como vencedor. La expresión nació el 26 de noviembre de 2025, cuando Feijóo se trabó al intentar decir «Anatomía de un farsante» en una sesión de control en el Congreso, y el fallo se volvió meme en redes sociales. Durante la campaña, las cuentas del PP y de Nuevas Generaciones publicaron montajes del meme para atraer al voto joven, y después de los comicios siguieron apareciendo reacciones virales, como el tatuaje-calcomanía de Borja Sémper con la cara de Feijóo.",
       "news": [
         {
@@ -460,7 +465,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-03",
       "search_links": {
         "x": "https://x.com/search?q=Anotop%20at&f=live",
         "news": "https://news.google.com/search?q=Anotop%20at&hl=es"
@@ -479,6 +483,7 @@
         "width": 330,
         "height": 495
       },
+      "researched_on": "2026-12-03",
       "summary": "Karla Sofía Gascón está en el foco por su tensa entrevista en La Revuelta de TVE el 2 de diciembre de 2026, donde promocionaba el western Trinidad. Durante la visita pidió perdón a Pablo Motos por haber estado antes en El Hormiguero, criticó a los psicólogos y bloqueó varias veces a David Broncano. La película se estrena en cines el 4 de diciembre, lo que probablemente mantiene el interés tras la polémica.",
       "news": [
         {
@@ -513,7 +518,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-03",
       "search_links": {
         "x": "https://x.com/search?q=Karla%20Sof%C3%ADa%20Gasc%C3%B3n&f=live",
         "news": "https://news.google.com/search?q=Karla%20Sof%C3%ADa%20Gasc%C3%B3n&hl=es"
