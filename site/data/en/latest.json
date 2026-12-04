@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "date": "2026-12-03",
-  "views_date": "2026-12-02",
-  "generated_at": "2026-12-03T13:07:49-08:00",
+  "date": "2026-12-04",
+  "views_date": "2026-12-03",
+  "generated_at": "2026-12-04T04:08:06-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Warren Buffett</span></span>",
       "description": "American investor and philanthropist (1930–2026)",
       "extract": "Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. As a result of his success, Buffett was dubbed \"the greatest investor of all time\". According to Forbes, Buffett's estimated net worth made him the richest person in the world for a year and the seventh-richest person in the world at the time of his death.",
-      "views": 1903088,
+      "views": 468121,
       "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg/330px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -77,8 +77,8 @@
       "title": "Michael Caine",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Caine</span></span>",
       "description": "English actor (1933–2026)",
-      "extract": "Sir Michael Caine was an English actor. Known for his distinctive Cockney accent, he appeared in more than 130 films over a career that spanned nine decades and was a major figure in British culture. He received numerous awards, including two Academy Awards, two BAFTA Awards, three Golden Globe Awards, and a Screen Actors Guild Award. As of 2017, the films in which Caine appeared have grossed over US$7.8 billion worldwide. Caine was one of only five male actors to have been nominated for an Academy Award for acting in five different decades. In 2000, he received a BAFTA Fellowship and was knighted by Queen Elizabeth II.",
-      "views": 1542466,
+      "extract": "Sir Michael Caine was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades include two Academy Awards, an Actor Award, two BAFTA Awards and three Golden Globe Awards as well as nominations for three Emmy Awards. Caine was honored the BFI Fellowship in 1996 and the BAFTA Fellowship and was knighted by Queen Elizabeth II in 2000.",
+      "views": 392694,
       "url": "https://en.wikipedia.org/wiki/Michael_Caine",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Michael_Caine_1967_further_crop.tif/lossless-page1-330px-Michael_Caine_1967_further_crop.tif.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -142,11 +142,132 @@
     },
     {
       "rank": 3,
+      "title": "Prairie madness",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Prairie madness</span></span>",
+      "description": "Mental suffering among settlers of the North American plains",
+      "extract": "\nPrairie madness or prairie fever was an affliction that affected European settlers in the Great Plains during their migration to, and settlement of, the Canadian Prairies and the Western United States in the 19th century. Settlers moving from urbanized or relatively settled areas in the East faced the risk of mental breakdown caused by the harsh living conditions and the extreme levels of isolation on the prairie. Symptoms of prairie madness included depression, withdrawal, changes in character and habit, and violence. Prairie madness sometimes resulted in the afflicted person moving back East or, in extreme cases, suicide.",
+      "views": 352365,
+      "url": "https://en.wikipedia.org/wiki/Prairie_madness",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/A_Typical_Iowa_Prairie_-_History_of_Iowa.jpg/330px-A_Typical_Iowa_Prairie_-_History_of_Iowa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 201
+      },
+      "summary": "No breaking news event tied to prairie madness has been reported for early December 2026, so the trigger is unclear. Interest is most plausibly linked to renewed attention on frontier settler life, such as Netflix's 2026 Little House on the Prairie revival, though no source connects that show to this article directly. Coverage of a study linking prairie wind and silence to settler mental health also keeps the topic in circulation.",
+      "news": [
+        {
+          "url": "https://www.marieclaire.com/culture/tv-shows/little-house-on-the-prairie-season-2-netflix/",
+          "title": "'Little House on the Prairie' Season 2 Has Wrapped Filming. Here's Everything We Know",
+          "source": "Marie Claire",
+          "date": "2026-10-15"
+        },
+        {
+          "url": "https://www.adn.com/alaska-life/2026/03/22/a-condition-born-of-cold-snow-darkness-and-distance-the-history-of-cabin-fever/",
+          "title": "A condition born of cold, snow, darkness and distance: The history of cabin fever",
+          "source": "Anchorage Daily News",
+          "date": "2026-03-22"
+        },
+        {
+          "url": "https://www.netflix.com/tudum/articles/little-house-on-the-prairie-cast-release-date-news",
+          "title": "Netflix's Little House on the Prairie Adaptation Released: Plot, Spoilers, Trailer, Photos, Cast",
+          "source": "Netflix Tudum",
+          "date": ""
+        },
+        {
+          "url": "https://www.atlasobscura.com/articles/prairie-madness-study-silence-great-plains",
+          "title": "Is the Silence of the Great Plains to Blame for 'Prairie Madness'?",
+          "source": "Atlas Obscura",
+          "date": ""
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/WomanDefiner/status/2083969167812665394",
+          "title": "Post by @WomanDefiner (Aug 2, 2026) saying many pioneers who settled the Prairie died of 'prairie fever', with about 169K views",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-04",
+      "search_links": {
+        "x": "https://x.com/search?q=Prairie%20madness&f=live",
+        "news": "https://news.google.com/search?q=Prairie%20madness&hl=en"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Chi McBride",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chi McBride</span></span>",
+      "description": "American actor (1961–2026)",
+      "extract": "Kenneth \"Chi\" McBride was an American actor. He appeared in several films, where he was known primarily as a character actor, and in television, where he had numerous starring roles.",
+      "views": 351483,
+      "url": "https://en.wikipedia.org/wiki/Chi_McBride",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Chi_McBride_2.jpg/330px-Chi_McBride_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 454
+      },
+      "summary": "Actor Chi McBride, known for Boston Public and the Hawaii Five-0 reboot, died in Los Angeles on December 2, 2026, at age 65, which is driving the surge in readers. His son Courtney said the death was unexpected, and no cause has been publicly disclosed, though TMZ reported that police were theorizing natural causes and did not suspect foul play. Tributes from co-stars, creators and the actors' union SAG-AFTRA spread quickly on X and other platforms. Some outlets, including Fox News, reported his age as 66.",
+      "news": [
+        {
+          "url": "https://tmz.com/2026/12/03/chi-mcbride-death-no-foul-play",
+          "title": "Chi McBride, 'Boston Public' Star, Family Says No Foul Play Suspected in Sudden Death",
+          "source": "TMZ",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/chi-mcbride-dead-hawaii-five-o-1236963635/",
+          "title": "Chi McBride, 'Hawaii Five-0' and 'Boston Public' Actor, Dies at 65",
+          "source": "Variety",
+          "date": ""
+        },
+        {
+          "url": "https://www.cbsnews.com/news/chi-mcbride-boston-public-hawaii-five-0-actor-dies-age-65/",
+          "title": "Chi McBride, actor known for roles in \"Boston Public\" and \"Hawaii Five-0,\" dies at age 65",
+          "source": "CBS News",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/news/general-news/chi-mcbride-dead-hawaii-five-o-1236768075/",
+          "title": "Chi McBride, Veteran Actor and 'Hawaii Five-O' Star, Dies at 65",
+          "source": "The Hollywood Reporter",
+          "date": "2026-12-02"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/DEADLINE/status/2128315164563001504",
+          "title": "Harlan Coben's tribute to McBride, co-star of his Netflix series I Will Find You, shared by Deadline",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/DEADLINE/status/2128314781295927586",
+          "title": "Bryan Fuller's remembrance of McBride as the 'epitome of professionalism and comedic genius', shared by Deadline",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/sagaftra/status/2128271541771137179",
+          "title": "SAG-AFTRA's post saddened by McBride's passing, noting his roles in Boston Public, Pushing Daisies and Hawaii Five-0",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/Phil_Lewis_/status/2128241442585710694",
+          "title": "Post sharing TMZ's report that McBride, veteran TV actor from Roll Bounce and I, Robot, had died at 65",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-04",
+      "search_links": {
+        "x": "https://x.com/search?q=Chi%20McBride&f=live",
+        "news": "https://news.google.com/search?q=Chi%20McBride&hl=en"
+      }
+    },
+    {
+      "rank": 5,
       "title": "Shakira Caine",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Shakira Caine</span></span>",
       "description": "Guyanese-British actress and fashion model (born 1947)",
-      "extract": "Shakira Caine, Lady Caine, is a Guyanese and British former actress, fashion model and beauty pageant titleholder who competed at Miss World 1967, where she was second runner-up. She was married to English actor Michael Caine until his death in 2026.",
-      "views": 565097,
+      "extract": "Shakira, Lady Caine, is a Guyanese and British former actress, fashion model and beauty pageant titleholder who competed at Miss World 1967, where she was second runner-up. She was married to English actor Michael Caine until his death in 2026.",
+      "views": 170634,
       "url": "https://en.wikipedia.org/wiki/Shakira_Caine",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Shakira_Caine_Allan_Warren_%28cropped%29.jpg/330px-Shakira_Caine_Allan_Warren_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -209,352 +330,80 @@
       }
     },
     {
-      "rank": 4,
-      "title": "Michael Caine filmography",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Caine filmography</span></span>",
-      "description": "English actor's filmography",
-      "extract": "Sir Michael Caine (1933–2026) was an English actor who appeared in more than 130 films and had multiple television appearances. Caine's acting career began in the 1950s, when he was cast in many small, often uncredited roles in British films. Caine gained recognition as one of the most famous actors of the 1960s through his breakthrough role in the film Zulu (1964). He then portrayed spy Harry Palmer in the films The Ipcress File (1965), Funeral in Berlin (1966) and Billion Dollar Brain (1967). He also had starring roles in The Italian Job and Battle of Britain.",
-      "views": 301516,
-      "url": "https://en.wikipedia.org/wiki/Michael_Caine_filmography",
+      "rank": 6,
+      "title": "Jensen Huang",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jensen Huang</span></span>",
+      "description": "Taiwanese-American business executive (born 1963)",
+      "extract": "Jen-Hsun \"Jensen\" Huang is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his net worth at US$132.4 billion, making him the 13th-wealthiest person in the world.",
+      "views": 170058,
+      "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Michael_Caine_-_Viennale_2012_b_cropped.jpg/330px-Michael_Caine_-_Viennale_2012_b_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/330px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 417
+        "height": 439
       },
-      "researched_on": "2026-12-02",
-      "summary": "English actor Sir Michael Caine died on 1 December 2026 at the age of 93, and readers are turning to his filmography as tributes spread worldwide. His family announced that he died peacefully at his London home, and no cause of death has been disclosed. Colleagues including Christopher Nolan, Sandra Bullock and the royal family have paid tribute, and the Oscar-winner's long run of films, from Zulu and the Harry Palmer series to the Batman trilogy, is drawing renewed attention.",
+      "summary": "Jensen Huang's article is drawing readers because he testified publicly before a US Senate Banking Committee hearing on December 3, 2026, over Nvidia chips reaching China and his past affair with a woman US officials suspected of being a Chinese asset. Senator Elizabeth Warren said he had lied to Congress and said she would seek a criminal referral to the Justice Department. The hearing followed his brief departure from Nvidia and the board's reinstatement of him as CEO on November 23, 2026, and it came after closed-door interviews with House committees on December 1.",
       "news": [
         {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/michael-caine-dead-ipcress-file-alfie-hannah-sisters-batman-1236765878/",
-          "title": "Michael Caine, British Star in a Class All His Own, Dies at 93",
-          "source": "The Hollywood Reporter",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-          "title": "Michael Caine Dead: Oscar-Winning Actor Of 'Hannah And Her Sisters', 'Alfie' Was 93.",
-          "source": "Deadline",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/",
-          "title": "Michael Caine Dead: Christopher Nolan Regular and Oscar Winner Was 93",
-          "source": "Variety",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.cbc.ca/news/entertainment/michael-caine-obituary-9.7443402",
-          "title": "British actor Michael Caine dead at 93",
-          "source": "CBC News",
-          "date": "2026-12-01"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/piersmorgan/status/2127814163749806565",
-          "title": "Piers Morgan's RIP post calling Caine one of Britain's all-time great movie stars and noting his two Oscars",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Variety/status/2127875426613678337",
-          "title": "Variety's post on Christopher Nolan's 'lucky charm' tribute to Caine after his death",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/MJMcKean/status/2127824781823373600",
-          "title": "Michael McKean's post calling Caine a great film actor and a very good man",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/DreyfusJames/status/2127814144212840816",
-          "title": "James Dreyfus's post calling Caine one of the finest actors and marking the end of an era",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Michael%20Caine%20filmography&f=live",
-        "news": "https://news.google.com/search?q=Michael%20Caine%20filmography&hl=en"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "Susan Buffett",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Susan Buffett</span></span>",
-      "description": "American activist (1932–2004)",
-      "extract": "Susan Thompson Buffett was an American activist for the causes of civil rights, abortion rights and birth control, and the first wife of investor Warren Buffett. She was a director of Berkshire Hathaway, owning 2.2 percent of the company worth about $3 billion at the time of her death, making her the 153rd richest person in the world. Buffett was also president of the Buffett Foundation, which has contributed millions of dollars to educational groups, medical research, family planning groups and other charities.",
-      "views": 244405,
-      "url": "https://en.wikipedia.org/wiki/Susan_Buffett",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/90/Susan_Buffet_interview_clip.jpg/330px-Susan_Buffet_interview_clip.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 247
-      },
-      "researched_on": "2026-12-03",
-      "summary": "Susan Buffett is being read because her former husband, Warren Buffett, died on December 1, 2026, and coverage of his death has revisited their unusual marriage and her role in his life. Susan stayed legally married to him until her death in 2004, even after she moved to San Francisco in 1977, and she was the one who introduced him to Astrid Menks, whom he later married. His final gifts also sent a large block of shares to the Susan Thompson Buffett Foundation, which is named for her.",
-      "news": [
-        {
-          "url": "https://www.inquirer.com/news/nation-world/warren-buffett-marriage-relationships-20261203.html",
-          "title": "Inquirer: Long before 'throuples' and open marriage hit the mainstream, Warren Buffett did his thing",
-          "source": "Philadelphia Inquirer",
+          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+          "title": "Jensen Huang hearing takeaways: Nvidia CEO grilled by Senate",
+          "source": "CNBC",
           "date": "2026-12-03"
         },
         {
-          "url": "https://particle.news/story/warren-buffetts-death-prompts-focus-on-his-unconventional-domestic-arrangement",
-          "title": "Warren Buffett's Death Prompts Focus on His Unconventional Domestic Arrangement",
-          "source": "Particle",
-          "date": "2026-12-02"
+          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+          "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+          "source": "Al Jazeera",
+          "date": "2026-12-03"
         },
         {
-          "url": "https://www.nacionale.com/en/articles/who-was-susan-buffett-warren-buffett-first-wife-activist-singer",
-          "title": "Who was Susan Buffett, Warren Buffett's first wife? The Omaha activist and singer on Berkshire's board",
-          "source": "Nacionale",
-          "date": "2026-12-02"
+          "url": "https://thehill.com/homenews/senate/6258348-elizabeth-warren-jensen-huang-doj-referral/",
+          "title": "Elizabeth Warren signals plans to refer Jensen Huang to DOJ",
+          "source": "The Hill",
+          "date": "2026-12-03"
         },
         {
-          "url": "https://fortune.com/2026/12/01/warren-buffett-children-inheritance-160-billion-foundations-susie-howard-peter/",
-          "title": "Warren Buffett changed the giving plan for his $160 billion fortune twice before he died. What will his three children get?",
-          "source": "Fortune",
-          "date": "2026-12-01"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/JulieParker144/status/2128301300047884456",
-          "title": "Julie Parker post (Dec 2, 2026) noting Buffett met his second wife, Astrid Menks, through his first wife, Susan",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Rainmaker1973/status/2128115718231339388",
-          "title": "Massimo post (Dec 2026) on the unconventional relationship between Buffett, Susan Thompson and Astrid Menks",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Benzinga/status/1927500066727620846?lang=en",
-          "title": "Benzinga post (2025) on Buffett calling letting Susan leave the biggest mistake of his life",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/buffetron_ai/status/1691887578876641688",
-          "title": "Buffetron post (2023) on Buffett's first marriage to Susan and their three children",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Susan%20Buffett&f=live",
-        "news": "https://news.google.com/search?q=Susan%20Buffett&hl=en"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Patricia Haines",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patricia Haines</span></span>",
-      "description": "British actress (1932–1977)",
-      "extract": "Patricia Haines was an English actress, best known for her television work. She was married to Michael Caine from 1954 to 1958.",
-      "views": 228938,
-      "url": "https://en.wikipedia.org/wiki/Patricia_Haines",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/4/47/Actress_Patricia_Haines.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 254,
-        "height": 213
-      },
-      "researched_on": "2026-12-02",
-      "summary": "Patricia Haines is drawing readers because her former husband, Sir Michael Caine, died on 1 December 2026 at the age of 93. His family said he died peacefully at his London home, and tributes from across the film and entertainment world followed within hours. Haines, a television actress, was Caine's first wife, and they had a daughter, Dominique, so readers are likely following the news about Caine to her page.",
-      "news": [
-        {
-          "url": "https://abcnews.com/GMA/Culture/michael-caine-celebrated-oscar-winning-actor-dies-93/story?id=37983666",
-          "title": "Michael Caine, celebrated Oscar-winning actor, dies at 93",
-          "source": "ABC News",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
-          "title": "Michael Caine, Oscar-winning film icon beloved for roguish charisma, dies at 93",
-          "source": "NBC News",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/",
-          "title": "Michael Caine Dead: Christopher Nolan Regular and Oscar Winner Was 93",
-          "source": "Variety",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.washingtonpost.com/obituaries/2026/12/01/michael-caine-oscar-winning-actor-who-appeared-batman-series-dies-93/",
-          "title": "Oscar-winning actor Michael Caine, with roles from Alfie to Alfred, dies at 93",
+          "url": "https://www.washingtonpost.com/politics/2026/12/01/nvidia-jensen-huang-congress-news-updates-12-01-2026/b4fdca28-ed92-11f1-9a60-dca748881cec_story.html",
+          "title": "The Latest: Nvidia's Jensen Huang faces questions from lawmakers on Capitol Hill",
           "source": "The Washington Post",
           "date": "2026-12-01"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/piersmorgan/status/2127814163749806565",
-          "title": "Piers Morgan's X post announcing Caine's death and calling him one of Britain's all-time great movie stars",
+          "url": "https://x.com/Polymarket/status/2128524876407275872",
+          "title": "Polymarket post reporting Huang's account that Alice Huang called him after she was detained in Singapore",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Variety/status/2127813507387203686",
-          "title": "Variety's X post reporting that Caine, known for the Dark Knight trilogy and Alfie, had died at 93",
+          "url": "https://x.com/unusual_whales/status/2128546783987200494",
+          "title": "unusual_whales post relaying Huang's statement that he and Alice Huang were not in love",
           "platform": "X"
         },
         {
-          "url": "https://x.com/BAFTA/status/2127818525624738077",
-          "title": "BAFTA's X post saying it was deeply saddened by Caine's death and noting his two BAFTAs",
+          "url": "https://x.com/atrupar/status/2128509928163737886",
+          "title": "Aaron Rupar post quoting Huang's denial of passing sensitive information to Alice Huang",
           "platform": "X"
         },
         {
-          "url": "https://x.com/DreyfusJames/status/2127814144212840816",
-          "title": "James Dreyfus's X post calling Caine one of the finest actors and marking the end of an era",
+          "url": "https://x.com/BrendanPedersen/status/2128553698972557602",
+          "title": "Brendan Pedersen post describing Warren walking away from Huang as the hearing ended",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-04",
       "search_links": {
-        "x": "https://x.com/search?q=Patricia%20Haines&f=live",
-        "news": "https://news.google.com/search?q=Patricia%20Haines&hl=en"
+        "x": "https://x.com/search?q=Jensen%20Huang&f=live",
+        "news": "https://news.google.com/search?q=Jensen%20Huang&hl=en"
       }
     },
     {
       "rank": 7,
-      "title": "Howard Graham Buffett",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Howard Graham Buffett</span></span>",
-      "description": "American businessman (born 1954)",
-      "extract": "Howard Graham Buffett is an American businessman, former politician, philanthropist, photographer, farmer, and conservationist. He is the middle child of billionaire investor Warren Buffett. He is named after Howard Buffett, his grandfather, and Benjamin Graham, Warren Buffett's favorite professor.",
-      "views": 198497,
-      "url": "https://en.wikipedia.org/wiki/Howard_Graham_Buffett",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Howard_Buffett_unveiled_a_plaque_dedicated_to_himself%2C_as_an_American_philanthropist%2C_on_the_Walk_of_the_Brave_in_Kyiv%2C_Ukraine_on_18%3BDecember_2023_%28cropped%29.jpg/330px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "researched_on": "2026-12-03",
-      "summary": "Howard Buffett is attracting readers mainly because his father, Warren Buffett, died on December 1, 2026, and Howard, who had become chairman of Berkshire Hathaway in September, issued the family's statement. Warren Buffett's death at 96 was announced by Berkshire, and coverage has focused on the succession, with Howard now leading the conglomerate. Readers are also drawn to his unusual background as a college dropout, farmer, former county sheriff, war photographer and foundation head.",
-      "news": [
-        {
-          "url": "https://www.mensjournal.com/news/howard-buffett-warren-son-with-first-wife-susan-heir",
-          "title": "Howard Buffett: Warren Buffett's Son With First Wife & Heir to His Chairmanship",
-          "source": "Men's Journal",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://www.ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says/",
-          "title": "Warren Buffett, billionaire investor and philanthropist, dead at 96",
-          "source": "CTV News (Reuters)",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://fortune.com/article/who-is-berkshire-hathaway-chairman-howard-buffett-warren-buffett-son/",
-          "title": "Warren Buffett's son worked on a farm instead of going to college—he's now the chairman of $1 trillion Berkshire Hathaway",
-          "source": "Fortune",
-          "date": ""
-        },
-        {
-          "url": "https://www.washingtonpost.com/obituaries/2026/12/01/warren-buffett-homespun-investor-who-built-vast-fortune-dies-96/",
-          "title": "Warren Buffett, homespun investor who built a vast fortune, dies at 96",
-          "source": "The Washington Post",
-          "date": "2026-12-01"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/KobeissiLetter/status/2127901740410478810",
-          "title": "The Kobeissi Letter post announcing Warren Buffett's death, widely shared on Dec 1",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/spectatorindex/status/2127905137477955821",
-          "title": "The Spectator Index post reporting Berkshire's announcement of Buffett's death at 96",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/60Minutes/status/2127935894187307509",
-          "title": "60 Minutes post resurfacing Howard Buffett's 2011 interview about his childhood",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Polymarket/status/2100951476981923906",
-          "title": "Polymarket post on Warren Buffett stepping down as chairman with Howard taking over",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Howard%20Graham%20Buffett&f=live",
-        "news": "https://news.google.com/search?q=Howard%20Graham%20Buffett&hl=en"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Berkshire Hathaway",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Berkshire Hathaway</span></span>",
-      "description": "American multinational conglomerate holding company",
-      "extract": "Berkshire Hathaway Inc. is an American multinational conglomerate holding company headquartered in Omaha, Nebraska. Originally a textile manufacturer, the company transitioned into a conglomerate starting in 1965 under the management of chairman and CEO Warren Buffett and vice chairman Charlie Munger. Greg Abel succeeded Buffett as CEO at the beginning of 2026. In 2024, Buffett personally owned 38.4% of the Class A voting shares of Berkshire Hathaway, representing a 15.1% overall economic interest in the company.",
-      "views": 184857,
-      "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/OmahaKiewitPlaza.jpg/330px-OmahaKiewitPlaza.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 477
-      },
-      "researched_on": "2026-12-03",
-      "summary": "Interest is driven by the death of Warren Buffett, Berkshire Hathaway's longtime chairman and CEO, who died on December 1, 2026, at age 96. The company announced the death that day, and Greg Abel, who became CEO in January 2026, issued a tribute. Investors are now focused on how Berkshire will be run without Buffett, with Howard Buffett serving as chairman since September, and its shares briefly fell after the announcement.",
-      "news": [
-        {
-          "url": "https://www.japantimes.co.jp/business/2026/12/03/companies/greg-abel-berkshire-warren-buffett/",
-          "title": "Greg Abel on his own at Berkshire following Warren Buffett's death",
-          "source": "The Japan Times",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://www.fool.com/investing/2026/12/02/greg-abel-bought-back-more-berkshire-stock-1-quarter-warren-buffett-ever/",
-          "title": "Greg Abel Just Bought Back More Berkshire Stock in 1 Quarter Than Warren Buffett Ever Did",
-          "source": "The Motley Fool",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/remembering-warren-buffett-berkshire-hathaway-213000285.html",
-          "title": "Remembering Warren Buffett and the Berkshire Hathaway He Built: Is BRK.B Stock a Buy?",
-          "source": "Yahoo Finance",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-          "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-          "source": "CNBC",
-          "date": "2026-12-01"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/nytimes/status/2127908133548790098",
-          "title": "New York Times breaking-news post announcing Buffett's death at 96",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/dallasnews/status/2128172397232624014",
-          "title": "Dallas Morning News post reporting Buffett has died at 96",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/KobeissiLetter/status/2127901740410478810",
-          "title": "The Kobeissi Letter post announcing Buffett's passing and tributing him as the greatest investor",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/news4buffalo/status/2127906604565790817",
-          "title": "News 4 Buffalo post noting Buffett transformed Berkshire into one of the world's most valuable companies",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Berkshire%20Hathaway&f=live",
-        "news": "https://news.google.com/search?q=Berkshire%20Hathaway&hl=en"
-      }
-    },
-    {
-      "rank": 9,
       "title": "Deaths in 2026",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
       "description": "",
       "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
-      "views": 170921,
+      "views": 151730,
       "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
       "thumbnail": null,
       "researched_on": "2026-12-01",
@@ -613,71 +462,203 @@
       }
     },
     {
-      "rank": 10,
-      "title": "Susan Alice Buffett",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Susan Alice Buffett</span></span>",
-      "description": "American philanthropist (born 1953)",
-      "extract": "Susan Alice Buffett is an American philanthropist who is the eldest child and only daughter of Warren Buffett and Susan Thompson Buffett. Her charitable work has focused largely on the Sherwood Foundation and the Buffett Early Childhood Fund, organizations in Omaha that provide grants in public education, human services, and social justice in the interest of promoting the welfare of children from lower-income families.",
-      "views": 162308,
-      "url": "https://en.wikipedia.org/wiki/Susan_Alice_Buffett",
+      "rank": 8,
+      "title": "Ramayana (2026 film)",
+      "display_title": "<i>Ramayana</i> (2026 film)",
+      "description": "Indian film by Nitesh Tiwari",
+      "extract": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu epic Ramayana by Valmiki. It is the first installment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile. The first part features an ensemble cast that includes Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Anupam Kher, Lara Dutta, Shobana, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi, Kunal Kapoor, Arun Govil, Adinath Kothare.",
+      "views": 171532,
+      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/The_future_USS_Omaha_%28LCS_12%29_is_christened._%2823282426864%29.jpg/330px-The_future_USS_Omaha_%28LCS_12%29_is_christened._%2823282426864%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 219
+        "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 283,
+        "height": 354
       },
-      "researched_on": "2026-12-03",
-      "summary": "Susan Alice Buffett is being read widely because her father, Warren Buffett, died on December 1, 2026, at age 96, and she is one of the three children now in charge of giving away his roughly $160 billion fortune. Coverage says the bulk of his remaining Berkshire Hathaway shares will go to charitable foundations run by his children, with a 2034 deadline and unanimous decisions required. As the eldest child and chair of the Sherwood Foundation, Susie has drawn attention as a key figure in that plan, and the wider family history has also resurfaced.",
+      "summary": "Interest is most likely driven by the film's record-setting theatrical run, which has passed ₹1,800 crore worldwide and $200 million, alongside a Supreme Court dismissal of a petition to ban it on 3 December. The Supreme Court rejected a plea that alleged the film distorted the Hindu epic, and the film also won a Best Movie award at an entertainment festival in Mumbai. Its Part 2 is scheduled for Diwali 2027, and the film's success keeps it in the headlines.",
       "news": [
         {
-          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-          "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-          "source": "CNBC",
-          "date": "2026-12-01"
+          "url": "https://www.theweek.in/news/entertainment/2026/12/03/supreme-court-dismisses-ramayana-movie-ban-plea.html",
+          "title": "'Ramayana: Part 1': Supreme Court dismisses plea seeking ban on Ranbir Kapoor-starrer",
+          "source": "The Week",
+          "date": "2026-12-03"
         },
         {
-          "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death",
-          "title": "What happens to Warren Buffett's $160bn fortune after his death?",
-          "source": "Al Jazeera",
-          "date": "2026-12-02"
+          "url": "https://deadline.com/2026/12/ramayana-rise-of-a-legend-box-office-record-1237238736/",
+          "title": "'Ramayana' Crosses $200M WW Box Office, India's 4th Highest Film Ever",
+          "source": "Deadline",
+          "date": "2026-12-03"
         },
         {
-          "url": "https://fortune.com/2026/12/01/warren-buffett-children-inheritance-160-billion-foundations-susie-howard-peter/",
-          "title": "Warren Buffett changed the giving plan for his $160 billion fortune twice before he died. What will his three children get?",
-          "source": "Fortune",
-          "date": "2026-12-01"
+          "url": "https://theopenpress.in/article/ramayana-best-movie-2026-ott-india-fest",
+          "title": "Ramayana Best Movie 2026: Ranbir Kapoor Yash Epic Wins First Award at OTT India Fest",
+          "source": "The Open Press",
+          "date": "2026-12-03"
         },
         {
-          "url": "https://variety.com/2026/biz/obituaries-people-news/warren-buffett-dead-billionaire-berkshire-hathaway-1236962710/",
-          "title": "Warren Buffett, Billionaire Investor and Longtime Berkshire Hathaway Chairman, Dies at 96",
-          "source": "Variety",
+          "url": "https://www.etvbharat.com/en/entertainment/ramayana-box-office-collection-day-25-biggest-indian-film-without-china-but-can-it-beat-dangal-enn26112904791",
+          "title": "Ramayana Box Office Collection Day 25: Biggest Indian Film Without China, But Can It Beat Dangal?",
+          "source": "ETV Bharat",
+          "date": "2026-11-29"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/RamasScreen/status/2115320646507122930",
+          "title": "Rama's Screen post saying the film has a post-credit scene and looking ahead to the 2028 sequel",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/behind_you_rk/status/2115641963924050296",
+          "title": "Thread by a fan account summarizing world premiere reactions and a reported long standing ovation",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/SiddhantAdlakha/status/2116198725831864638",
+          "title": "Critic Siddhant Adlakha's review calling the English version mechanical, with a later comparison to the Hindi cut",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/kuldeepgadhvi70/status/2115325074190516331",
+          "title": "Kuldeep Gadhvi post praising the post-credit scene and anticipating Part 2",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-04",
+      "search_links": {
+        "x": "https://x.com/search?q=Ramayana%20%282026%20film%29&f=live",
+        "news": "https://news.google.com/search?q=Ramayana%20%282026%20film%29&hl=en"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "List of highest-grossing Indian films",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">List of highest-grossing Indian films</span></span>",
+      "description": "",
+      "extract": "This ranking lists the highest-grossing Indian films produced by Indian cinema, based on conservative global box office estimates as reported by organisations classified as green by Wikipedia. The figures are not adjusted for inflation. However, there is no official tracking of figures and sources publishing data are frequently pressured to increase their estimates.",
+      "views": 103731,
+      "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
+      "thumbnail": null,
+      "summary": "Interest is most likely driven by Ramayana: Part 1, whose worldwide run has brought it close to overtaking Dangal as the highest-grossing Indian film. The Nitesh Tiwari epic opened on 5 November 2026 and had grossed about ₹1,881 crore worldwide after 29 days, roughly ₹189 crore short of Dangal's reported ₹2,070 crore. It has already passed every other Indian film when Chinese box office is excluded, and reports say a Chinese release is planned for 2027, which could change the rankings further.",
+      "news": [
+        {
+          "url": "https://www.theweek.in/news/entertainment/2026/12/04/ramayana-part-1-china-release-dangal-worldwide-collection-record.html",
+          "title": "Ramayana: Part 1 eyes Dangal box office record with China release planned for 2027",
+          "source": "The Week",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://screenstat.in/ramayana-rise-legend-crosses-1881-cr-worldwide/",
+          "title": "Ramayana: Rise of a Legend crosses Rs 1,881 cr worldwide",
+          "source": "ScreenStat",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://deadline.com/2026/12/ramayana-rise-of-a-legend-box-office-record-1237238736/",
+          "title": "'Ramayana' Crosses $200M WW Box Office, India's 4th Highest Film Ever",
+          "source": "Deadline",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.business-standard.com/entertainment/ramayana-becomes-highest-grossing-indian-film-worldwide-nc-126120100739_1.html",
+          "title": "Ramayana becomes highest-grossing Indian film worldwide, excluding China",
+          "source": "Business Standard",
           "date": "2026-12-01"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/NBCNews/status/2128235288770072746",
-          "title": "NBC News post saying Buffett's children will oversee his roughly $160 billion, with its immediate destination already set",
+          "url": "https://x.com/Bolly_BoxOffice/status/2125274412463391132",
+          "title": "Bollywood Box Office post on Ramayana's daily worldwide gross totalling ₹1,731.50 crore and passing Baahubali 2 among Phase 1 releases",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Kalshi/status/2128099404246909236",
-          "title": "Kalshi post announcing that Buffett's children will control the giveaway of his $160 billion fortune",
+          "url": "https://x.com/DEADLINE/status/2128241012183105581",
+          "title": "Deadline post announcing Ramayana passing $200M worldwide and ranking fourth among Indian films",
           "platform": "X"
         },
         {
-          "url": "https://x.com/nexta_tv/status/2128062869606412534",
-          "title": "NEXTA post on the December 31, 2034 deadline and unanimous-decision requirement for the children",
+          "url": "https://x.com/Bolly_BoxOffice/status/2125220151645901125",
+          "title": "Bollywood Box Office post saying Ramayana became the highest-grossing Indian film among first-phase releases, passing Baahubali 2",
           "platform": "X"
         },
         {
-          "url": "https://x.com/advoneco/status/2127907064873935287",
-          "title": "Advoneco post on the strict estate plan and the three siblings having to agree unanimously",
+          "url": "https://x.com/greatandhranews/status/2126569813309059336",
+          "title": "greatandhra post saying Ramayana Part 1 crossed $30 million and overtook Dhurandhar 2 in North America",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-04",
       "search_links": {
-        "x": "https://x.com/search?q=Susan%20Alice%20Buffett&f=live",
-        "news": "https://news.google.com/search?q=Susan%20Alice%20Buffett&hl=en"
+        "x": "https://x.com/search?q=List%20of%20highest-grossing%20Indian%20films&f=live",
+        "news": "https://news.google.com/search?q=List%20of%20highest-grossing%20Indian%20films&hl=en"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Nidal Hasan",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nidal Hasan</span></span>",
+      "description": "American convicted mass murderer (born 1970)",
+      "extract": "Nidal Malik Hasan is an American mass murderer who fatally shot 13 people and injured 32 others while perpetrating the 2009 Fort Hood shooting when he was a psychiatrist in the United States Army Medical Corps with the [revoked] rank of major.",
+      "views": 94171,
+      "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nidal_Hasan%2C_2007.jpg/330px-Nidal_Hasan%2C_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 413
+      },
+      "summary": "Interest is most likely driven by the imminent firing-squad execution of Nidal Hasan, which a federal appeals court cleared on December 2 and the Army rescheduled for Saturday, December 5, at Fort Hood, while his lawyers ask the Supreme Court to halt it. Trump approved the execution in October, and it would be the first U.S. military execution since 1961. The timeline shifted after a federal judge in Kansas paused it earlier in the week to allow time for a habeas petition, and the appeals court then overturned that pause.",
+      "news": [
+        {
+          "url": "https://www.france24.com/en/americas/20261204-fort-hood-shooter-nidal-hasan-files-last-ditch-appeal-as-us-army-prepares-for-firing-squad-execution",
+          "title": "Fort Hood shooter Nidal Hasan files last-ditch appeal as US Army prepares for firing squad execution",
+          "source": "France 24",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379",
+          "title": "Fort Hood shooter Nidal Hasan files emergency appeal with Supreme Court, asking for stay of execution",
+          "source": "ABC News",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/",
+          "title": "Fort Hood shooter to be executed Saturday, Army says, after appeals court rules it can proceed",
+          "source": "CBS News",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution",
+          "title": "Fort Hood attacker Nidal Hasan asks US Supreme Court to halt execution",
+          "source": "Al Jazeera",
+          "date": "2026-12-03"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/SecArmy/status/2107637981528125857",
+          "title": "Acting Secretary of the Army's October 6 post announcing the firing-squad execution at Fort Hood",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/libsoftiktok/status/2126406276393423079",
+          "title": "Libs of TikTok post reporting Hasan's request for a stay so he can file a federal habeas petition",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/shaabiranks/status/2128131259016905137",
+          "title": "Dylan Saba post on his December 2 essay about Hasan and American power",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/cturnbull1968/status/2108314744708894964",
+          "title": "Turnbull post arguing the public imagery of Hasan in a wheelchair will affect reactions to the execution",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-04",
+      "search_links": {
+        "x": "https://x.com/search?q=Nidal%20Hasan&f=live",
+        "news": "https://news.google.com/search?q=Nidal%20Hasan&hl=en"
       }
     }
   ]
