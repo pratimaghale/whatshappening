@@ -2,7 +2,7 @@
   "lang": "fr",
   "date": "2026-12-05",
   "views_date": "2026-12-04",
-  "generated_at": "2026-12-05T04:09:54-08:00",
+  "generated_at": "2026-12-05T13:07:51-08:00",
   "articles": [
     {
       "rank": 1,
@@ -73,7 +73,7 @@
       "title": "Le Canon français",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Le Canon français</span></span>",
       "description": "entreprise d'événementiel française",
-      "extract": "Le Canon français est une entreprise d’événementiel française créée en décembre 2020 par Géraud du Fayet de La Tour et Pierre-Alexandre Mortemard de Boisse, qui organise notamment des banquets. L'organisation, que les créateurs présentent comme apolitique, est décrite comme proche de l’extrême droite française par la gauche et l’extrême gauche française.",
+      "extract": "Le Canon français est une entreprise d’événementiel française créée en décembre 2020 par Géraud du Fayet de La Tour et Pierre-Alexandre Mortemard de Boisse spécialisée dans la vente de vin, qui organise également des banquets. Depuis 2025, elle est détenue à 30 % par Odyssée Impact, un fonds d'investissement créé par le milliardaire et militant identitaire Pierre-Édouard Stérin.",
       "views": 36584,
       "url": "https://fr.wikipedia.org/wiki/Le_Canon_fran%C3%A7ais",
       "thumbnail": {
@@ -213,6 +213,7 @@
       "views": 30387,
       "url": "https://fr.wikipedia.org/wiki/L'Affaire_Thomas_Crown_(film%2C_1968)",
       "thumbnail": null,
+      "researched_on": "2026-12-05",
       "summary": "L'article attire l'attention le 4 décembre 2026 surtout parce que France 5 diffuse le film ce soir-là à 21h05. Il profite aussi de l'actualité du remake réalisé et interprété par Michael B. Jordan, dont les bandes-annonces sont sorties en juillet puis en novembre 2026, avec une sortie en salles prévue le 3 mars 2027 en France. Une édition 4K SteelBook de la version de 1999, annoncée pour février 2027, ravive également l'intérêt pour la saga.",
       "news": [
         {
@@ -262,7 +263,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-05",
       "search_links": {
         "x": "https://x.com/search?q=L%27Affaire%20Thomas%20Crown%20%28film%2C%201968%29&f=live",
         "news": "https://news.google.com/search?q=L%27Affaire%20Thomas%20Crown%20%28film%2C%201968%29&hl=fr"
@@ -349,6 +349,7 @@
         "width": 330,
         "height": 220
       },
+      "researched_on": "2026-12-05",
       "summary": "L'article attire l'attention surtout parce que la Nation a rendu hommage, le vendredi 4 décembre 2026, aux victimes de l'attentat raciste de Trappes et La Verrière, lors d'une cérémonie présidée par le Premier ministre Sébastien Lecornu dans la cour des Invalides à Paris. La présence de deux parlementaires du Rassemblement national à cette cérémonie a provoqué une polémique, alors que des familles de victimes avaient demandé qu'aucun représentant de ce parti ne soit convié. L'attentat du 23 octobre 2026, dont le suspect Kevin Tessier a été mis en examen, avait déjà fait l'objet d'une large couverture médiatique.",
       "news": [
         {
@@ -398,7 +399,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-05",
       "search_links": {
         "x": "https://x.com/search?q=Attentat%20de%20Trappes%20et%20La%20Verri%C3%A8re&f=live",
         "news": "https://news.google.com/search?q=Attentat%20de%20Trappes%20et%20La%20Verri%C3%A8re&hl=fr"
@@ -417,6 +417,7 @@
         "width": 330,
         "height": 495
       },
+      "researched_on": "2026-12-05",
       "summary": "Aucun événement précis du début décembre 2026 n'a pu être identifié ; l'intérêt semble surtout lié à l'actualité télévisuelle de Constance Gay, notamment le renouvellement de « Flashback » (TF1) pour une saison 3 annoncé en septembre 2026. La comédienne y joue Elsa aux côtés de Michaël Youn, et la saison 2 avait été diffusée en avril 2026. Elle est aussi à l'affiche de « Face à face » (France 3, saison 4 lancée en janvier 2026) et de la mini-série historique « L'Été 36 », diffusée sur TF1 en mai-juin 2026 puis disponible sur Netflix.",
       "news": [
         {
@@ -461,7 +462,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-05",
       "search_links": {
         "x": "https://x.com/search?q=Constance%20Gay&f=live",
         "news": "https://news.google.com/search?q=Constance%20Gay&hl=fr"
@@ -480,6 +480,7 @@
         "width": 330,
         "height": 457
       },
+      "researched_on": "2026-12-05",
       "summary": "L'article est consulté surtout parce que France 5 a diffusé le vendredi 4 décembre 2026 le film « L'Affaire Thomas Crown » (1968), où Steve McQueen tient le rôle principal. Le film a réuni 1,07 million de téléspectateurs, soit 7,1 % de part d'audience. L'intérêt est aussi nourri par l'adjudication, lors d'une vente Heritage, d'une combinaison de course qu'il portait dans « Le Mans » pour 625 000 dollars. Le remake de Michael B. Jordan, attendu en salles le 5 mars 2027, ravive par ailleurs la curiosité pour le film d'origine.",
       "news": [
         {
@@ -529,7 +530,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-05",
       "search_links": {
         "x": "https://x.com/search?q=Steve%20McQueen&f=live",
         "news": "https://news.google.com/search?q=Steve%20McQueen&hl=fr"
@@ -539,7 +539,7 @@
       "rank": 9,
       "title": "Andreas Malm",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andreas Malm</span></span>",
-      "description": "journaliste suédois",
+      "description": "journaliste et écologiste suédois",
       "extract": "Andreas Malm est un auteur, maître de conférences en géographie humaine à l'université de Lund et militant politique suédois.",
       "views": 21108,
       "url": "https://fr.wikipedia.org/wiki/Andreas_Malm",
@@ -548,6 +548,7 @@
         "width": 330,
         "height": 339
       },
+      "researched_on": "2026-12-05",
       "summary": "Andreas Malm, universitaire suédois, suscite un vif intérêt depuis son interpellation à Paris le 3 décembre 2026, suivie de son expulsion vers la Suède le lendemain, à la veille d'une conférence prévue à la Sorbonne. Le ministre de l'Intérieur, Laurent Nuñez, a justifié cette mesure par ses propos sur les attaques du 7 octobre 2023, qu'il juge porteurs d'une menace pour l'ordre public. Le Royaume-Uni lui avait déjà refusé l'entrée en octobre 2026, et l'affaire a provoqué de vives réactions, notamment de Jean-Luc Mélenchon et de La France insoumise.",
       "news": [
         {
@@ -597,7 +598,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-05",
       "search_links": {
         "x": "https://x.com/search?q=Andreas%20Malm&f=live",
         "news": "https://news.google.com/search?q=Andreas%20Malm&hl=fr"
@@ -616,6 +616,7 @@
         "width": 330,
         "height": 495
       },
+      "researched_on": "2026-12-05",
       "summary": "Faye Dunaway est très lue ce vendredi 4 décembre 2026 surtout parce que France 5 diffuse à 21h05 *L'Affaire Thomas Crown* (1968), film où elle partage l'affiche avec Steve McQueen. La diffusion a ravivé l'intérêt pour ce film, dont le remake de 1999 la présente dans un rôle secondaire de psychiatre. Des articles publiés le même jour reviennent aussi sur sa carrière, et une critique du 3 décembre évoque le documentaire « Faye », dans lequel elle parle de son trouble bipolaire.",
       "news": [
         {
@@ -665,7 +666,6 @@
           "platform": "X"
         }
       ],
-      "researched_on": "2026-12-05",
       "search_links": {
         "x": "https://x.com/search?q=Faye%20Dunaway&f=live",
         "news": "https://news.google.com/search?q=Faye%20Dunaway&hl=fr"
