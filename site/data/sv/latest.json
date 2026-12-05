@@ -1,523 +1,391 @@
 {
   "lang": "sv",
-  "date": "2026-12-04",
-  "views_date": "2026-12-03",
-  "generated_at": "2026-12-04T13:07:59-08:00",
+  "date": "2026-12-05",
+  "views_date": "2026-12-04",
+  "generated_at": "2026-12-05T04:10:25-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Marie Fredriksson",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Marie Fredriksson</span></span>",
-      "description": "svensk sångare och låtskrivare",
-      "extract": "Marie Fredriksson, född Gun-Marie Fredriksson den 30 maj 1958 i Össjö församling i Kristianstads län, död 9 december 2019 i Danderyds distrikt i Stockholms län, var en svensk sångerska och låtskrivare. Tillsammans med Per Gessle bildade hon popduon Roxette som sålde drygt 100 miljoner skivor världen över.",
-      "views": 10750,
-      "url": "https://sv.wikipedia.org/wiki/Marie_Fredriksson",
+      "title": "Niels Paarup-Petersen",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Niels Paarup-Petersen</span></span>",
+      "description": "svensk politiker",
+      "extract": "Niels Paarup-Petersen, född 3 januari 1978 i Vojens i Danmark, är en svensk politiker (centerpartist), som är ordinarie riksdagsledamot sedan 2018, invald för Malmö kommuns valkrets. Den 4 december 2026 blev han kultur- och demokratiminister i regeringen Kristersson II.",
+      "views": 14899,
+      "url": "https://sv.wikipedia.org/wiki/Niels_Paarup-Petersen",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Roxette_2014-04-08_002_%28cropped%29.jpg/330px-Roxette_2014-04-08_002_%28cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Niels_Paarup-Petersen_2026_dec.jpg/330px-Niels_Paarup-Petersen_2026_dec.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 413
+        "height": 419
       },
-      "researched_on": "2026-12-04",
-      "summary": "Artikeln läses just nu mycket på grund av SVT:s nya dokumentärserie Per och Marie – historien om Roxette, som hade premiär på SVT Play den 19 november 2026 och där Marie Fredriksson medverkar genom äldre intervjuer. Serien bygger på privat material som till stor del aldrig visats tidigare och uppmärksammar att duon firar 40 år. En ytterligare SVT-premiär, konsertfilmen Roxette – Live i Sydney 1991, visas på SVT Play den 17 december. Hennes dödsdag den 9 december kan också bidra till intresset.",
+      "summary": "Niels Paarup-Petersen (C) är trendig eftersom han på fredagen den 4 december 2026 utsågs till Sveriges nya kultur- och demokratiminister i Ulf Kristerssons regering. Han är född i Vojens i Danmark, har varit riksdagsledamot sedan 2018 och efterträder Parisa Liljestrand (M), som i stället blir infrastrukturminister. Utnämningen har väckt uppmärksamhet eftersom han saknar tidigare erfarenhet av kulturpolitik och kulturbranschen, och han har dessutom mötts av intern kritik inom sitt eget parti.",
       "news": [
         {
-          "url": "https://metromode.se/film-och-tv/roxette-live-i-sydney-1991-far-premiar-pa-svt-play-den-17-december",
-          "title": "Roxette – Live i Sydney 1991 får premiär på SVT Play den 17 december",
-          "source": "Metro Mode",
-          "date": "2026-12-02"
+          "url": "https://gaffa.se/nyheter/2026/december/niels-paarup-petersen-blir-ny-kulturminister",
+          "title": "Niels Paarup-Petersen blir ny kulturminister",
+          "source": "Gaffa",
+          "date": "2026-12-04"
         },
         {
-          "url": "https://www.kristianstadsbladet.se/noje/roxette-live-i-sydney-visas-pa-kosmorama",
-          "title": "Roxette live i Sydney visas på Kosmorama",
-          "source": "Kristianstadsbladet",
-          "date": "2026-11-27"
+          "url": "https://www.gp.se/kultur/niels-paarup-petersen-c-ny-kulturminister.ce05601d-391c-5061-b79a-2b462669e120",
+          "title": "Paarup-Petersen (C) ny kulturminister: ”Panik”",
+          "source": "GP",
+          "date": "2026-12-04"
         },
         {
-          "url": "https://www.news55.se/livsstil/celebriteter/marie-fredriksson-trivdes-inte-alltid-med-livet-som-varldsstjarna/",
-          "title": "Marie Fredriksson trivdes inte alltid med livet som världsstjärna",
-          "source": "News55",
-          "date": "2026-11-16"
+          "url": "https://www.barometern.se/kultur/han-blir-ny-kulturminister-inte-har-for-att-kulturkriga",
+          "title": "Han blir ny kulturminister: ”Inte här för att kulturkriga”",
+          "source": "Barometern",
+          "date": "2026-12-04"
         },
         {
-          "url": "https://www.svt.se/kultur/per-gessle-om-historiska-konserten-i-peking-marklig-upplevelse",
-          "title": "Per Gessle om historiska konserten i Peking: ”Märklig upplevelse”",
-          "source": "SVT",
-          "date": ""
+          "url": "https://www.dr.dk/nyheder/udland/sveriges-nye-kulturminister-er-foedt-i-vojens",
+          "title": "Sveriges nye kulturminister er født i Vojens",
+          "source": "DR",
+          "date": "2026-12-04"
         }
       ],
-      "discourse": [
-        {
-          "url": "https://x.com/Kathgurgel/status/2013305011011211674",
-          "title": "Brasiliansk konstnär delar minne av Marie Fredrikssons framträdande i svenska TV-programmet Tack För Musiken 2013",
-          "platform": "X"
-        }
-      ],
+      "discourse": [],
+      "researched_on": "2026-12-05",
       "search_links": {
-        "x": "https://x.com/search?q=Marie%20Fredriksson&f=live",
-        "news": "https://news.google.com/search?q=Marie%20Fredriksson&hl=sv"
+        "x": "https://x.com/search?q=Niels%20Paarup-Petersen&f=live",
+        "news": "https://news.google.com/search?q=Niels%20Paarup-Petersen&hl=sv"
       }
     },
     {
       "rank": 2,
-      "title": "Den ofrivillige tomten",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Den ofrivillige tomten</span></span>",
-      "description": "Sveriges Televisions julkalender 2026",
-      "extract": "Den ofrivillige tomten är Sveriges Televisions julkalender 2026. Mikael Syrén står för seriens regi efter ett manus av Tord Danielsson. Hampus Nessvold ligger bakom idén till berättelsen. Julkalendern hade premiär den 1 december 2026 och pågår till julafton.",
-      "views": 5594,
-      "url": "https://sv.wikipedia.org/wiki/Den_ofrivillige_tomten",
+      "title": "Nike Örbrink",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nike Örbrink</span></span>",
+      "description": "svensk politiker",
+      "extract": "Karin Rebecka Nike Benedikta Örbrink, född 1 februari 1997 i Västerleds församling i Stockholm, är en svensk politiker (kristdemokrat). Sedan den 4 december 2026 är hon barn- och idrottsminister vid Kulturdepartementet i regeringen Kristersson II. Hon var förbundsordförande för Kristdemokratiska ungdomsförbundet (KDU) 2020–2023. Nu sitter hon i Kristdemokraternas partistyrelse. Utöver detta verkar hon idag som gruppledare och ersättare av kommunstyrelsen i Stockholms stad. Örbrink var riksdagsledamot (statsrådsersättare) 2022 för Stockholms läns valkrets.",
+      "views": 12846,
+      "url": "https://sv.wikipedia.org/wiki/Nike_%C3%96rbrink",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/F%C3%B6rhandsvisning_av_Den_ofrivillige_tomten_p%C3%A5_Sk%C3%A4risbiografen_08.jpg/330px-F%C3%B6rhandsvisning_av_Den_ofrivillige_tomten_p%C3%A5_Sk%C3%A4risbiografen_08.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Nike_%C3%96rbrink-scaled_%28cropped%29.jpg/330px-Nike_%C3%96rbrink-scaled_%28cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 186
+        "height": 455
       },
-      "researched_on": "2026-12-02",
-      "summary": "Den ofrivillige tomten har premiär på SVT och SVT Play den 1 december 2026, vilket förklarar det stora intresset för artikeln samma dag. Serien, med Hampus Nessvold i huvudrollen som advokaten Per som blir ny tomte, har fått mestadels positiva recensioner från kritiker. Den har även väckt debatt, med anklagelser om plagiat från en amerikansk julfilm och en anmälan mot SVT efter premiäravsnittet.",
+      "summary": "Nike Örbrink (KD) utsågs den 4 december 2026 till Sveriges nya barn- och idrottsminister i Ulf Kristerssons regering, vilket gör henne till en av dagens mest omtalade namn. Den 29-åriga politikern är yngst i regeringen och var tidigare förbundsordförande för KDU. Medierna har även lyft hennes erkännande att hon som 17-åring använde ett falskt leg, samt hennes personliga öppenhet för kontrollerad bengaltändning på idrottsmatcher.",
       "news": [
         {
-          "url": "https://www.sverigesradio.se/artikel/julkalendern-anklagas-for-plagiat",
-          "title": "Julkalendern anklagas för plagiat: ”Julen är stulen – igen!”",
+          "url": "https://www.sverigesradio.se/artikel/nike-orbrink-kd-blir-barn-och-idrottsminister",
+          "title": "Nike Örbrink (KD) blir barn- och idrottsminister",
           "source": "Sveriges Radio",
-          "date": ""
+          "date": "2026-12-04"
         },
         {
-          "url": "https://nyheter24.se/noje/kultur/1535815-svt-anmals-efter-julkalenderns-premiar-pappan",
-          "title": "SVT anmäls efter julkalenderns premiär: \"Pappan...\"",
-          "source": "Nyheter24",
-          "date": ""
+          "url": "https://www.gp.se/nyheter/sverige/hon-blir-idrottsminister-anvande-falskleg.32b05cd3-8565-5bfa-adb4-465b18d4d381",
+          "title": "Hon blir idrottsminister – använde falskleg",
+          "source": "Göteborgs-Posten",
+          "date": "2026-12-04"
         },
         {
-          "url": "https://www.filmtopp.se/nyhet/svtplay-arets-julkalender-pa-svt-hyllas-av-landets-kritiker-allt-klaffar",
-          "title": "Årets julkalender på SVT hyllas av landets kritiker: ”Allt klaffar”",
-          "source": "Filmtopp",
-          "date": "2026-12-01"
+          "url": "https://riks.se/nyheter/nya-ministrar-berattar-om-cannabis-fortkorning-och-falskt-leg",
+          "title": "Nya ministrar berättar om cannabis, fortkörning och falskt leg",
+          "source": "Riks.se",
+          "date": "2026-12-04"
         },
         {
-          "url": "https://www.oskarshamns-nytt.se/nu-drar-arets-julkalender-i-gang-tyck-till-om-forsta-avsnittet/",
-          "title": "Nu drar årets julkalender i gång - tyck till om första avsnittet",
-          "source": "Oskarshamns-Nytt",
-          "date": "2026-12-01"
+          "url": "https://bollsvenskan.se/nya-idrottsministern-orbrink-det-ar-val-dokumenterat-att-jag-personligen-har-oppnat-for-kontrollerad-bengaltandning-pa-matcher/",
+          "title": "Nya idrottsministern Örbrink: ”Det är väl dokumenterat att jag personligen har öppnat för kontrollerad bengaltändning på matcher”",
+          "source": "Bollsvenskan",
+          "date": "2026-12-04"
         }
       ],
-      "discourse": [],
+      "discourse": [
+        {
+          "url": "https://x.com/BuschEbba/status/2128770318529347594",
+          "title": "Ebba Busch (KD) presenterar Örbrink som ny barn- och idrottsminister i en post om den nya regeringen",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/FotbollSthlm/status/1917103826269520265",
+          "title": "Fotboll Sthlm citerar Örbrink (då KD-gruppledare i Stockholm) i en kritisk kommentar om pyrotekniska straff (2025)",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/nikeorbrink/status/1289445576883331073?lang=de",
+          "title": "Örbrink skriver 2020 att hon vill bevara 51-procentsregeln i svensk elitfotboll och att hon är AIK-supporter",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/nikeorbrink/status/1791052463757258853",
+          "title": "Örbrink hejar på KDU i ett inlägg från maj 2024",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-05",
       "search_links": {
-        "x": "https://x.com/search?q=Den%20ofrivillige%20tomten&f=live",
-        "news": "https://news.google.com/search?q=Den%20ofrivillige%20tomten&hl=sv"
+        "x": "https://x.com/search?q=Nike%20%C3%96rbrink&f=live",
+        "news": "https://news.google.com/search?q=Nike%20%C3%96rbrink&hl=sv"
       }
     },
     {
       "rank": 3,
-      "title": "Fontana (dragqueen)",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fontana (dragqueen)</span></span>",
-      "description": "brasiliansk dragqueen, makeupartist, sångare, låtskrivare och dansare",
-      "extract": "Fontana, artistnamn för Gabriel Fontana Teixeira, född 10 juni 1993 i São Leopoldo i Rio Grande do Sul i Brasilien, är en brasiliansk skådespelare, dragqueen, sminkör, sångare, låtskrivare och dansare. Hon deltog i första säsongen av Drag Race Sverige som sändes på SVT.",
-      "views": 5241,
-      "url": "https://sv.wikipedia.org/wiki/Fontana_(dragqueen)",
+      "title": "Ebba Busch",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ebba Busch</span></span>",
+      "description": "svensk politiker",
+      "extract": "Ebba Busch, mellan 2013 och 2020 känd som Ebba Busch Thor, egentligen Ebba-Elisabeth Busch, född 11 februari 1987 i Gamla Uppsala församling i Uppsala, är en svensk politiker (kristdemokrat). Sedan den 25 april 2015 är hon partiledare för Kristdemokraterna och sedan den 4 december 2026 utrikesminister i regeringen Kristersson II. Dessförinnan var hon 2022–2026 energi- och näringsminister samt vice statsminister i regeringen Kristersson I.",
+      "views": 11321,
+      "url": "https://sv.wikipedia.org/wiki/Ebba_Busch",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Fontana_%28drag_queen%29_in_2023_%286_av_9%29.jpg/330px-Fontana_%28drag_queen%29_in_2023_%286_av_9%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Competitiveness_Council_Roundtable_%28Internal_Market_%26_Industry%29_%28Ebba_Busch_cropped%29.jpg/330px-Competitiveness_Council_Roundtable_%28Internal_Market_%26_Industry%29_%28Ebba_Busch_cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 456
+        "height": 440
       },
-      "researched_on": "2026-12-04",
-      "summary": "Fontana är i blickfånget eftersom hon medverkar i TV4:s realityserie Förrädarna, vars sjätte säsong sänds under hösten 2026. Säsongen har premiär den 22 oktober, och avsnitt sju sändes den 3 december med finalen planerad till den 17 december. Intresset kan också hänga ihop med hennes öppna berättelse om att hon är transkvinna, som hon berättade om i början av 2026, och med oron kring uppehållstillstånd under inspelningen. Hon har fått permanent uppehållstillstånd, men ansökan om svenskt medborgarskap avslogs.",
+      "summary": "Ebba Busch blev Sveriges utrikesminister den 4 december 2026, när statsminister Ulf Kristersson presenterade sin nya regering, vilket är den troligaste anledningen till det ökade intresset för artikeln. Hon efterträder Maria Malmer Stenergard (M), som meddelat att hon lämnar politiken, och behåller samtidigt ledarskapet för Kristdemokraterna. Utnämningen har väckt debatt på sociala medier, bland annat kring bilder på henne i en t-shirt med en israelisk försvarsmakts logotyp, som hon har sagt är en gammal bild, och kring hennes syn på Israel.",
       "news": [
         {
-          "url": "https://qx.se/noje/15427553/alla-har-henne-pa-sin-radar-ronnys-forradarna-rankning",
-          "title": "”ALLA har henne på sin radar” – Ronnys Förrädarna-rankning",
-          "source": "QX",
-          "date": ""
+          "url": "https://www.dagen.se/nyheter/ebba-busch-kd-blir-ny-utrikesminister/10666859",
+          "title": "Ebba Busch (KD) blir ny utrikesminister",
+          "source": "Dagen",
+          "date": "2026-12-04"
         },
         {
-          "url": "https://nojeslivet.se/tv/minna-bozioni-om-relationen-som-klipptes-bort-ur-forradarna-fantastiskt/",
-          "title": "Minna Bozioti om relationen i \"Förrädarna\" som klipptes bort",
-          "source": "Nöjeslivet",
-          "date": ""
+          "url": "https://www.unt.se/nyheter/uppsala/artikel/ebba-busch-blir-utrikesminister-enligt-tt/r35nnp2j",
+          "title": "Ebba Busch blir utrikesminister enligt TT",
+          "source": "UNT",
+          "date": "2026-12-04"
         },
         {
-          "url": "https://www.hant.se/noje/fontana-vantade-pa-utvisningsbeslut-under-forradarna-det-var-en-mardrom/11672360",
-          "title": "Fontana väntade på utvisningsbeslut under Förrädarna",
-          "source": "Hänt",
-          "date": "2026-10-22"
+          "url": "https://www.hn.se/nyheter/sverige/ebba-busch-blir-ny-utrikesminister.d4b27496-a816-55f5-841e-f5bcdeb381cb",
+          "title": "Utrikesminister Busch: Sverige ska räta på ryggen",
+          "source": "Hallandsposten (HN)",
+          "date": "2026-12-04"
         },
         {
-          "url": "https://nyheter24.se/noje/tv/1524226-fontana-riskerade-att-utvisas-under-forradarna-mardrom",
-          "title": "Fontana riskerade att utvisas under Förrädarna: \"Mardröm\"",
-          "source": "Nyheter24",
-          "date": "2026-10-22"
+          "url": "https://efn.se/kristersson-presenterar-sin-regering",
+          "title": "Här är Ulf Kristerssons nya regering",
+          "source": "EFN",
+          "date": "2026-12-04"
         }
       ],
-      "discourse": [],
+      "discourse": [
+        {
+          "url": "https://x.com/BuschEbba/status/2128770318529347594",
+          "title": "Ebba Busch presenterar sig på X som ny utrikesminister och departementschef för UD, med fokus på Ukraina och barnens situation",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/KarlssonMax/status/2128799048387989958",
+          "title": "Max V Karlsson lyfter fram bilderna med IDF-logotypen i samband med utnämningen",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/kassemhamade/status/2128769822658089355",
+          "title": "Kassem Hamadé ställer frågor om eventuella förändringar i Sveriges Israel- och Palestinapolitik efter utnämningen",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/SweMFA/status/2128868233356644461",
+          "title": "Utrikesdepartementet presenterar på X Busch som utrikesminister och Johan Forssell som bistånds- och utrikeshandelsminister",
+          "platform": "X"
+        }
+      ],
+      "researched_on": "2026-12-05",
       "search_links": {
-        "x": "https://x.com/search?q=Fontana%20%28dragqueen%29&f=live",
-        "news": "https://news.google.com/search?q=Fontana%20%28dragqueen%29&hl=sv"
+        "x": "https://x.com/search?q=Ebba%20Busch&f=live",
+        "news": "https://news.google.com/search?q=Ebba%20Busch&hl=sv"
       }
     },
     {
       "rank": 4,
-      "title": "Musikhjälpen",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Musikhjälpen</span></span>",
-      "description": "svenskt radio- och TV-program med syfte att samla in pengar till välgörande ändamål",
-      "extract": "Musikhjälpen, även förkortat MH, är ett svenskt radio- och TV-program med syfte att engagera lyssnare och tittare till att samla in pengar till välgörande ändamål, samt uppmärksamma olika världsproblem.",
-      "views": 3848,
-      "url": "https://sv.wikipedia.org/wiki/Musikhj%C3%A4lpen",
+      "title": "Emma Ytterell",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Emma Ytterell</span></span>",
+      "description": "svensk civilingenjör och politiker",
+      "extract": "Emma Christina Ytterell, tidigare Wiesner, född 11 november 1992 i Trosa-Vagnhärads församling, är en svensk civilingenjör och centerpartistisk politiker. Sedan den 4 december 2026 är hon miljö- och klimatminister i regeringen Kristersson II. Dessförinnan var hon ledamot av Europaparlamentet från den 4 februari 2021. Fram till 2026 hette hon Emma Wiesner.",
+      "views": 9809,
+      "url": "https://sv.wikipedia.org/wiki/Emma_Ytterell",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Musikhj%C3%A4lpen_2022_logotype.png/330px-Musikhj%C3%A4lpen_2022_logotype.png?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/1718294587532_20240613_Wiesner_Emma_SE_013.jpg/330px-1718294587532_20240613_Wiesner_Emma_SE_013.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 213
+        "height": 424
       },
-      "researched_on": "2026-12-04",
-      "summary": "Musikhjälpen är just nu i sändning från Stora torget i Linköping, en maratonsändning som pågår dygnet runt från 30 november till 6 december 2026, vilket förklarar det ökade intresset för artikeln. Insamlingen går i år till psykisk hälsa i krig och kris, och tre programledare är inlåsta i glasburen under hela sändningen. Under veckan har lokala initiativ, företag och kändisar kopplat sig till insamlingen med bössor, auktioner och tävlingar, och avslutningen med insamlingsresultatet väntas söndagen den 6 december.",
+      "summary": "Emma Ytterell (C) presenterades den 4 december 2026 som Sveriges nya miljö- och klimatminister i Ulf Kristerssons regering, vilket är den mest sannolika anledningen till att artikeln läses så mycket. Hon tar över posten från Romina Pourmokhtari (L) och lämnar sitt uppdrag som ledamot av Europaparlamentet. Hon bytte efternamn från Wiesner i oktober 2026, vilket kan göra att läsare letar efter henne under båda namnen. Utnämningen har också väckt debatt, eftersom hon tidigare hårt kritiserat Tidöpartiernas klimatpolitik.",
       "news": [
         {
-          "url": "https://sandaren.se/nyheter/2026/12/04/styrelsen-hoppas-fa-vinterbada-for-musikhjalpen/",
-          "title": "Linköpings Equmenia vill vinterbada för Musikhjälpen",
-          "source": "Sändaren",
+          "url": "https://www.sverigesradio.se/artikel/emma-ytterell-c-blir-klimat-och-miljominister",
+          "title": "Emma Ytterell blir klimat- och miljöminister",
+          "source": "Sveriges Radio",
           "date": "2026-12-04"
         },
         {
-          "url": "https://hurbra.se/nar-slutar-musikhjalpen-2026/",
-          "title": "När slutar Musikhjälpen 2026? Final och TV-tider",
-          "source": "Hurbra",
+          "url": "https://www.nyteknik.se/miljoe/civilingenjoer-aer-ny-miljoe-och-klimatminister-utslaeppen-ska-minska/4519944",
+          "title": "Civilingenjör är ny miljö- och klimatminister: ”Utsläppen ska minska”",
+          "source": "Ny Teknik",
           "date": "2026-12-04"
         },
         {
-          "url": "https://www.corren.se/nyheter/linkoping/artikel/musikhjalpen-inledd-pa-stora-torget-i-linkoping/rgo513xj",
-          "title": "BILDEXTRA: Här börjar festen – som pågår hela veckan",
-          "source": "Corren",
-          "date": "2026-12-01"
+          "url": "https://www.vasterastidning.se/vaesteras/vaesterasare-blir-klimat-och-miljoeminister-fantastiskt-roligt/312400",
+          "title": "Västeråsare blir klimat- och miljöminister: ”Fantastiskt roligt”",
+          "source": "Västerås Tidning",
+          "date": "2026-12-04"
         },
         {
-          "url": "https://www.svt.se/nyheter/lokalt/ost/har-vaxer-musikhjalpen-fram-pa-torget-i-linkoping",
-          "title": "Här växer Musikhjälpen fram på torget i Linköping",
-          "source": "SVT",
-          "date": "2026-11-23"
+          "url": "https://miljo-utveckling.se/nya-klimatministerns-tvarvandning-anklagas-for-att-ga-industrins-arenden/",
+          "title": "Nya klimatministerns tvärvändning",
+          "source": "Miljö & Utveckling",
+          "date": "2026-12-04"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/TarsierStudios/status/2128219125365285364",
-          "title": "Spelstudion Tarsier Studios annonserar att de går in i Streamhjälpen-buren för att stödja Musikhjälpen 2026 (inlägg på engelska)",
+          "url": "https://x.com/ValerieHayer/status/2128806261818814611",
+          "title": "Valérie Hayer (Renew Europe-gruppens ordförande) gratulerar Ytterell till ministerposten och välkomnar hennes efterträdare i Europaparlamentet",
           "platform": "X"
         }
       ],
+      "researched_on": "2026-12-05",
       "search_links": {
-        "x": "https://x.com/search?q=Musikhj%C3%A4lpen&f=live",
-        "news": "https://news.google.com/search?q=Musikhj%C3%A4lpen&hl=sv"
+        "x": "https://x.com/search?q=Emma%20Ytterell&f=live",
+        "news": "https://news.google.com/search?q=Emma%20Ytterell&hl=sv"
       }
     },
     {
       "rank": 5,
-      "title": "Michael Caine",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Caine</span></span>",
-      "description": "brittisk skådespelare (1933-2026)",
-      "extract": "Michael Caine, CBE, ursprungligen Maurice Joseph Micklewhite, född 14 mars 1933 i Southwark i London, död 1 december 2026 i London, var en brittisk skådespelare. Caine medverkade i filmer som Zulu (1964), Fallet Ipcress (1965), Fallet Alfie (1966), Slaget om England (1969), Ta fast Carter! (1971), Mannen som ville bli kung (1975), En bro för mycket (1977) och Hannah och hennes systrar (1986).",
-      "views": 3778,
-      "url": "https://sv.wikipedia.org/wiki/Michael_Caine",
+      "title": "Dilba",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dilba</span></span>",
+      "description": "svensk popsångare",
+      "extract": "Dilbahar Demirbağ, känd under artistnamnet Dilba, född 24 november 1971 i Kirwan i provinsen Elâzığ i sydöstra Turkiet i en kurdisk familj, är en svensk popsångerska.",
+      "views": 7593,
+      "url": "https://sv.wikipedia.org/wiki/Dilba",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Michael_Caine_1967_further_crop.tif/lossless-page1-330px-Michael_Caine_1967_further_crop.tif.png?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Dilba_2010_3.jpg/330px-Dilba_2010_3.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 440
+        "height": 219
       },
-      "researched_on": "2026-12-02",
-      "summary": "Skådespelaren Michael Caine dog den 1 december 2026 i sitt hem i London, 93 år gammal, och hans död är den troligaste förklaringen till att artikeln läses så mycket.\nFamiljen meddelade beskedet i ett uttalande till Deadline, och svensk press lyfter fram hans två Oscarsstatyetter och hans långa filmkarriär.\nHyllningar från kollegor, kungahuset och andra kändisar på X och Instagram har spridit sig snabbt sedan nyheten kom.",
+      "summary": "Dilba är gästartist i SVT:s frågeprogram På spåret fredagen den 4 december 2026, vilket är den troligaste anledningen till att artikeln lockar många läsare just nu. Hon medverkar som musikalisk gäst i avsnitt 12 tillsammans med husbandet Cleo & Ayla, och SVT har tidigare presenterat henne som en av säsongens gäster. Flera nyhetssajter har samtidigt publicerat sammanfattningar av hennes karriär och nuvarande yrke som rekryteringschef.",
       "news": [
         {
-          "url": "https://nojeslivet.se/kandisar/michael-caine-ar-dod-blev-93-ar-gammal/",
-          "title": "Nöjeslivet: Michael Caine är död, blev 93 år gammal",
-          "source": "Nöjeslivet",
+          "url": "https://hurbra.se/dilba/",
+          "title": "Vem är Dilba? Ålder, låtar och På spåret",
+          "source": "Hurbra",
           "date": "2026-12-02"
         },
         {
-          "url": "https://www.gp.se/kultur/michael-caine-ar-dod.1258df49-95de-5c25-9419-562ed578cf1f",
-          "title": "Göteborgs-Posten: Skådespelaren Michael Caine är död",
-          "source": "Göteborgs-Posten",
+          "url": "https://nyheter24.se/noje/kandisar/1535410-allt-om-dilba-latar-nya-jobbet-pojkvan-och-barn",
+          "title": "Allt om Dilba: Låtar, nya jobbet, pojkvän och barn",
+          "source": "Nyheter24",
           "date": "2026-12-01"
         },
         {
-          "url": "https://www.tv4.se/artikel/tt-261201-michaelcaine1-02b8007a/michael-caine-dod-fantastisk-skadespelare",
-          "title": "TV4: Michael Caine död, beskriven som fantastisk skådespelare",
-          "source": "TV4",
-          "date": "2026-12-01"
+          "url": "https://www.svt.se/kultur/har-ar-husbanden-och-artisterna-i-pa-sparet",
+          "title": "Här är husbanden och artisterna i ”På spåret”",
+          "source": "SVT Nyheter",
+          "date": ""
         },
         {
-          "url": "https://www.sverigesradio.se/artikel/skadespelaren-michael-caine-ar-dod",
-          "title": "Sveriges Radio: Brittiske skådespelaren Michael Caine är död",
-          "source": "Sveriges Radio",
-          "date": "2026-12-01"
+          "url": "https://www.vf.se/noje-och-kultur/varmlanningarna-husband-nar-finalen-avgors-i-pa-sparet",
+          "title": "Värmlänningarna husband när finalen avgörs i ”På spåret”",
+          "source": "Värmlands Folkblad",
+          "date": ""
         }
       ],
-      "discourse": [
-        {
-          "url": "https://x.com/piersmorgan/status/2127814163749806565",
-          "title": "Piers Morgan hyllar Caine som en av Storbritanniens största filmstjärnor",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/DreyfusJames/status/2127814144212840816",
-          "title": "James Dreyfus kallar hans död slutet på en era",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/DaneCook/status/2127812234055491658",
-          "title": "Dane Cook skriver RIP till en sann legend",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/danbarker/status/2127846477753888779",
-          "title": "Dan Barker skriver kort RIP till Michael Caine",
-          "platform": "X"
-        }
-      ],
+      "discourse": [],
+      "researched_on": "2026-12-05",
       "search_links": {
-        "x": "https://x.com/search?q=Michael%20Caine&f=live",
-        "news": "https://news.google.com/search?q=Michael%20Caine&hl=sv"
+        "x": "https://x.com/search?q=Dilba&f=live",
+        "news": "https://news.google.com/search?q=Dilba&hl=sv"
       }
     },
     {
       "rank": 6,
-      "title": "Julkalendern i Sveriges Television",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Julkalendern i Sveriges Television</span></span>",
-      "description": "årligen, inför jul, återkommande TV-serie för barn i SVT",
-      "extract": "Julkalendern i Sveriges Television, fram till 1971 Adventskalendern, är en, inför jul, årligen återkommande TV-serie i SVT. Det har kommit en ny serie varje år sedan 1960 och varje år utkommer en papperskalender i anknytning till årets serie.",
-      "views": 3259,
-      "url": "https://sv.wikipedia.org/wiki/Julkalendern_i_Sveriges_Television",
-      "thumbnail": null,
-      "researched_on": "2026-12-02",
-      "summary": "Julkalendern i SVT är i blickfånget eftersom årets serie, Den ofrivillige tomten, hade premiär tisdagen den 1 december 2026. Serien, med Hampus Nessvold i huvudrollen, har fått kritik för likheter med filmen Nu är det jul igen och en tittare har anmält SVT för premiäravsnittets slut. Samtidigt har flera recensenter gett serien positiva omdömen, bland annat betyget fyra i DN och Sydsvenskan.",
-      "news": [
-        {
-          "url": "https://nyheter24.se/noje/kultur/1535815-svt-anmals-efter-julkalenderns-premiar-pappan",
-          "title": "SVT anmäls efter julkalenderns premiär: \"Pappan...\"",
-          "source": "Nyheter24",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://www.sverigesradio.se/artikel/julkalendern-anklagas-for-plagiat",
-          "title": "Julkalendern anklagas för plagiat: \"Julen är stulen – igen!\"",
-          "source": "Sveriges Radio",
-          "date": ""
-        },
-        {
-          "url": "https://morgonbladet.se/noje-kultur/julkalendern-den-ofrivillige-tomten-far-fyra-i-betyg-av-dn-och-sydsvenskan",
-          "title": "Julkalendern \"Den ofrivillige tomten\" får fyra i betyg av DN och Sydsvenskan",
-          "source": "Morgonbladet",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.filmtopp.se/nyhet/svtplay-arets-julkalender-pa-svt-hyllas-av-landets-kritiker-allt-klaffar",
-          "title": "Årets julkalender på SVT hyllas av landets kritiker: \"Allt klaffar\"",
-          "source": "Filmtopp",
-          "date": "2026-12-01"
-        }
-      ],
+      "title": "Benjamin Dousa",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Benjamin Dousa</span></span>",
+      "description": "svensk politiker",
+      "extract": "Benjamin Arif Dousa, född 5 december 1992 i Kista församling i Stockholm, är en svensk moderat politiker. Han är sedan 10 september 2024 Sveriges bistånds- och utrikeshandelsminister i regeringen Kristersson I. Han var förbundsordförande för Moderaternas ungdomsförbund (MUF) 2016–2020, vd för Timbro 2020–2023 och vd för Företagarna 2023–2024.",
+      "views": 6649,
+      "url": "https://sv.wikipedia.org/wiki/Benjamin_Dousa",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Benjamin_Dousa_MUF_%28cropped%29.jpg/330px-Benjamin_Dousa_MUF_%28cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 429
+      },
+      "summary": null,
+      "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Julkalendern%20i%20Sveriges%20Television&f=live",
-        "news": "https://news.google.com/search?q=Julkalendern%20i%20Sveriges%20Television&hl=sv"
+        "x": "https://x.com/search?q=Benjamin%20Dousa&f=live",
+        "news": "https://news.google.com/search?q=Benjamin%20Dousa&hl=sv"
       }
     },
     {
       "rank": 7,
-      "title": "Mikael Bolyos",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mikael Bolyos</span></span>",
-      "description": "svensk musiker, producent och låtskrivare",
-      "extract": "Edmund Mikael Bolyos, född 6 april 1957 i Danderyds församling i Stockholms län, är en svensk musiker, producent och låtskrivare. Han har en omfattande produktion som studiomusiker och har medverkat som låtskrivare i Melodifestivalen men är framförallt känd som Marie Fredrikssons mångårige ackompanjatör.",
-      "views": 2978,
-      "url": "https://sv.wikipedia.org/wiki/Mikael_Bolyos",
+      "title": "Hanna Wagenius",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hanna Wagenius</span></span>",
+      "description": "svensk politiker",
+      "extract": "Hanna Birgitta Kristina Mattsson Wagenius, född 2 november 1988 i Flon i Tännäs församling, är en svensk jurist och centerpartistisk politiker. Sedan den 4 december 2026 är hon landsbygdsminister i regeringen Kristersson II. Wagenius var förbundsordförande för Centerpartiets ungdomsförbund (CUF) från den 5 juni 2011 fram till och med den 26 juni 2015. Från oktober 2018 var hon kommunfullmäktiges ordförande i Östersund. Hon var riksdagsledamot 4 april–6 maj 2022 för Jämtlands läns valkrets.",
+      "views": 6473,
+      "url": "https://sv.wikipedia.org/wiki/Hanna_Wagenius",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Royal_Wedding_Stockholm_2010-Konserthuset-220.jpg/330px-Royal_Wedding_Stockholm_2010-Konserthuset-220.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Hanna_Wagenius_%28beskuren%29.jpg/330px-Hanna_Wagenius_%28beskuren%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 218
+        "height": 397
       },
-      "researched_on": "2026-12-04",
-      "summary": "Interest in Mikael Bolyos is most likely driven by SVT:s nya dokumentärserie \"Per och Marie – historien om Roxette\", som hade premiär på SVT Play den 19 november 2026 och där Bolyos medverkar bland andra intervjuade. Serien firar Roxettes 40-årsjubileum, och Bolyos är känd som Marie Fredrikssons make och musikpartner. Ytterligare en konsertfilm, Roxette – Live in Sydney 1991, har premiär på SVT Play den 17 december, och i december är det också sju år sedan Marie Fredriksson dog.",
-      "news": [
-        {
-          "url": "https://metromode.se/en/film-och-tv/roxette-live-i-sydney-1991-far-premiar-pa-svt-play-den-17-december/",
-          "title": "Roxette – Live in Sydney 1991 får premiär på SVT Play den 17 december",
-          "source": "Metro Mode",
-          "date": ""
-        },
-        {
-          "url": "https://www.kristianstadsbladet.se/noje/roxette-live-i-sydney-visas-pa-kosmorama",
-          "title": "Roxette live i Sydney visas på Kosmorama",
-          "source": "Kristianstadsbladet",
-          "date": ""
-        },
-        {
-          "url": "https://www.noise11.com/news/roxette-live-sydney-1991-film-20261124",
-          "title": "Roxette Live in Sydney 1991 restored for cinema tour",
-          "source": "Noise11",
-          "date": "2026-11-24"
-        },
-        {
-          "url": "https://www.svt.se/kultur/per-gessle-om-historiska-konserten-i-peking-marklig-upplevelse",
-          "title": "Per Gessle om historiska konserten i Peking: \"Märklig upplevelse\"",
-          "source": "SVT",
-          "date": ""
-        }
-      ],
+      "summary": null,
+      "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Mikael%20Bolyos&f=live",
-        "news": "https://news.google.com/search?q=Mikael%20Bolyos&hl=sv"
+        "x": "https://x.com/search?q=Hanna%20Wagenius&f=live",
+        "news": "https://news.google.com/search?q=Hanna%20Wagenius&hl=sv"
       }
     },
     {
       "rank": 8,
-      "title": "Hampus Nessvold",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hampus Nessvold</span></span>",
-      "description": "svensk skådespelare, manusförfattare och sångare",
-      "extract": "Hampus Erik Nessvold, född 9 maj 1996 i Lanna i Värnamo kommun i Jönköpings län, är en svensk skådespelare, manusförfattare och artist.",
-      "views": 2705,
-      "url": "https://sv.wikipedia.org/wiki/Hampus_Nessvold",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Melodifestivalen_2026%2C_delt%C3%A4vling_2%2C_G%C3%B6teborg%2C_presskonferens_l%C3%B6rdag%2C_Hampus_Nessvold.jpg/330px-Melodifestivalen_2026%2C_delt%C3%A4vling_2%2C_G%C3%B6teborg%2C_presskonferens_l%C3%B6rdag%2C_Hampus_Nessvold.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "researched_on": "2026-12-04",
-      "summary": "Hampus Nessvold är aktuell som huvudroll och idégivare till SVT:s julkalender Den ofrivillige tomten, som hade premiär den 1 december 2026. Premiäravsnittet sågs enligt uppgifter av över 1,4 miljoner personer på SVT Play, vilket är ett rekord för tredje året i rad. Serien har fått mestadels positiva recensioner, men har också anmälts till Granskningsnämnden efter premiären. Intresset förstärks även av nyheter om Nessvolds privatliv, bland annat att han berättat om att ha gjort slut med sin flickvän.",
-      "news": [
-        {
-          "url": "https://nyheter24.se/noje/kandisar/1535913-hampus-nessvold-dumpade-flickvannen-trots-att-han-var-kar",
-          "title": "Hampus Nessvold dumpade flickvännen – trots att han var kär",
-          "source": "Nyheter24",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://www.oskarshamns-nytt.se/nu-drar-arets-julkalender-i-gang-tyck-till-om-forsta-avsnittet/",
-          "title": "Nu drar årets julkalender i gång – tyck till om första avsnittet",
-          "source": "Oskarshamns-Nytt",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://nojeslivet.se/tv/tittarna-hojer-rosten-efter-premiaren-av-julkalendern-den-ofrivillige-tomten-spannande/",
-          "title": "Tittarna höjer rösten efter premiären av julkalendern \"Den ofrivillige tomten\": \"Spännande\"",
-          "source": "Nöjeslivet",
-          "date": ""
-        },
-        {
-          "url": "https://morgonbladet.se/noje-kultur/julkalendern-den-ofrivillige-tomten-far-fyra-i-betyg-av-dn-och-sydsvenskan",
-          "title": "Julkalendern \"Den ofrivillige tomten\" får fyra i betyg av DN och Sydsvenskan",
-          "source": "Morgonbladet",
-          "date": ""
-        }
-      ],
+      "title": "Johanna Wagrell",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Johanna Wagrell</span></span>",
+      "description": "svensk komiker och författare",
+      "extract": "Johanna Wagrell, tidigare Hurtig Wagrell, född 20 april 1983 i Helga Trefaldighets församling i Uppsala, är en svensk komiker, poddradioprofil och författare.",
+      "views": 6351,
+      "url": "https://sv.wikipedia.org/wiki/Johanna_Wagrell",
+      "thumbnail": null,
+      "summary": null,
+      "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Hampus%20Nessvold&f=live",
-        "news": "https://news.google.com/search?q=Hampus%20Nessvold&hl=sv"
+        "x": "https://x.com/search?q=Johanna%20Wagrell&f=live",
+        "news": "https://news.google.com/search?q=Johanna%20Wagrell&hl=sv"
       }
     },
     {
       "rank": 9,
-      "title": "Malin Persson (skådespelare)",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Malin Persson (skådespelare)</span></span>",
-      "description": "svensk skådespelare",
-      "extract": "Malin Carolina Christina Persson, född 28 februari 1992 i Bromma församling i Stockholm, är en svensk skådespelare.",
-      "views": 2693,
-      "url": "https://sv.wikipedia.org/wiki/Malin_Persson_(sk%C3%A5despelare)",
-      "thumbnail": null,
-      "researched_on": "2026-12-04",
-      "summary": "Malin Persson är aktuell som Paula Jøns i SVT:s julkalender Den ofrivillige tomten, som hade premiär den 1 december 2026. Premiäravsnittet nådde över 1,4 miljoner tittare på SVT Play, vilket blev ett nytt rekord för julkalendern tredje året i rad. Det är hennes första roll i en SVT-julkalender, och hon är sedan tidigare känd från serier som Vår tid är nu, Knutby och Skiftet.",
-      "news": [
-        {
-          "url": "https://nyheter24.se/noje/tv/1535799-kanner-du-igen-paula-i-julkalendern-dok-upp-i-leif-billy",
-          "title": "Känner du igen Paula i julkalendern? Här har du sett henne förut",
-          "source": "Nyheter24",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://metromode.se/en/film-och-tv/den-ofrivillige-tomten-slar-tittarrekord-1-4-miljoner-sag-premiaren/",
-          "title": "Den ofrivillige tomten slår tittarrekord – 1,4 miljoner såg premiären",
-          "source": "Metro Mode",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://www.realitytopp.se/nyhet/svtplay-rekordstart-for-den-ofrivillige-tomten-over-1-4-miljoner-sag-premiaren",
-          "title": "Rekordstart för ”Den ofrivillige tomten” – över 1,4 miljoner såg premiären",
-          "source": "Realitytopp",
-          "date": ""
-        },
-        {
-          "url": "https://www.filmtopp.se/nyhet/svtplay-arets-julkalender-pa-svt-hyllas-av-landets-kritiker-allt-klaffar",
-          "title": "Årets julkalender på SVT hyllas av landets kritiker: ”Allt klaffar”",
-          "source": "Filmtopp",
-          "date": "2026-12-01"
-        }
-      ],
+      "title": "Lina Nordquist",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lina Nordquist</span></span>",
+      "description": "svensk fysiolog och riksdagsledamot (L)",
+      "extract": "Lina Maria Palm Nordquist, ogift Nordquist, född 28 december 1977 i Norrala församling, Gävleborgs län, är en svensk apotekare, fysiolog, författare och politiker (liberal). Hon är ordinarie riksdagsledamot sedan 2018, invald för Uppsala läns valkrets.",
+      "views": 6321,
+      "url": "https://sv.wikipedia.org/wiki/Lina_Nordquist",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Lina_Nordquist.jpg/330px-Lina_Nordquist.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 438
+      },
+      "summary": null,
+      "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Malin%20Persson%20%28sk%C3%A5despelare%29&f=live",
-        "news": "https://news.google.com/search?q=Malin%20Persson%20%28sk%C3%A5despelare%29&hl=sv"
+        "x": "https://x.com/search?q=Lina%20Nordquist&f=live",
+        "news": "https://news.google.com/search?q=Lina%20Nordquist&hl=sv"
       }
     },
     {
       "rank": 10,
-      "title": "Warren Buffett",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Warren Buffett</span></span>",
-      "description": "amerikansk investerare och affärsman",
-      "extract": "Warren Edward Buffett, född 30 augusti 1930 i Omaha, Nebraska, död 1 december 2026 i Omaha, var en amerikansk investerare och affärsman. \nHan var av många ansedd som den bästa investeraren någonsin. \nHan byggde upp en förmögenhet på omkring 100,3 miljarder dollar, främst via Berkshire Hathaway som han ägde 32,4 procent av. Tidskriften Forbes rankade Buffett som den rikaste personen i världen 2008.",
-      "views": 2590,
-      "url": "https://sv.wikipedia.org/wiki/Warren_Buffett",
+      "title": "Regeringen Kristersson II",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Regeringen Kristersson II</span></span>",
+      "description": "Sveriges regering 2026–",
+      "extract": "Regeringen Kristersson II är Sveriges regering sedan den 4 december 2026. Det är en koalitions- och minoritetsregering mellan Moderaterna, Centerpartiet, Kristdemokraterna och Liberalerna, ledd av statsminister Ulf Kristersson från Moderaterna. Sverigedemokraterna lade ned sina röster i statsministeromröstningen och släppte därmed fram Kristersson, utan att ställa några politiska krav. Kristersson har själv lanserat namnet ”samarbetsregeringen” för regeringen.",
+      "views": 6318,
+      "url": "https://sv.wikipedia.org/wiki/Regeringen_Kristersson_II",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg/330px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Regeringen_Kristersson_II.jpg/330px-Regeringen_Kristersson_II.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 440
+        "height": 217
       },
-      "researched_on": "2026-12-03",
-      "summary": "Warren Buffett, en av världens mest kända investerare, dog den 1 december 2026 i en ålder av 96 år, vilket är den troliga anledningen till att artikeln läses så mycket. Berkshire Hathaway meddelade dödsfallet och uppgav att han dog fredligt. Han hade lämnat posten som styrelseordförande i september 2026, och efter dödsbudet har finansvärlden, politiker och kända personer hyllat honom.",
-      "news": [
-        {
-          "url": "https://placera.se/nyheter/sa-slog-warren-buffett-borsen-i-60-ar-2026-12-02",
-          "title": "Så slog Warren Buffett börsen i 60 år",
-          "source": "Placera",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://yle.fi/a/7-10109722",
-          "title": "Legendariska mångmiljardären Warren Buffett död",
-          "source": "Yle",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://www.finansavisen.no/samfunn/2026/12/02/8400121/warren-buffett-er-dod",
-          "title": "Warren Buffett er død",
-          "source": "Finansavisen",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://www.wlky.com/article/warren-buffett-bi-dies-at-96/74581698",
-          "title": "Warren Buffett, businessman and billionaire philanthropist known as the 'Oracle of Omaha,' dies at 96",
-          "source": "WLKY",
-          "date": "2026-12-02"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/FoxNews/status/2127904186196980027",
-          "title": "Fox News meddelar på X att investeraren Warren Buffett har avlidit, 96 år gammal",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/spectatorindex/status/2127903588487991553",
-          "title": "The Spectator Index meddelar på X att Warren Buffett har avlidit, 96 år gammal",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/KobeissiLetter/status/2127901740410478810",
-          "title": "The Kobeissi Letter meddelar på X att Warren Buffett har avlidit, 96 år gammal",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/globalnews/status/2127910624755900610",
-          "title": "Globalnews.ca meddelar på X att Warren Buffett har avlidit, 96 år gammal",
-          "platform": "X"
-        }
-      ],
+      "summary": null,
+      "news": [],
+      "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Warren%20Buffett&f=live",
-        "news": "https://news.google.com/search?q=Warren%20Buffett&hl=sv"
+        "x": "https://x.com/search?q=Regeringen%20Kristersson%20II&f=live",
+        "news": "https://news.google.com/search?q=Regeringen%20Kristersson%20II&hl=sv"
       }
     }
   ]
