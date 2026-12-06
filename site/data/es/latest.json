@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "date": "2026-12-05",
-  "views_date": "2026-12-04",
-  "generated_at": "2026-12-05T13:07:53-08:00",
+  "date": "2026-12-06",
+  "views_date": "2026-12-05",
+  "generated_at": "2026-12-06T04:07:47-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Blanca Romero</span></span>",
       "description": "modelo española",
       "extract": "Blanca Romero Ezama es una actriz y modelo española con ascendencia peruana y gitana.",
-      "views": 16266,
+      "views": 24585,
       "url": "https://es.wikipedia.org/wiki/Blanca_Romero",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Goyas_2024_-_Blanca_Romero_%28cropped%29.jpg/330px-Goyas_2024_-_Blanca_Romero_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -31,7 +31,7 @@
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Borja Sanjuán</span></span>",
       "description": "político español",
       "extract": "Borja Jesús Sanjuán Roca es un abogado, político y profesor universitario español, miembro del Partido Socialista del País Valenciano-PSOE (PSPV-PSOE). Es concejal del Ayuntamiento de Valencia desde 2020 y portavoz del grupo municipal socialista desde julio de 2024. Entre 2020 y 2023 fue concejal de Hacienda y, desde 2022, cuarto teniente de alcalde de Valencia, durante el mandato de Joan Ribó.",
-      "views": 15209,
+      "views": 22818,
       "url": "https://es.wikipedia.org/wiki/Borja_Sanju%C3%A1n",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Borja_Sanjuan.png/330px-Borja_Sanjuan.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -90,79 +90,95 @@
     },
     {
       "rank": 3,
-      "title": "Warren Buffett",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Warren Buffett</span></span>",
-      "description": "inversionista, emprendedor y empresario estadounidense (1930-2026)",
-      "extract": "Warren Edward Buffett fue un inversor, empresario y magnate financiero estadounidense. Considerado uno de los inversores más grandes del mundo, además de haber sido el mayor accionista, presidente y director ejecutivo de Berkshire Hathaway. En 2008 ocupó el primer puesto en la lista de personas más ricas del mundo elaborada por la revista Forbes, en el 2017 ocupó la tercera posición por detrás de Bill Gates y del fundador de Amazon Jeff Bezos. Su fortuna estimada en abril de 2024 era de $133 000 millones de dólares.",
-      "views": 13636,
-      "url": "https://es.wikipedia.org/wiki/Warren_Buffett",
+      "title": "Nidal Malik Hasan",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nidal Malik Hasan</span></span>",
+      "description": "asesino en masa musulmán estadounidense (1970–2026)",
+      "extract": "Nidal Malik Hasan fue un comandante del ejército estadounidense condenado a fusilamiento por asesinar a 13 personas y herir a más de 30 en el tiroteo masivo de Fort Hood el 5 de noviembre de 2009. Permaneció encarcelado en el Cuartel disciplinario de Estados Unidos en Fort Leavenworth, Kansas, hasta su ejecución el 5 de diciembre de 2026.",
+      "views": 20652,
+      "url": "https://es.wikipedia.org/wiki/Nidal_Malik_Hasan",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg/330px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Nidal_Hasan%2C_2009.jpg/330px-Nidal_Hasan%2C_2009.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 440
+        "height": 412
       },
-      "researched_on": "2026-12-02",
-      "summary": "Warren Buffett murió el 1 de diciembre de 2026 a los 96 años, según anunció Berkshire Hathaway, y ese es el motivo del aumento de consultas a su artículo. La noticia se difundió rápidamente en medios y redes sociales, con homenajes de figuras como Tim Cook, Bill Gates y Barack Obama. Según Bloomberg, su fortuna rondaba los 160.000 millones de dólares, y su muerte llegó poco después de dejar la presidencia de Berkshire en septiembre.",
-      "news": [
-        {
-          "url": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/muere-warren-buffett-el-legendario-inversor-y-filantropo-conocido-como-rcna612269",
-          "title": "Murió Warren Buffett a los 96 años",
-          "source": "Telemundo",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.infobae.com/estados-unidos/2026/12/01/murio-warren-buffett-uno-de-los-inversores-mas-exitosos-de-la-historia/",
-          "title": "Murió Warren Buffett, uno de los inversores más exitosos de la historia",
-          "source": "Infobae",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://eleconomista.com.ar/internacional/un-arquitecto-paciencia-conquisto-wall-street-n100105",
-          "title": "Murió Warren Buffett a los 96 años: un arquitecto de la paciencia que conquistó Wall Street",
-          "source": "El Economista",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-          "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-          "source": "CNBC",
-          "date": "2026-12-01"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/Forbes/status/2127945190199742577",
-          "title": "Forbes anuncia en X la muerte de Warren Buffett a los 96 años",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/FT/status/2127906604414582997",
-          "title": "Financial Times informa en X del fallecimiento del inversor, a los 96 años",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/KobeissiLetter/status/2127901740410478810",
-          "title": "The Kobeissi Letter publica en X que Buffett falleció y lo llama el mayor inversor de todos los tiempos",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/RT_com/status/2127903209041621025",
-          "title": "RT anuncia en X que Warren Buffett murió a los 96 años",
-          "platform": "X"
-        }
-      ],
+      "summary": null,
+      "news": [],
+      "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Warren%20Buffett&f=live",
-        "news": "https://news.google.com/search?q=Warren%20Buffett&hl=es"
+        "x": "https://x.com/search?q=Nidal%20Malik%20Hasan&f=live",
+        "news": "https://news.google.com/search?q=Nidal%20Malik%20Hasan&hl=es"
       }
     },
     {
       "rank": 4,
+      "title": "Francina Armengol",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Francina Armengol</span></span>",
+      "description": "política española",
+      "extract": "Francesca Lluc Armengol Socías, conocida como Francina Armengol, es una farmacéutica y política española, actual presidenta del Congreso de los Diputados desde 2023, diputada en el Congreso de los Diputados por las Islas Baleares y secretaria general del Partido Socialista de las Islas Baleares (PSIB-PSOE) desde 2012.",
+      "views": 18441,
+      "url": "https://es.wikipedia.org/wiki/Francina_Armengol",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Francina_Armengol_2021_%28crop2%29.jpg/330px-Francina_Armengol_2021_%28crop2%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 417
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Francina%20Armengol&f=live",
+        "news": "https://news.google.com/search?q=Francina%20Armengol&hl=es"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Iván Poduje",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Iván Poduje</span></span>",
+      "description": "arquitecto, académico y político chileno",
+      "extract": "Iván Slavko Poduje Capdeville es un arquitecto, político y académico chileno dedicado a la política pública. Entre el 11 de marzo y el 4 de diciembre de 2026 se desempeñó como ministro de Vivienda y Urbanismo de Chile bajo el gobierno del presidente José Antonio Kast.",
+      "views": 15435,
+      "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Poduje",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Iv%C3%A1n_Poduje%2C_Ministro_de_Vivienda_y_Urbanismo.jpg/330px-Iv%C3%A1n_Poduje%2C_Ministro_de_Vivienda_y_Urbanismo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 330
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Iv%C3%A1n%20Poduje&f=live",
+        "news": "https://news.google.com/search?q=Iv%C3%A1n%20Poduje&hl=es"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Elecciones generales de España de 2026",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de 2026</span></span>",
+      "description": "elecciones generales en España",
+      "extract": "El domingo 29 de noviembre de 2026 se celebraron elecciones generales en España. Fueron las decimoséptimas elecciones democráticas y las sextas con Felipe VI como rey de España. Son conocidas también por el numerónimo 29-N.",
+      "views": 14418,
+      "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2026_Spanish_general_election_map.svg/langes-330px-2026_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 239
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Elecciones%20generales%20de%20Espa%C3%B1a%20de%202026&f=live",
+        "news": "https://news.google.com/search?q=Elecciones%20generales%20de%20Espa%C3%B1a%20de%202026&hl=es"
+      }
+    },
+    {
+      "rank": 7,
       "title": "Quique Sánchez Flores",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Quique Sánchez Flores</span></span>",
       "description": "futbolista y entrenador de futbol español",
       "extract": "Enrique Sánchez Flores, conocido como Quique Flores o simplemente Quique, es un exfutbolista y entrenador español. Actualmente dirige al Deportivo Alavés de la Primera División de España.",
-      "views": 13058,
+      "views": 12762,
       "url": "https://es.wikipedia.org/wiki/Quique_S%C3%A1nchez_Flores",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/150714_Quique_Flores_%28cropped%29.jpg/330px-150714_Quique_Flores_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -178,80 +194,12 @@
       }
     },
     {
-      "rank": 5,
-      "title": "Michael Caine",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Caine</span></span>",
-      "description": "actor británico",
-      "extract": "Michael Caine, registrado al nacer como Maurice Joseph Micklewhite Jr., fue un actor británico. Conocido por su particular acento inglés de cockney, apareció en más de 150 películas a lo largo de su carrera y es considerado una leyenda en la industria cinematográfica británica y mundial.",
-      "views": 12948,
-      "url": "https://es.wikipedia.org/wiki/Michael_Caine",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Michael_Caine_-_Viennale_2012_g_%28cropped2%29.jpg/330px-Michael_Caine_-_Viennale_2012_g_%28cropped2%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 439
-      },
-      "researched_on": "2026-12-02",
-      "summary": "Michael Caine murió el 1 de diciembre de 2026 a los 93 años, y ese fallecimiento explica el fuerte aumento de lecturas de su biografía. La familia confirmó la noticia en un comunicado y señaló que murió en su casa de Londres, sin revelar la causa. Tras conocerse la noticia llegaron homenajes de la familia real británica, de Christopher Nolan y de otras figuras de Hollywood, y el actor es recordado sobre todo por su papel de Alfred en la trilogía de Batman y por sus dos premios Oscar.",
-      "news": [
-        {
-          "url": "https://www.lanacion.com.ar/espectaculos/de-que-murio-michael-caine-nid01122026/",
-          "title": "Qué se sabe de la muerte de Michael Caine",
-          "source": "La Nación",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.infobae.com/entretenimiento/2026/12/01/murio-michael-caine-actor-de-batman-y-ganador-de-dos-premios-oscar/",
-          "title": "Murió Michael Caine, actor de 'Batman' y ganador de dos premios Oscar",
-          "source": "Infobae",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.elfinanciero.com.mx/espectaculos/2026/12/01/muere-michael-caine-actor-de-batman-a-los-93-anos/",
-          "title": "¡Adiós, Alfred! Muere Michael Caine, actor de 'Batman', a los 93 años",
-          "source": "El Financiero",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.razon.com.mx/entretenimiento/2026/12/02/adios-a-michael-caine-leyenda-del-cine-britanico/",
-          "title": "Adiós a Michael Caine, leyenda del cine británico",
-          "source": "La Razón",
-          "date": "2026-12-02"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/piersmorgan/status/2127814163749806565",
-          "title": "Piers Morgan despide a Caine como una de las grandes estrellas de cine británico y recuerda su servicio en la guerra de Corea",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Variety/status/2127875426613678337",
-          "title": "Variety informa del homenaje de Christopher Nolan, que llama a Caine su 'amuleto de la suerte'",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/MadnessNews/status/2127845800378081686?amp=",
-          "title": "La cuenta oficial de Madness despide a Caine citando su canción 'Michael Caine'",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/CinemaTweets1/status/2127811905540723012",
-          "title": "Cinema Tweets anuncia la muerte de Caine a los 93 años y destaca su legado",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Michael%20Caine&f=live",
-        "news": "https://news.google.com/search?q=Michael%20Caine&hl=es"
-      }
-    },
-    {
-      "rank": 6,
+      "rank": 8,
       "title": "Alberto Núñez Feijóo",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Núñez Feijóo</span></span>",
       "description": "político español",
       "extract": "Alberto Núñez Feijóo es un político y funcionario español, actual presidente del Partido Popular desde 2022y diputado a Cortes Generales desde 2023. Con anterioridad, fue presidente de la Junta de Galicia desde 2009 hasta 2022 y senador en las Cortes Generales por designación del Parlamento de Galicia, entre 2022 y 2023.",
-      "views": 12166,
+      "views": 11625,
       "url": "https://es.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg/330px-ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -314,162 +262,88 @@
       }
     },
     {
-      "rank": 7,
-      "title": "Copa Mundial de Fútbol Sub-17 de 2026",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol Sub-17 de 2026</span></span>",
-      "description": "XXI edición de la Copa Mundial de Fútbol Sub-17 de la FIFA",
-      "extract": "La Copa Mundial Sub-17 de la FIFA Catar 2026 es la vigésimo primera edición de la Copa Mundial de Fútbol Sub-17 organizada por la FIFA y se lleva a cabo del 19 de noviembre al 13 de diciembre de 2026 en Catar. En el campeonato participarán jugadores de la categoría sub-17; en este caso, nacidos desde el 1 de enero de 2009.",
-      "views": 12089,
-      "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_Sub-17_de_2026",
-      "thumbnail": null,
-      "researched_on": "2026-12-04",
-      "summary": "La Copa Mundial Sub-17 de Catar 2026 está en su fase final, y el cruce de cuartos de final entre España y Argentina, previsto para el lunes 7 de diciembre, atrae la atención de los lectores. Antes de los octavos, España había goleado 15-0 a Fiyi con cinco tantos de Rafa Cruz, y el 3 de diciembre venció 1-0 a Irlanda con un gol de Ebrima Tunkara. Argentina remontó 4-2 a Croacia en octavos, con un triplete de Facundo Salinas.",
+      "rank": 9,
+      "title": "Michael Caine",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Caine</span></span>",
+      "description": "actor británico",
+      "extract": "Michael Caine, registrado al nacer como Maurice Joseph Micklewhite Jr., fue un actor británico. Conocido por su particular acento inglés de cockney, apareció en más de 150 películas a lo largo de su carrera y es considerado una leyenda en la industria cinematográfica británica y mundial.",
+      "views": 10788,
+      "url": "https://es.wikipedia.org/wiki/Michael_Caine",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Michael_Caine_-_Viennale_2012_g_%28cropped2%29.jpg/330px-Michael_Caine_-_Viennale_2012_g_%28cropped2%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 439
+      },
+      "researched_on": "2026-12-02",
+      "summary": "Michael Caine murió el 1 de diciembre de 2026 a los 93 años, y ese fallecimiento explica el fuerte aumento de lecturas de su biografía. La familia confirmó la noticia en un comunicado y señaló que murió en su casa de Londres, sin revelar la causa. Tras conocerse la noticia llegaron homenajes de la familia real británica, de Christopher Nolan y de otras figuras de Hollywood, y el actor es recordado sobre todo por su papel de Alfred en la trilogía de Batman y por sus dos premios Oscar.",
       "news": [
         {
-          "url": "https://www.eluniverso.com/deportes/futbol/argentina-italia-brasil-y-espana-clasifican-a-los-cuartos-de-final-del-mundial-sub-17-de-catar-2026-nota/",
-          "title": "Argentina, Italia, Brasil y España clasifican a los cuartos de final del Mundial Sub-17 de Catar 2026",
-          "source": "El Universo",
-          "date": "2026-12-03"
+          "url": "https://www.lanacion.com.ar/espectaculos/de-que-murio-michael-caine-nid01122026/",
+          "title": "Qué se sabe de la muerte de Michael Caine",
+          "source": "La Nación",
+          "date": "2026-12-01"
         },
         {
-          "url": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/articles/espana-argentina-mundial-sub-17",
-          "title": "Argentina y España avanzan y se cruzan en cuartos de final",
-          "source": "FIFA.com",
-          "date": ""
+          "url": "https://www.infobae.com/entretenimiento/2026/12/01/murio-michael-caine-actor-de-batman-y-ganador-de-dos-premios-oscar/",
+          "title": "Murió Michael Caine, actor de 'Batman' y ganador de dos premios Oscar",
+          "source": "Infobae",
+          "date": "2026-12-01"
         },
         {
-          "url": "https://mdzol.com/deportes/2026/12/3/espana-el-rival-de-argentina-en-el-mundial-sub-17-como-llega-y-quienes-son-sus-tres-maximas-figuras-1999823.html",
-          "title": "España, el rival de Argentina en el Mundial Sub 17: cómo llega y quiénes son sus tres máximas figuras",
-          "source": "MDZ Online",
-          "date": "2026-12-03"
+          "url": "https://www.elfinanciero.com.mx/espectaculos/2026/12/01/muere-michael-caine-actor-de-batman-a-los-93-anos/",
+          "title": "¡Adiós, Alfred! Muere Michael Caine, actor de 'Batman', a los 93 años",
+          "source": "El Financiero",
+          "date": "2026-12-01"
         },
         {
-          "url": "https://www.que.es/2026/11/23/espana-sub17-15-0-fiyi/",
-          "title": "España Sub-17 le gana 15-0 a Fiyi: la goleada histórica con cinco goles de Rafa Cruz que incendia el Mundial",
-          "source": "Que.es",
-          "date": "2026-11-23"
+          "url": "https://www.razon.com.mx/entretenimiento/2026/12/02/adios-a-michael-caine-leyenda-del-cine-britanico/",
+          "title": "Adiós a Michael Caine, leyenda del cine británico",
+          "source": "La Razón",
+          "date": "2026-12-02"
         }
       ],
       "discourse": [
         {
-          "url": "https://x.com/miseleccionsubs/status/2122812798656757896",
-          "title": "Cuenta oficial de la Selección Mexicana Sub-17 publica su llegada a Catar para el Mundial",
+          "url": "https://x.com/piersmorgan/status/2127814163749806565",
+          "title": "Piers Morgan despide a Caine como una de las grandes estrellas de cine británico y recuerda su servicio en la guerra de Corea",
           "platform": "X"
         },
         {
-          "url": "https://x.com/Argentina/status/2120501979919028619",
-          "title": "La Selección Argentina anuncia a los convocados para el Mundial Sub-17 de Qatar (#U17WC)",
+          "url": "https://x.com/Variety/status/2127875426613678337",
+          "title": "Variety informa del homenaje de Christopher Nolan, que llama a Caine su 'amuleto de la suerte'",
           "platform": "X"
         },
         {
-          "url": "https://x.com/prideofmiotto/status/2123570064381432317",
-          "title": "Resumen en portugués del arranque del Mundial Sub-17 en Qatar, con resultados de la primera jornada",
+          "url": "https://x.com/MadnessNews/status/2127845800378081686?amp=",
+          "title": "La cuenta oficial de Madness despide a Caine citando su canción 'Michael Caine'",
           "platform": "X"
         },
         {
-          "url": "https://x.com/IndiaSportsHub/status/2049548212894302613",
-          "title": "Publicación en inglés que confirma a Qatar como sede del Mundial Sub-17 2026 (19 de noviembre al 13 de diciembre)",
+          "url": "https://x.com/CinemaTweets1/status/2127811905540723012",
+          "title": "Cinema Tweets anuncia la muerte de Caine a los 93 años y destaca su legado",
           "platform": "X"
         }
       ],
       "search_links": {
-        "x": "https://x.com/search?q=Copa%20Mundial%20de%20F%C3%BAtbol%20Sub-17%20de%202026&f=live",
-        "news": "https://news.google.com/search?q=Copa%20Mundial%20de%20F%C3%BAtbol%20Sub-17%20de%202026&hl=es"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Elecciones generales de España de 2026",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de 2026</span></span>",
-      "description": "elecciones generales en España",
-      "extract": "El domingo 29 de noviembre de 2026 se celebraron elecciones generales en España. Fueron las decimoséptimas elecciones democráticas y las sextas con Felipe VI como rey de España. Son conocidas también por el numerónimo 29-N.",
-      "views": 11867,
-      "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2026_Spanish_general_election_map.svg/langes-330px-2026_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 239
-      },
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Elecciones%20generales%20de%20Espa%C3%B1a%20de%202026&f=live",
-        "news": "https://news.google.com/search?q=Elecciones%20generales%20de%20Espa%C3%B1a%20de%202026&hl=es"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Ione Belarra",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ione Belarra</span></span>",
-      "description": "política y psicóloga española",
-      "extract": "Ione Belarra Urteaga es una psicóloga y expolítica española, que se desempeñó como ministra de Derechos Sociales y Agenda 2030 entre 2021 y 2023 y secretaria de Estado para la Agenda 2030 entre 2020 y 2021. Asimismo, ha sido diputada a Cortes por Navarra entre 2016 y 2023 y por Madrid entre 2023 y 2026.",
-      "views": 10910,
-      "url": "https://es.wikipedia.org/wiki/Ione_Belarra",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Ione_Belarra_2023.jpg/330px-Ione_Belarra_2023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 413
-      },
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Ione%20Belarra&f=live",
-        "news": "https://news.google.com/search?q=Ione%20Belarra&hl=es"
+        "x": "https://x.com/search?q=Michael%20Caine&f=live",
+        "news": "https://news.google.com/search?q=Michael%20Caine&hl=es"
       }
     },
     {
       "rank": 10,
-      "title": "Karla Sofía Gascón",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Karla Sofía Gascón</span></span>",
-      "description": "actriz española",
-      "extract": "Karla Sofía Gascón Ruiz, anteriormente conocida como Juan Carlos Gascón Ruiz, es una actriz española de cine y televisión.",
-      "views": 9634,
-      "url": "https://es.wikipedia.org/wiki/Karla_Sof%C3%ADa_Gasc%C3%B3n",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Malaga_Film_Festival_2025_-_Karla_Sof%C3%ADa_Gasc%C3%B3n-1_%28cropped%29.jpg/330px-Malaga_Film_Festival_2025_-_Karla_Sof%C3%ADa_Gasc%C3%B3n-1_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 401
-      },
-      "researched_on": "2026-12-03",
-      "summary": "Karla Sofía Gascón está en el foco por su tensa entrevista en La Revuelta de TVE el 2 de diciembre de 2026, donde promocionaba el western Trinidad. Durante la visita pidió perdón a Pablo Motos por haber estado antes en El Hormiguero, criticó a los psicólogos y bloqueó varias veces a David Broncano. La película se estrena en cines el 4 de diciembre, lo que probablemente mantiene el interés tras la polémica.",
-      "news": [
-        {
-          "url": "https://www.eldiario.es/vertele/noticias/karla-sofia-gascon-pide-perdon-motos-visitar-revuelta-llama-zumbados-psicologos-bloquea-broncano-dejeis-paz_1_13712630.html",
-          "title": "Karla Sofía Gascón pide perdón a Motos por visitar 'La Revuelta', llama \"zumbados\" a los psicólogos y bloquea a Broncano",
-          "source": "elDiario.es",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://www.infobae.com/espana/2026/12/03/karla-sofia-gascon-no-deja-titere-con-cabeza-en-la-revuelta-yo-nunca-he-ido-a-un-psicologo-creo-que-son-los-que-mas-zumbados-estan/",
-          "title": "Karla Sofía Gascón no deja títere con cabeza en ‘La Revuelta’: “Yo nunca he ido a un psicólogo, creo que son los que más zumbados están”",
-          "source": "Infobae",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://www.formulatv.com/noticias/karla-sofia-gascon-incomoda-broncano-revuelta-138905/",
-          "title": "Karla Sofía Gascón incomoda a Broncano en 'La revuelta' y pide perdón a Pablo Motos",
-          "source": "FormulaTV",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://www.eldebate.com/cine-tv-series/20261203/karla-garcia-gascon-boicotea-broncano-revuelta-este-programa-me-pone-nervios_488099.html",
-          "title": "Karla García Gascón boicotea a Broncano en 'La Revuelta': «Este programa me pone de los nervios»",
-          "source": "El Debate",
-          "date": "2026-12-03"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/karsiagasconn/status/2128246876969267236",
-          "title": "Post de Karla Sofía Gascón sobre las críticas tras La Revuelta: «No sabía que decir la verdad iba a causar tanto revuelo»",
-          "platform": "X"
-        }
-      ],
+      "title": "Puedes verlo todo",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Puedes verlo todo</span></span>",
+      "description": "película documental de 2026 dirigida por Lance Oppenheim y Nathan Fielder",
+      "extract": "You Can See Everything es una película documental dirigida por Nathan Fielder y Lance Oppenheim. El trabajo cinematográfico sigue a Elizabeth Holmes, fundadora de la ya desaparecida empresa de tecnología sanitaria Theranos, y a su pareja, Billy Evans, quienes invitan a un equipo de filmación a documentarlos desde las semanas previas a que Holmes comenzara a cumplir una condena en una prisión federal de Estados Unidos por defraudar a inversores. La película forma parte del debut de Fielder como director de largometrajes.",
+      "views": 9941,
+      "url": "https://es.wikipedia.org/wiki/Puedes_verlo_todo",
+      "thumbnail": null,
+      "summary": null,
+      "news": [],
+      "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Karla%20Sof%C3%ADa%20Gasc%C3%B3n&f=live",
-        "news": "https://news.google.com/search?q=Karla%20Sof%C3%ADa%20Gasc%C3%B3n&hl=es"
+        "x": "https://x.com/search?q=Puedes%20verlo%20todo&f=live",
+        "news": "https://news.google.com/search?q=Puedes%20verlo%20todo&hl=es"
       }
     }
   ]

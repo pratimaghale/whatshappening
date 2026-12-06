@@ -1,131 +1,134 @@
 {
   "lang": "sv",
-  "date": "2026-12-05",
-  "views_date": "2026-12-04",
-  "generated_at": "2026-12-05T13:07:53-08:00",
+  "date": "2026-12-06",
+  "views_date": "2026-12-05",
+  "generated_at": "2026-12-06T04:07:47-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Niels Paarup-Petersen",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Niels Paarup-Petersen</span></span>",
-      "description": "svensk politiker",
-      "extract": "Niels Paarup-Petersen, född 3 januari 1978 i Vojens i Danmark, är en svensk politiker (centerpartist), som är ordinarie riksdagsledamot sedan 2018, invald för Malmö kommuns valkrets. Den 4 december 2026 blev han kultur- och demokratiminister i regeringen Kristersson II.",
-      "views": 14899,
-      "url": "https://sv.wikipedia.org/wiki/Niels_Paarup-Petersen",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Niels_Paarup-Petersen_2026_dec.jpg/330px-Niels_Paarup-Petersen_2026_dec.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 419
-      },
-      "researched_on": "2026-12-05",
-      "summary": "Niels Paarup-Petersen (C) är trendig eftersom han på fredagen den 4 december 2026 utsågs till Sveriges nya kultur- och demokratiminister i Ulf Kristerssons regering. Han är född i Vojens i Danmark, har varit riksdagsledamot sedan 2018 och efterträder Parisa Liljestrand (M), som i stället blir infrastrukturminister. Utnämningen har väckt uppmärksamhet eftersom han saknar tidigare erfarenhet av kulturpolitik och kulturbranschen, och han har dessutom mötts av intern kritik inom sitt eget parti.",
-      "news": [
-        {
-          "url": "https://gaffa.se/nyheter/2026/december/niels-paarup-petersen-blir-ny-kulturminister",
-          "title": "Niels Paarup-Petersen blir ny kulturminister",
-          "source": "Gaffa",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://www.gp.se/kultur/niels-paarup-petersen-c-ny-kulturminister.ce05601d-391c-5061-b79a-2b462669e120",
-          "title": "Paarup-Petersen (C) ny kulturminister: ”Panik”",
-          "source": "GP",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://www.barometern.se/kultur/han-blir-ny-kulturminister-inte-har-for-att-kulturkriga",
-          "title": "Han blir ny kulturminister: ”Inte här för att kulturkriga”",
-          "source": "Barometern",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://www.dr.dk/nyheder/udland/sveriges-nye-kulturminister-er-foedt-i-vojens",
-          "title": "Sveriges nye kulturminister er født i Vojens",
-          "source": "DR",
-          "date": "2026-12-04"
-        }
-      ],
+      "title": "Darya Turial",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Darya Turial</span></span>",
+      "description": "svensk sångerska",
+      "extract": "Darya Turial-Klimkevich, född 22 juni 2010 i Hässelby i Stockholm, är en svensk sångerska, känd för sin medverkan i den tjugonde säsongen av TV-programmet Idol på TV4 år 2026. I finalen som ägde rum den 5 december stod hon både som segrare och den yngsta deltagaren född på 2010-talet att vinna hela tävlingen.",
+      "views": 10074,
+      "url": "https://sv.wikipedia.org/wiki/Darya_Turial",
+      "thumbnail": null,
+      "summary": null,
+      "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Niels%20Paarup-Petersen&f=live",
-        "news": "https://news.google.com/search?q=Niels%20Paarup-Petersen&hl=sv"
+        "x": "https://x.com/search?q=Darya%20Turial&f=live",
+        "news": "https://news.google.com/search?q=Darya%20Turial&hl=sv"
       }
     },
     {
       "rank": 2,
-      "title": "Nike Örbrink",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nike Örbrink</span></span>",
-      "description": "svensk politiker",
-      "extract": "Karin Rebecka Nike Benedikta Örbrink, född 1 februari 1997 i Västerleds församling i Stockholm, är en svensk politiker (kristdemokrat). Sedan den 4 december 2026 är hon barn- och idrottsminister vid Kulturdepartementet i regeringen Kristersson II. Hon sitter i Kristdemokraternas partistyrelse.",
-      "views": 12846,
-      "url": "https://sv.wikipedia.org/wiki/Nike_%C3%96rbrink",
+      "title": "Musikhjälpen",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Musikhjälpen</span></span>",
+      "description": "svenskt radio- och TV-program med syfte att samla in pengar till välgörande ändamål",
+      "extract": "Musikhjälpen, även förkortat MH, är ett svenskt radio- och TV-program med syfte att engagera lyssnare och tittare till att samla in pengar till välgörande ändamål, samt uppmärksamma olika världsproblem.",
+      "views": 8688,
+      "url": "https://sv.wikipedia.org/wiki/Musikhj%C3%A4lpen",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Nike_%C3%96rbrink-scaled_%28cropped%29.jpg/330px-Nike_%C3%96rbrink-scaled_%28cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Musikhj%C3%A4lpen_2022_logotype.png/330px-Musikhj%C3%A4lpen_2022_logotype.png?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 455
+        "height": 213
       },
-      "researched_on": "2026-12-05",
-      "summary": "Nike Örbrink (KD) utsågs den 4 december 2026 till Sveriges nya barn- och idrottsminister i Ulf Kristerssons regering, vilket gör henne till en av dagens mest omtalade namn. Den 29-åriga politikern är yngst i regeringen och var tidigare förbundsordförande för KDU. Medierna har även lyft hennes erkännande att hon som 17-åring använde ett falskt leg, samt hennes personliga öppenhet för kontrollerad bengaltändning på idrottsmatcher.",
-      "news": [
-        {
-          "url": "https://www.sverigesradio.se/artikel/nike-orbrink-kd-blir-barn-och-idrottsminister",
-          "title": "Nike Örbrink (KD) blir barn- och idrottsminister",
-          "source": "Sveriges Radio",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://www.gp.se/nyheter/sverige/hon-blir-idrottsminister-anvande-falskleg.32b05cd3-8565-5bfa-adb4-465b18d4d381",
-          "title": "Hon blir idrottsminister – använde falskleg",
-          "source": "Göteborgs-Posten",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://riks.se/nyheter/nya-ministrar-berattar-om-cannabis-fortkorning-och-falskt-leg",
-          "title": "Nya ministrar berättar om cannabis, fortkörning och falskt leg",
-          "source": "Riks.se",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://bollsvenskan.se/nya-idrottsministern-orbrink-det-ar-val-dokumenterat-att-jag-personligen-har-oppnat-for-kontrollerad-bengaltandning-pa-matcher/",
-          "title": "Nya idrottsministern Örbrink: ”Det är väl dokumenterat att jag personligen har öppnat för kontrollerad bengaltändning på matcher”",
-          "source": "Bollsvenskan",
-          "date": "2026-12-04"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/BuschEbba/status/2128770318529347594",
-          "title": "Ebba Busch (KD) presenterar Örbrink som ny barn- och idrottsminister i en post om den nya regeringen",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/FotbollSthlm/status/1917103826269520265",
-          "title": "Fotboll Sthlm citerar Örbrink (då KD-gruppledare i Stockholm) i en kritisk kommentar om pyrotekniska straff (2025)",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/nikeorbrink/status/1289445576883331073?lang=de",
-          "title": "Örbrink skriver 2020 att hon vill bevara 51-procentsregeln i svensk elitfotboll och att hon är AIK-supporter",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/nikeorbrink/status/1791052463757258853",
-          "title": "Örbrink hejar på KDU i ett inlägg från maj 2024",
-          "platform": "X"
-        }
-      ],
+      "summary": null,
+      "news": [],
+      "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Nike%20%C3%96rbrink&f=live",
-        "news": "https://news.google.com/search?q=Nike%20%C3%96rbrink&hl=sv"
+        "x": "https://x.com/search?q=Musikhj%C3%A4lpen&f=live",
+        "news": "https://news.google.com/search?q=Musikhj%C3%A4lpen&hl=sv"
       }
     },
     {
       "rank": 3,
+      "title": "Rebecca Plymholt",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rebecca Plymholt</span></span>",
+      "description": "svensk skådespelare",
+      "extract": "Rebecca Louvisa Plymholt, född 22 maj 1996 i Stockholm, är en svensk skådespelare.",
+      "views": 6572,
+      "url": "https://sv.wikipedia.org/wiki/Rebecca_Plymholt",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Tolvskillingsoperan_p%C3%A5_Dramaten_2024.jpg/330px-Tolvskillingsoperan_p%C3%A5_Dramaten_2024.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 320
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Rebecca%20Plymholt&f=live",
+        "news": "https://news.google.com/search?q=Rebecca%20Plymholt&hl=sv"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Arkebusering",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Arkebusering</span></span>",
+      "description": "avrättningsmetod med gevär då flera skott avfiras samtidigt mot målpersonen",
+      "extract": "Arkebusering, informellt även att ställa mot väggen eller ställa mot muren, är avrättning genom skjutning. Metoden tillämpas både i militära sammanhang och i det civila. Skjutning utförs främst i grupp, vilken vanligen kallas exekutionpatrull eller \"dödspatrull\".",
+      "views": 6093,
+      "url": "https://sv.wikipedia.org/wiki/Arkebusering",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_in_Google_Earth.jpg/330px-El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_in_Google_Earth.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 254
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Arkebusering&f=live",
+        "news": "https://news.google.com/search?q=Arkebusering&hl=sv"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Den ofrivillige tomten",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Den ofrivillige tomten</span></span>",
+      "description": "Sveriges Televisions julkalender 2026",
+      "extract": "Den ofrivillige tomten är Sveriges Televisions julkalender 2026. Mikael Syrén står för seriens regi efter ett manus av Tord Danielsson. Hampus Nessvold ligger bakom idén till berättelsen. Julkalendern hade premiär den 1 december 2026 och pågår till julafton.",
+      "views": 6086,
+      "url": "https://sv.wikipedia.org/wiki/Den_ofrivillige_tomten",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/F%C3%B6rhandsvisning_av_Den_ofrivillige_tomten_p%C3%A5_Sk%C3%A4risbiografen_08.jpg/330px-F%C3%B6rhandsvisning_av_Den_ofrivillige_tomten_p%C3%A5_Sk%C3%A4risbiografen_08.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 186
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Den%20ofrivillige%20tomten&f=live",
+        "news": "https://news.google.com/search?q=Den%20ofrivillige%20tomten&hl=sv"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Albert Svanberg",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Albert Svanberg</span></span>",
+      "description": "svensk journalist",
+      "extract": "Albert Villiam Svanberg, född 11 mars 1966 i Överluleå församling, är en svensk sportjournalist.",
+      "views": 5627,
+      "url": "https://sv.wikipedia.org/wiki/Albert_Svanberg",
+      "thumbnail": null,
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Albert%20Svanberg&f=live",
+        "news": "https://news.google.com/search?q=Albert%20Svanberg&hl=sv"
+      }
+    },
+    {
+      "rank": 7,
       "title": "Ebba Busch",
       "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ebba Busch</span></span>",
       "description": "svensk politiker",
       "extract": "Ebba Busch, mellan 2013 och 2020 känd som Ebba Busch Thor, egentligen Ebba-Elisabeth Busch, född 11 februari 1987 i Gamla Uppsala församling i Uppsala, är en svensk politiker (kristdemokrat). Sedan den 25 april 2015 är hon partiledare för Kristdemokraterna och sedan den 4 december 2026 utrikesminister i regeringen Kristersson II. Dessförinnan var hon 2022–2026 energi- och näringsminister samt vice statsminister i regeringen Kristersson I.",
-      "views": 11321,
+      "views": 5024,
       "url": "https://sv.wikipedia.org/wiki/Ebba_Busch",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Competitiveness_Council_Roundtable_%28Internal_Market_%26_Industry%29_%28Ebba_Busch_cropped%29.jpg/330px-Competitiveness_Council_Roundtable_%28Internal_Market_%26_Industry%29_%28Ebba_Busch_cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -188,204 +191,62 @@
       }
     },
     {
-      "rank": 4,
-      "title": "Emma Ytterell",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Emma Ytterell</span></span>",
-      "description": "svensk civilingenjör och politiker",
-      "extract": "Emma Christina Ytterell, tidigare Wiesner, född 11 november 1992 i Trosa-Vagnhärads församling, är en svensk civilingenjör och centerpartistisk politiker. Sedan den 4 december 2026 är hon miljö- och klimatminister i regeringen Kristersson II. Dessförinnan var hon ledamot av Europaparlamentet från den 4 februari 2021. Fram till 2026 hette hon Emma Wiesner.",
-      "views": 9809,
-      "url": "https://sv.wikipedia.org/wiki/Emma_Ytterell",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/1718294587532_20240613_Wiesner_Emma_SE_013.jpg/330px-1718294587532_20240613_Wiesner_Emma_SE_013.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 424
-      },
-      "researched_on": "2026-12-05",
-      "summary": "Emma Ytterell (C) presenterades den 4 december 2026 som Sveriges nya miljö- och klimatminister i Ulf Kristerssons regering, vilket är den mest sannolika anledningen till att artikeln läses så mycket. Hon tar över posten från Romina Pourmokhtari (L) och lämnar sitt uppdrag som ledamot av Europaparlamentet. Hon bytte efternamn från Wiesner i oktober 2026, vilket kan göra att läsare letar efter henne under båda namnen. Utnämningen har också väckt debatt, eftersom hon tidigare hårt kritiserat Tidöpartiernas klimatpolitik.",
-      "news": [
-        {
-          "url": "https://www.sverigesradio.se/artikel/emma-ytterell-c-blir-klimat-och-miljominister",
-          "title": "Emma Ytterell blir klimat- och miljöminister",
-          "source": "Sveriges Radio",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://www.nyteknik.se/miljoe/civilingenjoer-aer-ny-miljoe-och-klimatminister-utslaeppen-ska-minska/4519944",
-          "title": "Civilingenjör är ny miljö- och klimatminister: ”Utsläppen ska minska”",
-          "source": "Ny Teknik",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://www.vasterastidning.se/vaesteras/vaesterasare-blir-klimat-och-miljoeminister-fantastiskt-roligt/312400",
-          "title": "Västeråsare blir klimat- och miljöminister: ”Fantastiskt roligt”",
-          "source": "Västerås Tidning",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://miljo-utveckling.se/nya-klimatministerns-tvarvandning-anklagas-for-att-ga-industrins-arenden/",
-          "title": "Nya klimatministerns tvärvändning",
-          "source": "Miljö & Utveckling",
-          "date": "2026-12-04"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/ValerieHayer/status/2128806261818814611",
-          "title": "Valérie Hayer (Renew Europe-gruppens ordförande) gratulerar Ytterell till ministerposten och välkomnar hennes efterträdare i Europaparlamentet",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Emma%20Ytterell&f=live",
-        "news": "https://news.google.com/search?q=Emma%20Ytterell&hl=sv"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "Dilba",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dilba</span></span>",
-      "description": "svensk popsångare",
-      "extract": "Dilbahar Demirbağ, känd under artistnamnet Dilba, född 24 november 1971 i Kirwan i provinsen Elâzığ i sydöstra Turkiet i en kurdisk familj, är en svensk popsångerska.",
-      "views": 7593,
-      "url": "https://sv.wikipedia.org/wiki/Dilba",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Dilba_2010_3.jpg/330px-Dilba_2010_3.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 219
-      },
-      "researched_on": "2026-12-05",
-      "summary": "Dilba är gästartist i SVT:s frågeprogram På spåret fredagen den 4 december 2026, vilket är den troligaste anledningen till att artikeln lockar många läsare just nu. Hon medverkar som musikalisk gäst i avsnitt 12 tillsammans med husbandet Cleo & Ayla, och SVT har tidigare presenterat henne som en av säsongens gäster. Flera nyhetssajter har samtidigt publicerat sammanfattningar av hennes karriär och nuvarande yrke som rekryteringschef.",
-      "news": [
-        {
-          "url": "https://hurbra.se/dilba/",
-          "title": "Vem är Dilba? Ålder, låtar och På spåret",
-          "source": "Hurbra",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://nyheter24.se/noje/kandisar/1535410-allt-om-dilba-latar-nya-jobbet-pojkvan-och-barn",
-          "title": "Allt om Dilba: Låtar, nya jobbet, pojkvän och barn",
-          "source": "Nyheter24",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.svt.se/kultur/har-ar-husbanden-och-artisterna-i-pa-sparet",
-          "title": "Här är husbanden och artisterna i ”På spåret”",
-          "source": "SVT Nyheter",
-          "date": ""
-        },
-        {
-          "url": "https://www.vf.se/noje-och-kultur/varmlanningarna-husband-nar-finalen-avgors-i-pa-sparet",
-          "title": "Värmlänningarna husband när finalen avgörs i ”På spåret”",
-          "source": "Värmlands Folkblad",
-          "date": ""
-        }
-      ],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Dilba&f=live",
-        "news": "https://news.google.com/search?q=Dilba&hl=sv"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Benjamin Dousa",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Benjamin Dousa</span></span>",
-      "description": "svensk politiker",
-      "extract": "Benjamin Arif Dousa, född 5 december 1992 i Kista församling i Stockholm, är en svensk moderat politiker. Han är sedan 10 september 2024 Sveriges bistånds- och utrikeshandelsminister i regeringen Kristersson I. Han var förbundsordförande för Moderaternas ungdomsförbund (MUF) 2016–2020, vd för Timbro 2020–2023 och vd för Företagarna 2023–2024.",
-      "views": 6649,
-      "url": "https://sv.wikipedia.org/wiki/Benjamin_Dousa",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Benjamin_Dousa_MUF_%28cropped%29.jpg/330px-Benjamin_Dousa_MUF_%28cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 429
-      },
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Benjamin%20Dousa&f=live",
-        "news": "https://news.google.com/search?q=Benjamin%20Dousa&hl=sv"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Hanna Wagenius",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hanna Wagenius</span></span>",
-      "description": "svensk politiker",
-      "extract": "Hanna Birgitta Kristina Mattsson Wagenius, född 2 november 1988 i Flon i Tännäs församling, är en svensk jurist, centerpartistisk politiker och universitetsadjunkt. Sedan den 4 december 2026 är hon landsbygdsminister i regeringen Kristersson II.",
-      "views": 6473,
-      "url": "https://sv.wikipedia.org/wiki/Hanna_Wagenius",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Hanna_Wagenius_%28beskuren%29.jpg/330px-Hanna_Wagenius_%28beskuren%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 397
-      },
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Hanna%20Wagenius&f=live",
-        "news": "https://news.google.com/search?q=Hanna%20Wagenius&hl=sv"
-      }
-    },
-    {
       "rank": 8,
-      "title": "Johanna Wagrell",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Johanna Wagrell</span></span>",
-      "description": "svensk komiker och författare",
-      "extract": "Johanna Wagrell, tidigare Hurtig Wagrell, född 20 april 1983 i Helga Trefaldighets församling i Uppsala, är en svensk komiker, poddradioprofil och författare.",
-      "views": 6351,
-      "url": "https://sv.wikipedia.org/wiki/Johanna_Wagrell",
+      "title": "Katarina Hultling",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Katarina Hultling</span></span>",
+      "description": "svensk sportreporter och programledare",
+      "extract": "Eva Maria Katarina Hultling, tidigare gift Hultling Sjöberg, född 5 december 1954, är en svensk sportreporter och programledare.",
+      "views": 4574,
+      "url": "https://sv.wikipedia.org/wiki/Katarina_Hultling",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Katarina_Hultling_%2821823509236%29.jpg/330px-Katarina_Hultling_%2821823509236%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 396
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Katarina%20Hultling&f=live",
+        "news": "https://news.google.com/search?q=Katarina%20Hultling&hl=sv"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Andreas Malm",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andreas Malm</span></span>",
+      "description": "svensk humanekolog, journalist och aktivist",
+      "extract": "Andreas Samuel Magnus Malm, född 11 november 1977 i Fässbergs församling i Mölndal, är en svensk humanekolog, författare, journalist och politisk aktivist.",
+      "views": 3909,
+      "url": "https://sv.wikipedia.org/wiki/Andreas_Malm",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Andreas_Malm_at_Code_Rood_2018_%28cropped%29.jpg/330px-Andreas_Malm_at_Code_Rood_2018_%28cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 339
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Andreas%20Malm&f=live",
+        "news": "https://news.google.com/search?q=Andreas%20Malm&hl=sv"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Bligh Walter",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bligh Walter</span></span>",
+      "description": "australisk sångare",
+      "extract": "Bligh Thomas Walter, född 1 oktober 2003 i Sydney, är en australisk sångare och låtskrivare, bosatt i Sverige. Han är bland annat känd för sin medverkan i den tjugonde säsongen av den svenska talangtävlingen Idol på TV4 år 2026. I finalen den 5 december slutade han på en andraplats efter säsongens vinnare, som blev den 16-åriga Darya Turial från Hässelby i Stockholm.",
+      "views": 3612,
+      "url": "https://sv.wikipedia.org/wiki/Bligh_Walter",
       "thumbnail": null,
       "summary": null,
       "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Johanna%20Wagrell&f=live",
-        "news": "https://news.google.com/search?q=Johanna%20Wagrell&hl=sv"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Lina Nordquist",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lina Nordquist</span></span>",
-      "description": "svensk fysiolog och riksdagsledamot (L)",
-      "extract": "Lina Maria Palm Nordquist, ogift Nordquist, född 28 december 1977 i Norrala församling, Gävleborgs län, är en svensk apotekare, fysiolog, författare och politiker (liberal). Hon är ordinarie riksdagsledamot sedan 2018, invald för Uppsala läns valkrets. I december 2026 utsågs hon till socialminister i Ulf Kristerssons nya fyrpartiregering.",
-      "views": 6321,
-      "url": "https://sv.wikipedia.org/wiki/Lina_Nordquist",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Lina_Nordquist.jpg/330px-Lina_Nordquist.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 438
-      },
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Lina%20Nordquist&f=live",
-        "news": "https://news.google.com/search?q=Lina%20Nordquist&hl=sv"
-      }
-    },
-    {
-      "rank": 10,
-      "title": "Regeringen Kristersson II",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Regeringen Kristersson II</span></span>",
-      "description": "Sveriges regering 2026–",
-      "extract": "Regeringen Kristersson II är Sveriges regering sedan den 4 december 2026. Det är en koalitions- och minoritetsregering mellan Moderaterna, Centerpartiet, Kristdemokraterna och Liberalerna, ledd av statsminister Ulf Kristersson från Moderaterna. Sverigedemokraterna lade ned sina röster i statsministeromröstningen och släppte därmed fram Kristersson, utan att ställa några politiska krav. Kristersson har själv lanserat namnet ”samarbetsregeringen” för regeringen.",
-      "views": 6318,
-      "url": "https://sv.wikipedia.org/wiki/Regeringen_Kristersson_II",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Regeringen_Kristersson_II.jpg/330px-Regeringen_Kristersson_II.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 217
-      },
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Regeringen%20Kristersson%20II&f=live",
-        "news": "https://news.google.com/search?q=Regeringen%20Kristersson%20II&hl=sv"
+        "x": "https://x.com/search?q=Bligh%20Walter&f=live",
+        "news": "https://news.google.com/search?q=Bligh%20Walter&hl=sv"
       }
     }
   ]

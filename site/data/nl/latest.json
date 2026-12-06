@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "date": "2026-12-05",
-  "views_date": "2026-12-04",
-  "generated_at": "2026-12-05T13:07:54-08:00",
+  "date": "2026-12-06",
+  "views_date": "2026-12-05",
+  "generated_at": "2026-12-06T04:07:48-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ontvoering van Toos van der Valk</span></span>",
       "description": "misdrijf in 1982",
       "extract": "De ontvoering van Toos van der Valk, de vrouw van Gerrit van der Valk, directeur van het Nederlandse Van der Valk-concern, was een geruchtmakend misdrijf in 1982.",
-      "views": 43441,
+      "views": 47354,
       "url": "https://nl.wikipedia.org/wiki/Ontvoering_van_Toos_van_der_Valk",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Tijdens_haar_verklaring_voor_de_pers%2C_Bestanddeelnr_932-4426.jpg/330px-Tijdens_haar_verklaring_voor_de_pers%2C_Bestanddeelnr_932-4426.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -74,11 +74,32 @@
     },
     {
       "rank": 2,
+      "title": "Hans Kesting",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hans Kesting</span></span>",
+      "description": "Nederlands acteur (1960)",
+      "extract": "Hans Kesting is een Nederlands acteur en presentator.",
+      "views": 16414,
+      "url": "https://nl.wikipedia.org/wiki/Hans_Kesting",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Hans_Kesting.png/330px-Hans_Kesting.png?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 211
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Hans%20Kesting&f=live",
+        "news": "https://news.google.com/search?q=Hans%20Kesting&hl=nl"
+      }
+    },
+    {
+      "rank": 3,
       "title": "Gerrit van der Valk",
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gerrit van der Valk</span></span>",
       "description": "Nederlands ondernemer (1928–2009)",
       "extract": "Gerardus Antonius (Gerrit) van der Valk was een Nederlandse ondernemer. Hij was jarenlang leider van het familiebedrijf Van der Valk. Hij was getrouwd met Toos van der Valk en had zeven kinderen. Zelf kwam hij uit een gezin met elf kinderen.",
-      "views": 12188,
+      "views": 12105,
       "url": "https://nl.wikipedia.org/wiki/Gerrit_van_der_Valk",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Gerrit_van_der_Valk_%281988%29.jpg/330px-Gerrit_van_der_Valk_%281988%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -136,12 +157,12 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "Jeroen Kramer",
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jeroen Kramer</span></span>",
       "description": "Nederlands tv-presentator",
       "extract": "Jeroen Kramer is een Nederlandse singer-songwriter, voice-over en televisiepresentator. Hij is vooral bekend van de jeugdprogramma's Het Klokhuis en het Sinterklaasjournaal. Hij maakt solo-muziekvoorstellingen voor volwassenen en werkt sinds 2005 als stemacteur. Hij studeerde van 1974 tot 1982 Engelse taal en letterkunde aan de Universiteit van Amsterdam en behaalde daar zijn doctoraal.",
-      "views": 10757,
+      "views": 10278,
       "url": "https://nl.wikipedia.org/wiki/Jeroen_Kramer",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/J._Kramer.jpg/330px-J._Kramer.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -157,12 +178,12 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Joep van den Nieuwenhuijzen",
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joep van den Nieuwenhuijzen</span></span>",
       "description": "Nederlands zakenman",
       "extract": "Josephus Antonius Johannes (Joep) van den Nieuwenhuijzen is een Nederlandse zakenman die in 1982 landelijke bekendheid verwierf door te onderhandelen met de ontvoerders tijdens de ontvoering van Toos van der Valk, zijn schoonmoeder. Hierna maakte hij naam door slechtlopende en failliete bedrijven op te kopen en weer winstgevend te maken.",
-      "views": 9035,
+      "views": 10049,
       "url": "https://nl.wikipedia.org/wiki/Joep_van_den_Nieuwenhuijzen",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Joep_van_den_Nieuwenhuizen_%281982%29.jpg/330px-Joep_van_den_Nieuwenhuizen_%281982%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -220,29 +241,75 @@
       }
     },
     {
-      "rank": 5,
-      "title": "Isolde Van den Eynde",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Isolde Van den Eynde</span></span>",
-      "description": "Belgisch journaliste",
-      "extract": "Isolde Van den Eynde is een Belgische journaliste. Ze is actief als politiek journaliste bij Het Laatste Nieuws.",
-      "views": 7683,
-      "url": "https://nl.wikipedia.org/wiki/Isolde_Van_den_Eynde",
-      "thumbnail": null,
+      "rank": 6,
+      "title": "The Rolling Stones",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">The Rolling Stones</span></span>",
+      "description": "Britse rockband",
+      "extract": "The Rolling Stones, vaak kortweg aangeduid als The Stones, is een Britse rockband die actief is sinds 1962. De band speelt in de eerste plaats een combinatie van rock en rhythm-and-blues. Daarnaast vertolken ze ook andere stijlen als blues, country, hardrock, reggae, funk en punk.",
+      "views": 9604,
+      "url": "https://nl.wikipedia.org/wiki/The_Rolling_Stones",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Stones_members_montage2.jpg/330px-Stones_members_montage2.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 303
+      },
       "summary": null,
       "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Isolde%20Van%20den%20Eynde&f=live",
-        "news": "https://news.google.com/search?q=Isolde%20Van%20den%20Eynde&hl=nl"
+        "x": "https://x.com/search?q=The%20Rolling%20Stones&f=live",
+        "news": "https://news.google.com/search?q=The%20Rolling%20Stones&hl=nl"
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "title": "Mick Jagger",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mick Jagger</span></span>",
+      "description": "Brits zanger, muzikant, schrijver en acteur",
+      "extract": "Sir Michael Philip Jagger is een Brits rockmuzikant, acteur, schrijver, componist en producer, maar is het bekendst als zanger van The Rolling Stones.",
+      "views": 8933,
+      "url": "https://nl.wikipedia.org/wiki/Mick_Jagger",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jagger_live_Italy_2003.JPG/330px-Jagger_live_Italy_2003.JPG?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 453
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Mick%20Jagger&f=live",
+        "news": "https://news.google.com/search?q=Mick%20Jagger&hl=nl"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Felix Meurders",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Felix Meurders</span></span>",
+      "description": "Nederlands televisie- en radiopresentator",
+      "extract": "Felix Meurders is een Nederlandse radio- en televisiepresentator voor BNNVARA. Sinds januari 2021 presenteert hij wekelijks het radioprogramma FM op 5 op NPO Radio 5.",
+      "views": 8562,
+      "url": "https://nl.wikipedia.org/wiki/Felix_Meurders",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Felix_Meurders_1998.png/330px-Felix_Meurders_1998.png?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 505
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Felix%20Meurders&f=live",
+        "news": "https://news.google.com/search?q=Felix%20Meurders&hl=nl"
+      }
+    },
+    {
+      "rank": 9,
       "title": "Sinterklaas",
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sinterklaas</span></span>",
       "description": "hoofdpersoon van gelijknamig jaarlijks volksfeest",
       "extract": "Sinterklaas is de hoofdpersoon van het eeuwenoude sinterklaasfeest. De dag 6 december gaat door als zijn verjaardag. Het feest houdt in dat Sinterklaas cadeaus geeft aan ieder kind dat het afgelopen jaar braaf is geweest. Het wordt jaarlijks gevierd op 5 december (pakjesavond) in Nederland en in enkele voormalige Nederlandse koloniën en op 6 december in België.",
-      "views": 4740,
+      "views": 7297,
       "url": "https://nl.wikipedia.org/wiki/Sinterklaas",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sinterklaas_2007.jpg/330px-Sinterklaas_2007.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -258,121 +325,20 @@
       }
     },
     {
-      "rank": 7,
-      "title": "Van der Valk (bedrijf)",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Van der Valk (bedrijf)</span></span>",
-      "description": "Nederlandse horecaonderneming",
-      "extract": "Van der Valk Hotels & Restaurants is een Nederlandse hotelketen en horecagroep en is naar aantal vestigingen de grootste hotelketen van Nederland.",
-      "views": 4383,
-      "url": "https://nl.wikipedia.org/wiki/Van_der_Valk_(bedrijf)",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Van_der_Valk_vlag.JPG/330px-Van_der_Valk_vlag.JPG?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 220
-      },
-      "researched_on": "2026-11-29",
-      "summary": "Het artikel over Van der Valk wordt vooral gelezen vanwege de Netflix-serie Toos: De Van der Valk ontvoering, die op 26 november 2026 wereldwijd verscheen, precies 44 jaar na de ontvoering van Toos van der Valk in 1982. De zesdelige dramaserie met Lies Visschedijk en Frank Lammers gaat over de 21 dagen durende gijzeling die destijds heel Nederland bezighield. Volgens FilmVandaag stond de serie binnen 24 uur bovenaan de Netflix-top-10, en de familie Van der Valk heeft haar goedkeuring aan de productie gegeven.",
-      "news": [
-        {
-          "url": "https://www.filmvandaag.nl/nieuws/33765-waargebeurde-nederlandse-thrillerserie-schiet-regelrecht-naar-de-top-op-netflix-hartverscheurend",
-          "title": "Waargebeurde Nederlandse thrillerserie schiet regelrecht naar de top op Netflix: 'Hartverscheurend'",
-          "source": "FilmVandaag.nl",
-          "date": ""
-        },
-        {
-          "url": "https://www.netflix-nederland.nl/netflix-kijkers-in-de-ban-van-adembenemende-nederlandse-serie/",
-          "title": "Netflix-kijkers in de ban van adembenemende Nederlandse serie",
-          "source": "Netflix Nederland",
-          "date": ""
-        },
-        {
-          "url": "https://www.moviemeter.nl/nieuws/toos-de-van-der-valk-ontvoering-netflix-23324",
-          "title": "'Toos' nu op Netflix: beklemmend drama over ontvoering Van der Valk",
-          "source": "MovieMeter",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://www.tvgids.nl/nieuws/streaming/de-streamingtip-van-de-week-toos-de-van-der-valk-ontvoering-op-netflix",
-          "title": "De streamingtip van de week: Toos: De Van der Valk Ontvoering op Netflix",
-          "source": "TVgids.nl",
-          "date": "2026-11-24"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/KinoAlertPL/status/2125873667150131312",
-          "title": "Kino Alert (Pólen) kondigt aan dat de serie 'Porwanie Toos van der Valk' nu op Netflix staat",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Mag_ECpe/status/2126768469278396780",
-          "title": "Mag. deelt een Spaanstalig bericht over het echte verhaal achter de Netflix-miniserie",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Mag_ECpe/status/2126768638451442150",
-          "title": "Mag. deelt een tweede Spaanstalig bericht over wat er echt is aan de Netflix-serie",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Van%20der%20Valk%20%28bedrijf%29&f=live",
-        "news": "https://news.google.com/search?q=Van%20der%20Valk%20%28bedrijf%29&hl=nl"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Francis Van den Eynde",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Francis Van den Eynde</span></span>",
-      "description": "Belgisch politicus (1946–2021)",
-      "extract": "Seraphin François (Francis) Van den Eynde was een Belgisch Vlaamsgezind politicus. Hij maakte deel uit van de Volksunie, VVP en Vlaams Blok/Vlaams Belang.",
-      "views": 4186,
-      "url": "https://nl.wikipedia.org/wiki/Francis_Van_den_Eynde",
-      "thumbnail": null,
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Francis%20Van%20den%20Eynde&f=live",
-        "news": "https://news.google.com/search?q=Francis%20Van%20den%20Eynde&hl=nl"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Openluchtschool Vrij en Vrolijk",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Openluchtschool Vrij en Vrolijk</span></span>",
-      "description": "voormalige openluchtschool in Kapellen en Brasschaat, België",
-      "extract": "De Openluchtschool Vrij en Vrolijk was een openluchtschool in de Belgische plaats Kapellen en Brasschaat. Deze school, in 1931 als pedagogisch experiment opgericht, richtte zich op kinderen met opvoedingsproblemen en combineerde onderwijs met een natuurlijke leefomgeving om zo een helende en stimulerende setting te creëren. Het werd een belangrijk voorbeeld van de ontwikkeling van de bijzondere jeugdzorg en orthopedagogie in België. Toch had het een moeilijke geschiedenis.",
-      "views": 4156,
-      "url": "https://nl.wikipedia.org/wiki/Openluchtschool_Vrij_en_Vrolijk",
-      "thumbnail": null,
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Openluchtschool%20Vrij%20en%20Vrolijk&f=live",
-        "news": "https://news.google.com/search?q=Openluchtschool%20Vrij%20en%20Vrolijk&hl=nl"
-      }
-    },
-    {
       "rank": 10,
-      "title": "Leoni Jansen",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Leoni Jansen</span></span>",
-      "description": "Nederlands zangeres en tv-presentatrice",
-      "extract": "Leoni Jansen is een presentatrice, zangeres, actrice en theatervrouw. Ze begon samen met Simone Kleinsma en Gerard Cox begin jaren zeventig een theatershow en deed daarna veel presentatiewerk op de tv.",
-      "views": 3803,
-      "url": "https://nl.wikipedia.org/wiki/Leoni_Jansen",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Leoni_Jansen_2.jpg/330px-Leoni_Jansen_2.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 219
-      },
+      "title": "Sint & De Leeuw",
+      "display_title": "<i>Sint &amp; De Leeuw</i>",
+      "description": "Nederlands televisieprogramma uit 2005",
+      "extract": "Sint & De Leeuw is een Nederlands televisieformat van Paul de Leeuw dat in het teken staat van het vieren van het sinterklaasfeest. Het format werd door de jaren heen onder verschillende namen uitgezonden door Nederland 1 (2005-2013), NPO 1, RTL 4 (2018-2020) en NPO 3 (2022).",
+      "views": 4911,
+      "url": "https://nl.wikipedia.org/wiki/Sint_%26_De_Leeuw",
+      "thumbnail": null,
       "summary": null,
       "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Leoni%20Jansen&f=live",
-        "news": "https://news.google.com/search?q=Leoni%20Jansen&hl=nl"
+        "x": "https://x.com/search?q=Sint%20%26%20De%20Leeuw&f=live",
+        "news": "https://news.google.com/search?q=Sint%20%26%20De%20Leeuw&hl=nl"
       }
     }
   ]
