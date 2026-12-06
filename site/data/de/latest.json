@@ -2,7 +2,7 @@
   "lang": "de",
   "date": "2026-12-06",
   "views_date": "2026-12-05",
-  "generated_at": "2026-12-06T04:07:42-08:00",
+  "generated_at": "2026-12-06T13:07:58-08:00",
   "articles": [
     {
       "rank": 1,
@@ -51,7 +51,7 @@
       "title": "Ralph Siegel",
       "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ralph Siegel</span></span>",
       "description": "deutscher Musiker, Schlagerkomponist und Musikproduzent (1945–2026)",
-      "extract": "Ralph Claus-Peter Siegel war ein deutscher Musiker und Verleger. Als Komponist und Musikproduzent wurde er europaweit bekannt. Ab 1966 machte er sich einen Namen in der deutschen Schlagerszene, indem er, oft in Zusammenarbeit mit dem Liedtexter Bernd Meinunger, Stücke für zahlreiche Interpreten wie Roy Black, Costa Cordalis, Rex Gildo, Karel Gott, Udo Jürgens, Roland Kaiser, Mireille Mathieu, Mary Roos und Marianne Rosenberg schrieb.",
+      "extract": "Ralph Claus-Peter Siegel war ein deutscher Musiker und Verleger. Als Komponist und Musikproduzent wurde er europaweit bekannt. Ab 1966 machte er sich einen Namen in der deutschen Schlagerszene, indem er, oft in Zusammenarbeit mit dem Liedtexter Bernd Meinunger, Stücke für zahlreiche Interpreten wie Roy Black, Costa Cordalis, Rex Gildo, Karel Gott, Udo Jürgens, Roland Kaiser, Mireille Mathieu, Mary Roos oder Marianne Rosenberg schrieb.",
       "views": 100533,
       "url": "https://de.wikipedia.org/wiki/Ralph_Siegel",
       "thumbnail": {
@@ -172,7 +172,7 @@
       "title": "Wetten, dass..?",
       "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Wetten, dass..?</span></span>",
       "description": "deutsche TV-Unterhaltungsshow",
-      "extract": "Wetten, dass..? ist eine deutschsprachige Fernsehshow. In der Sendung treten Kandidaten mit skurrilen Wetten an, prominente Gäste tippen auf deren Ausgang. Erfinder der Sendung war Showmaster Frank Elstner, der sie später an Thomas Gottschalk abgab, dessen Aushängeschild sie wurde. Sie gilt als „größte Fernsehshow Europas“.",
+      "extract": "Wetten, dass..? ist eine deutschsprachige Fernsehshow, in der Kandidaten mit skurrilen Wetten antreten und prominente Gäste auf deren Ausgang tippen. Erfinder der Sendung war Showmaster Frank Elstner, der sie nach einigen Jahren an Thomas Gottschalk abgab, dessen Aushängeschild sie über Jahrzehnte wurde. Die zumeist im gesamten deutschsprachigen Raum ausgestrahlte Sendung gilt als „größte Fernsehshow Europas“.",
       "views": 74321,
       "url": "https://de.wikipedia.org/wiki/Wetten%2C_dass..%3F",
       "thumbnail": {
@@ -232,12 +232,12 @@
     },
     {
       "rank": 10,
-      "title": "Nidal Malik Hasan",
-      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nidal Malik Hasan</span></span>",
-      "description": "US-amerikanischer Militärpsychiater und Amokläufer (1970-2026)",
+      "title": "Nidal Hasan",
+      "display_title": "<span lang=\"de\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nidal Hasan</span></span>",
+      "description": "",
       "extract": "Nidal Malik Hasan war ein US-amerikanischer Amokläufer. Der frühere Militärpsychiater im Rang eines Majors der US Army erschoss am 5. November 2009 auf dem Militärstützpunkt Fort Hood 13 Menschen. 2013 wurde er von der Jury eines Militärgerichts für schuldig befunden und zum Tode verurteilt. Das Urteil wurde rund 13 Jahre später vollstreckt.",
       "views": 50930,
-      "url": "https://de.wikipedia.org/wiki/Nidal_Malik_Hasan",
+      "url": "https://de.wikipedia.org/wiki/Nidal_Hasan",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Nidal_Hasan%2C_2009.jpg/330px-Nidal_Hasan%2C_2009.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
@@ -247,8 +247,8 @@
       "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Nidal%20Malik%20Hasan&f=live",
-        "news": "https://news.google.com/search?q=Nidal%20Malik%20Hasan&hl=de"
+        "x": "https://x.com/search?q=Nidal%20Hasan&f=live",
+        "news": "https://news.google.com/search?q=Nidal%20Hasan&hl=de"
       }
     }
   ]
