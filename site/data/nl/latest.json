@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "date": "2026-12-06",
-  "views_date": "2026-12-05",
-  "generated_at": "2026-12-06T13:08:05-08:00",
+  "date": "2026-12-07",
+  "views_date": "2026-12-06",
+  "generated_at": "2026-12-07T04:07:39-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ontvoering van Toos van der Valk</span></span>",
       "description": "misdrijf in 1982",
       "extract": "De ontvoering van Toos van der Valk, de vrouw van Gerrit van der Valk, directeur van het Nederlandse Van der Valk-concern, was een geruchtmakend misdrijf in 1982.",
-      "views": 47354,
+      "views": 57333,
       "url": "https://nl.wikipedia.org/wiki/Ontvoering_van_Toos_van_der_Valk",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Tijdens_haar_verklaring_voor_de_pers%2C_Bestanddeelnr_932-4426.jpg/330px-Tijdens_haar_verklaring_voor_de_pers%2C_Bestanddeelnr_932-4426.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -74,32 +74,11 @@
     },
     {
       "rank": 2,
-      "title": "Hans Kesting",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hans Kesting</span></span>",
-      "description": "Nederlands acteur (1960)",
-      "extract": "Hans Kesting is een Nederlands acteur en presentator.",
-      "views": 16414,
-      "url": "https://nl.wikipedia.org/wiki/Hans_Kesting",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Hans_Kesting.png/330px-Hans_Kesting.png?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 211
-      },
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Hans%20Kesting&f=live",
-        "news": "https://news.google.com/search?q=Hans%20Kesting&hl=nl"
-      }
-    },
-    {
-      "rank": 3,
       "title": "Gerrit van der Valk",
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gerrit van der Valk</span></span>",
       "description": "Nederlands ondernemer (1928–2009)",
       "extract": "Gerardus Antonius (Gerrit) van der Valk was een Nederlandse ondernemer. Hij was jarenlang leider van het familiebedrijf Van der Valk. Hij was getrouwd met Toos van der Valk en had zeven kinderen. Zelf kwam hij uit een gezin met twaalf kinderen.",
-      "views": 12105,
+      "views": 16062,
       "url": "https://nl.wikipedia.org/wiki/Gerrit_van_der_Valk",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Gerrit_van_der_Valk_%281988%29.jpg/330px-Gerrit_van_der_Valk_%281988%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -157,33 +136,12 @@
       }
     },
     {
-      "rank": 4,
-      "title": "Jeroen Kramer",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jeroen Kramer</span></span>",
-      "description": "Nederlands tv-presentator",
-      "extract": "Jeroen Kramer is een Nederlandse singer-songwriter, voice-over en televisiepresentator. Hij is vooral bekend van de jeugdprogramma's Het Klokhuis en het Sinterklaasjournaal. Hij maakt solo-muziekvoorstellingen voor volwassenen en werkt sinds 2005 als stemacteur. Hij studeerde van 1974 tot 1982 Engelse taal en letterkunde aan de Universiteit van Amsterdam en behaalde daar zijn doctoraal.",
-      "views": 10278,
-      "url": "https://nl.wikipedia.org/wiki/Jeroen_Kramer",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/J._Kramer.jpg/330px-J._Kramer.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 247
-      },
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Jeroen%20Kramer&f=live",
-        "news": "https://news.google.com/search?q=Jeroen%20Kramer&hl=nl"
-      }
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "title": "Joep van den Nieuwenhuijzen",
       "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joep van den Nieuwenhuijzen</span></span>",
       "description": "Nederlands zakenman",
       "extract": "Josephus Antonius Johannes (Joep) van den Nieuwenhuijzen is een Nederlandse zakenman die in 1982 landelijke bekendheid verwierf door te onderhandelen met de ontvoerders tijdens de ontvoering van Toos van der Valk, zijn schoonmoeder. Hierna maakte hij naam door slechtlopende en failliete bedrijven op te kopen en weer winstgevend te maken.",
-      "views": 10049,
+      "views": 12051,
       "url": "https://nl.wikipedia.org/wiki/Joep_van_den_Nieuwenhuijzen",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Joep_van_den_Nieuwenhuizen_%281982%29.jpg/330px-Joep_van_den_Nieuwenhuizen_%281982%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -241,104 +199,146 @@
       }
     },
     {
+      "rank": 4,
+      "title": "Max Verstappen",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Max Verstappen</span></span>",
+      "description": "Nederlands-Belgisch autocoureur",
+      "extract": "Max Emilian Verstappen is een Nederlands-Belgisch autocoureur. Hij rijdt onder de Nederlandse vlag in de Formule 1 voor het team van Red Bull Racing. Op 12 december 2021 werd Verstappen de eerste Nederlandse Formule 1-wereldkampioen ooit. Hij prolongeerde zijn wereldtitel in 2022, 2023 en 2024. In 2022 won hij ook als eerste Nederlander ooit de Laureus Sportman van het Jaar-Award.",
+      "views": 6558,
+      "url": "https://nl.wikipedia.org/wiki/Max_Verstappen",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg/330px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 436
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Max%20Verstappen&f=live",
+        "news": "https://news.google.com/search?q=Max%20Verstappen&hl=nl"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Lijst van Formule 1 Grand Prix-winnaars",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lijst van Formule 1 Grand Prix-winnaars</span></span>",
+      "description": "Wikimedia-lijst",
+      "extract": "De lijst van Formule 1 Grand Prix-winnaars bevat alle Formule 1-coureurs die een of meer Grand Prix overwinningen op hun naam hebben staan.De winnaars van de Indianapolis 500 van 1950 tot 1960 zijn opgenomen in de lijst omdat de race toen meetelde voor het kampioenschap. De Indy 500 wordt echter niet beschouwd als een Grand Prix.",
+      "views": 6506,
+      "url": "https://nl.wikipedia.org/wiki/Lijst_van_Formule_1_Grand_Prix-winnaars",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/F1_winners_record_progression.svg/langnl-330px-F1_winners_record_progression.svg.png?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 135
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Lijst%20van%20Formule%201%20Grand%20Prix-winnaars&f=live",
+        "news": "https://news.google.com/search?q=Lijst%20van%20Formule%201%20Grand%20Prix-winnaars&hl=nl"
+      }
+    },
+    {
       "rank": 6,
-      "title": "The Rolling Stones",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">The Rolling Stones</span></span>",
-      "description": "Britse rockband",
-      "extract": "The Rolling Stones, vaak kortweg aangeduid als The Stones, is een Britse rockband die actief is sinds 1962. De band speelt in de eerste plaats een combinatie van rock en rhythm-and-blues. Daarnaast vertolken ze ook andere stijlen als blues, country, hardrock, reggae, funk en punk.",
-      "views": 9604,
-      "url": "https://nl.wikipedia.org/wiki/The_Rolling_Stones",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Stones_members_montage2.jpg/330px-Stones_members_montage2.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 303
-      },
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=The%20Rolling%20Stones&f=live",
-        "news": "https://news.google.com/search?q=The%20Rolling%20Stones&hl=nl"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Mick Jagger",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mick Jagger</span></span>",
-      "description": "Brits zanger, muzikant, schrijver en acteur",
-      "extract": "Sir Michael Philip Jagger is een Brits rockmuzikant, acteur, schrijver, componist en producer, maar is het bekendst als zanger van The Rolling Stones.",
-      "views": 8933,
-      "url": "https://nl.wikipedia.org/wiki/Mick_Jagger",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jagger_live_Italy_2003.JPG/330px-Jagger_live_Italy_2003.JPG?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 453
-      },
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Mick%20Jagger&f=live",
-        "news": "https://news.google.com/search?q=Mick%20Jagger&hl=nl"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Felix Meurders",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Felix Meurders</span></span>",
-      "description": "Nederlands televisie- en radiopresentator",
-      "extract": "Felix Meurders is een Nederlandse radio- en televisiepresentator voor BNNVARA. Sinds januari 2021 presenteert hij wekelijks het radioprogramma FM op 5 op NPO Radio 5.",
-      "views": 8562,
-      "url": "https://nl.wikipedia.org/wiki/Felix_Meurders",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Felix_Meurders_1998.png/330px-Felix_Meurders_1998.png?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 505
-      },
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Felix%20Meurders&f=live",
-        "news": "https://news.google.com/search?q=Felix%20Meurders&hl=nl"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Sinterklaas",
-      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sinterklaas</span></span>",
-      "description": "hoofdpersoon van gelijknamig jaarlijks volksfeest",
-      "extract": "Sinterklaas is de hoofdpersoon van het eeuwenoude sinterklaasfeest. De dag 6 december gaat door als zijn verjaardag. Het feest houdt in dat Sinterklaas cadeaus geeft aan ieder kind dat het afgelopen jaar braaf is geweest. Het wordt jaarlijks gevierd op 5 december (pakjesavond) in Nederland en in enkele voormalige Nederlandse koloniën en op 6 december in België.",
-      "views": 7297,
-      "url": "https://nl.wikipedia.org/wiki/Sinterklaas",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sinterklaas_2007.jpg/330px-Sinterklaas_2007.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 485
-      },
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Sinterklaas&f=live",
-        "news": "https://news.google.com/search?q=Sinterklaas&hl=nl"
-      }
-    },
-    {
-      "rank": 10,
-      "title": "Sint & De Leeuw",
-      "display_title": "<i>Sint &amp; De Leeuw</i>",
-      "description": "Nederlands televisieprogramma uit 2005",
-      "extract": "Sint & De Leeuw is een Nederlands televisieformat van Paul de Leeuw dat in het teken staat van het vieren van het sinterklaasfeest. Het format werd door de jaren heen onder verschillende namen uitgezonden door Nederland 1 (2005-2013), NPO 1, RTL 4 (2018-2020) en NPO 3 (2022).",
-      "views": 4911,
-      "url": "https://nl.wikipedia.org/wiki/Sint_%26_De_Leeuw",
+      "title": "Marlyne Barrett",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Marlyne Barrett</span></span>",
+      "description": "Amerikaans actrice",
+      "extract": "Marlyne Nayokah Barrett was een Amerikaans actrice.",
+      "views": 6465,
+      "url": "https://nl.wikipedia.org/wiki/Marlyne_Barrett",
       "thumbnail": null,
       "summary": null,
       "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Sint%20%26%20De%20Leeuw&f=live",
-        "news": "https://news.google.com/search?q=Sint%20%26%20De%20Leeuw&hl=nl"
+        "x": "https://x.com/search?q=Marlyne%20Barrett&f=live",
+        "news": "https://news.google.com/search?q=Marlyne%20Barrett&hl=nl"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Nordin Amrabat",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nordin Amrabat</span></span>",
+      "description": "Nederlands-Marokkaans voetballer",
+      "extract": "Noureddine (Nordin) Amrabat is een Marokkaans-Nederlands profvoetballer die doorgaans als aanvaller speelt. Amrabat speelde tussen 2011 en 2019 ruim 64 interlands voor het Marokkaans voetbalelftal. Hij is de oudere broer van Sofyan Amrabat.",
+      "views": 6297,
+      "url": "https://nl.wikipedia.org/wiki/Nordin_Amrabat",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Nordin_Amrabat_%28cropped%29.jpg/330px-Nordin_Amrabat_%28cropped%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 393
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Nordin%20Amrabat&f=live",
+        "news": "https://news.google.com/search?q=Nordin%20Amrabat&hl=nl"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Van der Valk (bedrijf)",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Van der Valk (bedrijf)</span></span>",
+      "description": "Nederlandse horecaonderneming",
+      "extract": "Van der Valk Hotels & Restaurants is een Nederlandse hotelketen en horecagroep en is naar aantal vestigingen de grootste hotelketen van Nederland.",
+      "views": 6132,
+      "url": "https://nl.wikipedia.org/wiki/Van_der_Valk_(bedrijf)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Van_der_Valk_vlag.JPG/330px-Van_der_Valk_vlag.JPG?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 220
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Van%20der%20Valk%20%28bedrijf%29&f=live",
+        "news": "https://news.google.com/search?q=Van%20der%20Valk%20%28bedrijf%29&hl=nl"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Sofyan Amrabat",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sofyan Amrabat</span></span>",
+      "description": "Nederlands-Marokkaans voetballer",
+      "extract": "Sofyan Amrabat is een Marokkaans-Nederlands voetballer die bij voorkeur als middenvelder speelt. Hij verruilde Fiorentina in 2025 voor Fenerbahçe, dat hem diezelfde zomer verhuurde aan Real Betis. Amrabat debuteerde in 2017 in het Marokkaans voetbalelftal. In augustus 2026 tekende Amrabat voor twee jaar bij Ajax, dat hem transfervrij overnam. Hij is de jongere broer van Nordin Amrabat.",
+      "views": 5450,
+      "url": "https://nl.wikipedia.org/wiki/Sofyan_Amrabat",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sofyan_Amrabat_Brazil_V_Morocco_13_June_2026-63.jpg/330px-Sofyan_Amrabat_Brazil_V_Morocco_13_June_2026-63.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Sofyan%20Amrabat&f=live",
+        "news": "https://news.google.com/search?q=Sofyan%20Amrabat&hl=nl"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Tolu Arokodare",
+      "display_title": "<span lang=\"nl\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tolu Arokodare</span></span>",
+      "description": "voetballer uit Nigeria",
+      "extract": "Toluwalase Emmanuel Arokodare is een Nigeriaans voetballer die als aanvaller speelt. Hij staat sinds de zomer van 2025 onder contract bij Wolverhampton Wanderers in de Engelse Premier League en werd per seizoen 2026/27 verhuurd aan Ajax. Arokodare maakte in 2025 zijn debuut als international van het Nigeriaans voetbalelftal.",
+      "views": 5347,
+      "url": "https://nl.wikipedia.org/wiki/Tolu_Arokodare",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tolu_Arokodare_2026.jpg/330px-Tolu_Arokodare_2026.jpg?utm_source=nl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Tolu%20Arokodare&f=live",
+        "news": "https://news.google.com/search?q=Tolu%20Arokodare&hl=nl"
       }
     }
   ]

@@ -1,33 +1,16 @@
 {
   "lang": "sv",
-  "date": "2026-12-06",
-  "views_date": "2026-12-05",
-  "generated_at": "2026-12-06T13:08:01-08:00",
+  "date": "2026-12-07",
+  "views_date": "2026-12-06",
+  "generated_at": "2026-12-07T04:07:37-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Darya Turial",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Darya Turial</span></span>",
-      "description": "svensk sångerska",
-      "extract": "Darya Turial-Klimkevich, född 22 juni 2010 i Hässelby i Stockholm, är en svensk sångerska, känd för sin medverkan i den tjugonde säsongen av TV-programmet Idol på TV4 år 2026. I finalen som ägde rum den 5 december stod hon både som segrare och den yngsta deltagaren född på 2010-talet att vinna hela tävlingen.",
-      "views": 10074,
-      "url": "https://sv.wikipedia.org/wiki/Darya_Turial",
-      "thumbnail": null,
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Darya%20Turial&f=live",
-        "news": "https://news.google.com/search?q=Darya%20Turial&hl=sv"
-      }
-    },
-    {
-      "rank": 2,
       "title": "Musikhjälpen",
       "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Musikhjälpen</span></span>",
       "description": "svenskt radio- och TV-program med syfte att samla in pengar till välgörande ändamål",
       "extract": "Musikhjälpen, även förkortat MH, är ett svenskt radio- och TV-program med syfte att engagera lyssnare och tittare till att samla in pengar till välgörande ändamål, samt uppmärksamma olika världsproblem.",
-      "views": 8688,
+      "views": 33215,
       "url": "https://sv.wikipedia.org/wiki/Musikhj%C3%A4lpen",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Musikhj%C3%A4lpen_2022_logotype.png/330px-Musikhj%C3%A4lpen_2022_logotype.png?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -43,54 +26,50 @@
       }
     },
     {
-      "rank": 3,
-      "title": "Rebecca Plymholt",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rebecca Plymholt</span></span>",
-      "description": "svensk skådespelare",
-      "extract": "Rebecca Louvisa Plymholt, född 22 maj 1996 i Stockholm, är en svensk skådespelare.",
-      "views": 6572,
-      "url": "https://sv.wikipedia.org/wiki/Rebecca_Plymholt",
+      "rank": 2,
+      "title": "Joey Tempest",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joey Tempest</span></span>",
+      "description": "svensk sångare",
+      "extract": "Joey Tempest, egentligen Rolf Magnus Joakim Larsson, född 19 augusti 1963 i Upplands Väsby, Stockholms län, är en svensk rocksångare och låtskrivare. Han är sångare och frontfigur i det svenska hårdrockbandet Europe. Han har också skrivit merparten av gruppens låtar, däribland hitar som \"Rock the Night\", \"The Final Countdown\", \"Carrie\", \"Prisoners in Paradise\" och \"Open Your Heart\".",
+      "views": 5721,
+      "url": "https://sv.wikipedia.org/wiki/Joey_Tempest",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Tolvskillingsoperan_p%C3%A5_Dramaten_2024.jpg/330px-Tolvskillingsoperan_p%C3%A5_Dramaten_2024.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Joey_Tempest_%28PK%29_%E2%80%93_Wacken_Open_Air_2015_02.jpg/330px-Joey_Tempest_%28PK%29_%E2%80%93_Wacken_Open_Air_2015_02.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 320
+        "height": 387
       },
       "summary": null,
       "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Rebecca%20Plymholt&f=live",
-        "news": "https://news.google.com/search?q=Rebecca%20Plymholt&hl=sv"
+        "x": "https://x.com/search?q=Joey%20Tempest&f=live",
+        "news": "https://news.google.com/search?q=Joey%20Tempest&hl=sv"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Darya Turial",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Darya Turial</span></span>",
+      "description": "svensk sångerska",
+      "extract": "Darya Turial-Klimkevich, född 22 juni 2010 i Hässelby i Stockholm, är en svensk sångerska. Hon vann den tjugonde säsongen av TV-programmet Idol på TV4 år 2026.",
+      "views": 5565,
+      "url": "https://sv.wikipedia.org/wiki/Darya_Turial",
+      "thumbnail": null,
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Darya%20Turial&f=live",
+        "news": "https://news.google.com/search?q=Darya%20Turial&hl=sv"
       }
     },
     {
       "rank": 4,
-      "title": "Arkebusering",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Arkebusering</span></span>",
-      "description": "avrättningsmetod med gevär då flera skott avfiras samtidigt mot målpersonen",
-      "extract": "Arkebusering, informellt även att ställa mot väggen eller ställa mot muren, är avrättning genom skjutning. Metoden tillämpas både i militära sammanhang och i det civila. Skjutning utförs främst i grupp, vilken vanligen kallas exekutionpatrull eller \"dödspatrull\".",
-      "views": 6093,
-      "url": "https://sv.wikipedia.org/wiki/Arkebusering",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_in_Google_Earth.jpg/330px-El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_in_Google_Earth.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 254
-      },
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Arkebusering&f=live",
-        "news": "https://news.google.com/search?q=Arkebusering&hl=sv"
-      }
-    },
-    {
-      "rank": 5,
       "title": "Den ofrivillige tomten",
       "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Den ofrivillige tomten</span></span>",
       "description": "Sveriges Televisions julkalender 2026",
       "extract": "Den ofrivillige tomten är Sveriges Televisions julkalender 2026. Mikael Syrén står för seriens regi efter ett manus av Tord Danielsson. Hampus Nessvold ligger bakom idén till berättelsen. Julkalendern hade premiär den 1 december 2026 och pågår till julafton.",
-      "views": 6086,
+      "views": 4841,
       "url": "https://sv.wikipedia.org/wiki/Den_ofrivillige_tomten",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/F%C3%B6rhandsvisning_av_Den_ofrivillige_tomten_p%C3%A5_Sk%C3%A4risbiografen_08.jpg/330px-F%C3%B6rhandsvisning_av_Den_ofrivillige_tomten_p%C3%A5_Sk%C3%A4risbiografen_08.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -106,29 +85,12 @@
       }
     },
     {
-      "rank": 6,
-      "title": "Albert Svanberg",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Albert Svanberg</span></span>",
-      "description": "svensk journalist",
-      "extract": "Albert Villiam Svanberg, född 11 mars 1966 i Överluleå församling, är en svensk sportjournalist.",
-      "views": 5627,
-      "url": "https://sv.wikipedia.org/wiki/Albert_Svanberg",
-      "thumbnail": null,
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Albert%20Svanberg&f=live",
-        "news": "https://news.google.com/search?q=Albert%20Svanberg&hl=sv"
-      }
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "title": "Ebba Busch",
       "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ebba Busch</span></span>",
       "description": "svensk politiker",
       "extract": "Ebba Busch, mellan 2013 och 2020 känd som Ebba Busch Thor, egentligen Ebba-Elisabeth Busch, född 11 februari 1987 i Gamla Uppsala församling i Uppsala, är en svensk politiker (kristdemokrat). Sedan den 25 april 2015 är hon partiledare för Kristdemokraterna och sedan den 4 december 2026 utrikesminister i regeringen Kristersson II. Dessförinnan var hon 2022–2026 energi- och näringsminister samt vice statsminister i regeringen Kristersson I.",
-      "views": 5024,
+      "views": 3548,
       "url": "https://sv.wikipedia.org/wiki/Ebba_Busch",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Competitiveness_Council_Roundtable_%28Internal_Market_%26_Industry%29_%28Ebba_Busch_cropped%29.jpg/330px-Competitiveness_Council_Roundtable_%28Internal_Market_%26_Industry%29_%28Ebba_Busch_cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -191,62 +153,104 @@
       }
     },
     {
-      "rank": 8,
-      "title": "Katarina Hultling",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Katarina Hultling</span></span>",
-      "description": "svensk sportreporter och programledare",
-      "extract": "Eva Maria Katarina Hultling, tidigare gift Hultling Sjöberg, född 5 december 1954, är en svensk sportreporter och programledare.",
-      "views": 4574,
-      "url": "https://sv.wikipedia.org/wiki/Katarina_Hultling",
+      "rank": 6,
+      "title": "Farah Abadi",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Farah Abadi</span></span>",
+      "description": "svensk programledare",
+      "extract": "Farah Abadi, tidigare Erichsén, född 18 januari 1988 i Västerviks församling, Kalmar län, är en svensk programledare i radio och TV.",
+      "views": 3435,
+      "url": "https://sv.wikipedia.org/wiki/Farah_Abadi",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Katarina_Hultling_%2821823509236%29.jpg/330px-Katarina_Hultling_%2821823509236%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Farah_Abadi_Melodifestivalen_2023_%28cropped%29.jpg/330px-Farah_Abadi_Melodifestivalen_2023_%28cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 396
+        "height": 431
       },
       "summary": null,
       "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Katarina%20Hultling&f=live",
-        "news": "https://news.google.com/search?q=Katarina%20Hultling&hl=sv"
+        "x": "https://x.com/search?q=Farah%20Abadi&f=live",
+        "news": "https://news.google.com/search?q=Farah%20Abadi&hl=sv"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Rebecca Plymholt",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rebecca Plymholt</span></span>",
+      "description": "svensk skådespelare",
+      "extract": "Rebecca Louvisa Plymholt, född 22 maj 1996 i Stockholm, är en svensk skådespelare.",
+      "views": 3170,
+      "url": "https://sv.wikipedia.org/wiki/Rebecca_Plymholt",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Tolvskillingsoperan_p%C3%A5_Dramaten_2024.jpg/330px-Tolvskillingsoperan_p%C3%A5_Dramaten_2024.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 320
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Rebecca%20Plymholt&f=live",
+        "news": "https://news.google.com/search?q=Rebecca%20Plymholt&hl=sv"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Hampus Hedström",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hampus Hedström</span></span>",
+      "description": "svensk YouTube-komiker och programledare",
+      "extract": "Jan Erik Hampus Hedström, född 5 december 1996 i Sunne församling i Värmlands län, är en svensk youtuber, poddare och komiker.",
+      "views": 3136,
+      "url": "https://sv.wikipedia.org/wiki/Hampus_Hedstr%C3%B6m",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Hampus_Hedstr%C3%B6m_-_Melodifestivalen_2025%2C_V%C3%A4ster%C3%A5s_-_Efterfest-1_%28cropped%29.jpg/330px-Hampus_Hedstr%C3%B6m_-_Melodifestivalen_2025%2C_V%C3%A4ster%C3%A5s_-_Efterfest-1_%28cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 461
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Hampus%20Hedstr%C3%B6m&f=live",
+        "news": "https://news.google.com/search?q=Hampus%20Hedstr%C3%B6m&hl=sv"
       }
     },
     {
       "rank": 9,
-      "title": "Andreas Malm",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andreas Malm</span></span>",
-      "description": "svensk humanekolog, journalist och aktivist",
-      "extract": "Andreas Samuel Magnus Malm, född 11 november 1977 i Fässbergs församling i Mölndal, är en svensk humanekolog, författare, journalist och politisk aktivist.",
-      "views": 3909,
-      "url": "https://sv.wikipedia.org/wiki/Andreas_Malm",
+      "title": "Europe",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Europe</span></span>",
+      "description": "svenskt hårdrocksband",
+      "extract": "Europe är ett svenskt hårdrocksband från Upplands Väsby i Sverige. Med över 20 miljoner sålda album och etta på topplistor i 25 länder gör Europe till ett av Sveriges genom tiderna mest framgångsrika rockband.",
+      "views": 3062,
+      "url": "https://sv.wikipedia.org/wiki/Europe",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Andreas_Malm_at_Code_Rood_2018_%28cropped%29.jpg/330px-Andreas_Malm_at_Code_Rood_2018_%28cropped%29.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Europe_the_band_in_Stockholm_2016.jpg/330px-Europe_the_band_in_Stockholm_2016.jpg?utm_source=sv.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 339
+        "height": 248
       },
       "summary": null,
       "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Andreas%20Malm&f=live",
-        "news": "https://news.google.com/search?q=Andreas%20Malm&hl=sv"
+        "x": "https://x.com/search?q=Europe&f=live",
+        "news": "https://news.google.com/search?q=Europe&hl=sv"
       }
     },
     {
       "rank": 10,
-      "title": "Bligh Walter",
-      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bligh Walter</span></span>",
-      "description": "australisk sångare",
-      "extract": "Bligh Thomas Walter, född 1 oktober 2003 i Sydney, är en australisk sångare och låtskrivare, bosatt i Sverige. Han är bland annat känd för sin medverkan i den tjugonde säsongen av den svenska talangtävlingen Idol på TV4 år 2026. I finalen den 5 december slutade han på en andraplats efter säsongens vinnare, som blev den 16-åriga Darya Turial från Hässelby i Stockholm.",
-      "views": 3612,
-      "url": "https://sv.wikipedia.org/wiki/Bligh_Walter",
+      "title": "Assia Dahir",
+      "display_title": "<span lang=\"sv\" dir=\"ltr\"><span class=\"mw-page-title-main\">Assia Dahir</span></span>",
+      "description": "svensk radioprogramledare",
+      "extract": "Assia Miski Ahmed Dahir, född Asiya-Miski Ahmed Dahir 5 april 1996 i Angered, är en svensk komiker, journalist, programledare och DJ.",
+      "views": 2986,
+      "url": "https://sv.wikipedia.org/wiki/Assia_Dahir",
       "thumbnail": null,
       "summary": null,
       "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Bligh%20Walter&f=live",
-        "news": "https://news.google.com/search?q=Bligh%20Walter&hl=sv"
+        "x": "https://x.com/search?q=Assia%20Dahir&f=live",
+        "news": "https://news.google.com/search?q=Assia%20Dahir&hl=sv"
       }
     }
   ]

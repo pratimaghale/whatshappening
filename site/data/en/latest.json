@@ -1,16 +1,16 @@
 {
   "lang": "en",
-  "date": "2026-12-06",
-  "views_date": "2026-12-05",
-  "generated_at": "2026-12-06T13:07:54-08:00",
+  "date": "2026-12-07",
+  "views_date": "2026-12-06",
+  "generated_at": "2026-12-07T04:07:33-08:00",
   "articles": [
     {
       "rank": 1,
       "title": "Nidal Hasan",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nidal Hasan</span></span>",
       "description": "American mass murderer and Army officer (1970–2026)",
-      "extract": "Nidal Malik Hasan was an American mass murderer and U.S. Army officer who perpetrated the 2009 Fort Hood shooting, where he killed 13 people and wounded 32 others. At the time of the shooting, he was a psychiatrist in the U.S. Army Medical Corps with the rank of major.",
-      "views": 525694,
+      "extract": "Nidal Malik Hasan was an American mass murderer and U.S. Army officer who perpetrated the 2009 Fort Hood shooting, where he killed 13 people and wounded 32 others, while shouting \"Allahu Akbar\". At the time of the shooting, he was a psychiatrist in the U.S. Army Medical Corps with the rank of major.",
+      "views": 454166,
       "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nidal_Hasan%2C_2007.jpg/330px-Nidal_Hasan%2C_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -27,11 +27,32 @@
     },
     {
       "rank": 2,
+      "title": "Marlyne Barrett",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Marlyne Barrett</span></span>",
+      "description": "American actress (1978–2026)",
+      "extract": "Marlyne Nayokah Barrett was an American actress. She was best known for her starring role on the NBC medical drama Chicago Med portraying Charge Nurse Maggie Lockwood from 2015 to 2025. Barrett had a recurring role from 2006 to 2008 as Nerese Campbell on the HBO crime drama The Wire and in 2007, she had a recurring role as Felicia Marquand on the FX legal drama Damages.",
+      "views": 283626,
+      "url": "https://en.wikipedia.org/wiki/Marlyne_Barrett",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/e/eb/Marlyne_Barrett.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 310,
+        "height": 310
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Marlyne%20Barrett&f=live",
+        "news": "https://news.google.com/search?q=Marlyne%20Barrett&hl=en"
+      }
+    },
+    {
+      "rank": 3,
       "title": "Maatrubhumi: May War Rest in Peace",
       "display_title": "<i>Maatrubhumi: May War Rest in Peace</i>",
       "description": "2026 Indian film by Apoorva Lakhia",
       "extract": "Maatrubhumi: May War Rest in Peace,, is a 2026 Indian Hindi-language war film directed by Apoorva Lakhia and produced by Salman Khan under Salman Khan Films banner. The film stars Salman Khan in the lead role, alongside Chitrangada Singh, Anoop Bikram Shahi, Zeyn Shaw and Prashant Tamang in his final film appearance following his death in January 2026.",
-      "views": 218221,
+      "views": 175025,
       "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/f/f0/Maatrubhumi_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -94,12 +115,12 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "Eetha",
       "display_title": "<i>Eetha</i>",
       "description": "2026 Indian film by Laxman Utekar",
       "extract": "Eetha is a 2026 Indian Hindi-language musical dance biographical film directed by Laxman Utekar, who also co-produced with Dinesh Vijan and Karishma Sharma under Maddock Films and Kathputli Creations. It stars Shraddha Kapoor in the titular role as the Tamasha and Lavani artist Vithabai Bhau Mang Narayangaonkar, alongside Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan and Anant Joshi.",
-      "views": 156287,
+      "views": 166816,
       "url": "https://en.wikipedia.org/wiki/Eetha",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -162,80 +183,12 @@
       }
     },
     {
-      "rank": 4,
-      "title": "Michael Caine",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Caine</span></span>",
-      "description": "English actor (1933–2026)",
-      "extract": "Sir Michael Caine was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades include two Academy Awards, an Actor Award, two BAFTA Awards and three Golden Globe Awards as well as nominations for three Emmy Awards. Caine was honoured with the BFI Fellowship in 1996 and the BAFTA Fellowship, and was knighted by Queen Elizabeth II in 2000.",
-      "views": 153230,
-      "url": "https://en.wikipedia.org/wiki/Michael_Caine",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Michael_Caine_1967_further_crop.tif/lossless-page1-330px-Michael_Caine_1967_further_crop.tif.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "researched_on": "2026-12-02",
-      "summary": "Sir Michael Caine, the Oscar-winning English actor known for Alfie, The Italian Job and playing Alfred in Christopher Nolan's Batman films, died at his London home on 1 December 2026 at the age of 93. Tributes from fellow actors, the royal family and other public figures followed quickly on social media, which explains the surge in readership. He had retired from acting in 2023 after his final film, The Great Escaper, and his family said he died peacefully at home.",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-          "title": "Michael Caine Dead: Oscar-Winning Actor Of 'Hannah And Her Sisters', 'Alfie' Was 93.",
-          "source": "Deadline",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/",
-          "title": "Michael Caine Dead: Christopher Nolan Regular and Oscar Winner Was 93",
-          "source": "Variety",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.cbc.ca/news/entertainment/michael-caine-obituary-9.7443402",
-          "title": "British actor Michael Caine dead at 93",
-          "source": "CBC News",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/michael-caine-dead-ipcress-file-alfie-hannah-sisters-batman-1236765878/",
-          "title": "Michael Caine, British Star in a Class All His Own, Dies at 93",
-          "source": "The Hollywood Reporter",
-          "date": "2026-12-01"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/piersmorgan/status/2127814163749806565",
-          "title": "Piers Morgan's RIP post honouring Caine's more than 130 films and two Oscars",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/MJMcKean/status/2127824781823373600",
-          "title": "Michael McKean's tribute calling Caine a great film actor and a very good man",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/DreyfusJames/status/2127814144212840816",
-          "title": "James Dreyfus describing Caine as one of the finest actors and the end of an era",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/danbarker/status/2127846477753888779",
-          "title": "Dan Barker's short RIP post for Michael Caine",
-          "platform": "X"
-        }
-      ],
-      "search_links": {
-        "x": "https://x.com/search?q=Michael%20Caine&f=live",
-        "news": "https://news.google.com/search?q=Michael%20Caine&hl=en"
-      }
-    },
-    {
       "rank": 5,
       "title": "Ramayana (2026 film)",
       "display_title": "<i>Ramayana</i> (2026 film)",
       "description": "Indian film by Nitesh Tiwari",
       "extract": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu epic Ramayana by Valmiki. It is the first installment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile. The first part features an ensemble cast that includes Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Anupam Kher, Lara Dutta, Shobana, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi, Kunal Kapoor, Arun Govil, Adinath Kothare.",
-      "views": 145213,
+      "views": 155816,
       "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -303,7 +256,7 @@
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
       "description": "",
       "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
-      "views": 137221,
+      "views": 139218,
       "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
       "thumbnail": null,
       "researched_on": "2026-12-01",
@@ -363,70 +316,23 @@
     },
     {
       "rank": 7,
-      "title": "Warren Buffett",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Warren Buffett</span></span>",
-      "description": "American investor and philanthropist (1930–2026)",
-      "extract": "Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. Buffett was dubbed one of the greatest investors of all time. According to Forbes, Buffett's estimated net worth made him the richest person in the world for a year and the seventh-richest person in the world at the time of his death.",
-      "views": 134235,
-      "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+      "title": "Amanda Seyfried",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Amanda Seyfried</span></span>",
+      "description": "American actress (born 1985)",
+      "extract": "Amanda Michelle Seyfried is an American actress and singer. Her accolades include a Golden Globe Award and a Primetime Emmy Award, as well as a nomination for an Academy Award. Named one of the 100 most influential people in the world by Time in 2022, her films as a leading actress have grossed over $2.4 billion worldwide.",
+      "views": 128153,
+      "url": "https://en.wikipedia.org/wiki/Amanda_Seyfried",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg/330px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Amanda_Seyfried_at_the_83rd_Venice_International_Film_Festival.jpg/330px-Amanda_Seyfried_at_the_83rd_Venice_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 440
+        "height": 523
       },
-      "researched_on": "2026-12-02",
-      "summary": "Warren Buffett died on December 1, 2026, at age 96, and readers are flocking to his article in the wake of that news. Berkshire Hathaway announced that he passed away peacefully and said the family would honor his life at the next annual meeting. Tributes from figures including Bill Gates, Barack Obama, Tim Cook and Mark Cuban spread widely on X, which added to the attention. The article's fourth-place ranking that day reflects this wave of mourning and renewed interest in his career.",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-          "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-          "source": "CNBC",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758",
-          "title": "Warren Buffett, legendary investor and philanthropist, dies at 96",
-          "source": "ABC News",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://time.com/article/2026/12/02/warren-buffett-dies/",
-          "title": "Warren Buffett, 'The Rock Star of Capitalism,' Dies",
-          "source": "Time",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://www.bostonglobe.com/2026/12/01/business/warren-buffett-death-reactions/",
-          "title": "Warren Buffett's death draws reactions from business and philanthropy worlds",
-          "source": "The Boston Globe",
-          "date": "2026-12-01"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/BillGates/status/2127913487276163509",
-          "title": "Bill Gates post saying he is heartbroken by Buffett's passing and calls him a cherished friend, mentor and father figure",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/WMTWTV/status/2127949679509881247",
-          "title": "WMTW TV post highlighting Bill Gates's reaction to Buffett's death",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/sherwiebp/status/2127937333341098250",
-          "title": "Sherwin Bryce-Pease post sharing Bill Gates's tribute to Buffett",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/tim_cook/status/2127909918565126393",
-          "title": "Tim Cook post calling Buffett one of a kind and saying he believed in Apple when others didn't",
-          "platform": "X"
-        }
-      ],
+      "summary": null,
+      "news": [],
+      "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Warren%20Buffett&f=live",
-        "news": "https://news.google.com/search?q=Warren%20Buffett&hl=en"
+        "x": "https://x.com/search?q=Amanda%20Seyfried&f=live",
+        "news": "https://news.google.com/search?q=Amanda%20Seyfried&hl=en"
       }
     },
     {
@@ -434,8 +340,8 @@
       "title": "2009 Fort Hood shooting",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">2009 Fort Hood shooting</span></span>",
       "description": "Mass shooting in Texas, U.S.",
-      "extract": "On November 5, 2009, a mass shooting took place at Fort Hood near Killeen, Texas, United States. Nidal Hasan, a U.S. Army major and psychiatrist, fatally shot 13 people and injured 32 others.",
-      "views": 122878,
+      "extract": "On November 5, 2009, a mass shooting took place at Fort Hood near Killeen, Texas, United States. Nidal Hasan, a Muslim U.S. Army major and psychiatrist, fatally shot 13 people and injured 32 others, while shouting \"Allahu Akbar\".",
+      "views": 122359,
       "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Flickr_-_The_U.S._Army_-_Preparing_the_wounded_for_transport_at_Fort_Hood.jpg/330px-Flickr_-_The_U.S._Army_-_Preparing_the_wounded_for_transport_at_Fort_Hood.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -452,11 +358,79 @@
     },
     {
       "rank": 9,
+      "title": "Michael Caine",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Caine</span></span>",
+      "description": "English actor (1933–2026)",
+      "extract": "Sir Michael Caine was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades include two Academy Awards, an Actor Award, two BAFTA Awards and three Golden Globe Awards as well as nominations for three Emmy Awards. Caine was honoured with the BFI Fellowship in 1996 and the BAFTA Fellowship, and was knighted by Queen Elizabeth II in 2000.",
+      "views": 108787,
+      "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Michael_Caine_1967_further_crop.tif/lossless-page1-330px-Michael_Caine_1967_further_crop.tif.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "researched_on": "2026-12-02",
+      "summary": "Sir Michael Caine, the Oscar-winning English actor known for Alfie, The Italian Job and playing Alfred in Christopher Nolan's Batman films, died at his London home on 1 December 2026 at the age of 93. Tributes from fellow actors, the royal family and other public figures followed quickly on social media, which explains the surge in readership. He had retired from acting in 2023 after his final film, The Great Escaper, and his family said he died peacefully at home.",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+          "title": "Michael Caine Dead: Oscar-Winning Actor Of 'Hannah And Her Sisters', 'Alfie' Was 93.",
+          "source": "Deadline",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/",
+          "title": "Michael Caine Dead: Christopher Nolan Regular and Oscar Winner Was 93",
+          "source": "Variety",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.cbc.ca/news/entertainment/michael-caine-obituary-9.7443402",
+          "title": "British actor Michael Caine dead at 93",
+          "source": "CBC News",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/michael-caine-dead-ipcress-file-alfie-hannah-sisters-batman-1236765878/",
+          "title": "Michael Caine, British Star in a Class All His Own, Dies at 93",
+          "source": "The Hollywood Reporter",
+          "date": "2026-12-01"
+        }
+      ],
+      "discourse": [
+        {
+          "url": "https://x.com/piersmorgan/status/2127814163749806565",
+          "title": "Piers Morgan's RIP post honouring Caine's more than 130 films and two Oscars",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/MJMcKean/status/2127824781823373600",
+          "title": "Michael McKean's tribute calling Caine a great film actor and a very good man",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/DreyfusJames/status/2127814144212840816",
+          "title": "James Dreyfus describing Caine as one of the finest actors and the end of an era",
+          "platform": "X"
+        },
+        {
+          "url": "https://x.com/danbarker/status/2127846477753888779",
+          "title": "Dan Barker's short RIP post for Michael Caine",
+          "platform": "X"
+        }
+      ],
+      "search_links": {
+        "x": "https://x.com/search?q=Michael%20Caine&f=live",
+        "news": "https://news.google.com/search?q=Michael%20Caine&hl=en"
+      }
+    },
+    {
+      "rank": 10,
       "title": "Scene (2026 film)",
       "display_title": "<i>Scene</i> (2026 film)",
       "description": "Indian film by Jithu Madhavan",
       "extract": "Scene is a 2026 Indian Tamil-language action comedy film written and directed by Jithu Madhavan. Produced by Suriya and Jyothika's 2D Entertainment and the newly established Zhagaram Studios, the film stars Suriya, Naslen and Nazriya Nazim, with Anandaraj, Lal, Rajpriyan, Suresh Mathiyalagan and Gajaraj in supporting roles. It revolves around a visually-impaired DSP being forced to reopen an unfinished case and solve it with a troublesome team.",
-      "views": 119743,
+      "views": 108142,
       "url": "https://en.wikipedia.org/wiki/Scene_(2026_film)",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/3/3b/Scene_%282026_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -469,27 +443,6 @@
       "search_links": {
         "x": "https://x.com/search?q=Scene%20%282026%20film%29&f=live",
         "news": "https://news.google.com/search?q=Scene%20%282026%20film%29&hl=en"
-      }
-    },
-    {
-      "rank": 10,
-      "title": "Mike Waltz",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mike Waltz</span></span>",
-      "description": "American politician and diplomat (born 1974)",
-      "extract": "Michael George Glen Waltz is an American politician, diplomat, businessman, author, and former Army Special Forces officer who has served as the 32nd United States ambassador to the United Nations since September 2025 in the second Trump administration. He previously served as the 29th national security advisor from January to May 2025 and was the U.S. representative for Florida's 6th congressional district from 2019 to 2025. In December 2026, he was announced as the next White House press secretary, taking office on January 1, 2027.",
-      "views": 115128,
-      "url": "https://en.wikipedia.org/wiki/Mike_Waltz",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Official_Portrait_of_UN_Ambassador_Mike_Waltz_%28cropped%29.jpg/330px-Official_Portrait_of_UN_Ambassador_Mike_Waltz_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 428
-      },
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Mike%20Waltz&f=live",
-        "news": "https://news.google.com/search?q=Mike%20Waltz&hl=en"
       }
     }
   ]

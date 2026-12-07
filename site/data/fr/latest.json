@@ -1,84 +1,58 @@
 {
   "lang": "fr",
-  "date": "2026-12-06",
-  "views_date": "2026-12-05",
-  "generated_at": "2026-12-06T13:07:59-08:00",
+  "date": "2026-12-07",
+  "views_date": "2026-12-06",
+  "generated_at": "2026-12-07T04:07:36-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Le Canon français",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Le Canon français</span></span>",
-      "description": "entreprise d'événementiel française",
-      "extract": "Le Canon français est une entreprise d’événementiel française créée en décembre 2020 par Géraud du Fayet de La Tour et Pierre-Alexandre Mortemard de Boisse spécialisée dans la vente de vin, qui organise également des banquets. Depuis 2025, elle est détenue à 30 % par Odyssée Impact, un fonds d'investissement créé par le milliardaire et militant identitaire d'extrême droite Pierre-Édouard Stérin.",
-      "views": 61387,
-      "url": "https://fr.wikipedia.org/wiki/Le_Canon_fran%C3%A7ais",
+      "title": "Étienne Daho",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Étienne Daho</span></span>",
+      "description": "auteur-compositeur-interprète, acteur et producteur français",
+      "extract": "Étienne Daho, né le 14 janvier 1956 à Oran, est un auteur-compositeur-interprète, acteur et producteur français.",
+      "views": 79413,
+      "url": "https://fr.wikipedia.org/wiki/%C3%89tienne_Daho",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Logo-noir.webp/330px-Logo-noir.webp?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/EtienneDaho-StudioHarcourt-1987.png/330px-EtienneDaho-StudioHarcourt-1987.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 148
+        "height": 354
       },
-      "researched_on": "2026-12-04",
-      "summary": "Le Canon français attire l'attention après les violences survenues le 28 novembre 2026 à Biarritz, en marge d'un de ses banquets, et après l'appel du député LFI Thomas Portes à mobiliser contre les prochains banquets. Le banquet de Vannes, prévu le 5 décembre, s'est tenu sous un dispositif policier renforcé malgré les demandes d'interdiction d'élus de gauche. Le rendez-vous de La Roche-sur-Yon, prévu le 12 décembre, a été reporté, les organisateurs invoquant une contrainte réglementaire. Ces événements, dans un contexte de débat politique sur l'extrême droite et le financement de l'entreprise par Pierre-Édouard Stérin, alimentent la curiosité des lecteurs.",
-      "news": [
-        {
-          "url": "https://lcp.fr/actualites/banquet-a-vannes-samedi-le-canon-francais-au-coeur-d-une-bataille-politique-446251",
-          "title": "Banquet à Vannes samedi : le Canon français au cœur d'une bataille politique",
-          "source": "LCP",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/vendee/la-roche-sur-yon/le-canon-francais-annule-son-banquet-a-la-roche-sur-yon-apres-plusieurs-semaines-de-polemique-3460466.html",
-          "title": "Le Canon français annule son banquet à La Roche-sur-Yon après plusieurs semaines de polémique",
-          "source": "France 3 Régions",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://www.lejdd.fr/Societe/canon-francais-a-vannes-un-important-dispositif-policier-deploye-apres-les-violences-de-biarritz-190431",
-          "title": "Canon français à Vannes : un important dispositif policier déployé après les violences de Biarritz",
-          "source": "Le JDD",
-          "date": ""
-        },
-        {
-          "url": "https://actu.orange.fr/france/banquet-du-canon-francais-a-biarritz-bruno-retailleau-veut-des-sanctions-fermes-contre-les-fascistes-rouges-l-express-via-6medias-CNT000002u6OTe.html",
-          "title": "Banquet du Canon français à Biarritz : Bruno Retailleau veut des sanctions fermes contre « les fascistes rouges »",
-          "source": "Orange Actualités",
-          "date": ""
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/icipaysbasque/status/2126617548003459530",
-          "title": "Post d'ICI Pays Basque sur les manifestants accueillant les participants au banquet de Biarritz",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/le20hfrancetele/status/2127041783200686193",
-          "title": "Post de France Télévisions (Le 20h) sur les affrontements à Biarritz en marge du banquet",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/CanonFrancais/status/2126688774872572280",
-          "title": "Vidéo publiée par le compte officiel du Canon français depuis le banquet de Biarritz",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/jdomerchet/status/2126723810753695944",
-          "title": "Post du journaliste Jean-Dominique Merchet détaillant le menu du banquet de Biarritz",
-          "platform": "X"
-        }
-      ],
+      "summary": null,
+      "news": [],
+      "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Le%20Canon%20fran%C3%A7ais&f=live",
-        "news": "https://news.google.com/search?q=Le%20Canon%20fran%C3%A7ais&hl=fr"
+        "x": "https://x.com/search?q=%C3%89tienne%20Daho&f=live",
+        "news": "https://news.google.com/search?q=%C3%89tienne%20Daho&hl=fr"
       }
     },
     {
       "rank": 2,
+      "title": "Leïla Bekhti",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Leïla Bekhti</span></span>",
+      "description": "actrice franco-algérienne",
+      "extract": "Leïla Bekhti est une actrice française, née le 6 mars 1984 à Issy-les-Moulineaux, dans les Hauts-de-Seine.",
+      "views": 75204,
+      "url": "https://fr.wikipedia.org/wiki/Le%C3%AFla_Bekhti",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Le%C3%AFla_Bekhti_avp_Planes_2013.jpg/330px-Le%C3%AFla_Bekhti_avp_Planes_2013.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Le%C3%AFla%20Bekhti&f=live",
+        "news": "https://news.google.com/search?q=Le%C3%AFla%20Bekhti&hl=fr"
+      }
+    },
+    {
+      "rank": 3,
       "title": "Liste de sondages sur l'élection présidentielle française de 2027",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
       "description": "page de liste de Wikimédia",
       "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 18 avril 2027 et 2 mai 2027.",
-      "views": 45877,
+      "views": 52036,
       "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
       "thumbnail": null,
       "researched_on": "2026-11-29",
@@ -137,29 +111,12 @@
       }
     },
     {
-      "rank": 3,
-      "title": "Pierre-Édouard Stérin",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pierre-Édouard Stérin</span></span>",
-      "description": "entrepreneur français et militant d'extrême droite",
-      "extract": "Pierre-Édouard Stérin, né le 3 janvier 1974 à Évreux, est un entrepreneur et milliardaire français. Militant, promoteur et financeur de l'extrême droite française, ses convictions s'inscrivent notamment dans le catholicisme identitaire. Exilé fiscal en Belgique, sa fortune est estimée en juillet 2026 à 1,8 milliard d'euros, faisant de Pierre-Édouard Stérin la 74e fortune française.",
-      "views": 30475,
-      "url": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_St%C3%A9rin",
-      "thumbnail": null,
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Pierre-%C3%89douard%20St%C3%A9rin&f=live",
-        "news": "https://news.google.com/search?q=Pierre-%C3%89douard%20St%C3%A9rin&hl=fr"
-      }
-    },
-    {
       "rank": 4,
       "title": "David Lisnard",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">David Lisnard</span></span>",
       "description": "homme politique français",
       "extract": "David Lisnard, né le 2 février 1969 à Limoges (Haute-Vienne), est un homme politique français.",
-      "views": 26989,
+      "views": 49361,
       "url": "https://fr.wikipedia.org/wiki/David_Lisnard",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/330px-David_Lisnard_en_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -223,120 +180,56 @@
     },
     {
       "rank": 5,
-      "title": "Mathilde Panot",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mathilde Panot</span></span>",
-      "description": "femme politique française",
-      "extract": "Mathilde Panot, née le 15 janvier 1989 à Tours (Indre-et-Loire), est une femme politique française.",
-      "views": 21570,
-      "url": "https://fr.wikipedia.org/wiki/Mathilde_Panot",
+      "title": "En fanfare",
+      "display_title": "<i>En fanfare</i>",
+      "description": "film réalisé par Emmanuel Courcol et sorti en 2024",
+      "extract": "En fanfare est un film français réalisé par Emmanuel Courcol sorti en 2024. Il est présenté en avant-première au Festival de Cannes 2024.",
+      "views": 46144,
+      "url": "https://fr.wikipedia.org/wiki/En_fanfare",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Mathilde_Panot_2021-3.jpg/330px-Mathilde_Panot_2021-3.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/En_fanfare_-_logo.png/330px-En_fanfare_-_logo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 440
+        "height": 150
       },
-      "researched_on": "2026-12-03",
-      "summary": "Mathilde Panot fait l'objet d'une vive polémique après un meeting à Besançon le 1er décembre 2026, où elle a évoqué la possibilité pour des jeunes militants de menacer leurs grands-parents de ne plus leur rendre visite à Noël s'ils ne votent pas pour Jean-Luc Mélenchon. Ses propos ont été dénoncés par le Rassemblement national, dont Marine Le Pen, et par plusieurs candidats à la présidentielle de 2027. Le 3 décembre, la présidente du groupe LFI à l'Assemblée nationale a maintenu son appel sur franceinfo, tout en affirmant que la controverse était venue de l'extrême droite.",
-      "news": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-03/je-ne-dis-pas-de-ne-plus-aller-voir-ses-grands-parents-je-racontais-une-anecdote",
-          "title": "Mathilde Panot clarifie ses propos polémiques sur les grands-parents",
-          "source": "CNews",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://www.cnews.fr/france/2026-12-02/sinon-je-ne-viendrai-plus-te-voir-noel-mathilde-panot-appelle-les-electeurs",
-          "title": "«Sinon, je ne viendrai plus te voir à Noël» : Mathilde Panot appelle les électeurs à convaincre leurs proches de voter LFI et provoque un tollé",
-          "source": "CNews",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://www.lejdd.fr/politique/humainement-terrifiants-le-pen-epingle-la-methode-de-panot-pour-convaincre-les-grands-parents-de-voter-melenchon-190317",
-          "title": "Le Pen épingle la méthode de Panot pour convaincre les grands-parents de voter Mélenchon",
-          "source": "Le JDD",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://actu.orange.fr/politique/presidentielle-2027-la-methode-controversee-de-mathilde-panot-pour-convaincre-les-grands-parents-de-voter-melenchon-l-express-via-6medias-CNT000002uatmt.html",
-          "title": "Présidentielle 2027 : la méthode controversée de Mathilde Panot pour convaincre les grands-parents de voter Mélenchon",
-          "source": "Orange (L'Express via 6Médias)",
-          "date": "2026-12-02"
-        }
-      ],
-      "discourse": [
-        {
-          "url": "https://x.com/franceinfo/status/2128392502705045942",
-          "title": "Franceinfo relaie les explications de Mathilde Panot sur ses propos tenus à Besançon",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Aguilera_Fred/status/2127995201675227539",
-          "title": "Frédéric Aguilera dénonce un chantage affectif et compare la méthode à celle d'une secte",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/leploutos/status/2128120190399328677",
-          "title": "Le Ploutos critique la suggestion de faire pression sur les grands-parents pour obtenir leur vote",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/anubis_002/status/2128203626183295279",
-          "title": "Un internaute reprend un article de Cerfia sur le conseil de Mathilde Panot aux jeunes",
-          "platform": "X"
-        }
-      ],
+      "summary": null,
+      "news": [],
+      "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Mathilde%20Panot&f=live",
-        "news": "https://news.google.com/search?q=Mathilde%20Panot&hl=fr"
+        "x": "https://x.com/search?q=En%20fanfare&f=live",
+        "news": "https://news.google.com/search?q=En%20fanfare&hl=fr"
       }
     },
     {
       "rank": 6,
-      "title": "Nidal Hasan",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nidal Hasan</span></span>",
-      "description": "",
-      "extract": "Nidal Malik Hasan, né le 8 septembre 1970 dans le comté d'Arlington, et exécuté par un peloton le 5 décembre 2026, est un psychiatre de l'armée des États-Unis et officier du corps médical connu pour avoir abattu 13 soldats et blessé plus de 30 autres lors de la fusillade de Fort Hood le 5 novembre 2009. Il a justifié son geste en disant qu’il voulait empêcher les soldats américains d’aller en Afghanistan et d’y tuer les musulmans.",
-      "views": 17236,
-      "url": "https://fr.wikipedia.org/wiki/Nidal_Hasan",
-      "thumbnail": null,
-      "summary": null,
-      "news": [],
-      "discourse": [],
-      "search_links": {
-        "x": "https://x.com/search?q=Nidal%20Hasan&f=live",
-        "news": "https://news.google.com/search?q=Nidal%20Hasan&hl=fr"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Brigade du fleuve",
-      "display_title": "<i>Brigade du fleuve</i>",
-      "description": "série télévisée franco-belge réalisée par Bénédicte Delmas",
-      "extract": "Brigade du fleuve est une série télévisée franco-belge réalisée par Bénédicte Delmas d'après un scénario de Thomas Griffet et Lionel Pasquier, diffusée en Belgique à partir du 27 octobre 2024 sur La Une et en France à partir du 2 novembre 2024 sur France 3.",
-      "views": 16262,
-      "url": "https://fr.wikipedia.org/wiki/Brigade_du_fleuve",
+      "title": "Rose (chanteuse)",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rose (chanteuse)</span></span>",
+      "description": "chanteuse française",
+      "extract": "Keren Meloul, dite Rose, est une auteure-compositrice-interprète française, née le 24 mai 1978 à Nice (Alpes-Maritimes).",
+      "views": 41025,
+      "url": "https://fr.wikipedia.org/wiki/Rose_(chanteuse)",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Thomas_Jouannet_2016.jpg/330px-Thomas_Jouannet_2016.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Rose_2015.jpg/330px-Rose_2015.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 497
+        "height": 330
       },
       "summary": null,
       "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Brigade%20du%20fleuve&f=live",
-        "news": "https://news.google.com/search?q=Brigade%20du%20fleuve&hl=fr"
+        "x": "https://x.com/search?q=Rose%20%28chanteuse%29&f=live",
+        "news": "https://news.google.com/search?q=Rose%20%28chanteuse%29&hl=fr"
       }
     },
     {
-      "rank": 8,
-      "title": "Léon Marchand",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Léon Marchand</span></span>",
-      "description": "nageur français",
-      "extract": "Léon Marchand, né le 17 mai 2002 à Toulouse (Haute-Garonne), est un nageur français spécialiste des épreuves quatre nages, brasse et papillon. Il est l'athlète le plus décoré des Jeux olympiques de Paris 2024 avec quatre médailles d'or, ce qui fait de lui le sportif français le plus titré sur une édition des Jeux. Il détient par ailleurs six records du monde en grand et petit bassin.",
-      "views": 15350,
-      "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_Marchand",
+      "rank": 7,
+      "title": "Peter Kingsbery",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Peter Kingsbery</span></span>",
+      "description": "musicien et chanteur américain",
+      "extract": "Peter Kingsbery, né le 2 décembre 1952 à Phoenix (Arizona) est un auteur-compositeur-interprète américain. Jouant de plusieurs instruments, il est entre autres pianiste, claviériste, bassiste et guitariste.",
+      "views": 40220,
+      "url": "https://fr.wikipedia.org/wiki/Peter_Kingsbery",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/L%C3%A9on_Marchand%2C_2023_Pac-12_Championships%2C_400_yard_individual_medley_preliminaries_-_3_March_2023.jpg/330px-L%C3%A9on_Marchand%2C_2023_Pac-12_Championships%2C_400_yard_individual_medley_preliminaries_-_3_March_2023.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Cock_Robin_le_13_septembre_2019_%C3%A0_Grandchamp_%2844%29.jpg/330px-Cock_Robin_le_13_septembre_2019_%C3%A0_Grandchamp_%2844%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
         "height": 440
       },
@@ -344,46 +237,67 @@
       "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=L%C3%A9on%20Marchand&f=live",
-        "news": "https://news.google.com/search?q=L%C3%A9on%20Marchand&hl=fr"
+        "x": "https://x.com/search?q=Peter%20Kingsbery&f=live",
+        "news": "https://news.google.com/search?q=Peter%20Kingsbery&hl=fr"
       }
     },
     {
-      "rank": 9,
-      "title": "Téléthon en France",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Téléthon en France</span></span>",
-      "description": "événement caritatif en France",
-      "extract": "En France, le Téléthon est un événement caritatif organisé depuis 1987 par l'Association française contre les myopathies (AFM) pour financer des projets de recherche sur les maladies génétiques neuromusculaires essentiellement, mais aussi sur d'autres maladies génétiques rares. L'argent est également utilisé pour aider au quotidien et accompagner les malades essentiellement atteints de myopathie.",
-      "views": 14942,
-      "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9thon_en_France",
+      "rank": 8,
+      "title": "Marlyne Barrett",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Marlyne Barrett</span></span>",
+      "description": "actrice américaine",
+      "extract": "Marlyne Barrett est une actrice et productrice américaine née le 13 septembre 1978 à New York et morte le 5 décembre 2026 à Chicago (Illinois).",
+      "views": 38351,
+      "url": "https://fr.wikipedia.org/wiki/Marlyne_Barrett",
       "thumbnail": null,
       "summary": null,
       "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=T%C3%A9l%C3%A9thon%20en%20France&f=live",
-        "news": "https://news.google.com/search?q=T%C3%A9l%C3%A9thon%20en%20France&hl=fr"
+        "x": "https://x.com/search?q=Marlyne%20Barrett&f=live",
+        "news": "https://news.google.com/search?q=Marlyne%20Barrett&hl=fr"
       }
     },
     {
-      "rank": 10,
-      "title": "Angèle (chanteuse)",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Angèle (chanteuse)</span></span>",
-      "description": "auteur-compositeur-interprète et actrice belge",
-      "extract": "Angèle, mononyme d'Angèle Van Laeken, née le 3 décembre 1995 à Uccle (Bruxelles-Capitale), est une autrice-compositrice-interprète, musicienne, productrice, actrice et mannequin belge d'expression française.",
-      "views": 13243,
-      "url": "https://fr.wikipedia.org/wiki/Ang%C3%A8le_(chanteuse)",
+      "rank": 9,
+      "title": "Renaud",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Renaud</span></span>",
+      "description": "auteur-compositeur-interprète et acteur français",
+      "extract": "Renaud, nom de scène de Renaud Séchan, né le 11 mai 1952 dans le 15e arrondissement de Paris, est un musicien, auteur-compositeur-interprète et acteur français.",
+      "views": 35181,
+      "url": "https://fr.wikipedia.org/wiki/Renaud",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/P2NAngele_2.jpg/330px-P2NAngele_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Renaud%2C_2017_%28cropped%29.jpg/330px-Renaud%2C_2017_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 495
+        "height": 450
       },
       "summary": null,
       "news": [],
       "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Ang%C3%A8le%20%28chanteuse%29&f=live",
-        "news": "https://news.google.com/search?q=Ang%C3%A8le%20%28chanteuse%29&hl=fr"
+        "x": "https://x.com/search?q=Renaud&f=live",
+        "news": "https://news.google.com/search?q=Renaud&hl=fr"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Pierre Lottin",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pierre Lottin</span></span>",
+      "description": "acteur français",
+      "extract": "Pierre Lottin est un acteur français, né le 20 juin 1989 à Issy-les-Moulineaux dans les Hauts-de-Seine.",
+      "views": 33308,
+      "url": "https://fr.wikipedia.org/wiki/Pierre_Lottin",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Pierre_Lottin_2026.jpg/330px-Pierre_Lottin_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 186
+      },
+      "summary": null,
+      "news": [],
+      "discourse": [],
+      "search_links": {
+        "x": "https://x.com/search?q=Pierre%20Lottin&f=live",
+        "news": "https://news.google.com/search?q=Pierre%20Lottin&hl=fr"
       }
     }
   ]
