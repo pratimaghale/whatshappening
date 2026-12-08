@@ -1,5 +1,7 @@
 # What's Happening
 
+**Live site: https://whatshappening.wiki/**
+
 A static website showing the **top 10 most-read articles on Wikipedia today**, and why people are reading them, for English (default), Spanish and French Wikipedia. A dropdown on the page switches between them.
 
 For each article the page shows:
