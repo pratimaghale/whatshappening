@@ -2,7 +2,7 @@
   "lang": "es",
   "date": "2026-12-08",
   "views_date": "2026-12-07",
-  "generated_at": "2026-12-08T09:45:15-08:00",
+  "generated_at": "2026-12-08T09:51:33-08:00",
   "articles": [
     {
       "rank": 1,
@@ -13,8 +13,34 @@
       "views": 22719,
       "url": "https://es.wikipedia.org/wiki/Sito_Mi%C3%B1anco",
       "thumbnail": null,
-      "summary": null,
-      "news": [],
+      "summary": "Sito Miñanco volvió a ser noticia tras su detención el 6 de diciembre de 2026 en A Guarda (Pontevedra), en una operación antidroga que incautó más de cinco toneladas de cocaína. Según la prensa, fue arrestado en una playa cercana a un astillero donde se descargaba el alijo, y en la operación fueron detenidas otras personas de su entorno. El caso ha llamado la atención porque ocurrió mientras él estaba en libertad y recurría una condena de 17 años dictada en septiembre.",
+      "news": [
+        {
+          "url": "https://www.cope.es/programas/la-linterna/noticias/detienen-sito-minanco-supervisando-alijo-6-toneladas-coca-pese-condenado-17-anos-20261207_3489651.html",
+          "title": "Detienen a Sito Miñanco supervisando un alijo de 6 toneladas de coca pese a estar condenado a 17 años",
+          "source": "COPE",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.tribunasalamanca.com/noticias/469616/sito-minanco-cinco-detenciones-y-una-vida-marcada-por-el-narcotrafico-gallego",
+          "title": "Sito Miñanco, cinco detenciones y una vida marcada por el narcotráfico gallego",
+          "source": "Tribuna de Salamanca",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.diariodepontevedra.es/narcotrafico/detienen-sito-minanco-introducir-alijo-miles-kilos-cocaina-galicia/202612061707291480325.html",
+          "title": "Detienen a Sito Miñanco tras introducir un alijo de miles de kilos de cocaína en Galicia",
+          "source": "Diario de Pontevedra",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.estrelladigital.es/espana/tribunales/sito-minanco-detenido-cambados-cocaina-prision-provisional-condena-17-anos/20261206194505454707.html",
+          "title": "La Policía detiene a Sito Miñanco en A Guarda cuando aún recurría su condena de 17 años por narcotráfico",
+          "source": "Estrella Digital",
+          "date": "2026-12-06"
+        }
+      ],
+      "researched_on": "2026-12-08",
       "search_links": {
         "news": "https://news.google.com/search?q=Sito%20Mi%C3%B1anco&hl=es"
       }
@@ -32,8 +58,34 @@
         "width": 330,
         "height": 334
       },
-      "summary": null,
-      "news": [],
+      "summary": "El aumento de visitas responde al fallecimiento de la actriz mexicana Delia Casanova, de 78 años, ocurrido el domingo 6 de diciembre de 2026 y dado a conocer al día siguiente. La Asociación de Críticos y Periodistas Teatrales confirmó la noticia, y varios medios de México recordaron su trayectoria. Casanova, nacida en Poza Rica, Veracruz, tuvo una carrera de más de cinco décadas en cine, teatro y televisión, y ganó un Premio Ariel en 1989.",
+      "news": [
+        {
+          "url": "https://www.jornada.com.mx/2026/12/08/espectaculos/a08n1esp",
+          "title": "Confirman deceso de la actriz Delia Casanova",
+          "source": "La Jornada",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.radioformula.com.mx/espectaculos/muere-delia-casanova-a-los-78-anos-participo-en-telenovelas-como-cadenas-de-amargura-y-peliculas-del-cine-mexicano-20261207-0027.html",
+          "title": "Muere Delia Casanova a los 78 años; participó en telenovelas como 'Cadenas de amargura' y películas del cine mexicano",
+          "source": "Radio Fórmula",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.elimparcial.com/mexico/2026/12/07/muere-delia-casanova-actriz-de-cadenas-de-amargura-y-la-ley-de-herodes-a-los-78-anos-tras-mas-de-cinco-decadas-de-trayectoria-en-el-cine-el-teatro-y-la-television-mexicana/",
+          "title": "Muere Delia Casanova, actriz de 'Cadenas de amargura' y 'La ley de Herodes', a los 78 años tras más de cinco décadas de trayectoria en el cine, el teatro y la televisión mexicana",
+          "source": "El Imparcial",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://imagenzac.com.mx/gente/muere-delia-casanova-actriz-de-cine-teatro-y-television-con-mas-de-50-anos-de-trayectoria",
+          "title": "Muere Delia Casanova: así fue la trayectoria de la actriz de 'Cadenas de amargura' y 'La ley de Herodes'",
+          "source": "Imagen Zacatecas",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-08",
       "search_links": {
         "news": "https://news.google.com/search?q=Delia%20Casanova&hl=es"
       }
@@ -51,8 +103,34 @@
         "width": 330,
         "height": 464
       },
-      "summary": null,
-      "news": [],
+      "summary": "Ángel Correa es noticia tras marcar cuatro goles en la victoria de River Plate por 5-1 ante Independiente el 6 de diciembre de 2026, en el partido de semifinal del Torneo Clausura 2026. Su actuación llevó a River a la final, que se disputará el 12 de diciembre contra Rosario Central. El aumento de visitas a su artículo coincide con ese partido y con la previa de la final, en la que él enfrentará al club de su ciudad natal, Rosario, del que es hincha.",
+      "news": [
+        {
+          "url": "https://www.mdzol.com/deportes/2026/12/8/la-fuerte-y-conmovedora-historia-de-vida-de-angel-correa-figura-del-river-que-va-por-el-clausura-2000748.html",
+          "title": "La fuerte y conmovedora historia de vida de Ángel Correa, figura del River que va por el Clausura",
+          "source": "MDZ",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://elintransigente.com/2026/12/07/angel-correa-hizo-cuatro-goles-independiente-emociono-partido-perfecto/",
+          "title": "Ángel Correa hizo cuatro goles ante Independiente y se emocionó: \"Partido perfecto\"",
+          "source": "El Intransigente",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://lanacion.com.ar/deportes/futbol/river-plate/angel-correa-hizo-cuatro-goles-y-fue-la-figura-en-la-victoria-de-river-ante-independiente-por-el-nid06122026",
+          "title": "Ángel Correa hizo cuatro goles y fue la figura en la victoria de River ante Independiente por el torneo Clausura",
+          "source": "La Nación",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.cadena3.com/noticia/deportes/angel-correa-brilla-con-cuatro-goles-y-lleva-a-river-a-la-final-del-clausura-2026_619900",
+          "title": "Ángel Correa brilla con cuatro goles y lleva a River a la final del Clausura 2026",
+          "source": "Cadena 3",
+          "date": "2026-12-06"
+        }
+      ],
+      "researched_on": "2026-12-08",
       "search_links": {
         "news": "https://news.google.com/search?q=%C3%81ngel%20Correa&hl=es"
       }
@@ -70,8 +148,34 @@
         "width": 330,
         "height": 382
       },
-      "summary": null,
-      "news": [],
+      "summary": "El interés por Axel Werner se debe a su papel protagónico en el avance de Rosario Central en el Torneo Clausura 2026, donde detuvo dos penales ante Barracas Central y fue clave en el 2-0 sobre Boca Juniors que llevó al club a la final ante River. Werner regresó a Rosario Central a préstamo en julio de 2026 tras su paso por Aldosivi y recuperó la titularidad en el arco. La final se disputará el sábado 12 de diciembre en La Plata.",
+      "news": [
+        {
+          "url": "https://lacapital.com.ar/ovacion/axel-werner-sostuvo-la-victoria-central-un-primer-tiempo-dominado-boca-n10296163.html",
+          "title": "Axel Werner sostuvo la victoria de Central en un primer tiempo dominado por Boca",
+          "source": "La Capital",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://elintransigente.com/2026/12/07/werner-fue-figura-llevo-rosario-central-final-clausura-boca-lamento-pasado/",
+          "title": "Werner fue figura, llevó a Rosario Central a la final del Clausura y Boca se lamentó de su pasado",
+          "source": "El Intransigente",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://qpaso.ar/noticias/tycsports/boca-juniors/axel-werner-ex-boca-figura-rosario-central-finalista-torneo-clausura-id774408.html",
+          "title": "Axel Werner, el ex-Boca que fue la figura del Rosario Central finalista del Torneo Clausura",
+          "source": "qpasó",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.datadiario.com/deportes/axel-werner-volvio-al-arco-atajo-dos-penales-y-clasifico-a-rosario-central-a-semifinales-20261130920",
+          "title": "Axel Werner volvió al arco, atajó dos penales y clasificó a Rosario Central a semifinales",
+          "source": "Data Diario",
+          "date": "2026-11-30"
+        }
+      ],
+      "researched_on": "2026-12-08",
       "search_links": {
         "news": "https://news.google.com/search?q=Axel%20Werner&hl=es"
       }
@@ -89,8 +193,34 @@
         "width": 330,
         "height": 330
       },
-      "summary": null,
-      "news": [],
+      "summary": "El interés se debe a que el Día de las Velitas se celebró el lunes 7 de diciembre de 2026, fecha en la que Colombia enciende velitas en la víspera de la Inmaculada Concepción. Medios colombianos publicaron en los días previos el ritual, la oración oficial y el orden de encendido por color, además de la agenda de actividades en Bogotá. La fecha no es festivo nacional y tampoco genera puente, por lo que la jornada es laboral ordinaria, un dato que también despertó consultas.",
+      "news": [
+        {
+          "url": "https://www.eltiempo.com/cultura/gente/dia-de-las-velitas-2026-conozca-el-ritual-la-oracion-oficial-el-orden-de-encendido-por-color-y-su-significado-3607384",
+          "title": "Día de las Velitas 2026: no es sólo prenderlas y ya; el ritual, la oración oficial, el orden de encendido por color y su significado",
+          "source": "El Tiempo",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-velitas-y-navidad-bogota-con-desfiles-y-musica-7-diciembre-2026",
+          "title": "Planes imperdibles para el 'Día de Velitas' en Bogotá este 7 de diciembre: desfiles, música y actividades gratis",
+          "source": "Bogotá.gov.co",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://www.noticiasrcn.com/economia/festivos-en-colombia-diciembre-de-2026-y-enero-de-2027-1087932",
+          "title": "Día de las Velitas no tendrá puente festivo en Colombia: así serán los descansos hasta Reyes",
+          "source": "Noticias RCN",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.lafm.com.co/sociedad/dia-velitas-2026-colombia-diciembre-festivo-se-trabaja-418939",
+          "title": "Día de las Velitas 2026: ¿Se trabaja el 7 de diciembre en Colombia?",
+          "source": "La FM",
+          "date": "2026-11-30"
+        }
+      ],
+      "researched_on": "2026-12-08",
       "search_links": {
         "news": "https://news.google.com/search?q=D%C3%ADa%20de%20las%20velitas&hl=es"
       }
@@ -149,8 +279,34 @@
         "width": 330,
         "height": 462
       },
-      "summary": null,
-      "news": [],
+      "summary": "Pablo Hernández de Cos concentra la atención porque el 7 de diciembre de 2026 la comisión de Asuntos Económicos y Monetarios del Parlamento Europeo respaldó su candidatura a presidir el Banco Central Europeo. Su comparecencia fue el primer trámite institucional antes del nombramiento, y la votación en comisión fue de 41 a favor, uno en contra y cuatro abstenciones. Aún faltan el dictamen del propio BCE y la ratificación del pleno de Estrasburgo, previsiblemente en la semana del 14 de diciembre, mientras que su toma de posesión está prevista para el 8 de febrero, tras la salida anticipada de Christine Lagarde.",
+      "news": [
+        {
+          "url": "https://mundiario.com/economia/hernandez-cos-paso-bce-eurocamara-da-placet-exige-hachazo-inflacion/20261208053153457251.html",
+          "title": "Hernández de Cos, a un paso del BCE: la Eurocámara le da el plácet y exige un hachazo a la inflación",
+          "source": "Mundiario",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.moncloa.com/2026/12/08/hernandez-de-cos-presidente-bce-3-3483256",
+          "title": "Hernández de Cos BCE: la Eurocámara avala su mandato de contundencia contra la inflación",
+          "source": "Moncloa",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.laregion.es/economia/cos-examen-promete-actuar-decision_1_20261207-4523488.html",
+          "title": "De Cos, a examen, promete actuar con decisión desde el BCE para defender la estabilidad de precios",
+          "source": "La Región",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://infobae.com/america/agencias/2026/12/07/la-eurocamara-avala-a-hernandez-de-cos-para-presidir-el-bce",
+          "title": "La Eurocámara avala a Hernández de Cos para presidir el BCE",
+          "source": "Infobae",
+          "date": "2026-12-07"
+        }
+      ],
+      "researched_on": "2026-12-08",
       "search_links": {
         "news": "https://news.google.com/search?q=Pablo%20Hern%C3%A1ndez%20de%20Cos&hl=es"
       }
@@ -168,8 +324,34 @@
         "width": 330,
         "height": 440
       },
-      "summary": null,
-      "news": [],
+      "summary": "Gadi Eisenkot acapara la atención porque el 6 de diciembre de 2026 comunicó al presidente Isaac Herzog que reunía apoyos suficientes en el Parlamento para formar gobierno y desbancar a Benjamín Netanyahu. Su partido, Yashar, quedó segundo en las elecciones del 27 de octubre con 21 escaños, y el anuncio llegó poco antes del plazo límite para presentar una coalición. Eisenkot propone un «gobierno de emergencia» y acusa a Netanyahu de querer provocar una nueva guerra con Irán para conservar el poder, mientras se prepara una moción de confianza en la Kneset.",
+      "news": [
+        {
+          "url": "https://eleconomista.com.ar/internacional/quien-gadi-eisenkot-exjefe-militar-esta-punto-destronar-netanyahu-israel-n100255",
+          "title": "Quién es Gadi Eisenkot, el exjefe militar que está a punto de destronar a Netanyahu en Israel",
+          "source": "El Economista",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.semana.com/mundo/articulo/gadi-eisenkot-anuncio-que-formara-en-israel-un-gobierno-de-emergencia-asi-se-lo-hizo-saber-al-presidente/202610/",
+          "title": "Gadi Eisenkot anunció que formará en Israel un “gobierno de emergencia”: Así se lo hizo saber al presidente",
+          "source": "Semana",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.infobae.com/america/mundo/2026/12/06/gadi-eisenkot-anuncio-que-logro-formar-un-nuevo-gobierno-en-israel/",
+          "title": "Gadi Eisenkot anunció que logró formar un nuevo gobierno en Israel",
+          "source": "Infobae",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.swissinfo.ch/spa/gadi-eisenkot,-el-exjefe-del-ej%C3%A9rcito-que-busca-gobernar-un-israel-sin-netanyahu/92497379",
+          "title": "Gadi Eisenkot, el exjefe del ejército que busca gobernar un Israel sin Netanyahu",
+          "source": "swissinfo",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-08",
       "search_links": {
         "news": "https://news.google.com/search?q=Gadi%20Eisenkot&hl=es"
       }
@@ -187,8 +369,34 @@
         "width": 330,
         "height": 494
       },
-      "summary": null,
-      "news": [],
+      "summary": "El interés parece estar ligado al anuncio de que Fernando Grande-Marlaska, ministro del Interior en funciones, dejará su escaño y volverá a la carrera judicial. Según fuentes del Ministerio del Interior, permanecerá dos años adscrito al Tribunal Supremo y después retomará su plaza en la Audiencia Nacional. La información indica que había encabezado la lista del PSOE por Madrid en la cita electoral como número cinco, y que su sucesor en Interior dependerá de la formación del nuevo Gobierno. Solo se ha localizado una cobertura de esta noticia, fechada el 8 de diciembre, un día después de la fecha de visitas, por lo que la relación temporal debe tomarse con cautela.",
+      "news": [
+        {
+          "url": "https://noticiasciudadanas.com/marlaska-renuncia-al-escano-y-regresara-a-la-carrera-judicial/",
+          "title": "Marlaska renuncia al escaño y regresará a la carrera judicial",
+          "source": "Noticias Ciudadanas",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.moncloa.com/2026/12/07/marlaska-tribunal-supremo-acta-diputado-3482581",
+          "title": "Marlaska Tribunal Supremo: renuncia al acta del PSOE y se adscribe dos años antes de volver a la Audiencia Nacional",
+          "source": "Moncloa",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.vozpopuli.com/espana/marlaska-renuncia-a-su-escano-en-el-congreso-y-se-incorpora-al-tribunal-supremo.html",
+          "title": "Marlaska no será diputado e irá al Tribunal Supremo en labores administrativas de apoyo a los magistrados",
+          "source": "Vozpópuli",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.que.es/2026/12/07/marlaska-tribunal-supremo-acta-diputado/",
+          "title": "Marlaska renuncia a su acta de diputado y vuelve al Tribunal Supremo tras dejar el Gobierno",
+          "source": "Que.es",
+          "date": "2026-12-07"
+        }
+      ],
+      "researched_on": "2026-12-08",
       "search_links": {
         "news": "https://news.google.com/search?q=Fernando%20Grande-Marlaska&hl=es"
       }
@@ -202,8 +410,34 @@
       "views": 10208,
       "url": "https://es.wikipedia.org/wiki/Marlyne_Barrett",
       "thumbnail": null,
-      "summary": null,
-      "news": [],
+      "summary": "La actriz estadounidense Marlyne Barrett murió el 5 de diciembre de 2026 a los 48 años, y la noticia de su fallecimiento explica el aumento de lectores de su artículo. Era conocida por encarnar a la enfermera Maggie Lockwood durante diez temporadas de Chicago Med, y también por sus papeles en The Wire y Damages. Su representante habló de una breve enfermedad, sin que se haya precisado la causa, y la cadena NBC junto con Universal Television lamentaron su pérdida en un comunicado. En 2022 había revelado un diagnóstico de cáncer de útero y de ovario, y más adelante anunció que la enfermedad estaba en remisión.",
+      "news": [
+        {
+          "url": "https://www.elfinanciero.com.mx/espectaculos/2026/12/06/muere-marlyne-barrett-actriz-que-interpreto-a-maggie-en-chicago-med-a-los-48-anos/",
+          "title": "Muere Marlyne Barrett, actriz que interpretó a Maggie en 'Chicago Med', a los 48 años",
+          "source": "El Financiero",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.telecinco.es/famosos/20261206/muere-marlyne-barrett-actriz-chicago-wire-48-anos_18_020907661.html",
+          "title": "Muere Marlyne Barrett, la actriz conocida por 'Chicago Med' y 'The Wire', a los 48 años",
+          "source": "Telecinco",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.hola.com/actualidad/20261206939297/muere-48-anyos-actriz-marlyne-barrett-maggie-chicago-med/",
+          "title": "Muere a los 48 años la actriz Marlyne Barrett, madre de dos gemelos pequeños y que dio vida a la inolvidable enfermera Maggie de 'Chicago Med'",
+          "source": "Hola",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.libertaddigital.com/cultura/cine/2026-12-06/muere-a-los-48-anos-marlyne-barrett-actriz-de-the-wire-y-chicago-med-7502584/",
+          "title": "Muere a los 48 años Marlyne Barrett, actriz de 'The Wire' y 'Chicago Med'",
+          "source": "Libertad Digital",
+          "date": "2026-12-06"
+        }
+      ],
+      "researched_on": "2026-12-08",
       "search_links": {
         "news": "https://news.google.com/search?q=Marlyne%20Barrett&hl=es"
       }

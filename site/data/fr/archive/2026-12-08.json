@@ -2,7 +2,7 @@
   "lang": "fr",
   "date": "2026-12-08",
   "views_date": "2026-12-07",
-  "generated_at": "2026-12-08T09:45:17-08:00",
+  "generated_at": "2026-12-08T09:53:25-08:00",
   "articles": [
     {
       "rank": 1,
@@ -13,8 +13,34 @@
       "views": 143169,
       "url": "https://fr.wikipedia.org/wiki/Francis_Heaulme",
       "thumbnail": null,
-      "summary": null,
-      "news": [],
+      "summary": "L'article connaît un pic de consultation parce que Francis Heaulme, le « routard du crime », est mort le 7 décembre 2026 dans sa cellule de la prison d'Ensisheim, à l'âge de 67 ans. Condamné pour onze meurtres commis entre 1984 et 1992, il était détenu depuis plus de trois décennies. Selon les informations relayées par la presse, le décès serait naturel, des constatations médico-légales étant toutefois en cours, et sa mort éteint les poursuites pour un douzième meurtre présumé, celui de Jean-Joseph Clément en 1989.",
+      "news": [
+        {
+          "url": "https://www.ici.fr/grand-est/alsace-cea/ensisheim/mort-de-francis-heaulme-aucun-element-ne-revele-l-intervention-d-un-tiers-des-constatations-medico-legales-en-cours-1215798",
+          "title": "Mort de Francis Heaulme : aucun élément ne révèle l'intervention d'un tiers, des constatations médico-légales en cours",
+          "source": "ICI (Radio France)",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.ouest-france.fr/faits-divers/meurtres/francis-heaulme-le-routard-du-crime-auteur-dau-moins-onze-meurtres-est-mort-en-prison-a-lage-de-67-ans-8c087c00-6be5-11f1-bda1-40414195e76f",
+          "title": "« Francis Heaulme s'en va avec ses secrets » : le « routard du crime », auteur d'au moins onze meurtres, est mort à l'âge de 67 ans",
+          "source": "Ouest-France",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.cnews.fr/france/2026-12-07/le-tueur-en-serie-francis-heaulme-surnomme-le-routard-du-crime-est-mort-en-prison",
+          "title": "Le tueur en série Francis Heaulme, surnommé « le routard du crime », est mort en prison à 67 ans",
+          "source": "CNews",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.planet.fr/mort-en-prison-du-tueur-en-serie-francis-heaulme-alias-le-routard-du-crime-a-67-ans.3000722.817023.html",
+          "title": "Mort en prison du tueur en série Francis Heaulme, alias le \"routard du crime\", à 67 ans",
+          "source": "Planet.fr",
+          "date": "2026-12-07"
+        }
+      ],
+      "researched_on": "2026-12-08",
       "search_links": {
         "news": "https://news.google.com/search?q=Francis%20Heaulme&hl=fr"
       }
@@ -77,8 +103,34 @@
         "width": 330,
         "height": 495
       },
-      "summary": null,
-      "news": [],
+      "summary": "L'intérêt pour la page de Vincent Bolloré s'explique par l'ouverture, le 7 décembre 2026, de son procès devant le tribunal correctionnel de Paris pour corruption présumée. Le milliardaire a été giflé par un passant à l'entrée du palais de justice, un incident qui a largement circulé dans la presse. Le dossier porte sur des contrats portuaires en Afrique de l'Ouest, dont des soupçons de financement de campagnes électorales au Togo et en Guinée, et sur la cession des activités portuaires africaines du groupe à MSC pour 5,7 milliards d'euros.",
+      "news": [
+        {
+          "url": "https://kapitalis.com/tunisie/2026/12/08/vincent-bollore-gifle-a-paris-son-passe-africain-revient-au-premier-plan/",
+          "title": "Vincent Bolloré giflé à Paris : son passé africain revient au premier plan",
+          "source": "Kapitalis",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.lemediatv.fr/emissions/2026/derriere-la-baffe-de-quoi-bollore-est-il-accuse-dans-son-proces-CJIPbbvTQQGzJmyibpXwHQ",
+          "title": "Derrière la baffe, de quoi Bolloré est-il accusé dans son procès ?",
+          "source": "Le Média",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.boursorama.com/actualite-economique/actualites/vincent-bollore-gifle-dans-l-enceinte-du-tribunal-de-paris-juste-avant-son-proces-4ca89a3cad4c97acd72bd2695e0f3dc7",
+          "title": "Vincent Bolloré giflé dans l'enceinte du tribunal de Paris juste avant son procès",
+          "source": "Boursorama",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://france3-regions.franceinfo.fr/bretagne/finistere/quimper/vincent-bollore-juge-pour-corruption-pour-ses-affaires-africaines-3461963.html",
+          "title": "Vincent Bolloré jugé pour corruption pour ses affaires africaines",
+          "source": "France 3 Régions",
+          "date": "2026-12-07"
+        }
+      ],
+      "researched_on": "2026-12-08",
       "search_links": {
         "news": "https://news.google.com/search?q=Vincent%20Bollor%C3%A9&hl=fr"
       }
@@ -133,8 +185,34 @@
       "views": 47434,
       "url": "https://fr.wikipedia.org/wiki/Le_Choix_des_armes",
       "thumbnail": null,
-      "summary": null,
-      "news": [],
+      "summary": "Aucun événement récent précis n'a pu être identifié pour expliquer cette consultation : la recherche n'a pas abouti à des articles de presse exploitables. L'intérêt pourrait venir d'un regain de visibilité ponctuel du film, comme une diffusion télévisée, une sortie en vidéo à la demande ou un rappel lié à ses interprètes, mais cela n'est pas confirmé. Le film, sorti en 1981 et réalisé par Alain Corneau, reste un thriller français connu notamment pour la présence de Yves Montand et Gérard Depardieu.",
+      "news": [
+        {
+          "url": "https://www.moustique.be/television/2026/12/07/les-films-a-la-tele-du-7-decembre-de-007-spectre-au-choc-depardieu-montand-dans-le-choix-des-armes-une-soiree-sous-haute-tension-HWDZL5X735EZ7K4RA2WSQRXZ5I/",
+          "title": "Les films à la télé du 7 décembre : de 007 Spectre au choc Depardieu-Montand dans Le Choix des armes, une soirée sous haute tension",
+          "source": "Moustique",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://toutelatele.ouest-france.fr/le-choix-des-armes-cette-star-du-cinema-a-refuse-le-role-joue-par-yves-montand-191915",
+          "title": "Le Choix des armes : cette star du cinéma a refusé le rôle joué par Yves Montand",
+          "source": "Ouest-France Tout'à la télé",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.sortiraparis.com/loisirs/cinema/articles/360492-le-choix-des-armes-ce-soir-sur-arte-yves-montand-en-ancien-truand",
+          "title": "Le Choix des armes ce soir sur Arte : Yves Montand en ancien truand",
+          "source": "Sortiraparis.com",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.serie-news.com/tnt/arte/80198-le-choix-des-armes-sur-arte-pourquoi-mickey-croit-que-noel-la-trahi-et-ce-que-revele-le-geste-final-07-12-2026/",
+          "title": "Le Choix des armes sur Arte : pourquoi Mickey croit que Noël l'a trahi et ce que révèle le geste final",
+          "source": "Serie-News",
+          "date": "2026-12-07"
+        }
+      ],
+      "researched_on": "2026-12-08",
       "search_links": {
         "news": "https://news.google.com/search?q=Le%20Choix%20des%20armes&hl=fr"
       }
@@ -152,8 +230,16 @@
         "width": 330,
         "height": 186
       },
-      "summary": null,
-      "news": [],
+      "summary": "L'intérêt pour Sylvain Durif semble lié à la reprise médiatique de ses déclarations récentes, notamment ses prétentions à être « Christ cosmique » et « Grand Monarque ». Il a annoncé en août 2026 son intention de se présenter à l'élection présidentielle de 2027. Une émission radiophonique d'Europe 1 diffusée le 2 décembre 2026 lui a été consacrée, sous le titre « le christ cosmique a inventé l'IA ». Ces contenus sont aussi repris et détournés sur les réseaux sociaux, ce qui peut expliquer la forte fréquentation de l'article.",
+      "news": [
+        {
+          "url": "https://www.europe1.fr/emissions/yen-aura-pour-tout-le-monde/sylvain-durif-le-christ-cosmique-a-invente-lia-1249631",
+          "title": "Sylvain Durif, le christ cosmique « a inventé l'IA »",
+          "source": "Europe 1",
+          "date": "2026-12-02"
+        }
+      ],
+      "researched_on": "2026-12-08",
       "search_links": {
         "news": "https://news.google.com/search?q=Sylvain%20Durif&hl=fr"
       }
@@ -216,8 +302,34 @@
         "width": 330,
         "height": 493
       },
-      "summary": null,
-      "news": [],
+      "summary": "Michel Rocard figure en tête des consultations du 7 décembre 2026 surtout parce que son nom a été prononcé lors d'un incident au tribunal de Paris, où Vincent Bolloré a reçu une gifle avant son procès. L'homme qui l'a giflé, Michel Bosio, l'accuse d'avoir profité d'un projet ferroviaire ouest-africain qu'il menait avec Rocard. Par ailleurs, les commémorations et les analyses sur l'héritage politique de Rocard, dix ans après sa mort en 2016, relancent également l'intérêt pour sa biographie.",
+      "news": [
+        {
+          "url": "https://www.24matins.fr/pourquoi-la-gifle-recue-par-vincent-bollore-renvoie-a-michel-rocard-1425523",
+          "title": "Pourquoi la gifle reçue par Vincent Bolloré renvoie à Michel Rocard",
+          "source": "24matins",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.europe-infos.fr/actualites/12474/michel-rocard-quel-heritage-politique-dix-ans-apres-sa-disparition/",
+          "title": "Michel Rocard : quel héritage politique dix ans après sa disparition ?",
+          "source": "Europe Infos",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://michelrocard.org/",
+          "title": "MichelRocard.org - Accueil",
+          "source": "MichelRocard.org",
+          "date": ""
+        },
+        {
+          "url": "https://www.euronews.com/2016/07/02/michel-rocard-frances-prime-minister-from-1988-to-1991-has-died-aged-85-his-son",
+          "title": "Former French PM Michel Rocard dies, aged 85",
+          "source": "Euronews",
+          "date": "2016-07-02"
+        }
+      ],
+      "researched_on": "2026-12-08",
       "search_links": {
         "news": "https://news.google.com/search?q=Michel%20Rocard&hl=fr"
       }
