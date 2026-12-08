@@ -2,7 +2,7 @@
   "lang": "fr",
   "date": "2026-12-08",
   "views_date": "2026-12-07",
-  "generated_at": "2026-12-08T04:07:37-08:00",
+  "generated_at": "2026-12-08T09:45:17-08:00",
   "articles": [
     {
       "rank": 1,
@@ -15,9 +15,7 @@
       "thumbnail": null,
       "summary": null,
       "news": [],
-      "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Francis%20Heaulme&f=live",
         "news": "https://news.google.com/search?q=Francis%20Heaulme&hl=fr"
       }
     },
@@ -62,30 +60,7 @@
           "date": ""
         }
       ],
-      "discourse": [
-        {
-          "url": "https://x.com/faureolivier/status/2125685809366073630",
-          "title": "Le président de l'AMF Olivier Faure réagit à la réélection de David Lisnard et demande son retrait de la fonction tant qu'il reste candidat",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/ALERTES_INFO/status/2125571426115883367",
-          "title": "ALERTES INFO annonce la réélection de David Lisnard à la tête de l'Association des maires de France",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/PaulLarrouturou/status/2125130800639180962",
-          "title": "Paul Larrouturou analyse la hausse de la cote de David Lisnard sur le marché prédictif Polymarket",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/SirAfuera/status/2125182044707934252",
-          "title": "Un compte politique salue la campagne de David Lisnard et sa progression dans les sondages",
-          "platform": "X"
-        }
-      ],
       "search_links": {
-        "x": "https://x.com/search?q=David%20Lisnard&f=live",
         "news": "https://news.google.com/search?q=David%20Lisnard&hl=fr"
       }
     },
@@ -104,9 +79,7 @@
       },
       "summary": null,
       "news": [],
-      "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Vincent%20Bollor%C3%A9&f=live",
         "news": "https://news.google.com/search?q=Vincent%20Bollor%C3%A9&hl=fr"
       }
     },
@@ -147,30 +120,7 @@
           "date": "2026-11-21"
         }
       ],
-      "discourse": [
-        {
-          "url": "https://x.com/BFMTV/status/2124738446824706407",
-          "title": "BFM : post sur le sondage où David Lisnard double Édouard Philippe et Marine Le Pen recule",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Europe1/status/2113318798744858930",
-          "title": "Europe 1 : post annonçant un sondage où Marine Le Pen consolide son avance et Lisnard devance Attal",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Cluster_17/status/2111820599001526704",
-          "title": "Cluster17 : post sur le sondage pour Le Point avec David Lisnard à 7 % au premier tour",
-          "platform": "X"
-        },
-        {
-          "url": "https://x.com/Cluster_17/status/2096897823908262194",
-          "title": "Cluster17 : post sur un sondage Le Point testant une hypothèse avec Philippe, Ruffin et Lisnard",
-          "platform": "X"
-        }
-      ],
       "search_links": {
-        "x": "https://x.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&f=live",
         "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
       }
     },
@@ -185,9 +135,7 @@
       "thumbnail": null,
       "summary": null,
       "news": [],
-      "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Le%20Choix%20des%20armes&f=live",
         "news": "https://news.google.com/search?q=Le%20Choix%20des%20armes&hl=fr"
       }
     },
@@ -206,9 +154,7 @@
       },
       "summary": null,
       "news": [],
-      "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Sylvain%20Durif&f=live",
         "news": "https://news.google.com/search?q=Sylvain%20Durif&hl=fr"
       }
     },
@@ -225,11 +171,35 @@
         "width": 330,
         "height": 424
       },
-      "summary": null,
-      "news": [],
-      "discourse": [],
+      "researched_on": "2026-12-04",
+      "summary": "Sarah Knafo attire l'attention au début de décembre 2026 après l'annonce de son prix Edgar Faure 2026 du livre politique, décerné pour son essai « Le Casse du siècle ». Le livre, paru chez Fayard en septembre, nourrit une tournée de dédicaces qui se poursuit avec des étapes à Annecy, à Paris et dans les Côtes-d'Armor. L'intérêt s'inscrit aussi dans une forte couverture médiatique de l'eurodéputée Reconquête, notamment le reportage de « Complément d'enquête » diffusé en octobre et ses échanges polémiques avec des journalistes.",
+      "news": [
+        {
+          "url": "https://www.opinion-internationale.com/2026/12/03/sarah-knafo-heritiere-dedgar-faure-son-discours-lors-de-la-remise-du-prix-edgar-faure-2026-du-livre-politique_145207.html",
+          "title": "Sarah Knafo, héritière d'Edgar Faure ? Son discours lors de la remise du Prix Edgar Faure 2026 du livre politique",
+          "source": "Opinion Internationale",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.ouest-france.fr/politique/reconquete/annulee-fin-octobre-sous-la-pression-la-venue-de-leurodeputee-reconquete-sarah-knafo-reannoncee-en-cotes-darmor-fe5b9d48-e334-11f1-a3b1-0c6de532ce7d",
+          "title": "Annulée fin octobre sous la pression, la venue de l'eurodéputée Reconquête Sarah Knafo réannoncée en Côtes-d'Armor",
+          "source": "Ouest-France",
+          "date": ""
+        },
+        {
+          "url": "https://fr.finance.yahoo.com/actualites/entre-100-000-200-000-090657504.html",
+          "title": "« Entre 100 000 et 200 000 euros », Sarah Knafo interpelle le journaliste de Complément d'Enquête sur le coût du reportage qui lui est consacré",
+          "source": "Capital (via Yahoo Finance)",
+          "date": ""
+        },
+        {
+          "url": "https://www.jeanmarcmorandini.com/actualite-sarah-knafo.html",
+          "title": "Sarah Knafo va porter plainte contre Jean-Michel Aphatie pour injures publiques",
+          "source": "Jean-Marc Morandini",
+          "date": ""
+        }
+      ],
       "search_links": {
-        "x": "https://x.com/search?q=Sarah%20Knafo&f=live",
         "news": "https://news.google.com/search?q=Sarah%20Knafo&hl=fr"
       }
     },
@@ -248,9 +218,7 @@
       },
       "summary": null,
       "news": [],
-      "discourse": [],
       "search_links": {
-        "x": "https://x.com/search?q=Michel%20Rocard&f=live",
         "news": "https://news.google.com/search?q=Michel%20Rocard&hl=fr"
       }
     },
@@ -267,11 +235,35 @@
         "width": 330,
         "height": 495
       },
-      "summary": null,
-      "news": [],
-      "discourse": [],
+      "researched_on": "2026-12-02",
+      "summary": "Leïla Bekhti attire l'attention à l'approche de la sortie en salles, le 9 décembre 2026, de « Changer l'eau des fleurs », l'adaptation du roman de Valérie Perrin signée Jean-Pierre Jeunet, dont elle est la tête d'affiche. Son avant-première parisienne au Pathé Palace, le 30 novembre, a été largement couverte par la presse people. Une séquence de playback sur une chanson de Céline Dion, diffusée à l'émission Quotidien le 1er décembre, a ensuite circulé sur les réseaux sociaux. Elle a aussi évoqué, dans Madame Figaro, la naissance de deux de ses enfants à onze mois d'intervalle.",
+      "news": [
+        {
+          "url": "https://www.leblogtvnews.com/2026/12/leila-bekhti-a-enormement-de-talent.y-compris-quand-elle-fait-du-playback-video-quotidien.html",
+          "title": "Leïla Bekhti a énormément de talent. Y compris quand elle fait du playback (vidéo Quotidien).",
+          "source": "LeBlogTVNews",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://fr.style.yahoo.com/janvier-l-autre-d%C3%A9cembre-le%C3%AFla-130025650.html",
+          "title": "« Une en janvier, l'autre en décembre » : Leïla Bekhti raconte comment elle a donné naissance à deux de ses enfants à onze mois d'intervalle",
+          "source": "Yahoo Style France",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.purepeople.com/article/grand-soir-pour-leila-bekhti-qui-porte-le-film-evenement-sylvie-vartan-et-son-mari-presents-pour-lapplaudir_a556618/1",
+          "title": "Grand soir pour Leïla Bekhti qui porte le film événement, Sylvie Vartan et son mari présents pour l'applaudir",
+          "source": "Purepeople",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://fr.headtopics.com/news/le-la-bekhti-mise-sur-une-jupe-hyper-chic-a-10-000-euros-90348515",
+          "title": "Leïla Bekhti mise sur une jupe hyper chic à 10 000 euros pour étinceler sur le tapis rouge",
+          "source": "Marie Claire",
+          "date": "2026-12-01"
+        }
+      ],
       "search_links": {
-        "x": "https://x.com/search?q=Le%C3%AFla%20Bekhti&f=live",
         "news": "https://news.google.com/search?q=Le%C3%AFla%20Bekhti&hl=fr"
       }
     },
@@ -288,11 +280,35 @@
         "width": 330,
         "height": 495
       },
-      "summary": null,
-      "news": [],
-      "discourse": [],
+      "researched_on": "2026-12-02",
+      "summary": "Aucun événement récent clairement identifié ne semble expliquer cet intérêt : la hausse de consultation est probablement liée à l'attrait saisonnier du parc national de Sequoia, où le tronc du séquoia est un sujet de visite hivernale. Fin novembre 2026, le parc a fermé plusieurs routes secondaires à cause de tempêtes hivernales, et des guides de voyage et articles de vulgarisation consacrés à l'arbre ont été publiés ces dernières semaines. Les publications sociales retrouvées sont anciennes et ne montrent pas de pic récent.",
+      "news": [
+        {
+          "url": "https://gsmglobalnews.com/article/d20261125-ncw25b-outsequoia.html",
+          "title": "Winter Storm Impacts Close Side Roads in Sequoia and Kings Canyon National Parks, With Chain Controls on Other Roads",
+          "source": "GSM Global News",
+          "date": "2026-11-25"
+        },
+        {
+          "url": "https://www.discoverwildlife.com/plant-facts/trees/largest-tree-world",
+          "title": "It's older than the Roman Empire, taller than the Statue of Liberty and weights the same as 7 blue whales",
+          "source": "Discover Wildlife",
+          "date": "2026-11-01"
+        },
+        {
+          "url": "https://american-parks.com/en/news/magazine/the-world-s-tallest-tree/",
+          "title": "The World's Tallest Tree: Hyperion, General Sherman, and Methuselah",
+          "source": "American Parks",
+          "date": "2026-09-27"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/1-person-dead-near-sequoia-195957034.html",
+          "title": "1 person dead near Sequoia National Park's iconic General Sherman tree",
+          "source": "Yahoo News",
+          "date": "2026-07-24"
+        }
+      ],
       "search_links": {
-        "x": "https://x.com/search?q=General%20Sherman%20%28arbre%29&f=live",
         "news": "https://news.google.com/search?q=General%20Sherman%20%28arbre%29&hl=fr"
       }
     }
