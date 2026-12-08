@@ -3,7 +3,7 @@
 1. For each supported Wikipedia language, fetches the top 10 most-read
    articles from the Wikimedia featured-content feed.
 2. For each article, asks Claude (with the web search tool) why people are
-   reading it, and collects links to news coverage and to X posts.
+   reading it, and collects links to news coverage.
 3. Writes site/data/<lang>/latest.json (plus a dated copy in
    site/data/<lang>/archive/) for the static front end to render.
 
@@ -38,6 +38,13 @@ MAX_CONTINUATIONS = 5
 ARCHIVE_DAYS = 7  # dated files kept per language: today and the 6 days before
 MIN_LINKS = 4
 MAX_LINKS = 4
+MAX_SEARCHES = 4          # web searches per request ($10 per 1,000 searches)
+REUSE_DAYS = 7            # reuse research done in this many days (today included)
+# Claude Haiku 5.5 bills a request at 5x once its prompt passes 100,000 input
+# tokens, so no request is sent unless its prompt is expected to stay below
+# PROMPT_TOKEN_LIMIT, with room left for that request's own search results.
+PROMPT_TOKEN_LIMIT = 100_000
+SEARCH_HEADROOM = 40_000
 USER_AGENT = "whatshappening/1.0 (https://github.com/pratimaghale/whatshappening)"
 PACIFIC = ZoneInfo("America/Los_Angeles")
 FEED_URL = "https://api.wikimedia.org/feed/v1/wikipedia/{lang}/featured/{y}/{m:02d}/{d:02d}"
@@ -46,11 +53,8 @@ FEED_URL = "https://api.wikimedia.org/feed/v1/wikipedia/{lang}/featured/{y}/{m:0
 # English is the default on the site.
 LANGUAGES = {
     "en": "English",
-    "de": "German",
-    "fr": "French",
-    "sv": "Swedish",
     "es": "Spanish",
-    "nl": "Dutch",
+    "fr": "French",
 }
 
 log = logging.getLogger("build_data")
@@ -62,9 +66,8 @@ given language edition of Wikipedia on a given day. Use web search to find out w
 preceding few weeks that is driving interest in it: news events, releases,
 deaths, anniversaries, sports results, viral moments, holidays and so on.
 
-Search for:
-- recent news coverage of the topic from reputable outlets;
-- discussion of the topic on X (x.com / twitter.com).
+Search for recent news coverage of the topic from reputable outlets. You have
+a small number of searches, so make each one count.
 
 Then reply with ONLY a JSON object, no other prose, of this shape:
 
@@ -72,9 +75,6 @@ Then reply with ONLY a JSON object, no other prose, of this shape:
   "summary": "2-4 sentences, plain text. The first sentence must stand on its own as a one-sentence answer to why the article is trending; the following sentences add detail.",
   "news": [
     {"title": "headline", "url": "https://...", "source": "outlet name", "date": "YYYY-MM-DD or empty"}
-  ],
-  "discourse": [
-    {"title": "short description of the post", "url": "https://x.com/<user>/status/<id>", "platform": "X"}
   ]
 }
 
@@ -83,12 +83,8 @@ Rules:
   guess a URL.
 - "news": exactly 4 articles from different outlets, most recent and most
   relevant first.
-- "news": never include reddit.com links.
-- "discourse": exactly 4 links to individual X posts, which the site embeds.
-  Each must be an X post URL (https://x.com/<user>/status/<id>). Not search or
-  profile pages, and never Reddit.
-- Search as many times as you need to find 4 of each. If after searching
-  you still cannot find 4 of either kind, return what you found.
+- "news": never include reddit.com, x.com or twitter.com links.
+- If your searches don't turn up 4 suitable articles, return what you found.
 - Write the summary in the language named in the request, for readers of
   that Wikipedia edition.
 - The first sentence of the summary is shown on its own until the reader
@@ -198,13 +194,11 @@ def collect_search_urls(content) -> set[str]:
     return seen
 
 
-DISCOURSE_HOSTS = ("x.com", "twitter.com")
-# Reddit blocks embedding and much automated traffic, so it is left out entirely.
-EXCLUDED_HOSTS = ("reddit.com", "redd.it")
-X_POST = re.compile(r"^(?:x|twitter)\.com/[A-Za-z0-9_]+/status/\d+", re.I)
+# Social sites aren't news coverage; Reddit also blocks much automated traffic.
+EXCLUDED_HOSTS = ("reddit.com", "redd.it", "x.com", "twitter.com")
 
 
-def clean_links(items, seen: set[str], fields: tuple[str, ...], discourse: bool) -> list[dict]:
+def clean_links(items, seen: set[str], fields: tuple[str, ...] = ("title", "source", "date")) -> list[dict]:
     out, used = [], set()
     for item in items or []:
         if not isinstance(item, dict):
@@ -219,17 +213,10 @@ def clean_links(items, seen: set[str], fields: tuple[str, ...], discourse: bool)
         host = key.split("/", 1)[0]
         if any(host == h or host.endswith("." + h) for h in EXCLUDED_HOSTS):
             continue
-        is_social = any(host == h or host.endswith("." + h) for h in DISCOURSE_HOSTS)
-        if discourse != is_social:
-            continue
-        if discourse and not X_POST.match(key):
-            continue  # not an individual, embeddable X post
         used.add(key)
         rec = {"url": url}
         for f in fields:
             rec[f] = str(item.get(f, "") or "").strip()
-        if discourse:
-            rec["platform"] = "X"
         out.append(rec)
     return out[:MAX_LINKS]
 
@@ -244,7 +231,8 @@ def merge_links(first: list[dict], second: list[dict]) -> list[dict]:
     return out[:MAX_LINKS]
 
 
-def research(client: anthropic.Anthropic, article: dict, views_date: str, lang: str = "en") -> dict:
+def research(client: anthropic.Anthropic, article: dict, views_date: str, lang: str = "en",
+             usage: "Usage | None" = None) -> dict:
     views = f"{article['views']:,}" if article.get("views") is not None else "unknown"
     language = LANGUAGES.get(lang, "English")
     prompt = (
@@ -256,74 +244,145 @@ def research(client: anthropic.Anthropic, article: dict, views_date: str, lang: 
         f"Rank among most-read {language} Wikipedia articles that day: {article['rank']}\n\n"
         f"Why are people reading this article right now? Write the summary in {language}."
         + ("" if lang == "en" else
-           f" Prefer news coverage and X posts in {language} where they exist; use other"
-           " languages only when there is not enough.")
+           f" Prefer news coverage in {language} where it exists; use other languages"
+           " only when there is not enough.")
     )
+    usage = usage if usage is not None else Usage()
     messages = [{"role": "user", "content": prompt}]
     seen: set[str] = set()
 
-    response, content = run_turn(client, messages)
-    seen |= collect_search_urls(content)
-    data = parse_answer(response)
+    turn = run_turn(client, messages, usage=usage)
+    seen |= collect_search_urls(turn.content)
+    data = parse_answer(turn.response)
     result = {
         "summary": str(data.get("summary", "")).strip(),
-        "news": clean_links(data.get("news"), seen, ("title", "source", "date"), discourse=False),
-        "discourse": clean_links(data.get("discourse"), seen, ("title", "platform"), discourse=True),
+        "news": clean_links(data.get("news"), seen),
     }
 
-    short = [k for k in ("news", "discourse") if len(result[k]) < MIN_LINKS]
-    if short:
-        # One follow-up turn to top up whichever list came back short.
-        counts = ", ".join(f'{len(result[k])} usable "{k}" links' for k in short)
+    if len(result["news"]) < MIN_LINKS:
+        # One follow-up turn to top up the news links, but only if resending the
+        # conversation so far leaves room under the prompt limit.
+        if not turn.room_for_another_request():
+            log.info("Skipping news top-up for %s: conversation is %d tokens already",
+                     article["title"], turn.next_prompt_tokens)
+            return result
         messages += [
-            {"role": "assistant", "content": content},
+            {"role": "assistant", "content": turn.content},
             {"role": "user", "content": (
-                f"Only {counts} could be used (each URL must appear in your search results, and "
-                "discourse links must be individual x.com/<user>/status/<id> posts). "
-                f"Search again to find {MIN_LINKS} of each, then reply with the complete JSON object again."
+                f"Only {len(result['news'])} usable news links could be used (each URL must "
+                f"appear in your search results). Search again to find {MIN_LINKS}, then reply "
+                "with the complete JSON object again."
             )},
         ]
         try:
-            response, more = run_turn(client, messages)
-            seen |= collect_search_urls(more)
-            extra = parse_answer(response)
-            for k, fields, disc in (("news", ("title", "source", "date"), False),
-                                    ("discourse", ("title", "platform"), True)):
-                result[k] = merge_links(result[k], clean_links(extra.get(k), seen, fields, disc))
+            more = run_turn(client, messages, container=turn.container, usage=usage)
+            seen |= collect_search_urls(more.content)
+            extra = parse_answer(more.response)
+            result["news"] = merge_links(result["news"], clean_links(extra.get("news"), seen))
         except (anthropic.APIError, ValueError, RuntimeError) as e:
             log.warning("Top-up search failed for %s: %s", article["title"], e)
     return result
 
 
-def run_turn(client: anthropic.Anthropic, messages: list[dict]):
+def prompt_tokens(response) -> int:
+    """All input tokens of a request: uncached, cache writes and cache reads."""
+    u = response.usage
+    return (u.input_tokens or 0) + (u.cache_creation_input_tokens or 0) + (u.cache_read_input_tokens or 0)
+
+
+class Usage:
+    """Running totals of what the research requests consumed (thread-safe)."""
+
+    def __init__(self):
+        import threading
+        self._lock = threading.Lock()
+        self.requests = self.searches = self.input = self.cache_write = self.cache_read = self.output = 0
+        self.largest_prompt = 0
+
+    def add(self, response) -> None:
+        u = response.usage
+        stu = getattr(u, "server_tool_use", None)
+        with self._lock:
+            self.requests += 1
+            self.searches += (getattr(stu, "web_search_requests", 0) or 0) if stu else 0
+            self.input += u.input_tokens or 0
+            self.cache_write += u.cache_creation_input_tokens or 0
+            self.cache_read += u.cache_read_input_tokens or 0
+            self.output += u.output_tokens or 0
+            self.largest_prompt = max(self.largest_prompt, prompt_tokens(response))
+
+    def merge(self, other: "Usage") -> None:
+        with self._lock:
+            for f in ("requests", "searches", "input", "cache_write", "cache_read", "output"):
+                setattr(self, f, getattr(self, f) + getattr(other, f))
+            self.largest_prompt = max(self.largest_prompt, other.largest_prompt)
+
+    def __str__(self) -> str:
+        return (f"{self.requests} requests, {self.searches} searches, input {self.input:,} "
+                f"(+{self.cache_write:,} cache writes, {self.cache_read:,} cache reads), "
+                f"output {self.output:,}, largest prompt {self.largest_prompt:,}")
+
+
+class Turn:
+    def __init__(self, response, content, container, next_prompt_tokens):
+        self.response = response
+        self.content = content
+        self.container = container
+        # What resending this whole turn would cost as the next request's prompt.
+        self.next_prompt_tokens = next_prompt_tokens
+
+    def room_for_another_request(self) -> bool:
+        return self.next_prompt_tokens + SEARCH_HEADROOM < PROMPT_TOKEN_LIMIT
+
+
+def run_turn(client: anthropic.Anthropic, messages: list[dict], container: str | None = None,
+             usage: Usage | None = None) -> Turn:
     """Run one assistant turn, resuming the server-side tool loop on pause_turn.
 
+    Never sends a resume whose prompt would approach PROMPT_TOKEN_LIMIT.
     Returns the final response and the turn's full content (all resumed parts).
     """
-    # Haiku uses the basic web search tool; the dynamic-filtering version
-    # (web_search_20260209) is for Opus, Sonnet and Fable models.
-    tools = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 10}]
+    # web_search_20260318 filters results in a sandbox before they reach the
+    # model (dynamic filtering), so fewer result tokens are billed; the sandbox
+    # is free when used with web search.
+    tools = [{"type": "web_search_20260318", "name": "web_search", "max_uses": MAX_SEARCHES}]
     content: list = []
     response = None
+    next_prompt = 0
     for _ in range(MAX_CONTINUATIONS + 1):
         turn = messages + ([{"role": "assistant", "content": content}] if content else [])
         # Haiku has no server-side refusal fallback, so this is a plain request;
         # a declined article is caught by the refusal check below.
+        extra = {"container": container} if container else {}
         with client.messages.stream(
             model=MODEL,
             max_tokens=32000,
+            # Fixed instructions first; top-level caching then caches the longest
+            # stable prefix, so resumes and the top-up turn re-read it at 10% price.
             system=SYSTEM_PROMPT,
+            cache_control={"type": "ephemeral"},
             output_config={"effort": "medium"},
             tools=tools,
             messages=turn,
+            **extra,
         ) as stream:
             response = stream.get_final_message()
+        if usage is not None:
+            usage.add(response)
+        if prompt_tokens(response) >= PROMPT_TOKEN_LIMIT:
+            log.warning("A request reached %d prompt tokens (limit %d)", prompt_tokens(response), PROMPT_TOKEN_LIMIT)
+        # Keep the sandbox the search filtering ran in, for any later request.
+        if getattr(response, "container", None) is not None and getattr(response.container, "id", None):
+            container = response.container.id
         content = content + list(response.content)
+        next_prompt = prompt_tokens(response) + (response.usage.output_tokens or 0)
         if response.stop_reason != "pause_turn":
             break
+        if next_prompt + SEARCH_HEADROOM >= PROMPT_TOKEN_LIMIT:
+            raise RuntimeError(f"Stopped: resuming would send about {next_prompt:,} prompt tokens")
     if response.stop_reason == "refusal":
         raise RuntimeError(f"Model declined: {getattr(response.stop_details, 'category', None)}")
-    return response, content
+    return Turn(response, content, container, next_prompt)
 
 
 def parse_answer(response) -> dict:
@@ -333,30 +392,30 @@ def parse_answer(response) -> dict:
 
 def search_links(article: dict, lang: str) -> dict:
     q = urllib.parse.quote(article["title"])
-    return {
-        "x": f"https://x.com/search?q={q}&f=live",
-        "news": f"https://news.google.com/search?q={q}&hl={lang}",
-    }
+    return {"news": f"https://news.google.com/search?q={q}&hl={lang}"}
 
 
 def enrich(client: anthropic.Anthropic, article: dict, views_date: str, lang: str = "en",
-           day: dt.date | None = None) -> dict:
+           day: dt.date | None = None, totals: Usage | None = None) -> dict:
+    usage = Usage()
     try:
-        article.update(research(client, article, views_date, lang))
+        article.update(research(client, article, views_date, lang, usage=usage))
         article["researched_on"] = (day or dt.datetime.now(PACIFIC).date()).isoformat()
-        log.info("Researched #%s %s", article["rank"], article["title"])
+        log.info("[%s] Researched #%s %s: %s", lang, article["rank"], article["title"], usage)
     except (anthropic.APIError, ValueError, RuntimeError) as e:
-        log.error("Research failed for %s: %s", article["title"], e)
-        article.update({"summary": None, "news": [], "discourse": []})
+        log.error("[%s] Research failed for %s: %s (%s)", lang, article["title"], e, usage)
+        article.update({"summary": None, "news": []})
+    if totals is not None:
+        totals.merge(usage)
     article["search_links"] = search_links(article, lang)
     return article
 
 
 # ---------------------------------------------------------------------------
-# Cache: reuse research for articles that were already in yesterday's list
+# Cache: reuse research for articles already researched in the past week
 # ---------------------------------------------------------------------------
 
-RESEARCH_FIELDS = ("summary", "news", "discourse", "researched_on")
+RESEARCH_FIELDS = ("summary", "news", "researched_on")
 
 
 def cache_key(article: dict) -> str:
@@ -366,15 +425,17 @@ def cache_key(article: dict) -> str:
 
 
 def load_cache(out: Path, lang: str, day: dt.date) -> dict[str, dict]:
-    """Research already done for `lang`, keyed by article.
+    """Research already done for `lang` in the last REUSE_DAYS days, keyed by article.
 
-    Comes from yesterday's published list and, for a second run on the same
-    day (e.g. a forced rerun), today's; today's research wins. Only articles
-    whose research succeeded (have a summary) are cached, so a failed article
-    is researched again instead of carrying the failure forward.
+    Reads the archived lists from REUSE_DAYS-1 days ago up to today (a second
+    run on the same day reuses that day's research too); the most recent
+    research for an article wins. Only articles whose research succeeded (have
+    a summary) are cached, so a failed article is researched again instead of
+    carrying the failure forward.
     """
     cache = {}
-    for d in (day - dt.timedelta(days=1), day):  # later days overwrite earlier ones
+    for back in range(REUSE_DAYS - 1, -1, -1):  # oldest first; later days overwrite
+        d = day - dt.timedelta(days=back)
         path = out / lang / "archive" / f"{d.isoformat()}.json"
         try:
             data = json.loads(path.read_text(encoding="utf-8"))
@@ -414,7 +475,7 @@ def prune_archive(out: Path, lang: str, day: dt.date, keep_days: int = ARCHIVE_D
 
 
 def build_language(client: anthropic.Anthropic, day: dt.date, lang: str, out: Path,
-                   feed_day: dt.date | None = None) -> bool:
+                   feed_day: dt.date | None = None, totals: Usage | None = None) -> bool:
     """Fetch, research and write one language's list. Returns True if written."""
     views_date, raw = fetch_most_read(feed_day or day, lang)
     articles = [article_record(a, lang) for a in raw]
@@ -425,7 +486,7 @@ def build_language(client: anthropic.Anthropic, day: dt.date, lang: str, out: Pa
     log.info("[%s] Fetched %d most-read articles for %s", lang, len(articles), views_date)
 
     # Every run (4 AM and 1 PM) fetches the list from Wikipedia afresh above.
-    # Articles already researched earlier today or yesterday keep that research;
+    # Articles already researched in the past REUSE_DAYS days keep that research;
     # only the others go to Claude. Rank, description and thumbnail stay fresh.
     cache = load_cache(out, lang, day)
     todo = []
@@ -440,7 +501,7 @@ def build_language(client: anthropic.Anthropic, day: dt.date, lang: str, out: Pa
     log.info("[%s] Reusing %d, researching %d", lang, len(articles) - len(todo), len(todo))
 
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
-        list(pool.map(lambda a: enrich(client, a, views_date, lang, day), todo))
+        list(pool.map(lambda a: enrich(client, a, views_date, lang, day, totals), todo))
 
     if not any(a.get("summary") for a in articles):
         log.error("[%s] Research failed for every article; keeping existing data", lang)
@@ -484,11 +545,12 @@ def main(argv=None) -> int:
         day = pacific_today()
         feed_day = utc_today()
     client = anthropic.Anthropic()
+    totals = Usage()
     written = []
     for lang in langs:
         # One language failing (feed outage, API errors) must not block the others.
         try:
-            if build_language(client, day, lang, args.out, feed_day):
+            if build_language(client, day, lang, args.out, feed_day, totals):
                 written.append(lang)
         except (RuntimeError, urllib.error.URLError, OSError) as e:
             log.error("[%s] Skipped: %s", lang, e)
@@ -496,6 +558,7 @@ def main(argv=None) -> int:
         prune_archive(args.out, lang, day)
 
     log.info("Updated languages: %s", ", ".join(written) or "none")
+    log.info("Claude usage this run: %s", totals)
     return 0 if written else 1
 
 

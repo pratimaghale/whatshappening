@@ -1,92 +1,41 @@
 (function () {
   "use strict";
 
-  var LANGS = { en: "English", de: "Deutsch", fr: "Français", sv: "Svenska", es: "Español", nl: "Nederlands" };
+  var LANGS = { en: "English", es: "Español", fr: "Français" };
   // Interface text for each language. Arrows ("→") are added in code.
   var I18N = {
     en: {
       tagline: "Top 10 on Wikipedia today, and why they're trending.", langLabel: "Wikipedia language",
       wikiLink: "Wikipedia article", why: "Why people are interested", more: "More", less: "Less",
-      news: "News", discourse: "Discourse",
-      prevNews: "Previous news stories", nextNews: "Next news stories", newsCarousel: "News coverage",
-      prevPosts: "Previous posts", nextPosts: "Next posts", postsCarousel: "Posts on X",
+      news: "News", prevNews: "Previous news stories", nextNews: "Next news stories", newsCarousel: "News coverage",
       moreNews: "More news coverage", searchNews: "Search news", noNews: "No news coverage was found.",
-      seeMoreX: "See more on X", browseX: "Browse posts on X", viewOnX: "View on X", viewPost: "View post",
       loading: "Loading today's list…", notPublished: "Today's list hasn't been published yet. Check back soon.",
       noSummary: "A summary isn't available for this article today.", lastUpdated: "Last updated {time}",
       footerSource1: "Rankings, descriptions and pictures from the",
       footerSource2: ". Summaries and links are gathered by Claude using web search and may contain mistakes — follow the sources to check.",
       newHeading: "New today", noNew: "No new articles today."
     },
-    de: {
-      tagline: "Die Top 10 auf Wikipedia heute – und warum sie im Trend liegen.", langLabel: "Wikipedia-Sprache",
-      wikiLink: "Wikipedia-Artikel", why: "Warum sich Leute dafür interessieren", more: "Mehr", less: "Weniger",
-      news: "Nachrichten", discourse: "Diskussion",
-      prevNews: "Vorherige Nachrichten", nextNews: "Nächste Nachrichten", newsCarousel: "Berichterstattung",
-      prevPosts: "Vorherige Beiträge", nextPosts: "Nächste Beiträge", postsCarousel: "Beiträge auf X",
-      moreNews: "Weitere Berichte", searchNews: "Nachrichten suchen", noNews: "Es wurden keine Berichte gefunden.",
-      seeMoreX: "Mehr auf X", browseX: "Beiträge auf X ansehen", viewOnX: "Auf X ansehen", viewPost: "Beitrag ansehen",
-      loading: "Die heutige Liste wird geladen …", notPublished: "Die heutige Liste ist noch nicht veröffentlicht. Bitte später noch einmal vorbeischauen.",
-      noSummary: "Für diesen Artikel ist heute keine Zusammenfassung verfügbar.", lastUpdated: "Zuletzt aktualisiert: {time}",
-      footerSource1: "Ranglisten, Beschreibungen und Bilder stammen aus der",
-      footerSource2: ". Zusammenfassungen und Links werden von Claude per Websuche zusammengestellt und können Fehler enthalten – bitte die Quellen prüfen.",
-      newHeading: "Neu heute", noNew: "Heute keine neuen Artikel."
-    },
     fr: {
       tagline: "Le top 10 de Wikipédia aujourd'hui, et pourquoi ces articles font tendance.", langLabel: "Langue de Wikipédia",
       wikiLink: "Article Wikipédia", why: "Pourquoi le public s'y intéresse", more: "Plus", less: "Moins",
-      news: "Actualités", discourse: "Discussions",
-      prevNews: "Articles précédents", nextNews: "Articles suivants", newsCarousel: "Couverture médiatique",
-      prevPosts: "Publications précédentes", nextPosts: "Publications suivantes", postsCarousel: "Publications sur X",
+      news: "Actualités", prevNews: "Articles précédents", nextNews: "Articles suivants", newsCarousel: "Couverture médiatique",
       moreNews: "Plus d'actualités", searchNews: "Rechercher dans l'actualité", noNews: "Aucune couverture médiatique n'a été trouvée.",
-      seeMoreX: "Voir plus sur X", browseX: "Parcourir les publications sur X", viewOnX: "Voir sur X", viewPost: "Voir la publication",
       loading: "Chargement de la liste du jour…", notPublished: "La liste du jour n'a pas encore été publiée. Revenez un peu plus tard.",
       noSummary: "Aucun résumé n'est disponible aujourd'hui pour cet article.", lastUpdated: "Dernière mise à jour : {time}",
       footerSource1: "Classements, descriptions et images :",
       footerSource2: ". Les résumés et les liens sont rassemblés par Claude à l'aide d'une recherche sur le Web et peuvent contenir des erreurs ; vérifiez les sources.",
       newHeading: "Nouveau aujourd'hui", noNew: "Aucun nouvel article aujourd'hui."
     },
-    sv: {
-      tagline: "Topp 10 på Wikipedia i dag – och varför de trendar.", langLabel: "Wikipediaspråk",
-      wikiLink: "Wikipediaartikel", why: "Varför folk är intresserade", more: "Mer", less: "Mindre",
-      news: "Nyheter", discourse: "Diskussion",
-      prevNews: "Föregående nyheter", nextNews: "Nästa nyheter", newsCarousel: "Nyhetsbevakning",
-      prevPosts: "Föregående inlägg", nextPosts: "Nästa inlägg", postsCarousel: "Inlägg på X",
-      moreNews: "Mer nyhetsbevakning", searchNews: "Sök nyheter", noNews: "Ingen nyhetsbevakning hittades.",
-      seeMoreX: "Se mer på X", browseX: "Bläddra bland inlägg på X", viewOnX: "Visa på X", viewPost: "Visa inlägget",
-      loading: "Dagens lista laddas …", notPublished: "Dagens lista har inte publicerats än. Titta in igen senare.",
-      noSummary: "Ingen sammanfattning finns för den här artikeln i dag.", lastUpdated: "Senast uppdaterad {time}",
-      footerSource1: "Rankningar, beskrivningar och bilder från",
-      footerSource2: ". Sammanfattningar och länkar sammanställs av Claude med webbsökning och kan innehålla fel – kontrollera källorna.",
-      newHeading: "Nytt i dag", noNew: "Inga nya artiklar i dag."
-    },
     es: {
       tagline: "Los 10 más leídos de Wikipedia hoy y por qué son tendencia.", langLabel: "Idioma de Wikipedia",
       wikiLink: "Artículo de Wikipedia", why: "Por qué interesa", more: "Más", less: "Menos",
-      news: "Noticias", discourse: "Conversación",
-      prevNews: "Noticias anteriores", nextNews: "Noticias siguientes", newsCarousel: "Cobertura informativa",
-      prevPosts: "Publicaciones anteriores", nextPosts: "Publicaciones siguientes", postsCarousel: "Publicaciones en X",
+      news: "Noticias", prevNews: "Noticias anteriores", nextNews: "Noticias siguientes", newsCarousel: "Cobertura informativa",
       moreNews: "Más cobertura informativa", searchNews: "Buscar noticias", noNews: "No se encontró cobertura informativa.",
-      seeMoreX: "Ver más en X", browseX: "Ver publicaciones en X", viewOnX: "Ver en X", viewPost: "Ver publicación",
       loading: "Cargando la lista de hoy…", notPublished: "La lista de hoy aún no se ha publicado. Vuelve a consultarla más tarde.",
       noSummary: "Hoy no hay un resumen disponible para este artículo.", lastUpdated: "Última actualización: {time}",
       footerSource1: "Clasificaciones, descripciones e imágenes de la",
       footerSource2: ". Claude recopila los resúmenes y enlaces mediante búsquedas web y pueden contener errores: consulta las fuentes.",
       newHeading: "Nuevo hoy", noNew: "No hay artículos nuevos hoy."
-    },
-    nl: {
-      tagline: "De top 10 op Wikipedia vandaag, en waarom ze trending zijn.", langLabel: "Wikipedia-taal",
-      wikiLink: "Wikipedia-artikel", why: "Waarom mensen geïnteresseerd zijn", more: "Meer", less: "Minder",
-      news: "Nieuws", discourse: "Discussie",
-      prevNews: "Vorige nieuwsberichten", nextNews: "Volgende nieuwsberichten", newsCarousel: "Nieuwsberichtgeving",
-      prevPosts: "Vorige berichten", nextPosts: "Volgende berichten", postsCarousel: "Berichten op X",
-      moreNews: "Meer nieuws", searchNews: "Nieuws zoeken", noNews: "Er is geen nieuwsberichtgeving gevonden.",
-      seeMoreX: "Meer op X", browseX: "Berichten op X bekijken", viewOnX: "Bekijken op X", viewPost: "Bericht bekijken",
-      loading: "De lijst van vandaag wordt geladen…", notPublished: "De lijst van vandaag is nog niet gepubliceerd. Kom later nog eens terug.",
-      noSummary: "Voor dit artikel is vandaag geen samenvatting beschikbaar.", lastUpdated: "Laatst bijgewerkt: {time}",
-      footerSource1: "Ranglijsten, beschrijvingen en afbeeldingen afkomstig van de",
-      footerSource2: ". Samenvattingen en links worden door Claude via zoekopdrachten op het web verzameld en kunnen fouten bevatten – controleer de bronnen.",
-      newHeading: "Nieuw vandaag", noNew: "Vandaag geen nieuwe artikelen."
     }
   };
   var uiLang = "en";
@@ -100,7 +49,6 @@
   var DEFAULT_LANG = "en";
   var LANG_KEY = "whatshappening.lang";
   function dataUrl(lang) { return "data/" + lang + "/latest.json"; }
-  var X_WIDGETS = "https://platform.twitter.com/widgets.js";
   var TIME_ZONE = "America/Los_Angeles"; // Pacific time, for every date shown
   var MAX_TILES = 4;
 
@@ -144,12 +92,6 @@
     return a;
   }
 
-  function isDark() {
-    var t = document.documentElement.getAttribute("data-theme");
-    if (t) return t === "dark";
-    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-  }
-
   /* ---------- News ---------- */
 
   function renderNews(section, items, article) {
@@ -176,40 +118,7 @@
     if (valid.length) setupCarousel(section);
   }
 
-  /* ---------- Discourse carousel ---------- */
-
-  function postInfo(item) {
-    var u = safeUrl(item.url);
-    if (!u) return null;
-    var host = u.hostname.replace(/^(www|old|new)\./, "");
-    var path = u.pathname.split("/").filter(Boolean);
-    if (/^(x|twitter)\.com$/.test(host) && path[1] === "status") {
-      // X's embed script expects twitter.com status URLs.
-      return { kind: "x", url: "https://twitter.com/" + path[0] + "/status/" + path[2], who: "@" + path[0], href: u.href };
-    }
-    return null;
-  }
-
-  function postSlide(item, info) {
-    var slide = el("div", "slide");
-    var bq = el("blockquote", "post " + info.kind);
-    var who = el("div", "who");
-    who.append(el("span", "badge", "X"));
-    who.append(el("strong", null, info.who));
-    bq.append(who);
-    bq.append(el("p", null, item.title || t("viewPost")));
-
-    bq.classList.add("twitter-tweet");
-    bq.setAttribute("data-dnt", "true");
-    bq.setAttribute("data-conversation", "none");
-    bq.setAttribute("data-width", "340");
-    bq.setAttribute("data-lang", uiLang); // X's own embed text in the same language
-    if (isDark()) bq.setAttribute("data-theme", "dark");
-    // widgets.js reads the last link in the blockquote as the post URL.
-    bq.append(link(info.url, t("viewOnX") + " →", "open"));
-    slide.append(bq);
-    return slide;
-  }
+  /* ---------- Carousel ---------- */
 
   function setupCarousel(section) {
     var scroller = $(".carousel", section);
@@ -235,58 +144,10 @@
       if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
       if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
     });
-    // Embeds change size as they load; keep the buttons in sync.
+    // Keep the buttons in sync as tiles change size (fonts, images).
     if ("ResizeObserver" in window) new ResizeObserver(update).observe($(".track", scroller));
     window.addEventListener("resize", update);
     update();
-  }
-
-  function renderDiscourse(section, items, article) {
-    var track = $(".track", section);
-    var posts = (items || []).map(function (i) { return [i, postInfo(i)]; })
-      .filter(function (p) { return p[1]; }).slice(0, MAX_TILES);
-
-    posts.forEach(function (p) { track.append(postSlide(p[0], p[1])); });
-
-    var s = article.search_links || {};
-    var browse = $(".browse", section);
-    if (!posts.length) {
-      $(".carousel", section).hidden = true;
-      $(".carousel-nav", section).hidden = true;
-    }
-    if (s.x) browse.append(link(s.x, (posts.length ? t("seeMoreX") : t("browseX")) + " →"));
-    if (posts.length) setupCarousel(section);
-    return posts.length;
-  }
-
-  /* ---------- Embed scripts (loaded once, when posts near the viewport) ---------- */
-
-  var embedsLoaded = false;
-  function loadEmbedScripts() {
-    if (embedsLoaded) return;
-    embedsLoaded = true;
-    var sc = document.createElement("script");
-    sc.src = X_WIDGETS;
-    sc.async = true;
-    sc.charset = "utf-8";
-    document.body.append(sc);
-  }
-
-  function watchForEmbeds(sections) {
-    if (!sections.length) return;
-    if (embedsLoaded) {
-      // Script already on the page (e.g. after a language switch): embed the new posts.
-      if (window.twttr && window.twttr.widgets) window.twttr.widgets.load($("#articles"));
-      return;
-    }
-    if (!("IntersectionObserver" in window)) { loadEmbedScripts(); return; }
-    var io = new IntersectionObserver(function (entries) {
-      if (entries.some(function (e) { return e.isIntersecting; })) {
-        loadEmbedScripts();
-        io.disconnect();
-      }
-    }, { rootMargin: "600px 0px" });
-    sections.forEach(function (s) { io.observe(s); });
   }
 
   /* ---------- Article ---------- */
@@ -523,19 +384,15 @@
         }
 
         var tpl = $("#article-tpl");
-        var withPosts = [];
         data.articles.forEach(function (a, i) {
           var node = renderArticle(tpl, a, i + 1, lang);
           list.append(node);
           // Carousel setup measures layout, so render it once the card is in the DOM.
           renderNews($(".news-block", node), a.news, a);
-          var section = $(".discourse-block", node);
-          if (renderDiscourse(section, a.discourse, a)) withPosts.push(section);
         });
         list.hidden = false;
         status.hidden = true;
         renderNew(data, lang, token);
-        watchForEmbeds(withPosts);
       })
       .catch(function () {
         if (token !== loadToken) return;
