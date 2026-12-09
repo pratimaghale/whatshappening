@@ -2,7 +2,7 @@
   "lang": "fr",
   "date": "2026-12-09",
   "views_date": "2026-12-08",
-  "generated_at": "2026-12-09T04:08:34-08:00",
+  "generated_at": "2026-12-09T13:07:59-08:00",
   "articles": [
     {
       "rank": 1,
@@ -216,6 +216,7 @@
         "width": 330,
         "height": 128
       },
+      "researched_on": "2026-12-09",
       "summary": "Love Actually est en tête des consultations surtout parce que TF1 le rediffuse en prime time le mardi 8 décembre 2026, à l'approche de Noël. La diffusion a attiré 1,71 million de téléspectateurs, soit 12,1 % de part d'audience. L'intérêt est aussi soutenu par un ciné-concert prévu à Paris le 18 décembre et par des anecdotes de tournage, dont une scène coupée au montage.",
       "news": [
         {
@@ -243,7 +244,6 @@
           "date": "2026-12-08"
         }
       ],
-      "researched_on": "2026-12-09",
       "search_links": {
         "news": "https://news.google.com/search?q=Love%20Actually&hl=fr"
       }
@@ -396,6 +396,7 @@
         "width": 330,
         "height": 220
       },
+      "researched_on": "2026-12-09",
       "summary": "Frank Miller, auteur de bandes dessinées américain et scénariste de cinéma, est mort le 6 décembre 2026 à New York, à l'âge de 69 ans, ce qui explique l'afflux de lecteurs sur sa page. Son frère Steve Miller a indiqué au Hollywood Reporter que la cause était une maladie cardiovasculaire liée à l'athérosclérose. Il est surtout connu pour Batman: The Dark Knight Returns, Sin City et 300, ainsi que pour les scénarios de RoboCop 2 et RoboCop 3.",
       "news": [
         {
@@ -423,7 +424,6 @@
           "date": "2026-12-08"
         }
       ],
-      "researched_on": "2026-12-09",
       "search_links": {
         "news": "https://news.google.com/search?q=Frank%20Miller&hl=fr"
       }
