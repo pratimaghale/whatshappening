@@ -1,16 +1,282 @@
 {
   "lang": "es",
-  "date": "2026-12-08",
-  "views_date": "2026-12-07",
-  "generated_at": "2026-12-08T13:07:51-08:00",
+  "date": "2026-12-09",
+  "views_date": "2026-12-08",
+  "generated_at": "2026-12-09T04:08:18-08:00",
   "articles": [
     {
       "rank": 1,
+      "title": "Begoña Vargas",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Begoña Vargas</span></span>",
+      "description": "actriz, bailarina y modelo española",
+      "extract": "Begoña Vargas López, conocida artísticamente como Begoña, es una actriz, modelo, cantante y bailarina española que se hizo conocida por interpretar a Roberta en La otra mirada (2018-2019). Más tarde obtuvo mayor reconocimiento por interpretar a Verónica de García en la ficción Alta mar (2019-2020) y a Cameron en Berlín, ambas de Netflix. Por su interpretación en la película Las leyes de la frontera (2021) recibió buenas críticas por parte de la prensa especializada.",
+      "views": 38741,
+      "url": "https://es.wikipedia.org/wiki/Bego%C3%B1a_Vargas",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Bego%C3%B1a_Vargas%2C_XIV_Premis_Gaud%C3%AD_%282022%29_%28cropped%29.jpg/330px-Bego%C3%B1a_Vargas%2C_XIV_Premis_Gaud%C3%AD_%282022%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 393
+      },
+      "summary": "Begoña Vargas aparece entre los artículos más leídos porque el 8 de diciembre de 2026 fue entrevistada en El Hormiguero para presentar Estelar, su primer álbum de estudio. Según la prensa, el disco llega a las plataformas digitales el 11 de diciembre, y al final de la entrevista la artista cantó el tema «Aire». El interés también se apoya en su trayectoria como actriz, con papeles en La otra mirada, Alta mar y Berlín.",
+      "news": [
+        {
+          "url": "https://cinemedios.com/noticias/begona-vargas-estelar-primer-album/",
+          "title": "Begoña Vargas presenta Estelar, su primer álbum, y canta «Aire» en El Hormiguero",
+          "source": "Cinemedios",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.tunota.com/entretenimiento/begona-vargas-padres-familia-pareja-de-quien-es-hija-y-que-se-sabe-de-su-vida-2026-12-08",
+          "title": "Begoña Vargas padres: familia, pareja, de quién es hija y qué se sabe de su vida",
+          "source": "Tu Nota",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://elfolio.es/begona-vargas-primer-disco-estelar/",
+          "title": "Begoña Vargas presenta su primer disco en El Hormiguero",
+          "source": "El Folio",
+          "date": ""
+        },
+        {
+          "url": "https://happyfm.es/musica/resumen-de-la-entrevista-de-begona-vargas-en-el-hormiguero-mostrar-tu-voz-es-un-acto-de-vulnerabilidad-enorme-258429/",
+          "title": "Resumen de la entrevista de Begoña Vargas en El Hormiguero: «Mostrar tu voz es un acto de vulnerabilidad enorme»",
+          "source": "Happy FM",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-09",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Bego%C3%B1a%20Vargas&hl=es"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Frank Miller",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Frank Miller</span></span>",
+      "description": "artista, escritor y guionista estadounidense",
+      "extract": "Frank Miller fue un guionista, dibujante de cómics y cineasta estadounidense. Fue conocido por The Dark Knight Returns, Born Again, Sin City, 300 y Rōnin. Casado hasta 2005 con la colorista de cómic e ilustradora Lynn Varley.",
+      "views": 27218,
+      "url": "https://es.wikipedia.org/wiki/Frank_Miller",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Frank_Miller_-_Lucca_Comics_%26_Games_2016.jpg/330px-Frank_Miller_-_Lucca_Comics_%26_Games_2016.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 413
+      },
+      "summary": "El interés por el artículo se debe al fallecimiento de Frank Miller, anunciado el 8 de diciembre de 2026, que es el mismo día en que se registraron las visitas. Según su representante, el dibujante murió el 6 de diciembre en Nueva York a los 69 años. Sus obras más conocidas, como Batman: El caballero de la noche regresa, Sin City y 300, llevaron a muchos lectores a consultar su biografía.",
+      "news": [
+        {
+          "url": "https://www.elheraldo.co/entretenimiento/2026/12/08/muere-el-genio-del-comic-frank-miller-creador-de-obras-de-batman-y-sin-city/",
+          "title": "Muere el genio del cómic Frank Miller, creador de obras de Batman y 'Sin City'",
+          "source": "El Heraldo",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.sensacine.com.mx/noticias/noticia-1000236111/",
+          "title": "Muere Frank Miller, legendario artista de cómic creador de 'Batman: El caballero de la noche regresa', a los 69 años",
+          "source": "SensaCine",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://abc7.com/story/frank-miller-comic-writer-landmark-batman-daredevil-stories-dies-69/20132230/",
+          "title": "Frank Miller, comic writer of landmark Batman and Daredevil stories, dies at 69",
+          "source": "ABC7 Los Angeles",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://variety.com/2026/film/news/frank-miller-dead-dies-comic-book-sin-city-300-1236968806/",
+          "title": "Frank Miller Dies at 69: Comic Book Icon Was Behind 'Dark Knight Returns,' 'Sin City,' '300' and More",
+          "source": "Variety",
+          "date": "2026-12-08"
+        }
+      ],
+      "researched_on": "2026-12-09",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Frank%20Miller&hl=es"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Inmaculada Concepción",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Inmaculada Concepción</span></span>",
+      "description": "dogma de la Iglesia católica",
+      "extract": "La Inmaculada Concepción de María, conocida también como la Purísima Concepción, es un dogma de la Iglesia católica proclamado en 1854 que sostiene que la Virgen María estuvo libre del pecado original desde el primer momento de su concepción por los méritos de su hijo Jesucristo, recogiendo de esta manera el sentir de dos mil años de tradición cristiana al respecto. Es uno de los cuatro dogmas marianos de la Iglesia católica. Debatido por teólogos medievales, no fue reconocido como dogma sino hasta 1854, por el papa Pío IX en la bula papal Ineffabilis Deus. Si bien el dogma mariano de la Inmaculada concepción afirma la libertad de María del pecado original, el concilio de Trento (1545-1563) ya había afirmado previamente que era libre de pecado.",
+      "views": 25993,
+      "url": "https://es.wikipedia.org/wiki/Inmaculada_Concepci%C3%B3n",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bartolom%C3%A9_Esteban_Perez_Murillo_021.jpg/330px-Bartolom%C3%A9_Esteban_Perez_Murillo_021.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 475
+      },
+      "summary": "El artículo figura entre los más leídos porque el 8 de diciembre de 2026 se celebra la solemnidad de la Inmaculada Concepción, festivo en toda España. El dogma, proclamado por el papa Pío IX en 1854 mediante la bula Ineffabilis Deus, sostiene que la Virgen María fue preservada del pecado original desde su concepción. La fecha también es feriado en otros países como Argentina y Chile, lo que explica el aumento de consultas en varios países hispanohablantes.",
+      "news": [
+        {
+          "url": "https://www.que.es/2026/12/08/inmaculada-concepcion-8-de-diciembre/",
+          "title": "Hoy es festivo en toda España por la Inmaculada Concepción, y este 8 de diciembre te explicamos qué celebra el dogma de 1854",
+          "source": "Que.es",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.catalunyapress.es/articulo/sociedad/2026-12-08/6123237-dia-8-diciembre-celebra-dia-inmaculada-concepcion",
+          "title": "Día 8 de diciembre: ¿Qué se celebra en el Día de la Inmaculada Concepción?",
+          "source": "Catalunya Press",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.losandes.com.ar/policiales/feriado-inamovible-que-el-8-diciembre-es-el-dia-la-inmaculada-concepcion-n6017083",
+          "title": "Feriado inamovible: por qué el 8 de diciembre es el Día de la Inmaculada Concepción",
+          "source": "Los Andes",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://elinsular.cl/2026/12/08/chile-celebra-la-inmaculada-concepcion-este-8-de-diciembre/",
+          "title": "Chile celebra la Inmaculada Concepción este 8 de diciembre",
+          "source": "El Insular",
+          "date": "2026-12-08"
+        }
+      ],
+      "researched_on": "2026-12-09",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Inmaculada%20Concepci%C3%B3n&hl=es"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Día de las velitas",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Día de las velitas</span></span>",
+      "description": "fiesta tradicional en Colombia",
+      "extract": "El día de las velitas, también denominada noche de velitas, es una de las festividades más tradicionales de Colombia.",
+      "views": 20448,
+      "url": "https://es.wikipedia.org/wiki/D%C3%ADa_de_las_velitas",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Imaculada_-_Murillo.jpg/330px-Imaculada_-_Murillo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 475
+      },
+      "researched_on": "2026-12-08",
+      "summary": "El interés se debe a que el Día de las Velitas se celebró el lunes 7 de diciembre de 2026, fecha en la que Colombia enciende velitas en la víspera de la Inmaculada Concepción. Medios colombianos publicaron en los días previos el ritual, la oración oficial y el orden de encendido por color, además de la agenda de actividades en Bogotá. La fecha no es festivo nacional y tampoco genera puente, por lo que la jornada es laboral ordinaria, un dato que también despertó consultas.",
+      "news": [
+        {
+          "url": "https://www.eltiempo.com/cultura/gente/dia-de-las-velitas-2026-conozca-el-ritual-la-oracion-oficial-el-orden-de-encendido-por-color-y-su-significado-3607384",
+          "title": "Día de las Velitas 2026: no es sólo prenderlas y ya; el ritual, la oración oficial, el orden de encendido por color y su significado",
+          "source": "El Tiempo",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-velitas-y-navidad-bogota-con-desfiles-y-musica-7-diciembre-2026",
+          "title": "Planes imperdibles para el 'Día de Velitas' en Bogotá este 7 de diciembre: desfiles, música y actividades gratis",
+          "source": "Bogotá.gov.co",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://www.noticiasrcn.com/economia/festivos-en-colombia-diciembre-de-2026-y-enero-de-2027-1087932",
+          "title": "Día de las Velitas no tendrá puente festivo en Colombia: así serán los descansos hasta Reyes",
+          "source": "Noticias RCN",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.lafm.com.co/sociedad/dia-velitas-2026-colombia-diciembre-festivo-se-trabaja-418939",
+          "title": "Día de las Velitas 2026: ¿Se trabaja el 7 de diciembre en Colombia?",
+          "source": "La FM",
+          "date": "2026-11-30"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=D%C3%ADa%20de%20las%20velitas&hl=es"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Juan Carlos Escotet",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juan Carlos Escotet</span></span>",
+      "description": "economista y banquero venezolano",
+      "extract": "Juan Carlos Escotet Rodríguez es un economista y banquero hispano-venezolano. Es fundador del banco Banesco y presidente de Banesco Internacional, que tiene presencia en Venezuela, España, Estados Unidos, Panamá, Puerto Rico, Brasil, República Dominicana, Colombia, Suiza, Alemania, Portugal, Reino Unido. Además, es director principal en Banesco Seguros Panamá, Banesco S.A. (Panamá), Banesco Banco Múltiple, S.A., Banesco USA y Banco Etcheverría (España), además de presidente de ABANCA. Igualmente, fue asesor del Advisory Council de Visa Internacional para América Latina y el Caribe.",
+      "views": 15955,
+      "url": "https://es.wikipedia.org/wiki/Juan_Carlos_Escotet",
+      "thumbnail": null,
+      "summary": "El artículo de Juan Carlos Escotet recibe más visitas porque el empresario anunció el 8 de diciembre de 2026 la compra, por parte de su familia, de la participación que ABANCA tenía en el Real Club Deportivo de A Coruña. La operación, valorada en 110 millones de euros, se formalizó durante el acto por el 120.º aniversario del club. Escotet también es presidente de ABANCA, lo que vincula la noticia con su perfil empresarial, y el artículo describe su papel al frente de Banesco.",
+      "news": [
+        {
+          "url": "https://www.noticiasdegipuzkoa.eus/futbol/2026/12/08/familia-escotec-compra-deportivo-coruna-abanca-11836872.html",
+          "title": "Escotet acuerda la compra del Deportivo de A Coruña a Abanca por 110 millones de euros",
+          "source": "Noticias de Gipuzkoa (EP)",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://efectococuyo.com/economia/banesco-renueva-imagen/",
+          "title": "Banesco renueva su imagen corporativa",
+          "source": "Efecto Cocuyo",
+          "date": "2026-10-07"
+        },
+        {
+          "url": "https://www.elespanol.com/quincemil/deporte/deportivo/20261208/escotet-compra-deportivo-abanca-convierte-propietario-junto-familia/1003744486924_0.html",
+          "title": "Escotet compra el Deportivo a Abanca y se convierte en su propietario junto a su familia",
+          "source": "El Español",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.galiciapress.es/articulo/empresas/2026-12-08/6124438-escotet-compra-abanca-99659-deportivo",
+          "title": "Escotet compra a Abanca el 99,659 % del Deportivo",
+          "source": "Galicia Press",
+          "date": "2026-12-08"
+        }
+      ],
+      "researched_on": "2026-12-09",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Juan%20Carlos%20Escotet&hl=es"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Fiesta de la Inmaculada Concepción",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fiesta de la Inmaculada Concepción</span></span>",
+      "description": "festividad cristiana del 8 de diciembre",
+      "extract": "La Fiesta de la Inmaculada Concepción, Solemnidad de la Inmaculada Concepción, también llamada Día de la Inmaculada Concepción, celebra la sin pecado y la Inmaculada Concepción de la Santísima Virgen María el 8 de diciembre, nueve meses antes de la fiesta de la Natividad de María, celebrada el 8 de septiembre. Es una de las fiestas marianas más importantes del calendario litúrgico de la Iglesia católica que se celebra en todo el mundo.",
+      "views": 15646,
+      "url": "https://es.wikipedia.org/wiki/Fiesta_de_la_Inmaculada_Concepci%C3%B3n",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Inmaculada_Concepci%C3%B3n_-_Mateo_Cerezo_-_Segovia.jpg/330px-Inmaculada_Concepci%C3%B3n_-_Mateo_Cerezo_-_Segovia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 459
+      },
+      "summary": "El artículo aparece entre los más leídos porque el 8 de diciembre de 2026 se celebra la Solemnidad de la Inmaculada Concepción, festivo nacional en España. El interés se concentra en la fecha, ya que la festividad se celebra en todo el mundo hispanohablante con misas, actos religiosos y, en varios países, días de descanso. Según la prensa, la fiesta conmemora el dogma de 1854 que proclamó que la Virgen María fue concebida sin pecado original.",
+      "news": [
+        {
+          "url": "https://www.eleconomista.es/actualidad/noticias/14034467/12/26/hoy-martes-8-de-diciembre-de-2026-es-festivo-en-todas-las-comunidades-autonomas-por-que.html",
+          "title": "Hoy, martes 8 de diciembre de 2026, es festivo en todas las comunidades autónomas: ¿Por qué?",
+          "source": "El Economista",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.que.es/2026/12/08/inmaculada-concepcion-8-de-diciembre/",
+          "title": "Hoy es festivo en toda España por la Inmaculada Concepción, y este 8 de diciembre te explicamos qué celebra el dogma de 1854",
+          "source": "Que.es",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.cadenanueve.com/2026/12/08/la-iglesia-catolica-celebra-el-dia-de-la-inmaculada-concepcion-de-maria/",
+          "title": "La Iglesia Católica celebra el Día de la Inmaculada Concepción de María",
+          "source": "Cadena Nueve",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://elinsular.cl/2026/12/08/chile-celebra-la-inmaculada-concepcion-este-8-de-diciembre/",
+          "title": "Chile celebra la Inmaculada Concepción este 8 de diciembre",
+          "source": "El Insular",
+          "date": "2026-12-08"
+        }
+      ],
+      "researched_on": "2026-12-09",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Fiesta%20de%20la%20Inmaculada%20Concepci%C3%B3n&hl=es"
+      }
+    },
+    {
+      "rank": 7,
       "title": "Sito Miñanco",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sito Miñanco</span></span>",
       "description": "contrabandista y narcotraficante de Galicia, España",
       "extract": "José Ramón Prado Bugallo, más conocido como Sito Miñanco es un contrabandista y narcotraficante español.",
-      "views": 22719,
+      "views": 15015,
       "url": "https://es.wikipedia.org/wiki/Sito_Mi%C3%B1anco",
       "thumbnail": null,
       "researched_on": "2026-12-08",
@@ -46,400 +312,138 @@
       }
     },
     {
-      "rank": 2,
-      "title": "Delia Casanova",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Delia Casanova</span></span>",
-      "description": "actriz mexicana",
-      "extract": "Delia Casanova fue una primera actriz mexicana, ganadora de un premio Ariel de Plata.",
-      "views": 18826,
-      "url": "https://es.wikipedia.org/wiki/Delia_Casanova",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Zdelia_casanova_%28cropped%29.jpg/330px-Zdelia_casanova_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 334
-      },
-      "researched_on": "2026-12-08",
-      "summary": "El aumento de visitas responde al fallecimiento de la actriz mexicana Delia Casanova, de 78 años, ocurrido el domingo 6 de diciembre de 2026 y dado a conocer al día siguiente. La Asociación de Críticos y Periodistas Teatrales confirmó la noticia, y varios medios de México recordaron su trayectoria. Casanova, nacida en Poza Rica, Veracruz, tuvo una carrera de más de cinco décadas en cine, teatro y televisión, y ganó un Premio Ariel en 1989.",
-      "news": [
-        {
-          "url": "https://www.jornada.com.mx/2026/12/08/espectaculos/a08n1esp",
-          "title": "Confirman deceso de la actriz Delia Casanova",
-          "source": "La Jornada",
-          "date": "2026-12-08"
-        },
-        {
-          "url": "https://www.radioformula.com.mx/espectaculos/muere-delia-casanova-a-los-78-anos-participo-en-telenovelas-como-cadenas-de-amargura-y-peliculas-del-cine-mexicano-20261207-0027.html",
-          "title": "Muere Delia Casanova a los 78 años; participó en telenovelas como 'Cadenas de amargura' y películas del cine mexicano",
-          "source": "Radio Fórmula",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://www.elimparcial.com/mexico/2026/12/07/muere-delia-casanova-actriz-de-cadenas-de-amargura-y-la-ley-de-herodes-a-los-78-anos-tras-mas-de-cinco-decadas-de-trayectoria-en-el-cine-el-teatro-y-la-television-mexicana/",
-          "title": "Muere Delia Casanova, actriz de 'Cadenas de amargura' y 'La ley de Herodes', a los 78 años tras más de cinco décadas de trayectoria en el cine, el teatro y la televisión mexicana",
-          "source": "El Imparcial",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://imagenzac.com.mx/gente/muere-delia-casanova-actriz-de-cine-teatro-y-television-con-mas-de-50-anos-de-trayectoria",
-          "title": "Muere Delia Casanova: así fue la trayectoria de la actriz de 'Cadenas de amargura' y 'La ley de Herodes'",
-          "source": "Imagen Zacatecas",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Delia%20Casanova&hl=es"
-      }
-    },
-    {
-      "rank": 3,
-      "title": "Ángel Correa",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ángel Correa</span></span>",
-      "description": "futbolista argentino",
-      "extract": "Ángel Martín Correa Martínez es un futbolista argentino que juega de mediocampista en el Club Atlético River Plate de la Primera División de Argentina.",
-      "views": 16439,
-      "url": "https://es.wikipedia.org/wiki/%C3%81ngel_Correa",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/%C3%81ngel_Correa.jpg/330px-%C3%81ngel_Correa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 464
-      },
-      "researched_on": "2026-12-08",
-      "summary": "Ángel Correa es noticia tras marcar cuatro goles en la victoria de River Plate por 5-1 ante Independiente el 6 de diciembre de 2026, en el partido de semifinal del Torneo Clausura 2026. Su actuación llevó a River a la final, que se disputará el 12 de diciembre contra Rosario Central. El aumento de visitas a su artículo coincide con ese partido y con la previa de la final, en la que él enfrentará al club de su ciudad natal, Rosario, del que es hincha.",
-      "news": [
-        {
-          "url": "https://www.mdzol.com/deportes/2026/12/8/la-fuerte-y-conmovedora-historia-de-vida-de-angel-correa-figura-del-river-que-va-por-el-clausura-2000748.html",
-          "title": "La fuerte y conmovedora historia de vida de Ángel Correa, figura del River que va por el Clausura",
-          "source": "MDZ",
-          "date": "2026-12-08"
-        },
-        {
-          "url": "https://elintransigente.com/2026/12/07/angel-correa-hizo-cuatro-goles-independiente-emociono-partido-perfecto/",
-          "title": "Ángel Correa hizo cuatro goles ante Independiente y se emocionó: \"Partido perfecto\"",
-          "source": "El Intransigente",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://lanacion.com.ar/deportes/futbol/river-plate/angel-correa-hizo-cuatro-goles-y-fue-la-figura-en-la-victoria-de-river-ante-independiente-por-el-nid06122026",
-          "title": "Ángel Correa hizo cuatro goles y fue la figura en la victoria de River ante Independiente por el torneo Clausura",
-          "source": "La Nación",
-          "date": "2026-12-06"
-        },
-        {
-          "url": "https://www.cadena3.com/noticia/deportes/angel-correa-brilla-con-cuatro-goles-y-lleva-a-river-a-la-final-del-clausura-2026_619900",
-          "title": "Ángel Correa brilla con cuatro goles y lleva a River a la final del Clausura 2026",
-          "source": "Cadena 3",
-          "date": "2026-12-06"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=%C3%81ngel%20Correa&hl=es"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "Axel Werner",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Axel Werner</span></span>",
-      "description": "futbolista argentino",
-      "extract": "Axel Wilfredo Werner es un futbolista argentino. Juega de arquero en el C. A. Rosario Central de la Primera División de Argentina.",
-      "views": 16124,
-      "url": "https://es.wikipedia.org/wiki/Axel_Werner",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Loko-AM2018_tren_%289%29.jpg/330px-Loko-AM2018_tren_%289%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 382
-      },
-      "researched_on": "2026-12-08",
-      "summary": "El interés por Axel Werner se debe a su papel protagónico en el avance de Rosario Central en el Torneo Clausura 2026, donde detuvo dos penales ante Barracas Central y fue clave en el 2-0 sobre Boca Juniors que llevó al club a la final ante River. Werner regresó a Rosario Central a préstamo en julio de 2026 tras su paso por Aldosivi y recuperó la titularidad en el arco. La final se disputará el sábado 12 de diciembre en La Plata.",
-      "news": [
-        {
-          "url": "https://lacapital.com.ar/ovacion/axel-werner-sostuvo-la-victoria-central-un-primer-tiempo-dominado-boca-n10296163.html",
-          "title": "Axel Werner sostuvo la victoria de Central en un primer tiempo dominado por Boca",
-          "source": "La Capital",
-          "date": "2026-12-06"
-        },
-        {
-          "url": "https://elintransigente.com/2026/12/07/werner-fue-figura-llevo-rosario-central-final-clausura-boca-lamento-pasado/",
-          "title": "Werner fue figura, llevó a Rosario Central a la final del Clausura y Boca se lamentó de su pasado",
-          "source": "El Intransigente",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://qpaso.ar/noticias/tycsports/boca-juniors/axel-werner-ex-boca-figura-rosario-central-finalista-torneo-clausura-id774408.html",
-          "title": "Axel Werner, el ex-Boca que fue la figura del Rosario Central finalista del Torneo Clausura",
-          "source": "qpasó",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://www.datadiario.com/deportes/axel-werner-volvio-al-arco-atajo-dos-penales-y-clasifico-a-rosario-central-a-semifinales-20261130920",
-          "title": "Axel Werner volvió al arco, atajó dos penales y clasificó a Rosario Central a semifinales",
-          "source": "Data Diario",
-          "date": "2026-11-30"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Axel%20Werner&hl=es"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "Día de las velitas",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Día de las velitas</span></span>",
-      "description": "fiesta tradicional en Colombia",
-      "extract": "El día de las velitas, también denominada noche de velitas, es una de las festividades más tradicionales de Colombia.",
-      "views": 14915,
-      "url": "https://es.wikipedia.org/wiki/D%C3%ADa_de_las_velitas",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/DiaDeLasVelitas.jpg/330px-DiaDeLasVelitas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 330
-      },
-      "researched_on": "2026-12-08",
-      "summary": "El interés se debe a que el Día de las Velitas se celebró el lunes 7 de diciembre de 2026, fecha en la que Colombia enciende velitas en la víspera de la Inmaculada Concepción. Medios colombianos publicaron en los días previos el ritual, la oración oficial y el orden de encendido por color, además de la agenda de actividades en Bogotá. La fecha no es festivo nacional y tampoco genera puente, por lo que la jornada es laboral ordinaria, un dato que también despertó consultas.",
-      "news": [
-        {
-          "url": "https://www.eltiempo.com/cultura/gente/dia-de-las-velitas-2026-conozca-el-ritual-la-oracion-oficial-el-orden-de-encendido-por-color-y-su-significado-3607384",
-          "title": "Día de las Velitas 2026: no es sólo prenderlas y ya; el ritual, la oración oficial, el orden de encendido por color y su significado",
-          "source": "El Tiempo",
-          "date": "2026-12-05"
-        },
-        {
-          "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-velitas-y-navidad-bogota-con-desfiles-y-musica-7-diciembre-2026",
-          "title": "Planes imperdibles para el 'Día de Velitas' en Bogotá este 7 de diciembre: desfiles, música y actividades gratis",
-          "source": "Bogotá.gov.co",
-          "date": "2026-12-05"
-        },
-        {
-          "url": "https://www.noticiasrcn.com/economia/festivos-en-colombia-diciembre-de-2026-y-enero-de-2027-1087932",
-          "title": "Día de las Velitas no tendrá puente festivo en Colombia: así serán los descansos hasta Reyes",
-          "source": "Noticias RCN",
-          "date": "2026-12-02"
-        },
-        {
-          "url": "https://www.lafm.com.co/sociedad/dia-velitas-2026-colombia-diciembre-festivo-se-trabaja-418939",
-          "title": "Día de las Velitas 2026: ¿Se trabaja el 7 de diciembre en Colombia?",
-          "source": "La FM",
-          "date": "2026-11-30"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=D%C3%ADa%20de%20las%20velitas&hl=es"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Copa Mundial de Fútbol Sub-17 de 2026",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol Sub-17 de 2026</span></span>",
-      "description": "XXI edición de la Copa Mundial de Fútbol Sub-17 de la FIFA",
-      "extract": "La Copa Mundial Sub-17 de la FIFA Catar 2026 es la vigésimo primera edición de la Copa Mundial de Fútbol Sub-17 organizada por la FIFA y se lleva a cabo del 19 de noviembre al 13 de diciembre de 2026 en Catar. En el campeonato participarán jugadores de la categoría sub-17; en este caso, nacidos desde el 1 de enero de 2009.",
-      "views": 13242,
-      "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_Sub-17_de_2026",
-      "thumbnail": null,
-      "researched_on": "2026-12-04",
-      "summary": "La Copa Mundial Sub-17 de Catar 2026 está en su fase final, y el cruce de cuartos de final entre España y Argentina, previsto para el lunes 7 de diciembre, atrae la atención de los lectores. Antes de los octavos, España había goleado 15-0 a Fiyi con cinco tantos de Rafa Cruz, y el 3 de diciembre venció 1-0 a Irlanda con un gol de Ebrima Tunkara. Argentina remontó 4-2 a Croacia en octavos, con un triplete de Facundo Salinas.",
-      "news": [
-        {
-          "url": "https://www.eluniverso.com/deportes/futbol/argentina-italia-brasil-y-espana-clasifican-a-los-cuartos-de-final-del-mundial-sub-17-de-catar-2026-nota/",
-          "title": "Argentina, Italia, Brasil y España clasifican a los cuartos de final del Mundial Sub-17 de Catar 2026",
-          "source": "El Universo",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/articles/espana-argentina-mundial-sub-17",
-          "title": "Argentina y España avanzan y se cruzan en cuartos de final",
-          "source": "FIFA.com",
-          "date": ""
-        },
-        {
-          "url": "https://mdzol.com/deportes/2026/12/3/espana-el-rival-de-argentina-en-el-mundial-sub-17-como-llega-y-quienes-son-sus-tres-maximas-figuras-1999823.html",
-          "title": "España, el rival de Argentina en el Mundial Sub 17: cómo llega y quiénes son sus tres máximas figuras",
-          "source": "MDZ Online",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://www.que.es/2026/11/23/espana-sub17-15-0-fiyi/",
-          "title": "España Sub-17 le gana 15-0 a Fiyi: la goleada histórica con cinco goles de Rafa Cruz que incendia el Mundial",
-          "source": "Que.es",
-          "date": "2026-11-23"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Copa%20Mundial%20de%20F%C3%BAtbol%20Sub-17%20de%202026&hl=es"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Pablo Hernández de Cos",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pablo Hernández de Cos</span></span>",
-      "description": "economista español",
-      "extract": "Pablo Hernández de Cos es un economista español, actual director general del Banco de Pagos Internacionales. Anteriormente ocupó el cargo de gobernador del Banco de España entre 2018 y 2024. Ha presidido entre 2019 y 2024 el Comité de Supervisión bancaria de Basilea.Es profesor del IESE Business School.",
-      "views": 13048,
-      "url": "https://es.wikipedia.org/wiki/Pablo_Hern%C3%A1ndez_de_Cos",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Pablo_Hernandez_de_Cos_-_official_portrait_2025.jpg/330px-Pablo_Hernandez_de_Cos_-_official_portrait_2025.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 462
-      },
-      "researched_on": "2026-12-08",
-      "summary": "Pablo Hernández de Cos concentra la atención porque el 7 de diciembre de 2026 la comisión de Asuntos Económicos y Monetarios del Parlamento Europeo respaldó su candidatura a presidir el Banco Central Europeo. Su comparecencia fue el primer trámite institucional antes del nombramiento, y la votación en comisión fue de 41 a favor, uno en contra y cuatro abstenciones. Aún faltan el dictamen del propio BCE y la ratificación del pleno de Estrasburgo, previsiblemente en la semana del 14 de diciembre, mientras que su toma de posesión está prevista para el 8 de febrero, tras la salida anticipada de Christine Lagarde.",
-      "news": [
-        {
-          "url": "https://mundiario.com/economia/hernandez-cos-paso-bce-eurocamara-da-placet-exige-hachazo-inflacion/20261208053153457251.html",
-          "title": "Hernández de Cos, a un paso del BCE: la Eurocámara le da el plácet y exige un hachazo a la inflación",
-          "source": "Mundiario",
-          "date": "2026-12-08"
-        },
-        {
-          "url": "https://www.moncloa.com/2026/12/08/hernandez-de-cos-presidente-bce-3-3483256",
-          "title": "Hernández de Cos BCE: la Eurocámara avala su mandato de contundencia contra la inflación",
-          "source": "Moncloa",
-          "date": "2026-12-08"
-        },
-        {
-          "url": "https://www.laregion.es/economia/cos-examen-promete-actuar-decision_1_20261207-4523488.html",
-          "title": "De Cos, a examen, promete actuar con decisión desde el BCE para defender la estabilidad de precios",
-          "source": "La Región",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://infobae.com/america/agencias/2026/12/07/la-eurocamara-avala-a-hernandez-de-cos-para-presidir-el-bce",
-          "title": "La Eurocámara avala a Hernández de Cos para presidir el BCE",
-          "source": "Infobae",
-          "date": "2026-12-07"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Pablo%20Hern%C3%A1ndez%20de%20Cos&hl=es"
-      }
-    },
-    {
       "rank": 8,
-      "title": "Gadi Eisenkot",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gadi Eisenkot</span></span>",
-      "description": "oficial militar y político israelí",
-      "extract": "Gadi Eisenkot es un exmilitar y político israelí que ejerció como jefe del Estado Mayor de las Fuerzas de Defensa de Israel (FDI) de 2015 a 2019. Fue también ministro sin cartera en el tercer gobierno de Benjamín Netanyahu de 2023 a 2024. Actualmente es candidato a primer ministro en las elecciones de 2026, por el partido Yashar!, fundado por él mismo.",
-      "views": 10957,
-      "url": "https://es.wikipedia.org/wiki/Gadi_Eisenkot",
+      "title": "Enzo Maresca",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Enzo Maresca</span></span>",
+      "description": "futbolista y entrenador italiano",
+      "extract": "Enzo Maresca es un exfutbolista y entrenador de fútbol italiano que actualmente dirige al Manchester City F. C. de la Premier League de Inglaterra.",
+      "views": 14678,
+      "url": "https://es.wikipedia.org/wiki/Enzo_Maresca",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/330px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Maresca_Championship_trophy_Leicester_%28cropped%29.jpg/330px-Maresca_Championship_trophy_Leicester_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 440
+        "height": 532
       },
-      "researched_on": "2026-12-08",
-      "summary": "Gadi Eisenkot acapara la atención porque el 6 de diciembre de 2026 comunicó al presidente Isaac Herzog que reunía apoyos suficientes en el Parlamento para formar gobierno y desbancar a Benjamín Netanyahu. Su partido, Yashar, quedó segundo en las elecciones del 27 de octubre con 21 escaños, y el anuncio llegó poco antes del plazo límite para presentar una coalición. Eisenkot propone un «gobierno de emergencia» y acusa a Netanyahu de querer provocar una nueva guerra con Irán para conservar el poder, mientras se prepara una moción de confianza en la Kneset.",
+      "summary": "Enzo Maresca está en el centro de la atención porque su Manchester City jugó el 8 de diciembre de 2026 contra el FC Barcelona en la Liga de Campeones, en pleno proceso de sanción de la Premier League al club por irregularidades financieras. Antes del partido, el técnico defendió públicamente a los directivos del club tras la publicación del fallo, en el que se declaró culpable a la entidad de más de cien infracciones. La derrota 2-1 en el Camp Nou y las dudas sobre su futuro en el club, en caso de sanciones, han generado un aumento de consultas sobre su perfil.",
       "news": [
         {
-          "url": "https://eleconomista.com.ar/internacional/quien-gadi-eisenkot-exjefe-militar-esta-punto-destronar-netanyahu-israel-n100255",
-          "title": "Quién es Gadi Eisenkot, el exjefe militar que está a punto de destronar a Netanyahu en Israel",
-          "source": "El Economista",
+          "url": "https://www.primicias.ec/deportes/futbol/enzo-maresca-manchester-city-fc-barcelona-champions-league-138816/",
+          "title": "FC Barcelona vs Manchester City: Enzo Maresca cuenta las claves del partido de Champions League",
+          "source": "Primicias",
           "date": "2026-12-07"
         },
         {
-          "url": "https://www.semana.com/mundo/articulo/gadi-eisenkot-anuncio-que-formara-en-israel-un-gobierno-de-emergencia-asi-se-lo-hizo-saber-al-presidente/202610/",
-          "title": "Gadi Eisenkot anunció que formará en Israel un “gobierno de emergencia”: Así se lo hizo saber al presidente",
-          "source": "Semana",
-          "date": "2026-12-06"
+          "url": "https://www.jornada.com.mx/noticia/2026/12/07/deportes/maresca-defiende-al-city-pese-a-sancion-nada-ha-cambiado",
+          "title": "Maresca defiende al City pese a sanción: “nada ha cambiado”",
+          "source": "La Jornada",
+          "date": "2026-12-07"
         },
         {
-          "url": "https://www.infobae.com/america/mundo/2026/12/06/gadi-eisenkot-anuncio-que-logro-formar-un-nuevo-gobierno-en-israel/",
-          "title": "Gadi Eisenkot anunció que logró formar un nuevo gobierno en Israel",
-          "source": "Infobae",
-          "date": "2026-12-06"
+          "url": "https://es-us.noticias.yahoo.com/deportes/maresca-expresa-confianza-direcci%C3%B3n-city-145446153.html",
+          "title": "Maresca expresa su confianza en la dirección del City",
+          "source": "Yahoo Noticias",
+          "date": "2026-12-07"
         },
         {
-          "url": "https://www.swissinfo.ch/spa/gadi-eisenkot,-el-exjefe-del-ej%C3%A9rcito-que-busca-gobernar-un-israel-sin-netanyahu/92497379",
-          "title": "Gadi Eisenkot, el exjefe del ejército que busca gobernar un Israel sin Netanyahu",
-          "source": "swissinfo",
-          "date": ""
+          "url": "https://www.liderendeportes.com/futbol/futbol-europeo/enzo-maresca-respalda-a-la-directiva-del-manchester-city/",
+          "title": "Enzo Maresca respalda a la directiva del Manchester City",
+          "source": "Líder en deportes",
+          "date": "2026-12-07"
         }
       ],
+      "researched_on": "2026-12-09",
       "search_links": {
-        "news": "https://news.google.com/search?q=Gadi%20Eisenkot&hl=es"
+        "news": "https://news.google.com/search?q=Enzo%20Maresca&hl=es"
       }
     },
     {
       "rank": 9,
-      "title": "Fernando Grande-Marlaska",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fernando Grande-Marlaska</span></span>",
-      "description": "juez y político español",
-      "extract": "Fernando Grande-Marlaska Gómez es un magistrado y político español, actual ministro del Interior del Gobierno de España desde 2018. Político independiente vinculado al PSOE, también ha sido diputado a Cortes entre 2019 y 2020, y brevemente entre agosto y diciembre de 2023, representando a Cádiz.",
-      "views": 10406,
-      "url": "https://es.wikipedia.org/wiki/Fernando_Grande-Marlaska",
+      "title": "Pep Guardiola",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pep Guardiola</span></span>",
+      "description": "futbolista y entrenador español",
+      "extract": "Josep Guardiola i Sala, conocido deportivamente como Pep Guardiola, es un exfutbolista y entrenador español. Es considerado ampliamente como uno de los mejores entrenadores en la historia del fútbol. Como futbolista, jugaba de centrocampista, desarrollando la mayor parte de su carrera profesional en el F. C. Barcelona y en la selección de España, siendo a su vez considerado uno de los mejores centrocampistas de la década de los 90.",
+      "views": 12933,
+      "url": "https://es.wikipedia.org/wiki/Pep_Guardiola",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Fernando_Grande-Marlaska_2023_%28cropped%29.jpg/330px-Fernando_Grande-Marlaska_2023_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Josep_Guardiola_2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2797_%28cropped%29.jpg/330px-Josep_Guardiola_2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2797_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 494
+        "height": 427
       },
-      "researched_on": "2026-12-08",
-      "summary": "El interés parece estar ligado al anuncio de que Fernando Grande-Marlaska, ministro del Interior en funciones, dejará su escaño y volverá a la carrera judicial. Según fuentes del Ministerio del Interior, permanecerá dos años adscrito al Tribunal Supremo y después retomará su plaza en la Audiencia Nacional. La información indica que había encabezado la lista del PSOE por Madrid en la cita electoral como número cinco, y que su sucesor en Interior dependerá de la formación del nuevo Gobierno. Solo se ha localizado una cobertura de esta noticia, fechada el 8 de diciembre, un día después de la fecha de visitas, por lo que la relación temporal debe tomarse con cautela.",
+      "summary": "Pep Guardiola genera interés porque, tras dejar el Manchester City en mayo de 2026, atraviesa una pausa sin equipo y el debate sobre su futuro sigue vigente. Coincidió además con el partido de Liga de Campeones entre el Barcelona y el Manchester City del 8 de diciembre, un club que él dirigió y en el que tuvo gran protagonismo. Según la prensa, no tiene previsto dirigir durante la temporada 2026-27 y su siguiente paso sería una selección nacional.",
       "news": [
         {
-          "url": "https://noticiasciudadanas.com/marlaska-renuncia-al-escano-y-regresara-a-la-carrera-judicial/",
-          "title": "Marlaska renuncia al escaño y regresará a la carrera judicial",
-          "source": "Noticias Ciudadanas",
+          "url": "https://www.reporteindigo.com/deportes/pep-guardiola-equipo-actual-que-equipo-dirige-pep-guardiola-20261208-0099.html",
+          "title": "¿Pep Guardiola tiene equipo actualmente? esto hace tras dejar al Manchester City",
+          "source": "Reporte Índigo",
           "date": "2026-12-08"
         },
         {
-          "url": "https://www.moncloa.com/2026/12/07/marlaska-tribunal-supremo-acta-diputado-3482581",
-          "title": "Marlaska Tribunal Supremo: renuncia al acta del PSOE y se adscribe dos años antes de volver a la Audiencia Nacional",
-          "source": "Moncloa",
-          "date": "2026-12-07"
+          "url": "https://bolavip.com/en/soccer/why-did-pep-guardiola-leave-man-city-and-is-not-coaching-at-any-club-this-season",
+          "title": "Why did Pep Guardiola leave Man City and is not coaching at any club this season?",
+          "source": "Bolavip",
+          "date": "2026-12-08"
         },
         {
-          "url": "https://www.vozpopuli.com/espana/marlaska-renuncia-a-su-escano-en-el-congreso-y-se-incorpora-al-tribunal-supremo.html",
-          "title": "Marlaska no será diputado e irá al Tribunal Supremo en labores administrativas de apoyo a los magistrados",
-          "source": "Vozpópuli",
-          "date": "2026-12-07"
+          "url": "https://thesportscast.net/2026/12/08/why-did-pep-guardiola-leave-manchester-city/",
+          "title": "Why Did Pep Guardiola Leave Manchester City? Why He Is Not Coaching in the 2026–27 Season",
+          "source": "The Sportscast",
+          "date": "2026-12-08"
         },
         {
-          "url": "https://www.que.es/2026/12/07/marlaska-tribunal-supremo-acta-diputado/",
-          "title": "Marlaska renuncia a su acta de diputado y vuelve al Tribunal Supremo tras dejar el Gobierno",
-          "source": "Que.es",
-          "date": "2026-12-07"
+          "url": "https://www.infobae.com/deportes/2026/12/01/la-nueva-vida-de-guardiola-tras-tomarse-una-pausa-del-futbol-mansion-en-abu-dhabi-el-deporte-que-lo-obsesiona-y-donde-volveria-a-dirigir/",
+          "title": "La nueva vida de Guardiola tras tomarse una pausa del fútbol: mansión en Abu Dhabi, el deporte que lo “obsesiona” y dónde volvería a dirigir",
+          "source": "Infobae",
+          "date": "2026-12-01"
         }
       ],
+      "researched_on": "2026-12-09",
       "search_links": {
-        "news": "https://news.google.com/search?q=Fernando%20Grande-Marlaska&hl=es"
+        "news": "https://news.google.com/search?q=Pep%20Guardiola&hl=es"
       }
     },
     {
       "rank": 10,
-      "title": "Marlyne Barrett",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Marlyne Barrett</span></span>",
-      "description": "actriz estadounidense (1978–2026)",
-      "extract": "Marlyne Nayokah Barrett fue una actriz estadounidense. Conocida por su interpretación recurrente de Nerese Campbell en el drama criminal The Wire. En 2007 obtuvo el papel recurrente de Felicia Marquand en la serie de televisión, Damages. Desde 2015 hasta 2025, interpretó a la enfermera en jefe Maggie Lockwood en la serien Chicago Med.",
-      "views": 10208,
-      "url": "https://es.wikipedia.org/wiki/Marlyne_Barrett",
-      "thumbnail": null,
-      "researched_on": "2026-12-08",
-      "summary": "La actriz estadounidense Marlyne Barrett murió el 5 de diciembre de 2026 a los 48 años, y la noticia de su fallecimiento explica el aumento de lectores de su artículo. Era conocida por encarnar a la enfermera Maggie Lockwood durante diez temporadas de Chicago Med, y también por sus papeles en The Wire y Damages. Su representante habló de una breve enfermedad, sin que se haya precisado la causa, y la cadena NBC junto con Universal Television lamentaron su pérdida en un comunicado. En 2022 había revelado un diagnóstico de cáncer de útero y de ovario, y más adelante anunció que la enfermedad estaba en remisión.",
+      "title": "Milagro de Empel",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Milagro de Empel</span></span>",
+      "description": "batalla durante la guerra de los Ochenta Años",
+      "extract": "La batalla de Empel, conocida en España por ser la batalla que dio lugar al Milagro de Empel, ocurrió entre los días 2 y 8 de diciembre de 1585 como parte de la guerra de los Ochenta Años. Los tercios de Francisco Arias de Bobadilla, de Cristóbal de Mondragón y de Agustín Íñiguez de Zárate, comandados por el maestre de campo Francisco Arias de Bobadilla, se enfrentaron en condiciones muy adversas a una flota de entre cien y doscientos barcosde los rebeldes neerlandeses que los asediaban, bajo mando del almirante Felipe de Hohenlohe-Neuenstein. Los tercios asediados fueron auxiliados por el Conde de Mansfeld y el Tercio de Juan del Águila.",
+      "views": 12326,
+      "url": "https://es.wikipedia.org/wiki/Milagro_de_Empel",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/El_milagro_de_Empel.jpg/330px-El_milagro_de_Empel.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 242
+      },
+      "summary": "El artículo se consulta mucho porque el 8 de diciembre de 2026 se celebra el Día de la Inmaculada Concepción, fiesta nacional en España, que la tradición vincula con el Milagro de Empel de 1585. La prensa de esa fecha recuerda que los soldados de los Tercios hallaron una tabla con la imagen de la Virgen y que, tras aquella victoria, la Inmaculada fue tomada como patrona de la infantería. Varias piezas periodísticas también repasan la bula de 1760 que la declaró patrona de España, lo que renueva el interés por el episodio.",
       "news": [
         {
-          "url": "https://www.elfinanciero.com.mx/espectaculos/2026/12/06/muere-marlyne-barrett-actriz-que-interpreto-a-maggie-en-chicago-med-a-los-48-anos/",
-          "title": "Muere Marlyne Barrett, actriz que interpretó a Maggie en 'Chicago Med', a los 48 años",
-          "source": "El Financiero",
-          "date": "2026-12-06"
+          "url": "https://www.laregion.es/opinion/inmaculada-concepcion_1_20261208-4523831.html",
+          "title": "Inmaculada Concepción",
+          "source": "La Región",
+          "date": "2026-12-08"
         },
         {
-          "url": "https://www.telecinco.es/famosos/20261206/muere-marlyne-barrett-actriz-chicago-wire-48-anos_18_020907661.html",
-          "title": "Muere Marlyne Barrett, la actriz conocida por 'Chicago Med' y 'The Wire', a los 48 años",
-          "source": "Telecinco",
-          "date": "2026-12-06"
+          "url": "https://www.lanocion.es/espanya/20261208/el-milagro-de-empel-y-la-bula-de-1760-explican-el-zb1c8.html",
+          "title": "El Milagro de Empel y la bula de 1760 explican el festivo del 8 de diciembre",
+          "source": "La Nación",
+          "date": "2026-12-08"
         },
         {
-          "url": "https://www.hola.com/actualidad/20261206939297/muere-48-anyos-actriz-marlyne-barrett-maggie-chicago-med/",
-          "title": "Muere a los 48 años la actriz Marlyne Barrett, madre de dos gemelos pequeños y que dio vida a la inolvidable enfermera Maggie de 'Chicago Med'",
-          "source": "Hola",
-          "date": "2026-12-06"
+          "url": "https://www.navarrainformacion.es/2026/12/08/por-que-en-espana-es-fiesta-el-dia-de-la-inmaculada/",
+          "title": "¿Por qué en España es fiesta el día de la Inmaculada?",
+          "source": "Navarra Información",
+          "date": "2026-12-08"
         },
         {
-          "url": "https://www.libertaddigital.com/cultura/cine/2026-12-06/muere-a-los-48-anos-marlyne-barrett-actriz-de-the-wire-y-chicago-med-7502584/",
-          "title": "Muere a los 48 años Marlyne Barrett, actriz de 'The Wire' y 'Chicago Med'",
-          "source": "Libertad Digital",
-          "date": "2026-12-06"
+          "url": "https://www.diarioepoca.com/1397162-dia-de-la-inmaculada-concepcion-de-la-virgen-por-que-se-celebra-el-8-de-diciembre",
+          "title": "Día de la Inmaculada Concepción de la Virgen: ¿por qué se celebra el 8 de diciembre?",
+          "source": "Diario Época",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-09",
       "search_links": {
-        "news": "https://news.google.com/search?q=Marlyne%20Barrett&hl=es"
+        "news": "https://news.google.com/search?q=Milagro%20de%20Empel&hl=es"
       }
     }
   ]

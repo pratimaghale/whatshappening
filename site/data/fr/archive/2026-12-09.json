@@ -1,0 +1,432 @@
+{
+  "lang": "fr",
+  "date": "2026-12-09",
+  "views_date": "2026-12-08",
+  "generated_at": "2026-12-09T04:08:34-08:00",
+  "articles": [
+    {
+      "rank": 1,
+      "title": "David Lisnard",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">David Lisnard</span></span>",
+      "description": "homme politique français",
+      "extract": "David Lisnard, né le 2 février 1969 à Limoges (Haute-Vienne), est un homme politique français.",
+      "views": 72725,
+      "url": "https://fr.wikipedia.org/wiki/David_Lisnard",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/330px-David_Lisnard_en_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "researched_on": "2026-11-29",
+      "summary": "David Lisnard, maire de Cannes, est très lu parce qu'il est candidat à l'élection présidentielle de 2027 et que sa popularité a fortement progressé dans les sondages et sur les réseaux sociaux à la fin novembre 2026. Il a été réélu à la présidence de l'Association des maires de France le 25 novembre avec environ 72 % des voix, ce qui a provoqué des débats politiques. Son mouvement Nouvelle Énergie a aussi organisé le « LisnaRun », une course à pied à Paris le 29 novembre, qui a mobilisé plusieurs centaines de sympathisants.",
+      "news": [
+        {
+          "url": "https://www.cnews.fr/france/2026-11-28/lisnarun-pres-de-500-soutiens-de-david-lisnard-trottent-sur-les-quais-de-seine",
+          "title": "«LisnaRun» : près de 500 soutiens de David Lisnard ont couru ce dimanche à Paris pour soutenir le candidat",
+          "source": "CNEWS",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://entrevue.fr/person/david-lisnard/",
+          "title": "David Lisnard largement réélu à la tête de l'AMF avec 72 % des voix",
+          "source": "Entrevue",
+          "date": "2026-11-25"
+        },
+        {
+          "url": "https://www.rts.ch/info/monde/2026/article/presidentielle-francaise-la-percee-surprise-de-david-lisnard-a-11-29429083.html",
+          "title": "Présidentielle française: la percée surprise de David Lisnard à 11%",
+          "source": "RTS",
+          "date": ""
+        },
+        {
+          "url": "https://www.lessentiel.lu/fr/story/presidentielle-francaise-david-lisnard-le-candidat-inattendu-qui-grimpe-dans-les-sondages-103674423",
+          "title": "David Lisnard grimpe à 11% dans les sondages de la présidentielle française",
+          "source": "L'essentiel",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=David%20Lisnard&hl=fr"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
+      "description": "page de liste de Wikimédia",
+      "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 18 avril 2027 et 2 mai 2027.",
+      "views": 56244,
+      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+      "thumbnail": null,
+      "researched_on": "2026-11-29",
+      "summary": "La page est très consultée parce que de nouveaux sondages sur la présidentielle de 2027 ont été publiés fin novembre 2026, dont un sondage OpinionWay pour CNews qui place Marine Le Pen en tête avec 33 %. Jean-Luc Mélenchon reste second avec 16 % et David Lisnard progresse jusqu'à la troisième place dans ce même sondage. Le retrait de François Ruffin, le 21 novembre, et l'entrée en lice de nouveaux candidats comme Dominique de Villepin ont aussi alimenté l'attention autour de la course. Le scrutin doit se tenir les 18 avril et 2 mai 2027.",
+      "news": [
+        {
+          "url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
+          "title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
+          "source": "CNews",
+          "date": "2026-11-26"
+        },
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-a-50-chez-les-18-24-ans-contre-5-chez-les-plus-de-65-ans-189843",
+          "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
+          "source": "Le JDD",
+          "date": ""
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion",
+          "title": "Sondage : le vainqueur de l'élection présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
+          "source": "Public Sénat",
+          "date": ""
+        },
+        {
+          "url": "https://fr.news.yahoo.com/sport/francois-ruffin-retire-candidature-a-181352223.html",
+          "title": "François Ruffin retire sa candidature à la présidentielle 2027 face à « l'impasse » à gauche",
+          "source": "Yahoo! Actualités",
+          "date": "2026-11-21"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Sylvain Durif",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sylvain Durif</span></span>",
+      "description": "personnalité médiatique française",
+      "extract": "Sylvain Durif, né le 23 août 1969 à Nantua, est un vidéaste web français, connu notamment sous les appellations de « Christ cosmique » et de « Grand Monarque ». Il acquiert une notoriété sur l'Internet francophone en décembre 2012, lors de la médiatisation des prédictions de fin du monde associées au village de Bugarach, dans l'Aude.",
+      "views": 41273,
+      "url": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png/330px-Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 186
+      },
+      "researched_on": "2026-12-08",
+      "summary": "L'intérêt pour Sylvain Durif semble lié à la reprise médiatique de ses déclarations récentes, notamment ses prétentions à être « Christ cosmique » et « Grand Monarque ». Il a annoncé en août 2026 son intention de se présenter à l'élection présidentielle de 2027. Une émission radiophonique d'Europe 1 diffusée le 2 décembre 2026 lui a été consacrée, sous le titre « le christ cosmique a inventé l'IA ». Ces contenus sont aussi repris et détournés sur les réseaux sociaux, ce qui peut expliquer la forte fréquentation de l'article.",
+      "news": [
+        {
+          "url": "https://www.europe1.fr/emissions/yen-aura-pour-tout-le-monde/sylvain-durif-le-christ-cosmique-a-invente-lia-1249631",
+          "title": "Sylvain Durif, le christ cosmique « a inventé l'IA »",
+          "source": "Europe 1",
+          "date": "2026-12-02"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Sylvain%20Durif&hl=fr"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Sarah Knafo",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sarah Knafo</span></span>",
+      "description": "femme politique française",
+      "extract": "Sarah Knafo, née le 24 avril 1993 aux Pavillons-sous-Bois (Seine-Saint-Denis), est une femme politique française.",
+      "views": 35249,
+      "url": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1719930258552_20240702_KNAFO_Sarah_FR_021.jpg/330px-1719930258552_20240702_KNAFO_Sarah_FR_021.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 424
+      },
+      "researched_on": "2026-12-04",
+      "summary": "Sarah Knafo attire l'attention au début de décembre 2026 après l'annonce de son prix Edgar Faure 2026 du livre politique, décerné pour son essai « Le Casse du siècle ». Le livre, paru chez Fayard en septembre, nourrit une tournée de dédicaces qui se poursuit avec des étapes à Annecy, à Paris et dans les Côtes-d'Armor. L'intérêt s'inscrit aussi dans une forte couverture médiatique de l'eurodéputée Reconquête, notamment le reportage de « Complément d'enquête » diffusé en octobre et ses échanges polémiques avec des journalistes.",
+      "news": [
+        {
+          "url": "https://www.opinion-internationale.com/2026/12/03/sarah-knafo-heritiere-dedgar-faure-son-discours-lors-de-la-remise-du-prix-edgar-faure-2026-du-livre-politique_145207.html",
+          "title": "Sarah Knafo, héritière d'Edgar Faure ? Son discours lors de la remise du Prix Edgar Faure 2026 du livre politique",
+          "source": "Opinion Internationale",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.ouest-france.fr/politique/reconquete/annulee-fin-octobre-sous-la-pression-la-venue-de-leurodeputee-reconquete-sarah-knafo-reannoncee-en-cotes-darmor-fe5b9d48-e334-11f1-a3b1-0c6de532ce7d",
+          "title": "Annulée fin octobre sous la pression, la venue de l'eurodéputée Reconquête Sarah Knafo réannoncée en Côtes-d'Armor",
+          "source": "Ouest-France",
+          "date": ""
+        },
+        {
+          "url": "https://fr.finance.yahoo.com/actualites/entre-100-000-200-000-090657504.html",
+          "title": "« Entre 100 000 et 200 000 euros », Sarah Knafo interpelle le journaliste de Complément d'Enquête sur le coût du reportage qui lui est consacré",
+          "source": "Capital (via Yahoo Finance)",
+          "date": ""
+        },
+        {
+          "url": "https://www.jeanmarcmorandini.com/actualite-sarah-knafo.html",
+          "title": "Sarah Knafo va porter plainte contre Jean-Michel Aphatie pour injures publiques",
+          "source": "Jean-Marc Morandini",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Sarah%20Knafo&hl=fr"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Francis Heaulme",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Francis Heaulme</span></span>",
+      "description": "tueur en série français",
+      "extract": "Francis Heaulme, né le 25 février 1959 à Metz et mort le 7 décembre 2026 à Ensisheim, est un tueur en série français, surnommé le « routard du crime », reconnu coupable de onze assassinats — acquitté d'un douzième — dans au moins neuf affaires criminelles françaises différentes.",
+      "views": 35060,
+      "url": "https://fr.wikipedia.org/wiki/Francis_Heaulme",
+      "thumbnail": null,
+      "researched_on": "2026-12-08",
+      "summary": "L'article connaît un pic de consultation parce que Francis Heaulme, le « routard du crime », est mort le 7 décembre 2026 dans sa cellule de la prison d'Ensisheim, à l'âge de 67 ans. Condamné pour onze meurtres commis entre 1984 et 1992, il était détenu depuis plus de trois décennies. Selon les informations relayées par la presse, le décès serait naturel, des constatations médico-légales étant toutefois en cours, et sa mort éteint les poursuites pour un douzième meurtre présumé, celui de Jean-Joseph Clément en 1989.",
+      "news": [
+        {
+          "url": "https://www.ici.fr/grand-est/alsace-cea/ensisheim/mort-de-francis-heaulme-aucun-element-ne-revele-l-intervention-d-un-tiers-des-constatations-medico-legales-en-cours-1215798",
+          "title": "Mort de Francis Heaulme : aucun élément ne révèle l'intervention d'un tiers, des constatations médico-légales en cours",
+          "source": "ICI (Radio France)",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.ouest-france.fr/faits-divers/meurtres/francis-heaulme-le-routard-du-crime-auteur-dau-moins-onze-meurtres-est-mort-en-prison-a-lage-de-67-ans-8c087c00-6be5-11f1-bda1-40414195e76f",
+          "title": "« Francis Heaulme s'en va avec ses secrets » : le « routard du crime », auteur d'au moins onze meurtres, est mort à l'âge de 67 ans",
+          "source": "Ouest-France",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.cnews.fr/france/2026-12-07/le-tueur-en-serie-francis-heaulme-surnomme-le-routard-du-crime-est-mort-en-prison",
+          "title": "Le tueur en série Francis Heaulme, surnommé « le routard du crime », est mort en prison à 67 ans",
+          "source": "CNews",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.planet.fr/mort-en-prison-du-tueur-en-serie-francis-heaulme-alias-le-routard-du-crime-a-67-ans.3000722.817023.html",
+          "title": "Mort en prison du tueur en série Francis Heaulme, alias le \"routard du crime\", à 67 ans",
+          "source": "Planet.fr",
+          "date": "2026-12-07"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Francis%20Heaulme&hl=fr"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Love Actually",
+      "display_title": "<i><span lang=\"en\">Love Actually</span></i>",
+      "description": "film de Richard Curtis, sorti en 2003",
+      "extract": "Love Actually, ou Réellement l'amour au Québec, est un film de Noël comique et romantique britannique écrit et réalisé par Richard Curtis et sorti en salles en 2003. Le film se penche sur les différents aspects de l'amour montré à travers dix histoires distinctes impliquant un large éventail de personnages, dont beaucoup sont reliés entre eux, et leur évolution. Située principalement à Londres, l'action de Love Actually commence cinq semaines avant les fêtes de Noël, et se joue comme un compte à rebours jusqu'à la fête, suivie d'un épilogue un mois après les événements.",
+      "views": 26880,
+      "url": "https://fr.wikipedia.org/wiki/Love_Actually",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/c/c4/Love_Actually.png/330px-Love_Actually.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 128
+      },
+      "summary": "Love Actually est en tête des consultations surtout parce que TF1 le rediffuse en prime time le mardi 8 décembre 2026, à l'approche de Noël. La diffusion a attiré 1,71 million de téléspectateurs, soit 12,1 % de part d'audience. L'intérêt est aussi soutenu par un ciné-concert prévu à Paris le 18 décembre et par des anecdotes de tournage, dont une scène coupée au montage.",
+      "news": [
+        {
+          "url": "https://toutelatele.ouest-france.fr/love-actually-ce-couple-qui-a-ete-coupe-au-montage-191966",
+          "title": "Love Actually : ce couple qui a été coupé au montage",
+          "source": "Ouest-France",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.serie-news.com/tnt/tf1/80682-love-actually-sur-tf1-ou-a-ete-tourne-le-film-de-heathrow-a-la-porte-de-juliet-a-notting-hill-08-12-2026/",
+          "title": "Love Actually sur TF1 : où a été tourné le film, de Heathrow à la porte de Juliet à Notting Hill ?",
+          "source": "Serie-News",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/331874-love-actually-in-concert-at-the-maison-de-la-mutualite-in-paris",
+          "title": "Love Actually in concert at the Maison de la Mutualité in Paris",
+          "source": "Sortiraparis.com",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.stars-actu.fr/2026/12/love-actually-histoire-et-interpretes-du-film-ce-soir-sur-tf1-8-decembre/",
+          "title": "« Love Actually » : histoire et interprètes du film ce soir sur TF1 (8 décembre)",
+          "source": "Stars Actu",
+          "date": "2026-12-08"
+        }
+      ],
+      "researched_on": "2026-12-09",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Love%20Actually&hl=fr"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Vincent Bolloré",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vincent Bolloré</span></span>",
+      "description": "homme d'affaires et entrepreneur français",
+      "extract": "Vincent Bolloré, né le 1er avril 1952 à Boulogne-Billancourt (Seine), est un industriel, homme d'affaires, propriétaire de médias et milliardaire français d’extrême droite. Il est l'actionnaire majoritaire du groupe Bolloré et actionnaire d'Universal Music Group, ainsi que l'ancien président du conseil de surveillance de Vivendi et du groupe Canal+.",
+      "views": 26495,
+      "url": "https://fr.wikipedia.org/wiki/Vincent_Bollor%C3%A9",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Festival_automobile_international_2014_-_Photocall_-_103.jpg/330px-Festival_automobile_international_2014_-_Photocall_-_103.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "researched_on": "2026-12-08",
+      "summary": "L'intérêt pour la page de Vincent Bolloré s'explique par l'ouverture, le 7 décembre 2026, de son procès devant le tribunal correctionnel de Paris pour corruption présumée. Le milliardaire a été giflé par un passant à l'entrée du palais de justice, un incident qui a largement circulé dans la presse. Le dossier porte sur des contrats portuaires en Afrique de l'Ouest, dont des soupçons de financement de campagnes électorales au Togo et en Guinée, et sur la cession des activités portuaires africaines du groupe à MSC pour 5,7 milliards d'euros.",
+      "news": [
+        {
+          "url": "https://kapitalis.com/tunisie/2026/12/08/vincent-bollore-gifle-a-paris-son-passe-africain-revient-au-premier-plan/",
+          "title": "Vincent Bolloré giflé à Paris : son passé africain revient au premier plan",
+          "source": "Kapitalis",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.lemediatv.fr/emissions/2026/derriere-la-baffe-de-quoi-bollore-est-il-accuse-dans-son-proces-CJIPbbvTQQGzJmyibpXwHQ",
+          "title": "Derrière la baffe, de quoi Bolloré est-il accusé dans son procès ?",
+          "source": "Le Média",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.boursorama.com/actualite-economique/actualites/vincent-bollore-gifle-dans-l-enceinte-du-tribunal-de-paris-juste-avant-son-proces-4ca89a3cad4c97acd72bd2695e0f3dc7",
+          "title": "Vincent Bolloré giflé dans l'enceinte du tribunal de Paris juste avant son procès",
+          "source": "Boursorama",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://france3-regions.franceinfo.fr/bretagne/finistere/quimper/vincent-bollore-juge-pour-corruption-pour-ses-affaires-africaines-3461963.html",
+          "title": "Vincent Bolloré jugé pour corruption pour ses affaires africaines",
+          "source": "France 3 Régions",
+          "date": "2026-12-07"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Vincent%20Bollor%C3%A9&hl=fr"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "General Sherman (arbre)",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">General Sherman (arbre)</span></span>",
+      "description": "arbre remarquable par ses dimensions, États-Unis",
+      "extract": "Le General Sherman est un séquoia géant situé dans la Giant Forest du parc national de Sequoia, en Californie, dans le Sud-Ouest des États-Unis. Il s'agit d'un arbre à un seul tronc, considéré comme l'organisme vivant le plus imposant en raison des 1 487 m3 de son tronc. Son âge est estimé à environ 2 200 ans.",
+      "views": 22544,
+      "url": "https://fr.wikipedia.org/wiki/General_Sherman_(arbre)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/General_Sherman_en_californie_a_s%C3%A9quoia_parc.jpg/330px-General_Sherman_en_californie_a_s%C3%A9quoia_parc.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "researched_on": "2026-12-02",
+      "summary": "Aucun événement récent clairement identifié ne semble expliquer cet intérêt : la hausse de consultation est probablement liée à l'attrait saisonnier du parc national de Sequoia, où le tronc du séquoia est un sujet de visite hivernale. Fin novembre 2026, le parc a fermé plusieurs routes secondaires à cause de tempêtes hivernales, et des guides de voyage et articles de vulgarisation consacrés à l'arbre ont été publiés ces dernières semaines. Les publications sociales retrouvées sont anciennes et ne montrent pas de pic récent.",
+      "news": [
+        {
+          "url": "https://gsmglobalnews.com/article/d20261125-ncw25b-outsequoia.html",
+          "title": "Winter Storm Impacts Close Side Roads in Sequoia and Kings Canyon National Parks, With Chain Controls on Other Roads",
+          "source": "GSM Global News",
+          "date": "2026-11-25"
+        },
+        {
+          "url": "https://www.discoverwildlife.com/plant-facts/trees/largest-tree-world",
+          "title": "It's older than the Roman Empire, taller than the Statue of Liberty and weights the same as 7 blue whales",
+          "source": "Discover Wildlife",
+          "date": "2026-11-01"
+        },
+        {
+          "url": "https://american-parks.com/en/news/magazine/the-world-s-tallest-tree/",
+          "title": "The World's Tallest Tree: Hyperion, General Sherman, and Methuselah",
+          "source": "American Parks",
+          "date": "2026-09-27"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/1-person-dead-near-sequoia-195957034.html",
+          "title": "1 person dead near Sequoia National Park's iconic General Sherman tree",
+          "source": "Yahoo News",
+          "date": "2026-07-24"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=General%20Sherman%20%28arbre%29&hl=fr"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Leïla Bekhti",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Leïla Bekhti</span></span>",
+      "description": "actrice franco-algérienne",
+      "extract": "Leïla Bekhti est une actrice française, née le 6 mars 1984 à Issy-les-Moulineaux, dans les Hauts-de-Seine.",
+      "views": 22103,
+      "url": "https://fr.wikipedia.org/wiki/Le%C3%AFla_Bekhti",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Le%C3%AFla_Bekhti_avp_Planes_2013.jpg/330px-Le%C3%AFla_Bekhti_avp_Planes_2013.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "researched_on": "2026-12-02",
+      "summary": "Leïla Bekhti attire l'attention à l'approche de la sortie en salles, le 9 décembre 2026, de « Changer l'eau des fleurs », l'adaptation du roman de Valérie Perrin signée Jean-Pierre Jeunet, dont elle est la tête d'affiche. Son avant-première parisienne au Pathé Palace, le 30 novembre, a été largement couverte par la presse people. Une séquence de playback sur une chanson de Céline Dion, diffusée à l'émission Quotidien le 1er décembre, a ensuite circulé sur les réseaux sociaux. Elle a aussi évoqué, dans Madame Figaro, la naissance de deux de ses enfants à onze mois d'intervalle.",
+      "news": [
+        {
+          "url": "https://www.leblogtvnews.com/2026/12/leila-bekhti-a-enormement-de-talent.y-compris-quand-elle-fait-du-playback-video-quotidien.html",
+          "title": "Leïla Bekhti a énormément de talent. Y compris quand elle fait du playback (vidéo Quotidien).",
+          "source": "LeBlogTVNews",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://fr.style.yahoo.com/janvier-l-autre-d%C3%A9cembre-le%C3%AFla-130025650.html",
+          "title": "« Une en janvier, l'autre en décembre » : Leïla Bekhti raconte comment elle a donné naissance à deux de ses enfants à onze mois d'intervalle",
+          "source": "Yahoo Style France",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.purepeople.com/article/grand-soir-pour-leila-bekhti-qui-porte-le-film-evenement-sylvie-vartan-et-son-mari-presents-pour-lapplaudir_a556618/1",
+          "title": "Grand soir pour Leïla Bekhti qui porte le film événement, Sylvie Vartan et son mari présents pour l'applaudir",
+          "source": "Purepeople",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://fr.headtopics.com/news/le-la-bekhti-mise-sur-une-jupe-hyper-chic-a-10-000-euros-90348515",
+          "title": "Leïla Bekhti mise sur une jupe hyper chic à 10 000 euros pour étinceler sur le tapis rouge",
+          "source": "Marie Claire",
+          "date": "2026-12-01"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Le%C3%AFla%20Bekhti&hl=fr"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Frank Miller",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Frank Miller</span></span>",
+      "description": "auteur de bandes dessinées américain (1957–2026)",
+      "extract": "Frank Miller, né le 27 janvier 1957 à Olney (Maryland) et mort le 6 décembre 2026 à New York, est un auteur de bandes dessinées américain, également scénariste de films et réalisateur.",
+      "views": 21291,
+      "url": "https://fr.wikipedia.org/wiki/Frank_Miller",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/FrankMillerSanDiego.jpg/330px-FrankMillerSanDiego.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 220
+      },
+      "summary": "Frank Miller, auteur de bandes dessinées américain et scénariste de cinéma, est mort le 6 décembre 2026 à New York, à l'âge de 69 ans, ce qui explique l'afflux de lecteurs sur sa page. Son frère Steve Miller a indiqué au Hollywood Reporter que la cause était une maladie cardiovasculaire liée à l'athérosclérose. Il est surtout connu pour Batman: The Dark Knight Returns, Sin City et 300, ainsi que pour les scénarios de RoboCop 2 et RoboCop 3.",
+      "news": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69",
+          "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
+          "source": "Al Jazeera",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.abc.net.au/news/2026-12-09/comic-book-icon-frank-miller-dies/107477778",
+          "title": "Frank Miller, comic writer of Batman, 300 and Sin City, dies aged 69",
+          "source": "ABC News",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.journaldugeek.com/2026/12/08/auteur-culte-de-batman-et-sin-city-frank-miller-est-mort/",
+          "title": "Auteur culte de Batman et Sin City, Frank Miller est mort",
+          "source": "Journal du Geek",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-12-08/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69",
+          "title": "'Batman' and 'Sin City' Comic Book Writer Frank Miller Dies at 69",
+          "source": "U.S. News & World Report (Reuters)",
+          "date": "2026-12-08"
+        }
+      ],
+      "researched_on": "2026-12-09",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Frank%20Miller&hl=fr"
+      }
+    }
+  ]
+}
