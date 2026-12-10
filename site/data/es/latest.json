@@ -1,61 +1,61 @@
 {
   "lang": "es",
-  "date": "2026-12-09",
-  "views_date": "2026-12-08",
-  "generated_at": "2026-12-09T13:07:55-08:00",
+  "date": "2026-12-10",
+  "views_date": "2026-12-09",
+  "generated_at": "2026-12-10T04:08:22-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Begoña Vargas",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Begoña Vargas</span></span>",
-      "description": "actriz, bailarina y modelo española",
-      "extract": "Begoña Vargas López, conocida artísticamente como Begoña, es una actriz, modelo, cantante y bailarina española que se hizo conocida por interpretar a Roberta en La otra mirada (2018-2019). Más tarde obtuvo mayor reconocimiento por interpretar a Verónica de García en la ficción Alta mar (2019-2020) y a Cameron en Berlín, ambas de Netflix. Por su interpretación en la película Las leyes de la frontera (2021) recibió buenas críticas por parte de la prensa especializada.",
-      "views": 38741,
-      "url": "https://es.wikipedia.org/wiki/Bego%C3%B1a_Vargas",
+      "title": "Nativel Preciado",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nativel Preciado</span></span>",
+      "description": "periodista y escritora española",
+      "extract": "Natividad Isabel González Preciado es una periodista y escritora española, conocida como Nativel Preciado.",
+      "views": 23984,
+      "url": "https://es.wikipedia.org/wiki/Nativel_Preciado",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Bego%C3%B1a_Vargas%2C_XIV_Premis_Gaud%C3%AD_%282022%29_%28cropped%29.jpg/330px-Bego%C3%B1a_Vargas%2C_XIV_Premis_Gaud%C3%AD_%282022%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Nativel_Preciado_14.05.16-Premio-3-Fernando_Lara.jpg/330px-Nativel_Preciado_14.05.16-Premio-3-Fernando_Lara.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 393
+        "height": 415
       },
-      "researched_on": "2026-12-09",
-      "summary": "Begoña Vargas aparece entre los artículos más leídos porque el 8 de diciembre de 2026 fue entrevistada en El Hormiguero para presentar Estelar, su primer álbum de estudio. Según la prensa, el disco llega a las plataformas digitales el 11 de diciembre, y al final de la entrevista la artista cantó el tema «Aire». El interés también se apoya en su trayectoria como actriz, con papeles en La otra mirada, Alta mar y Berlín.",
+      "summary": "La periodista y escritora Nativel Preciado está en el foco por la publicación de su libro de memorias sobre la Transición, 'Secretos y mentiras' (Espasa, 2026), y por su entrevista del 9 de diciembre en el programa La Revuelta de RTVE. En esa entrevista advirtió del riesgo de perder derechos y libertades democráticas y recordó episodios de la vida privada de Juan Carlos I que se comentaban en la Transición. La promoción del libro incluyó encuentros en Huelva el 1 de diciembre y en el Club de Lectura de la Comunidad de Magas en Madrid el 3 de diciembre.",
       "news": [
         {
-          "url": "https://cinemedios.com/noticias/begona-vargas-estelar-primer-album/",
-          "title": "Begoña Vargas presenta Estelar, su primer álbum, y canta «Aire» en El Hormiguero",
-          "source": "Cinemedios",
-          "date": "2026-12-08"
+          "url": "https://www.que.es/2026/12/10/nativel-preciado-juan-carlos-i/",
+          "title": "Nativel Preciado revela en 'La Revuelta' lo que se sabía de Juan Carlos I a puertas cerradas en Zarzuela",
+          "source": "Que.es",
+          "date": "2026-12-10"
         },
         {
-          "url": "https://www.tunota.com/entretenimiento/begona-vargas-padres-familia-pareja-de-quien-es-hija-y-que-se-sabe-de-su-vida-2026-12-08",
-          "title": "Begoña Vargas padres: familia, pareja, de quién es hija y qué se sabe de su vida",
-          "source": "Tu Nota",
-          "date": "2026-12-08"
+          "url": "https://www.actualidadliteratura.com/nativel-preciado-revela-cinco-decadas-de-secretos-de-la-transicion-en-secretos-y-mentiras/",
+          "title": "Nativel Preciado revela cinco décadas de secretos de la Transición en Secretos y mentiras",
+          "source": "Actualidad Literatura",
+          "date": "2026-12-10"
         },
         {
-          "url": "https://elfolio.es/begona-vargas-primer-disco-estelar/",
-          "title": "Begoña Vargas presenta su primer disco en El Hormiguero",
-          "source": "El Folio",
-          "date": ""
+          "url": "https://www.65ymas.com/ocio/libros/nativel-preciado-nuevo-libro-secretos-mentiras_88137_102.html",
+          "title": "Nativel Preciado desentraña los secretos de la Transición en su nuevo libro",
+          "source": "65 y más",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://happyfm.es/musica/resumen-de-la-entrevista-de-begona-vargas-en-el-hormiguero-mostrar-tu-voz-es-un-acto-de-vulnerabilidad-enorme-258429/",
-          "title": "Resumen de la entrevista de Begoña Vargas en El Hormiguero: «Mostrar tu voz es un acto de vulnerabilidad enorme»",
-          "source": "Happy FM",
-          "date": ""
+          "url": "https://huelvatv.com/2026/12/nativel-preciado-repasa-la-transicion-en-el-centro-jesus-hermida-h152672d132363cb2/",
+          "title": "Nativel Preciado repasa la Transición en el Centro Jesús Hermida",
+          "source": "Huelva TV",
+          "date": "2026-12-02"
         }
       ],
+      "researched_on": "2026-12-10",
       "search_links": {
-        "news": "https://news.google.com/search?q=Bego%C3%B1a%20Vargas&hl=es"
+        "news": "https://news.google.com/search?q=Nativel%20Preciado&hl=es"
       }
     },
     {
       "rank": 2,
       "title": "Frank Miller",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Frank Miller</span></span>",
-      "description": "artista, escritor y guionista estadounidense",
+      "description": "artista, escritor y guionista estadounidense (1957–2026)",
       "extract": "Frank Miller fue un guionista, dibujante de cómics y cineasta estadounidense. Fue conocido por The Dark Knight Returns, Born Again, Sin City, 300 y Rōnin. Casado hasta 2005 con la colorista de cómic e ilustradora Lynn Varley.",
-      "views": 27218,
+      "views": 15831,
       "url": "https://es.wikipedia.org/wiki/Frank_Miller",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Frank_Miller_-_Lucca_Comics_%26_Games_2016.jpg/330px-Frank_Miller_-_Lucca_Comics_%26_Games_2016.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -96,354 +96,362 @@
     },
     {
       "rank": 3,
-      "title": "Inmaculada Concepción",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Inmaculada Concepción</span></span>",
-      "description": "dogma de la Iglesia católica",
-      "extract": "La Inmaculada Concepción de María, conocida también como la Purísima Concepción, es un dogma de la Iglesia católica proclamado en 1854 que sostiene que la Virgen María estuvo libre del pecado original desde el primer momento de su concepción por los méritos de su hijo Jesucristo, recogiendo de esta manera el sentir de dos mil años de tradición cristiana al respecto. Es uno de los cuatro dogmas marianos de la Iglesia católica. Debatido por teólogos medievales, no fue reconocido como dogma sino hasta 1854, por el papa Pío IX en la bula papal Ineffabilis Deus. Si bien el dogma mariano de la Inmaculada concepción afirma la libertad de María del pecado original, el concilio de Trento (1545-1563) ya había afirmado previamente que era libre de pecado.",
-      "views": 25993,
-      "url": "https://es.wikipedia.org/wiki/Inmaculada_Concepci%C3%B3n",
+      "title": "Florence Cassez",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Florence Cassez</span></span>",
+      "description": "ciudadana francesa",
+      "extract": "Florence Marie Louise Cassez Crépin, conocida como Florence Cassez, es una ciudadana francesa que fue acusada y condenada en 2007 por tribunales mexicanos a 60 años de prisión, debido a la presunción de la comisión de los delitos de secuestro, delincuencia organizada y posesión ilegal de armas de fuego de uso exclusivo del ejército mexicano. Permaneció recluida desde entonces en diversos centros de readaptación, entre ellos el Femenil de Tepepan, en la zona sur de la Ciudad de México, hasta el 23 de enero de 2013, cuando fue liberada tras un fallo de la Suprema Corte de Justicia de la Nación, después de habérsele concedido un amparo liso y llano por votación mayoritaria en la Primera Sala de ese tribunal superior.",
+      "views": 15439,
+      "url": "https://es.wikipedia.org/wiki/Florence_Cassez",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bartolom%C3%A9_Esteban_Perez_Murillo_021.jpg/330px-Bartolom%C3%A9_Esteban_Perez_Murillo_021.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Florence_Cassez.JPG/330px-Florence_Cassez.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 475
+        "height": 330
       },
-      "researched_on": "2026-12-09",
-      "summary": "El artículo figura entre los más leídos porque el 8 de diciembre de 2026 se celebra la solemnidad de la Inmaculada Concepción, festivo en toda España. El dogma, proclamado por el papa Pío IX en 1854 mediante la bula Ineffabilis Deus, sostiene que la Virgen María fue preservada del pecado original desde su concepción. La fecha también es feriado en otros países como Argentina y Chile, lo que explica el aumento de consultas en varios países hispanohablantes.",
+      "summary": "El artículo recibe muchas visitas porque Prime Video y Belinda dieron a conocer las primeras imágenes de la actriz caracterizada como Florence Cassez para la serie «El caso: Florence Cassez», que se estrenará en 2027. La producción, dirigida por Humberto Hinojosa, también incluye a Memo Villegas en el papel de Israel Vallarta y recrea el operativo de 2005 que originó el caso. El anuncio reavivó el interés por el proceso judicial contra Cassez, que la condenó en 2007 y la liberó en 2013 tras una resolución de la Suprema Corte.",
       "news": [
         {
-          "url": "https://www.que.es/2026/12/08/inmaculada-concepcion-8-de-diciembre/",
-          "title": "Hoy es festivo en toda España por la Inmaculada Concepción, y este 8 de diciembre te explicamos qué celebra el dogma de 1854",
-          "source": "Que.es",
-          "date": "2026-12-08"
+          "url": "https://www.proceso.com.mx/cultura/2026/12/9/belinda-encarna-a-florence-cassez-en-nueva-serie-sobre-el-caso-385176.html",
+          "title": "Belinda encarna a Florence Cassez en nueva serie sobre el caso",
+          "source": "Proceso",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://www.catalunyapress.es/articulo/sociedad/2026-12-08/6123237-dia-8-diciembre-celebra-dia-inmaculada-concepcion",
-          "title": "Día 8 de diciembre: ¿Qué se celebra en el Día de la Inmaculada Concepción?",
-          "source": "Catalunya Press",
-          "date": "2026-12-08"
+          "url": "https://www.infobae.com/mexico/2026/12/09/belinda-como-florence-cassez-revelan-las-primeras-imagenes-de-la-cantante-en-nueva-serie/",
+          "title": "Belinda como Florence Cassez: destapan las primeras imágenes de la cantante en la nueva serie del caso",
+          "source": "Infobae",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://www.losandes.com.ar/policiales/feriado-inamovible-que-el-8-diciembre-es-el-dia-la-inmaculada-concepcion-n6017083",
-          "title": "Feriado inamovible: por qué el 8 de diciembre es el Día de la Inmaculada Concepción",
-          "source": "Los Andes",
-          "date": "2026-12-08"
+          "url": "https://www.excelsior.com.mx/espectaculos/belinda-comparte-primeras-imagenes-como-florence-cassez-luce-serie",
+          "title": "Belinda comparte las primeras imágenes como Florence Cassez; así luce",
+          "source": "Excélsior",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://elinsular.cl/2026/12/08/chile-celebra-la-inmaculada-concepcion-este-8-de-diciembre/",
-          "title": "Chile celebra la Inmaculada Concepción este 8 de diciembre",
-          "source": "El Insular",
-          "date": "2026-12-08"
+          "url": "https://lifeandstyle.expansion.mx/noticias-cine-y-tv/2026/12/09/quien-es-florence-cassez-belinda-serie-prime-video",
+          "title": "De 'Mentiras' a Florence Cassez: Belinda interpretará a una de las mujeres más polémicas de México",
+          "source": "Expansión",
+          "date": "2026-12-09"
         }
       ],
+      "researched_on": "2026-12-10",
       "search_links": {
-        "news": "https://news.google.com/search?q=Inmaculada%20Concepci%C3%B3n&hl=es"
+        "news": "https://news.google.com/search?q=Florence%20Cassez&hl=es"
       }
     },
     {
       "rank": 4,
-      "title": "Día de las velitas",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Día de las velitas</span></span>",
-      "description": "fiesta tradicional en Colombia",
-      "extract": "El día de las velitas, también denominada noche de velitas, es una de las festividades más tradicionales de Colombia.",
-      "views": 20448,
-      "url": "https://es.wikipedia.org/wiki/D%C3%ADa_de_las_velitas",
+      "title": "Víctor Bereciartúa",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Víctor Bereciartúa</span></span>",
+      "description": "músico argentino",
+      "extract": "Víctor Bereciartúa más conocido como «Vitico», fue un bajista, cantante y compositor de rock de Argentina. Fue el bajista y cantante de Riff, banda de heavy metal junto a Pappo.",
+      "views": 14361,
+      "url": "https://es.wikipedia.org/wiki/V%C3%ADctor_Bereciart%C3%BAa",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Imaculada_-_Murillo.jpg/330px-Imaculada_-_Murillo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Vitico_-_2010.jpg/330px-Vitico_-_2010.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 475
+        "height": 440
       },
-      "researched_on": "2026-12-08",
-      "summary": "El interés se debe a que el Día de las Velitas se celebró el lunes 7 de diciembre de 2026, fecha en la que Colombia enciende velitas en la víspera de la Inmaculada Concepción. Medios colombianos publicaron en los días previos el ritual, la oración oficial y el orden de encendido por color, además de la agenda de actividades en Bogotá. La fecha no es festivo nacional y tampoco genera puente, por lo que la jornada es laboral ordinaria, un dato que también despertó consultas.",
+      "summary": "Víctor «Vitico» Bereciartúa, bajista fundador de Riff, murió el 8 de diciembre de 2026 a los 78 años, y ese fallecimiento explica el aumento de lecturas de su artículo. La muerte se conoció por sus redes sociales oficiales y generó numerosas muestras de duelo en el rock argentino. Pocas semanas antes había celebrado seis décadas de trayectoria con un recital en Palermo, y su despedida pública estaba prevista para el 10 de diciembre.",
       "news": [
         {
-          "url": "https://www.eltiempo.com/cultura/gente/dia-de-las-velitas-2026-conozca-el-ritual-la-oracion-oficial-el-orden-de-encendido-por-color-y-su-significado-3607384",
-          "title": "Día de las Velitas 2026: no es sólo prenderlas y ya; el ritual, la oración oficial, el orden de encendido por color y su significado",
-          "source": "El Tiempo",
-          "date": "2026-12-05"
+          "url": "https://www.infobae.com/teleshow/2026/12/09/el-ultimo-adios-a-vitico-donde-y-cuando-sera-la-despedida-del-historico-bajista-de-riff/",
+          "title": "El último adiós a Vitico: dónde y cuándo será la despedida del histórico bajista de Riff",
+          "source": "Infobae",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-velitas-y-navidad-bogota-con-desfiles-y-musica-7-diciembre-2026",
-          "title": "Planes imperdibles para el 'Día de Velitas' en Bogotá este 7 de diciembre: desfiles, música y actividades gratis",
-          "source": "Bogotá.gov.co",
-          "date": "2026-12-05"
+          "url": "https://www.canal26.com/espectaculos/2026/12/09/de-que-murio-vitico-historico-bajista-de-riff-y-referente-del-rock-nacional/",
+          "title": "De qué murió Vitico, histórico bajista de Riff y referente del rock nacional",
+          "source": "Canal 26",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://www.noticiasrcn.com/economia/festivos-en-colombia-diciembre-de-2026-y-enero-de-2027-1087932",
-          "title": "Día de las Velitas no tendrá puente festivo en Colombia: así serán los descansos hasta Reyes",
-          "source": "Noticias RCN",
-          "date": "2026-12-02"
+          "url": "https://www.pronto.com.ar/espectaculos/2026/12/8/murio-vitico-bereciartua-bajista-de-riff-a-los-78-anos-267260.html",
+          "title": "Murió Vitico Bereciartúa, bajista de Riff, a los 78 años",
+          "source": "Pronto",
+          "date": "2026-12-08"
         },
         {
-          "url": "https://www.lafm.com.co/sociedad/dia-velitas-2026-colombia-diciembre-festivo-se-trabaja-418939",
-          "title": "Día de las Velitas 2026: ¿Se trabaja el 7 de diciembre en Colombia?",
-          "source": "La FM",
-          "date": "2026-11-30"
+          "url": "https://www.ambito.com/espectaculos/murio-vitico-historico-bajista-riff-y-companero-pappo-n6353813",
+          "title": "Murió Vitico, histórico bajista de Riff y compañero de Pappo",
+          "source": "Ámbito",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-10",
       "search_links": {
-        "news": "https://news.google.com/search?q=D%C3%ADa%20de%20las%20velitas&hl=es"
+        "news": "https://news.google.com/search?q=V%C3%ADctor%20Bereciart%C3%BAa&hl=es"
       }
     },
     {
       "rank": 5,
-      "title": "Juan Carlos Escotet",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juan Carlos Escotet</span></span>",
-      "description": "economista y banquero venezolano",
-      "extract": "Juan Carlos Escotet Rodríguez es un economista y banquero hispano-venezolano. Es fundador del banco Banesco y presidente de Banesco Internacional, que tiene presencia en Venezuela, España, Estados Unidos, Panamá, Puerto Rico, Brasil, República Dominicana, Colombia, Suiza, Alemania, Portugal, Reino Unido. Además, es director principal en Banesco Seguros Panamá, Banesco S.A. (Panamá), Banesco Banco Múltiple, S.A., Banesco USA y Banco Etcheverría (España), además de presidente de ABANCA. Igualmente, fue asesor del Advisory Council de Visa Internacional para América Latina y el Caribe.",
-      "views": 15955,
-      "url": "https://es.wikipedia.org/wiki/Juan_Carlos_Escotet",
-      "thumbnail": null,
-      "researched_on": "2026-12-09",
-      "summary": "El artículo de Juan Carlos Escotet recibe más visitas porque el empresario anunció el 8 de diciembre de 2026 la compra, por parte de su familia, de la participación que ABANCA tenía en el Real Club Deportivo de A Coruña. La operación, valorada en 110 millones de euros, se formalizó durante el acto por el 120.º aniversario del club. Escotet también es presidente de ABANCA, lo que vincula la noticia con su perfil empresarial, y el artículo describe su papel al frente de Banesco.",
+      "title": "Blanca Suárez",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Blanca Suárez</span></span>",
+      "description": "actriz española",
+      "extract": "Blanca Martínez Suárez es una actriz española que se dio a conocer con los personajes de Julia Medina en El internado (2007-2010) y Ainhoa Montero en El barco (2011-2013). Ha sido nominada a los Premios Goya por su interpretación en la película La piel que habito (2011) como mejor actriz revelación. Ha trabajado bajo las órdenes de reconocidos directores cómo Imanol Uribe, José Luis Cuerda, Pedro Almodóvar y Álex de la Iglesia. Con estos dos últimos ha protagonizado varios largometrajes.",
+      "views": 13699,
+      "url": "https://es.wikipedia.org/wiki/Blanca_Su%C3%A1rez",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Malaga_Film_Festival_2025_-_Blanca_Su%C3%A1rez_%28cropped%29.jpg/330px-Malaga_Film_Festival_2025_-_Blanca_Su%C3%A1rez_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 395
+      },
+      "summary": "El interés actual se debe sobre todo al estreno en Netflix, el 11 de diciembre de 2026, de 'En nombre de otro', un thriller de Oriol Paulo en el que Blanca Suárez comparte reparto con Mario Casas y Eduard Fernández. La promoción de la película llevó a la actriz y a Casas a El Hormiguero, donde se habló de su antigua relación, un tema que volvió a circular tras una foto de ambos en redes sociales en noviembre. Además, la actriz aparece en la prensa por su papel como embajadora de Armani Beauty en España, anunciado este año.",
       "news": [
         {
-          "url": "https://www.noticiasdegipuzkoa.eus/futbol/2026/12/08/familia-escotec-compra-deportivo-coruna-abanca-11836872.html",
-          "title": "Escotet acuerda la compra del Deportivo de A Coruña a Abanca por 110 millones de euros",
-          "source": "Noticias de Gipuzkoa (EP)",
-          "date": "2026-12-08"
+          "url": "https://www.noticiasdenavarra.com/television/2026/12/10/el-hormiguero-blanca-suarez-mario-casas-historia-amor-nuevo-proyecto-juntos-antena-3-11841425.html",
+          "title": "De su historia de amor a una nueva película juntos: Blanca Suárez y Mario Casas se reencuentran en 'El Hormiguero'",
+          "source": "Noticias de Navarra",
+          "date": "2026-12-10"
         },
         {
-          "url": "https://efectococuyo.com/economia/banesco-renueva-imagen/",
-          "title": "Banesco renueva su imagen corporativa",
-          "source": "Efecto Cocuyo",
-          "date": "2026-10-07"
+          "url": "https://www.vozpopuli.com/dolcevita/blanca-suarez-sobre-su-relacion-con-mario-casas-hemos-compartido-basicamente-toda-nuestra-vida-hemos-tenido-vidas-paralelas-y-nos-esperan-unos-anos-bonitos.html",
+          "title": "Blanca Suárez, sobre su relación con Mario Casas: \"Hemos compartido básicamente toda nuestra vida. Hemos tenido vidas paralelas y nos esperan unos años bonitos\"",
+          "source": "Vozpópuli",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://www.elespanol.com/quincemil/deporte/deportivo/20261208/escotet-compra-deportivo-abanca-convierte-propietario-junto-familia/1003744486924_0.html",
-          "title": "Escotet compra el Deportivo a Abanca y se convierte en su propietario junto a su familia",
-          "source": "El Español",
-          "date": "2026-12-08"
+          "url": "https://www.hola.com/actualidad/20261209939963/blanca-suarez-reaccion-trabajar-mario-casas-despues-ruptura/",
+          "title": "Blanca Suárez desvela su reacción al saber que volvería a trabajar con Mario Casas siete años después de su ruptura: \"Si hay salseo o no, no depende de nosotros\"",
+          "source": "Hola",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://www.galiciapress.es/articulo/empresas/2026-12-08/6124438-escotet-compra-abanca-99659-deportivo",
-          "title": "Escotet compra a Abanca el 99,659 % del Deportivo",
-          "source": "Galicia Press",
-          "date": "2026-12-08"
+          "url": "https://okdiario.com/cool/famosos/blanca-suarez-38-anos-actriz-casi-siempre-tengo-tele-puesta-fondo-como-pie-isla-cocina-alimentarse-asi-tristeza-21348214",
+          "title": "Blanca Suárez (38 años), actriz: \"Casi siempre tengo la tele puesta de fondo y como de pie en la isla de la cocina. Alimentarse así es una tristeza\"",
+          "source": "OKDiario",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-10",
       "search_links": {
-        "news": "https://news.google.com/search?q=Juan%20Carlos%20Escotet&hl=es"
+        "news": "https://news.google.com/search?q=Blanca%20Su%C3%A1rez&hl=es"
       }
     },
     {
       "rank": 6,
-      "title": "Fiesta de la Inmaculada Concepción",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fiesta de la Inmaculada Concepción</span></span>",
-      "description": "festividad cristiana del 8 de diciembre",
-      "extract": "La Fiesta de la Inmaculada Concepción, Solemnidad de la Inmaculada Concepción, también llamada Día de la Inmaculada Concepción, celebra la sin pecado y la Inmaculada Concepción de la Santísima Virgen María el 8 de diciembre, nueve meses antes de la fiesta de la Natividad de María, celebrada el 8 de septiembre. Es una de las fiestas marianas más importantes del calendario litúrgico de la Iglesia católica que se celebra en todo el mundo.",
-      "views": 15646,
-      "url": "https://es.wikipedia.org/wiki/Fiesta_de_la_Inmaculada_Concepci%C3%B3n",
+      "title": "Javier Rey",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Javier Rey</span></span>",
+      "description": "actor español",
+      "extract": "Francisco Javier Rey Lago es un actor español, reconocido por sus papeles en televisión, especialmente por protagonizar Fariña (2018).",
+      "views": 12181,
+      "url": "https://es.wikipedia.org/wiki/Javier_Rey",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Inmaculada_Concepci%C3%B3n_-_Mateo_Cerezo_-_Segovia.jpg/330px-Inmaculada_Concepci%C3%B3n_-_Mateo_Cerezo_-_Segovia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Javier_Rey_Premios_Goya_2017_134_%28cropped%29.jpg/330px-Javier_Rey_Premios_Goya_2017_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 459
+        "height": 467
       },
-      "researched_on": "2026-12-09",
-      "summary": "El artículo aparece entre los más leídos porque el 8 de diciembre de 2026 se celebra la Solemnidad de la Inmaculada Concepción, festivo nacional en España. El interés se concentra en la fecha, ya que la festividad se celebra en todo el mundo hispanohablante con misas, actos religiosos y, en varios países, días de descanso. Según la prensa, la fiesta conmemora el dogma de 1854 que proclamó que la Virgen María fue concebida sin pecado original.",
+      "summary": "El interés por Javier Rey parece deberse sobre todo a su papel protagonista en la serie Fariña (2018) y a su reciente estreno en el cine con la comedia El fantasma de mi mujer (2026). No se ha reportado un acontecimiento concreto en las semanas previas que explique el pico de visitas. Según las fuentes consultadas, el actor es conocido por su personaje de Sito Miñanco en Fariña y por su papel de Fernando en la película dirigida por María Ripoll, que llegó a los cines el 20 de febrero de 2026.",
       "news": [
         {
-          "url": "https://www.eleconomista.es/actualidad/noticias/14034467/12/26/hoy-martes-8-de-diciembre-de-2026-es-festivo-en-todas-las-comunidades-autonomas-por-que.html",
-          "title": "Hoy, martes 8 de diciembre de 2026, es festivo en todas las comunidades autónomas: ¿Por qué?",
+          "url": "https://eleconomista.es/informalia/famosos/noticias/14035022/12/26/la-buena-sintonia-de-blanca-suarez-y-mario-casas-como-ex-siete-anos-despues-de-su-ruptura-luego-si-hay-salseos.html",
+          "title": "La buena sintonía de Blanca Suárez y Mario Casas como ex siete años después de su ruptura",
           "source": "El Economista",
-          "date": "2026-12-08"
+          "date": ""
         },
         {
-          "url": "https://www.que.es/2026/12/08/inmaculada-concepcion-8-de-diciembre/",
-          "title": "Hoy es festivo en toda España por la Inmaculada Concepción, y este 8 de diciembre te explicamos qué celebra el dogma de 1854",
-          "source": "Que.es",
-          "date": "2026-12-08"
+          "url": "https://kinotico.es/etiquetas/javier-rey",
+          "title": "Javier Rey",
+          "source": "Kinótico",
+          "date": "2026-01-07"
         },
         {
-          "url": "https://www.cadenanueve.com/2026/12/08/la-iglesia-catolica-celebra-el-dia-de-la-inmaculada-concepcion-de-maria/",
-          "title": "La Iglesia Católica celebra el Día de la Inmaculada Concepción de María",
-          "source": "Cadena Nueve",
-          "date": "2026-12-08"
+          "url": "https://www.sensacine.com/actores/actor-264674/news/",
+          "title": "Javier Rey : Noticias",
+          "source": "SensaCine",
+          "date": ""
         },
         {
-          "url": "https://elinsular.cl/2026/12/08/chile-celebra-la-inmaculada-concepcion-este-8-de-diciembre/",
-          "title": "Chile celebra la Inmaculada Concepción este 8 de diciembre",
-          "source": "El Insular",
-          "date": "2026-12-08"
+          "url": "https://www.imdb.com/name/nm2626646/news/",
+          "title": "Javier Rey - News",
+          "source": "IMDb (Deadline Film + TV)",
+          "date": "2025-08-13"
         }
       ],
+      "researched_on": "2026-12-10",
       "search_links": {
-        "news": "https://news.google.com/search?q=Fiesta%20de%20la%20Inmaculada%20Concepci%C3%B3n&hl=es"
+        "news": "https://news.google.com/search?q=Javier%20Rey&hl=es"
       }
     },
     {
       "rank": 7,
-      "title": "Sito Miñanco",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sito Miñanco</span></span>",
-      "description": "contrabandista y narcotraficante de Galicia, España",
-      "extract": "José Ramón Prado Bugallo, más conocido como Sito Miñanco es un contrabandista y narcotraficante español.",
-      "views": 15015,
-      "url": "https://es.wikipedia.org/wiki/Sito_Mi%C3%B1anco",
-      "thumbnail": null,
-      "researched_on": "2026-12-08",
-      "summary": "Sito Miñanco volvió a ser noticia tras su detención el 6 de diciembre de 2026 en A Guarda (Pontevedra), en una operación antidroga que incautó más de cinco toneladas de cocaína. Según la prensa, fue arrestado en una playa cercana a un astillero donde se descargaba el alijo, y en la operación fueron detenidas otras personas de su entorno. El caso ha llamado la atención porque ocurrió mientras él estaba en libertad y recurría una condena de 17 años dictada en septiembre.",
+      "title": "Duki",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Duki</span></span>",
+      "description": "rapero argentino",
+      "extract": "Mauro Ezequiel Lombardo Quiroga, conocido artísticamente como Duki, es un rapero y compositor argentino. Se le acredita el haber popularizado el género del trap en Español a nivel nacional y mundial, siendo uno de los precursores de la explosión del trap latino en Argentina, y, en el mundo. Es nombrado en varios medios como uno de los «Líderes del movimiento urbano» de su país.Es nombrado por muchos cómo el máximo exponente del trap latino, tanto en Argentina cómo internacionalmente.",
+      "views": 10158,
+      "url": "https://es.wikipedia.org/wiki/Duki",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/El_Duki.png/330px-El_Duki.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 385
+      },
+      "summary": "Duki aparece entre los artículos más leídos sobre todo por el anuncio de su gira nacional «Otra Noche en Argentina», con una única función en cada una de las 23 provincias durante 2027 y preventa de entradas desde el 10 de diciembre de 2026. El anuncio coincide con los diez años desde el inicio de su carrera y llega poco después del lanzamiento del mixtape «A veces solo me divierto», en noviembre. Su primera aparición en un programa de televisión y la atención de la prensa de espectáculos sobre su vida personal también generaron cobertura en los mismos días.",
       "news": [
         {
-          "url": "https://www.cope.es/programas/la-linterna/noticias/detienen-sito-minanco-supervisando-alijo-6-toneladas-coca-pese-condenado-17-anos-20261207_3489651.html",
-          "title": "Detienen a Sito Miñanco supervisando un alijo de 6 toneladas de coca pese a estar condenado a 17 años",
-          "source": "COPE",
-          "date": "2026-12-07"
+          "url": "https://www.infobrisas.com/noticias/2026/12/10/117630-duki-confirmo-su-unico-show-en-la-provincia-de-buenos-aires-y-sera-en-mar-del-plata",
+          "title": "Duki confirmó su único show en la provincia de Buenos Aires y será en Mar del Plata",
+          "source": "Infobrisas",
+          "date": "2026-12-10"
         },
         {
-          "url": "https://www.tribunasalamanca.com/noticias/469616/sito-minanco-cinco-detenciones-y-una-vida-marcada-por-el-narcotrafico-gallego",
-          "title": "Sito Miñanco, cinco detenciones y una vida marcada por el narcotráfico gallego",
-          "source": "Tribuna de Salamanca",
-          "date": "2026-12-07"
+          "url": "https://exitoina.perfil.com/noticias/musica/duki-nueva-gira-nacional-entradas.phtml",
+          "title": "Duki anunció su nueva gira nacional: dónde serán los shows y cómo comprar las entradas",
+          "source": "Perfil",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://www.diariodepontevedra.es/narcotrafico/detienen-sito-minanco-introducir-alijo-miles-kilos-cocaina-galicia/202612061707291480325.html",
-          "title": "Detienen a Sito Miñanco tras introducir un alijo de miles de kilos de cocaína en Galicia",
-          "source": "Diario de Pontevedra",
-          "date": "2026-12-06"
+          "url": "https://mdzol.com/mdz-show/2026/12/9/duki-llega-por-primera-vez-al-arena-maipu-fecha-y-entradas-2000991.html",
+          "title": "Duki llega por primera vez al Arena Maipú: fecha y entradas",
+          "source": "MDZ",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://www.estrelladigital.es/espana/tribunales/sito-minanco-detenido-cambados-cocaina-prision-provisional-condena-17-anos/20261206194505454707.html",
-          "title": "La Policía detiene a Sito Miñanco en A Guarda cuando aún recurría su condena de 17 años por narcotráfico",
-          "source": "Estrella Digital",
-          "date": "2026-12-06"
+          "url": "https://www.a24.com/primiciasya/duki-sorprendio-su-reaccion-al-ser-consultado-emilia-mernes-y-el-casamiento-tini-stoessel-y-rodrigo-paul-n1623982",
+          "title": "Duki sorprendió con su reacción al ser consultado por Emilia Mernes y el casamiento de Tini Stoessel y Rodrigo De Paul",
+          "source": "A24",
+          "date": "2026-12-09"
         }
       ],
+      "researched_on": "2026-12-10",
       "search_links": {
-        "news": "https://news.google.com/search?q=Sito%20Mi%C3%B1anco&hl=es"
+        "news": "https://news.google.com/search?q=Duki&hl=es"
       }
     },
     {
       "rank": 8,
-      "title": "Enzo Maresca",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Enzo Maresca</span></span>",
-      "description": "futbolista y entrenador italiano",
-      "extract": "Enzo Maresca es un exfutbolista y entrenador de fútbol italiano que actualmente dirige al Manchester City F. C. de la Premier League de Inglaterra.",
-      "views": 14678,
-      "url": "https://es.wikipedia.org/wiki/Enzo_Maresca",
+      "title": "Guillermo Rolando",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guillermo Rolando</span></span>",
+      "description": "ingeniero civil y político chileno",
+      "extract": "Guillermo Ismael Rolando Vicente es un ingeniero civil y emprendedor empresarial chileno. Cofundador y actual director ejecutivo de la Fundación Fútbol Más. Entre marzo de 2018 y marzo de 2022, se desempeñó como subsecretario de Vivienda y Urbanismo, durante el segundo gobierno del presidente Sebastián Piñera. Desde el 9 de diciembre de 2026, se desempeña como ministro de Vivienda y Urbanismo, bajo el gobierno del presidente José Antonio Kast, en reemplazo de Iván Poduje.",
+      "views": 10098,
+      "url": "https://es.wikipedia.org/wiki/Guillermo_Rolando",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Maresca_Championship_trophy_Leicester_%28cropped%29.jpg/330px-Maresca_Championship_trophy_Leicester_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Guillermo_Rolando_Vicente.png/330px-Guillermo_Rolando_Vicente.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 532
+        "height": 320
       },
-      "researched_on": "2026-12-09",
-      "summary": "Enzo Maresca está en el centro de la atención porque su Manchester City jugó el 8 de diciembre de 2026 contra el FC Barcelona en la Liga de Campeones, en pleno proceso de sanción de la Premier League al club por irregularidades financieras. Antes del partido, el técnico defendió públicamente a los directivos del club tras la publicación del fallo, en el que se declaró culpable a la entidad de más de cien infracciones. La derrota 2-1 en el Camp Nou y las dudas sobre su futuro en el club, en caso de sanciones, han generado un aumento de consultas sobre su perfil.",
+      "summary": "Guillermo Rolando aparece con frecuencia en las consultas porque el 9 de diciembre de 2026 fue nombrado ministro de Vivienda y Urbanismo por el presidente José Antonio Kast, en reemplazo de Iván Poduje, durante el tercer cambio de gabinete del gobierno. Rolando, ingeniero civil que ya había ocupado la subsecretaría de ese mismo ministerio entre 2018 y 2022 en el segundo gobierno de Sebastián Piñera, asumió el cargo el mismo día de la remodelación. Sus primeras declaraciones y prioridades, como la reconstrucción en Viña del Mar y el Biobío, recibieron cobertura en medios chilenos.",
       "news": [
         {
-          "url": "https://www.primicias.ec/deportes/futbol/enzo-maresca-manchester-city-fc-barcelona-champions-league-138816/",
-          "title": "FC Barcelona vs Manchester City: Enzo Maresca cuenta las claves del partido de Champions League",
-          "source": "Primicias",
-          "date": "2026-12-07"
+          "url": "https://www.latercera.com/politica/noticia/minuto-a-minuto-kast-realiza-cambio-de-gabinete-tras-salida-de-ivan-poduje-en-vivienda/",
+          "title": "Minuto a minuto: Gonzalo Arenas y Guillermo Rolando asumen como ministros en tercer cambio de gabinete de Kast",
+          "source": "La Tercera",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://www.jornada.com.mx/noticia/2026/12/07/deportes/maresca-defiende-al-city-pese-a-sancion-nada-ha-cambiado",
-          "title": "Maresca defiende al City pese a sanción: “nada ha cambiado”",
-          "source": "La Jornada",
-          "date": "2026-12-07"
+          "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/09/sigue-minuto-a-minuto-el-tercer-cambio-de-gabinete-de-jose-antonio-kast-tras-la-salida-de-poduje.shtml",
+          "title": "Kast concreta tercer cambio de gabinete con movimientos internos tras salida de Poduje",
+          "source": "BioBioChile",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://es-us.noticias.yahoo.com/deportes/maresca-expresa-confianza-direcci%C3%B3n-city-145446153.html",
-          "title": "Maresca expresa su confianza en la dirección del City",
-          "source": "Yahoo Noticias",
-          "date": "2026-12-07"
+          "url": "https://www.df.cl/empresas/actualidad/tercer-cambio-de-gabinete-de-kast-guillermo-rolando-asume-como-ministro-de",
+          "title": "Tercer cambio de gabinete de Kast: Guillermo Rolando asume como ministro de Vivienda y Gonzalo Arenas como titular de la Segegob",
+          "source": "Diario Financiero",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://www.liderendeportes.com/futbol/futbol-europeo/enzo-maresca-respalda-a-la-directiva-del-manchester-city/",
-          "title": "Enzo Maresca respalda a la directiva del Manchester City",
-          "source": "Líder en deportes",
-          "date": "2026-12-07"
+          "url": "https://www.pauta.cl/actualidad/2026/12/09/guillermo-rolando-inicia-su-gestion-en-vivienda-con-cambios-en-equipo-ministerial-y-nuevos-desafios.html",
+          "title": "Guillermo Rolando inicia su gestión en Vivienda con cambios en equipo ministerial y nuevos desafíos",
+          "source": "Pauta",
+          "date": "2026-12-09"
         }
       ],
+      "researched_on": "2026-12-10",
       "search_links": {
-        "news": "https://news.google.com/search?q=Enzo%20Maresca&hl=es"
+        "news": "https://news.google.com/search?q=Guillermo%20Rolando&hl=es"
       }
     },
     {
       "rank": 9,
-      "title": "Pep Guardiola",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pep Guardiola</span></span>",
-      "description": "futbolista y entrenador español",
-      "extract": "Josep Guardiola i Sala, conocido deportivamente como Pep Guardiola, es un exfutbolista y entrenador español. Es considerado ampliamente como uno de los mejores entrenadores en la historia del fútbol. Como futbolista, jugaba de centrocampista, desarrollando la mayor parte de su carrera profesional en el F. C. Barcelona y en la selección de España, siendo a su vez considerado uno de los mejores centrocampistas de la década de los 90.",
-      "views": 12933,
-      "url": "https://es.wikipedia.org/wiki/Pep_Guardiola",
+      "title": "Laura Bozzo",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Laura Bozzo</span></span>",
+      "description": "presentadora de televisión, abogada y escritora peruanomexicana",
+      "extract": "Laura Cecilia Bozzo Rotondo es una abogada y presentadora de televisión peruana nacionalizada mexicana. Se hizo conocida por conducir programas de entrevistas y telerrealidad en los que se exponían conflictos familiares, disputas sentimentales y situaciones de violencia doméstica. Su estilo confrontativo la convirtió en una de las figuras más reconocibles de este género televisivo en el ámbito hispanohablante.",
+      "views": 10024,
+      "url": "https://es.wikipedia.org/wiki/Laura_Bozzo",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Josep_Guardiola_2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2797_%28cropped%29.jpg/330px-Josep_Guardiola_2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2797_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Laura_Bozzo_2014.png/330px-Laura_Bozzo_2014.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 427
+        "height": 454
       },
-      "researched_on": "2026-12-09",
-      "summary": "Pep Guardiola genera interés porque, tras dejar el Manchester City en mayo de 2026, atraviesa una pausa sin equipo y el debate sobre su futuro sigue vigente. Coincidió además con el partido de Liga de Campeones entre el Barcelona y el Manchester City del 8 de diciembre, un club que él dirigió y en el que tuvo gran protagonismo. Según la prensa, no tiene previsto dirigir durante la temporada 2026-27 y su siguiente paso sería una selección nacional.",
+      "summary": "Laura Bozzo está en el centro de la atención por su salud tras una hospitalización de emergencia en Acapulco en octubre de 2026, causada por una úlcera perforada. Según reportes posteriores, habría sido dada de alta después de casi un mes en cuidados intensivos. Además, a inicios de diciembre circularon rumores falsos sobre su muerte, que sus familiares y su asistente desmintieron, lo que probablemente ha aumentado la curiosidad de los lectores sobre su biografía.",
       "news": [
         {
-          "url": "https://www.reporteindigo.com/deportes/pep-guardiola-equipo-actual-que-equipo-dirige-pep-guardiola-20261208-0099.html",
-          "title": "¿Pep Guardiola tiene equipo actualmente? esto hace tras dejar al Manchester City",
-          "source": "Reporte Índigo",
-          "date": "2026-12-08"
+          "url": "https://www.televicentro.com/laura-bozzo-murio-que-se-sabe-de-su-salud-y-los-rumores-de-2026-12-09",
+          "title": "¿Laura Bozzo murió? Qué se sabe de su salud y los rumores de 2026",
+          "source": "Televicentro",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://bolavip.com/en/soccer/why-did-pep-guardiola-leave-man-city-and-is-not-coaching-at-any-club-this-season",
-          "title": "Why did Pep Guardiola leave Man City and is not coaching at any club this season?",
-          "source": "Bolavip",
-          "date": "2026-12-08"
+          "url": "https://peru21.pe/espectaculos/laura-bozzo-sale-del-hospital-tras-casi-un-mes-luchando-por-su-vida-video/",
+          "title": "¡BUENAS NOTICIAS! Laura Bozzo sale del hospital tras casi un mes luchando por su vida",
+          "source": "Perú21",
+          "date": "2026-11-19"
         },
         {
-          "url": "https://thesportscast.net/2026/12/08/why-did-pep-guardiola-leave-manchester-city/",
-          "title": "Why Did Pep Guardiola Leave Manchester City? Why He Is Not Coaching in the 2026–27 Season",
-          "source": "The Sportscast",
-          "date": "2026-12-08"
+          "url": "https://www.reforma.com/hospitalizan-de-emergencia-a-laura-bozzo-en-acapulco/ar3294630",
+          "title": "Hospitalizan de emergencia a Laura Bozzo en Acapulco",
+          "source": "Reforma",
+          "date": "2026-10-14"
         },
         {
-          "url": "https://www.infobae.com/deportes/2026/12/01/la-nueva-vida-de-guardiola-tras-tomarse-una-pausa-del-futbol-mansion-en-abu-dhabi-el-deporte-que-lo-obsesiona-y-donde-volveria-a-dirigir/",
-          "title": "La nueva vida de Guardiola tras tomarse una pausa del fútbol: mansión en Abu Dhabi, el deporte que lo “obsesiona” y dónde volvería a dirigir",
-          "source": "Infobae",
-          "date": "2026-12-01"
+          "url": "https://larepublica.pe/tag/laura-bozzo",
+          "title": "Últimas noticias de Laura Bozzo",
+          "source": "La República",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-10",
       "search_links": {
-        "news": "https://news.google.com/search?q=Pep%20Guardiola&hl=es"
+        "news": "https://news.google.com/search?q=Laura%20Bozzo&hl=es"
       }
     },
     {
       "rank": 10,
-      "title": "Milagro de Empel",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Milagro de Empel</span></span>",
-      "description": "batalla durante la guerra de los Ochenta Años",
-      "extract": "La batalla de Empel, conocida en España por ser la batalla que dio lugar al Milagro de Empel, ocurrió entre los días 2 y 8 de diciembre de 1585 como parte de la guerra de los Ochenta Años. Los tercios de Francisco Arias de Bobadilla, de Cristóbal de Mondragón y de Agustín Íñiguez de Zárate, comandados por el maestre de campo Francisco Arias de Bobadilla, se enfrentaron en condiciones muy adversas a una flota de entre cien y doscientos barcosde los rebeldes neerlandeses que los asediaban, bajo mando del almirante Felipe de Hohenlohe-Neuenstein. Los tercios asediados fueron auxiliados por el Conde de Mansfeld y el Tercio de Juan del Águila.",
-      "views": 12326,
-      "url": "https://es.wikipedia.org/wiki/Milagro_de_Empel",
+      "title": "Nico Paz",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nico Paz</span></span>",
+      "description": "futbolista hispanoargentino",
+      "extract": "Nicolás Paz Martínez, conocido deportivamente como Nico Paz, es un futbolista hispano-argentino que juega como mediocampista en el Como 1907 de la Serie A de Italia. Nacido en España en las Islas Canarias, es hijo de madre española y del exfutbolista argentino Pablo Paz. Es internacional con la selección de Argentina desde 2024.",
+      "views": 9624,
+      "url": "https://es.wikipedia.org/wiki/Nico_Paz",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/El_milagro_de_Empel.jpg/330px-El_milagro_de_Empel.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg/330px-Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 242
+        "height": 495
       },
-      "researched_on": "2026-12-09",
-      "summary": "El artículo se consulta mucho porque el 8 de diciembre de 2026 se celebra el Día de la Inmaculada Concepción, fiesta nacional en España, que la tradición vincula con el Milagro de Empel de 1585. La prensa de esa fecha recuerda que los soldados de los Tercios hallaron una tabla con la imagen de la Virgen y que, tras aquella victoria, la Inmaculada fue tomada como patrona de la infantería. Varias piezas periodísticas también repasan la bula de 1760 que la declaró patrona de España, lo que renueva el interés por el episodio.",
+      "summary": "Nico Paz aparece mucho en las noticias por los rumores de mercado que lo vinculan con el Arsenal y otros grandes clubes europeos, y por su buen momento con el Como y la selección argentina. Su entorno asegura que no saldrá del Como en enero, aunque el Real Madrid conserva una opción de recompra de 80 millones de euros. Tras el Mundial 2026 se ha convertido en el máximo goleador de la selección argentina y es señalado como posible heredero del número 10 de Messi.",
       "news": [
         {
-          "url": "https://www.laregion.es/opinion/inmaculada-concepcion_1_20261208-4523831.html",
-          "title": "Inmaculada Concepción",
-          "source": "La Región",
-          "date": "2026-12-08"
+          "url": "https://onefootball.com/es/noticias/nico-paz-hizo-temblar-a-la-cartuja-en-el-final-el-argentino-que-mas-busco-el-gol-del-como-43930485",
+          "title": "Nico Paz hizo temblar a La Cartuja en el final: el argentino que más buscó el gol del Como",
+          "source": "OneFootball",
+          "date": ""
         },
         {
-          "url": "https://www.lanocion.es/espanya/20261208/el-milagro-de-empel-y-la-bula-de-1760-explican-el-zb1c8.html",
-          "title": "El Milagro de Empel y la bula de 1760 explican el festivo del 8 de diciembre",
-          "source": "La Nación",
-          "date": "2026-12-08"
+          "url": "https://www.tufutbolero.com/novedades/nico-paz-no-sale-del-como-en-enero-su-entorno-descarta-al-ar-495556",
+          "title": "Nico Paz no sale del Como en enero: su entorno descarta al Arsenal",
+          "source": "TuFutbolero",
+          "date": "2026-12-03"
         },
         {
-          "url": "https://www.navarrainformacion.es/2026/12/08/por-que-en-espana-es-fiesta-el-dia-de-la-inmaculada/",
-          "title": "¿Por qué en España es fiesta el día de la Inmaculada?",
-          "source": "Navarra Información",
-          "date": "2026-12-08"
+          "url": "https://www.shango.media/diario-ole-nuevo-artillero-nico-paz-es-el-goleador-de-la-seleccion-argentina-post-mundial-2026-12060925",
+          "title": "DIARIO OLÉ 🔵 Nuevo artillero: Nico Paz es el goleador de la Selección Argentina post Mundial 2026",
+          "source": "Diario Olé",
+          "date": ""
         },
         {
-          "url": "https://www.diarioepoca.com/1397162-dia-de-la-inmaculada-concepcion-de-la-virgen-por-que-se-celebra-el-8-de-diciembre",
-          "title": "Día de la Inmaculada Concepción de la Virgen: ¿por qué se celebra el 8 de diciembre?",
-          "source": "Diario Época",
+          "url": "https://www.elgrafico.com.ar/articulo/seleccion-argentina/103989/nico-paz-el-sorprendente-nuevo-goleador-de-la-seleccion-argentina-no-pienso-en-la-numero-10",
+          "title": "Nico Paz, el sorprendente nuevo goleador de la Selección Argentina: \"No pienso en la número 10\"",
+          "source": "El Gráfico",
           "date": ""
         }
       ],
+      "researched_on": "2026-12-10",
       "search_links": {
-        "news": "https://news.google.com/search?q=Milagro%20de%20Empel&hl=es"
+        "news": "https://news.google.com/search?q=Nico%20Paz&hl=es"
       }
     }
   ]
