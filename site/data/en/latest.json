@@ -1,61 +1,151 @@
 {
   "lang": "en",
-  "date": "2026-12-10",
-  "views_date": "2026-12-09",
-  "generated_at": "2026-12-10T13:07:49-08:00",
+  "date": "2026-12-11",
+  "views_date": "2026-12-10",
+  "generated_at": "2026-12-11T04:07:52-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Alan Jackson",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alan Jackson</span></span>",
-      "description": "American singer and songwriter (born 1958)",
-      "extract": "Alan Eugene Jackson is an American retired country singer-songwriter. He is known for performing a style widely regarded as \"neotraditional country\", as well as writing many of his own songs. Jackson has recorded twenty-one studio albums, including two Christmas albums and two gospel albums, and has released three greatest-hits albums. Jackson is one of the best-selling music artists of all time, having sold over 75 million records worldwide, with 44 million sold in the United States alone.",
-      "views": 262426,
-      "url": "https://en.wikipedia.org/wiki/Alan_Jackson",
+      "title": "Eamonn Holmes",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Eamonn Holmes</span></span>",
+      "description": "Northern Irish television presenter (1959–2026)",
+      "extract": "Eamonn Holmes was a Northern Irish broadcaster and journalist.",
+      "views": 490657,
+      "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/AlanJacksonApr10.jpg/330px-AlanJacksonApr10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Eamon_Holmes_%28cropped%29.jpg/330px-Eamon_Holmes_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 403
+        "height": 518
       },
-      "researched_on": "2026-12-10",
-      "summary": "Alan Jackson's final concert, a June 27, 2026 show in Nashville, aired on NBC on December 8 as the special \"Alan Jackson: The Last Show,\" which has drawn renewed attention to his career. A live album of the same concert was released on December 4, and the broadcast became available to stream on Peacock on December 9. The concert closed his touring career, which he ended after announcing a diagnosis of Charcot-Marie-Tooth disease, though he has not said he is leaving recording or songwriting.",
+      "summary": "Eamonn Holmes, the Northern Irish broadcaster, died in Belfast on 10 December 2026 at the age of 67, and his death is the reason his article is being read so heavily. His family confirmed the death in a statement to the Press Association, and his former partner Ruth Langsford also announced it on Instagram. Tributes came from colleagues across Sky News and GB News, including Piers Morgan, and the reports noted that he had suffered two falls in May 2025.",
       "news": [
         {
-          "url": "https://hollywoodlife.com/2026/12/09/alan-jackson-final-concert-last-show-setlist",
-          "title": "Alan Jackson's Final Concert Setlist: Every Song He Performed at His Nashville Farewell",
-          "source": "HollywoodLife",
-          "date": "2026-12-09"
+          "url": "https://www.itv.com/news/2026-12-10/broadcaster-eamonn-holmes-dies-aged-67",
+          "title": "Broadcaster Eamonn Holmes dies aged 67",
+          "source": "ITV News",
+          "date": "2026-12-10"
         },
         {
-          "url": "https://www.nacionale.com/en/articles/is-alan-jackson-retiring-from-music-will-he-perform-again-after-the-last-show",
-          "title": "Is Alan Jackson retiring from music completely? His touring is over, but he hasn't said he's done",
-          "source": "Nacionale",
-          "date": "2026-12-09"
+          "url": "https://www.gbnews.com/celebrity/eamonn-holmes-dead-statement-tributes",
+          "title": "Eamonn Holmes dies aged 67 as family pays heartbreaking tribute to GB News legend",
+          "source": "GB News",
+          "date": "2026-12-10"
         },
         {
-          "url": "https://www.broadwayworld.com/bwwmusic/article/Alan-Jackson-Final-Concert-Released-as-Live-Album-and-NBC-Special-Set-for-December-8-20261204",
-          "title": "Alan Jackson Final Concert Released as Live Album and NBC Special Set for December 8",
-          "source": "BroadwayWorld",
-          "date": "2026-12-04"
+          "url": "https://www.rte.ie/entertainment/2026/1210/1602493-broadcaster-eamonn-holmes-has-died-aged-67/",
+          "title": "Broadcaster Eamonn Holmes dies aged 67",
+          "source": "RTÉ",
+          "date": "2026-12-10"
         },
         {
-          "url": "https://www.foxnews.com/entertainment/country-star-alan-jackson-plans-one-final-bow-nashville-after-health-issues-force-retirement",
-          "title": "Country star Alan Jackson plans one final bow in Nashville after health issues force retirement",
-          "source": "Fox News",
-          "date": "2025-10-08"
+          "url": "https://deadline.com/2026/12/eamonn-holmes-dead-aged-67-1237246631/",
+          "title": "Eamonn Holmes Dies: Former BBC & ITV News Presenter Was 67",
+          "source": "Deadline",
+          "date": "2026-12-10"
         }
       ],
+      "researched_on": "2026-12-11",
       "search_links": {
-        "news": "https://news.google.com/search?q=Alan%20Jackson&hl=en"
+        "news": "https://news.google.com/search?q=Eamonn%20Holmes&hl=en"
       }
     },
     {
       "rank": 2,
+      "title": "Gadi Eisenkot",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gadi Eisenkot</span></span>",
+      "description": "Prime Minister of Israel since 2026",
+      "extract": "Gad \"Gadi\" Eisenkot is an Israeli politician and former military officer who has served as Prime Minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics. In 2023, he was appointed a minister without portfolio in the war cabinet formed after the October 7 attacks. After resigning, he founded the Yashar party to contest the 2026 Knesset election.",
+      "views": 263558,
+      "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/330px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "researched_on": "2026-12-08",
+      "summary": "Interest is most likely driven by Gadi Eisenkot's effort to form Israel's next government after his Yashar party's campaign against Benjamin Netanyahu in the October 27 election. He has reportedly signed coalition agreements with Naftali Bennett's B'Yachad and Yair Lapid's Yesh Atid, and he told President Isaac Herzog that he had formed a government that will go to the Knesset for approval. Recent coverage has centred on whether the coalition can win that vote, including the unresolved position of the haredi UTJ party.",
+      "news": [
+        {
+          "url": "https://abc.net.au/news/2026-12-07/gadi-eisenkot-set-to-unseat-benjamin-netanyahu-/107469754",
+          "title": "Who is Gadi Eisenkot? The ex-war cabinet member set to unseat Benjamin Netanyahu",
+          "source": "ABC News",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition",
+          "title": "Who is Israel's Gadi Eisenkot, and who might be in his government?",
+          "source": "Al Jazeera",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.timesofisrael.com/eisenkot-meets-yashar-mk-who-reportedly-plans-to-vote-against-government-rather-than-resign/",
+          "title": "Eisenkot meets Yashar MK who reportedly plans to vote against government rather than resign",
+          "source": "The Times of Israel",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230",
+          "title": "Gadi Eisenkot tells Isaac Herzog he has formed gov't, will submit to Knesset for approval",
+          "source": "The Jerusalem Post",
+          "date": "2026-12-06"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Gadi%20Eisenkot&hl=en"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Don McLean",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Don McLean</span></span>",
+      "description": "American musician (1945–2026)",
+      "extract": "Donald McLean was an American musician. Known as the \"American Troubadour\" or \"King of the Trail\", he was best known for his 1971 hit \"American Pie\", an eight-and-a-half-minute folk rock song that has been referred to as a \"cultural touchstone\". His other hit singles include \"Vincent\", \"Dreidel\", \"Castles in the Air\", and \"Wonderful Baby\", as well as renditions of Roy Orbison's \"Crying\" and the Skyliners' \"Since I Don't Have You\".",
+      "views": 192046,
+      "url": "https://en.wikipedia.org/wiki/Don_McLean",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Don_McLean_1976.JPG/330px-Don_McLean_1976.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 431
+      },
+      "summary": "Singer-songwriter Don McLean, best known for the 1971 hit \"American Pie,\" died on 10 December 2026 at age 81, and readers are turning to his article in the wake of that news. His death from cardiac arrest was confirmed by his brand manager and by a statement on his official Instagram account. Coverage also highlighted his other well-known songs, such as \"Vincent,\" and noted a farewell tour he had announced for 2027.",
+      "news": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-11/don-mclean-american-pie-singer-dead-at-81/107487700",
+          "title": "American Pie singer Don McLean dies aged 81",
+          "source": "ABC News",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://holler.country/news/breaking/don-mclean-dies-aged-81",
+          "title": "Don McLean Dies Aged 81",
+          "source": "Holler Country",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.rollingstone.com/music/music-news/don-mclean-american-pie-singer-songwriter-dead-obituary-1235673836/",
+          "title": "Don McLean, 'American Pie' Singer-Songwriter, Dead at 81",
+          "source": "Rolling Stone",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://variety.com/2026/music/news/don-mclean-dead-american-pie-1236971742/",
+          "title": "Don McLean, Singer and Writer of 'American Pie' and 'Vincent,' Dies at 81",
+          "source": "Variety",
+          "date": "2026-12-10"
+        }
+      ],
+      "researched_on": "2026-12-11",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Don%20McLean&hl=en"
+      }
+    },
+    {
+      "rank": 4,
       "title": "Killing of Jacky Jie Cai Liang",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Killing of Jacky Jie Cai Liang</span></span>",
       "description": "2026 killing in Brooklyn, New York",
-      "extract": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen, United States permanent resident, and chef who had moved to New York City in 2022, was attacked and killed by three adolescents while riding the New York City Subway. Beaten unconscious, he suffered severe blunt force injuries to the head and died at Maimonides Medical Center on December 4, after spending nine days in a coma while paralyzed following the attack.",
-      "views": 229483,
+      "extract": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen, and chef who had moved to New York City in 2022, was attacked and killed by three adolescents while riding the New York City Subway. Beaten unconscious, he suffered severe blunt force injuries to the head and died at Maimonides Medical Center on December 4, after spending nine days in a coma while paralyzed following the attack.",
+      "views": 175043,
       "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/f/fc/Jacky_Liang.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -95,102 +185,57 @@
       }
     },
     {
-      "rank": 3,
-      "title": "Alexandria Ocasio-Cortez",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alexandria Ocasio-Cortez</span></span>",
-      "description": "American politician and activist (born 1989)",
-      "extract": "Alexandria Ocasio-Cortez, also known as AOC, is an American politician and activist who has served as the U.S. representative from New York's 14th congressional district since 2019. She is a member of the Democratic Party and the Democratic Socialists of America (DSA). She was first elected to Congress in 2018, drawing national attention after defeating Democratic Caucus chair and 10-term incumbent Joe Crowley in the Democratic primary election. She was reelected in 2020, 2022, 2024, and 2026.",
-      "views": 161742,
-      "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alexandria_Ocasio-Cortez_Official_Portrait.jpg/330px-Alexandria_Ocasio-Cortez_Official_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 413
-      },
-      "researched_on": "2026-12-09",
-      "summary": "Alexandria Ocasio-Cortez announced on December 8, 2026 that she will run for the U.S. Senate in 2028, a move that ends speculation she would seek the presidency. Her announcement followed Chuck Schumer's statement that he would retire when his Senate term ends in 2028, and she is the first candidate to enter the race for his seat. She said she would formally launch her campaign in the new year, and commentators say the decision reshapes the 2028 Democratic presidential field.",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/09/women-2028-president-alexandria-ocasiocortez/d7bd43a8-f38d-11f1-86fa-1c77a3d526b5_story.html",
-          "title": "As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male",
-          "source": "The Washington Post",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://www.abc.net.au/news/2026-12-09/alexandria-ocasio-cortez-announces-run-for-senate/107477566",
-          "title": "Alexandria Ocasio-Cortez announces 2028 run for Senate, forgoing possible presidential bid",
-          "source": "ABC News (Australia)",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/alexandria-ocasio-cortez-aoc-senate-race-chuck-schumer/",
-          "title": "Alexandria Ocasio-Cortez announces Senate bid to replace Chuck Schumer",
-          "source": "CBS News",
-          "date": "2026-12-08"
-        },
-        {
-          "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-          "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
-          "source": "NPR",
-          "date": "2026-12-08"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Alexandria%20Ocasio-Cortez&hl=en"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "Frank Miller",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Frank Miller</span></span>",
-      "description": "American writer, artist and director (1957–2026)",
-      "extract": "Frank Miller was an American comic book writer and artist, screenwriter and director known for his comic book stories and graphic novels. He was noted for combining film noir and manga influences in his comic art creations. In 2015, he was inducted into the Will Eisner Award Hall of Fame. Miller is regarded as one of the most influential comic book figures whose works were described as revolutionizing the medium.",
-      "views": 144351,
-      "url": "https://en.wikipedia.org/wiki/Frank_Miller",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Frank_Miller.jpg/330px-Frank_Miller.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 498
-      },
-      "researched_on": "2026-12-09",
-      "summary": "Frank Miller, the comic book writer and artist behind The Dark Knight Returns, Sin City and 300, died on December 6, 2026, at age 69, and the page is being read because of that death. Reports say he died in a New York hospital from atherosclerotic cardiovascular disease, according to a statement from his brother, Steve Miller. Tributes have focused on his influence on Batman and Daredevil comics and on his film work, including co-directing the Sin City adaptation.",
-      "news": [
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-08/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69",
-          "title": "'Batman' and 'Sin City' Comic Book Writer Frank Miller Dies at 69",
-          "source": "U.S. News & World Report",
-          "date": "2026-12-08"
-        },
-        {
-          "url": "https://www.washingtonpost.com/obituaries/2026/12/08/frank-miller-dies-comics-creator-known-dark-knight-returns-daredevil/",
-          "title": "Frank Miller dies: Comics creator known for 'Dark Knight Returns,' Daredevil",
-          "source": "The Washington Post",
-          "date": "2026-12-08"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/frank-miller-dead-dies-comic-book-sin-city-300-1236968806/",
-          "title": "Frank Miller Dies at 69: Comic Book Icon Was Behind 'Dark Knight Returns,' 'Sin City,' '300' and More",
-          "source": "Variety",
-          "date": ""
-        },
-        {
-          "url": "https://deadline.com/2026/12/frank-miller-dead-1237244206/",
-          "title": "Frank Miller Dead: Comic Book Legend Behind 'Batman: Dark Knight Returns' Was 69",
-          "source": "Deadline",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Frank%20Miller&hl=en"
-      }
-    },
-    {
       "rank": 5,
+      "title": "Benjamin Netanyahu",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Benjamin Netanyahu</span></span>",
+      "description": "Prime Minister of Israel (1996–1999; 2009–2021; 2022–2026)",
+      "extract": "Benjamin \"Bibi\" Netanyahu is an Israeli politician and diplomat who served as prime minister of Israel from 2022 to 2026. Having previously served in the role from 1996 to 1999 and from 2009 to 2021, he is Israel's longest-serving prime minister.",
+      "views": 158409,
+      "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/330px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 452
+      },
+      "summary": "Netanyahu's removal from the prime ministership on December 10, 2026, is the most likely driver of readership, since parliament's confidence vote handed the office to Gadi Eisenkot. Coverage describes the ouster as the end of the longest premiership in Israeli history, which prompted renewed interest in his career. Reports from the following day said he planned to lead protests against the new government from the opposition benches.",
+      "news": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-11/israel-longest-prime-minister-benjamin-netanyahu-out-of-power/107350086",
+          "title": "Benjamin Netanyahu is out. What now for Israel's longest-serving prime minister?",
+          "source": "ABC News",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot",
+          "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
+          "source": "Al Jazeera",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/10/netanyahu-told-to-vacate-knesset-office-as-eisenkot-prepares-to-take-power/",
+          "title": "Netanyahu leaves office saying he's 'changed the Middle East'",
+          "source": "The National",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683",
+          "title": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
+          "source": "CBC News",
+          "date": "2026-12-10"
+        }
+      ],
+      "researched_on": "2026-12-11",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Benjamin%20Netanyahu&hl=en"
+      }
+    },
+    {
+      "rank": 6,
       "title": "Deaths in 2026",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
       "description": "",
       "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
-      "views": 141150,
+      "views": 147983,
       "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
       "thumbnail": null,
       "researched_on": "2026-12-01",
@@ -226,98 +271,98 @@
       }
     },
     {
-      "rank": 6,
-      "title": "Ramayana (2026 film)",
-      "display_title": "<i>Ramayana</i> (2026 film)",
-      "description": "Indian film by Nitesh Tiwari",
-      "extract": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu epic Ramayana by Valmiki. It is the first installment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile. The first part features an ensemble cast that includes Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Anupam Kher, Lara Dutta, Shobana, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi, Kunal Kapoor, Arun Govil, Adinath Kothare.",
-      "views": 110644,
-      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 283,
-        "height": 354
-      },
-      "researched_on": "2026-12-04",
-      "summary": "Interest is most likely driven by the film's record-setting theatrical run, which has passed ₹1,800 crore worldwide and $200 million, alongside a Supreme Court dismissal of a petition to ban it on 3 December. The Supreme Court rejected a plea that alleged the film distorted the Hindu epic, and the film also won a Best Movie award at an entertainment festival in Mumbai. Its Part 2 is scheduled for Diwali 2027, and the film's success keeps it in the headlines.",
-      "news": [
-        {
-          "url": "https://www.theweek.in/news/entertainment/2026/12/03/supreme-court-dismisses-ramayana-movie-ban-plea.html",
-          "title": "'Ramayana: Part 1': Supreme Court dismisses plea seeking ban on Ranbir Kapoor-starrer",
-          "source": "The Week",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://deadline.com/2026/12/ramayana-rise-of-a-legend-box-office-record-1237238736/",
-          "title": "'Ramayana' Crosses $200M WW Box Office, India's 4th Highest Film Ever",
-          "source": "Deadline",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://theopenpress.in/article/ramayana-best-movie-2026-ott-india-fest",
-          "title": "Ramayana Best Movie 2026: Ranbir Kapoor Yash Epic Wins First Award at OTT India Fest",
-          "source": "The Open Press",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://www.etvbharat.com/en/entertainment/ramayana-box-office-collection-day-25-biggest-indian-film-without-china-but-can-it-beat-dangal-enn26112904791",
-          "title": "Ramayana Box Office Collection Day 25: Biggest Indian Film Without China, But Can It Beat Dangal?",
-          "source": "ETV Bharat",
-          "date": "2026-11-29"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Ramayana%20%282026%20film%29&hl=en"
-      }
-    },
-    {
       "rank": 7,
-      "title": "Primitive accumulation",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Primitive accumulation</span></span>",
-      "description": "Marxist theory of the origin of capitalism",
-      "extract": "In Marxist theory, primitive accumulation is the process by which precapitalist modes of production, such as feudalism and subsistence agriculture, are transformed into the capitalist mode of production. The concept was first articulated in its modern form by Karl Marx in chapter 26 of the first volume of Das Kapital. Marx described primitive accumulation as the historical process of divorcing the producer from the means of production. For Marx, this was not a peaceful transition but a violent, brutal, and coercive expropriation of the direct producers—the peasantry and artisans—from their means of livelihood. At its core, the process was a transformation in social property relations that established the preconditions for capitalism, particularly in the English countryside and later globally through colonialism and national competition.",
-      "views": 105195,
-      "url": "https://en.wikipedia.org/wiki/Primitive_accumulation",
+      "title": "Jake Dickert",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jake Dickert</span></span>",
+      "description": "American football player and coach (born 1983)",
+      "extract": "Jacob Dickert is an American college football coach. He has served as the head football coach at Wake Forest University since 2025 and will become the head coach at the University of Michigan in 2027. He was previously the head coach at Washington State University from 2021 to 2024, and played at the University of Wisconsin–Stevens Point.",
+      "views": 140057,
+      "url": "https://en.wikipedia.org/wiki/Jake_Dickert",
       "thumbnail": null,
-      "researched_on": "2026-12-09",
-      "summary": "No single news event tied to this article has been identified, so the spike is most plausibly driven by ongoing interest in Marx's concept of primitive accumulation. Recent commentary and academic publishing on the topic, including a 2026 Routledge book by Raju J. Das on Marx, the state and dispossession, appear in the search results. The coverage found is mainly from newsletters, a publisher page and an educational course rather than from mainstream news outlets, so it does not confirm a direct link to the 329,428 views on 8 December 2026.",
+      "summary": "Jake Dickert is in the news because on December 10, 2026, Wake Forest confirmed that he accepted the head coaching job at Michigan, a move that drew heavy reader interest in his biography. Reports said Michigan would introduce him after he finishes his duties at Wake Forest, which is still in the College Football Playoff. The AP reported that he signed a six-year contract with Michigan. He was named 2026 ACC Coach of the Year after leading Wake Forest to an 11-1 regular season and a 21-5 record over two seasons.",
       "news": [
         {
-          "url": "https://socdemnews.substack.com/p/december-2-2026-around-the-world",
-          "title": "December 2, 2026: Around the World",
-          "source": "SocDemNews (Substack)",
-          "date": "2026-12-02"
+          "url": "https://www.espn.com/college-football/story/_/id/50744343/sources-michigan-finalizing-deal-wake-forest-dickert",
+          "title": "Jake Dickert accepts Michigan job; expected to stay at Wake for CFP, sources say",
+          "source": "ESPN",
+          "date": "2026-12-10"
         },
         {
-          "url": "https://dominictweedie.substack.com/p/the-beginning-and-the-end-of-capitalism",
-          "title": "The Beginning and the End of Capitalism",
-          "source": "Dominic Tweedie (Substack)",
-          "date": ""
+          "url": "https://www.wral.com/news/ap/57673-michigan-makes-offer-to-wake-forest-coach-jake-dickert-to-lead-the-wolverines-ap-source-says/",
+          "title": "Wake Forest's Jake Dickert signs a 6-year contract to take over as coach at Michigan, AP source says",
+          "source": "WRAL.com (AP)",
+          "date": "2026-12-10"
         },
         {
-          "url": "https://www.taylorfrancis.com/books/mono/10.4324/9781003146643/marx-state-primitive-accumulation-raju-das",
-          "title": "Marx, the State, and Primitive Accumulation: Rethinking Dispossession Under Capitalism",
-          "source": "Taylor & Francis",
-          "date": ""
+          "url": "https://www.washingtonpost.com/sports/colleges/2026/12/10/wake-forest-dickert-michigan/bb17d9ac-f4c3-11f1-86fa-1c77a3d526b5_story.html",
+          "title": "Wake Forest faces uncertainty on Dickert's status amid rush of CFP run, Lopez as Heisman finalist",
+          "source": "The Washington Post",
+          "date": "2026-12-10"
         },
         {
-          "url": "https://thebrooklyninstitute.com/items/courses/new-york/what-is-primitive-accumulation/",
-          "title": "Primitive Accumulation: Violence, Capital, and Dispossession",
-          "source": "Brooklyn Institute for Social Research",
-          "date": ""
+          "url": "https://www.cbssports.com/college-football/news/michigan-hires-jake-dickert-winners-losers/",
+          "title": "Winners, losers as Jake Dickert takes Michigan job: Wolverines may have locked in long-term stability",
+          "source": "CBS Sports",
+          "date": "2026-12-10"
         }
       ],
+      "researched_on": "2026-12-11",
       "search_links": {
-        "news": "https://news.google.com/search?q=Primitive%20accumulation&hl=en"
+        "news": "https://news.google.com/search?q=Jake%20Dickert&hl=en"
       }
     },
     {
       "rank": 8,
+      "title": "Killing of JonBenét Ramsey",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Killing of JonBenét Ramsey</span></span>",
+      "description": "1996 unsolved murder in Boulder, Colorado, US",
+      "extract": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported missing early on December 26, and her body was found about seven hours later in the basement of the house. Her skull had an 8.5 inch fracture on the right side of her head, and a garrote was tied around her neck. The autopsy determined that the cause of death was asphyxia by strangulation associated with craniocerebral trauma, and the case was ruled a homicide.",
+      "views": 139972,
+      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 301,
+        "height": 331
+      },
+      "summary": "Interest is mainly driven by Netflix's new scripted miniseries \"The Murder of JonBenét Ramsey,\" which premiered on December 10, 2026, dramatizing the 1996 killing as its 30th anniversary approaches. The renewed attention has also brought new interviews with the family, including her father John Ramsey and her brother Burke, who again denied any involvement. Boulder police and the district attorney's office still treat the case as active, and on December 8 they said a 2023 cold case review had produced new leads. No one has been charged.",
+      "news": [
+        {
+          "url": "https://time.com/article/2026/12/10/the-murder-of-jonbenet-ramsey-netflix-true-story",
+          "title": "The Devastating True Story Behind 'The Murder of JonBenét Ramsey'",
+          "source": "Time",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://www.oxygen.com/crime-news/jonbenet-ramsey-case-john-ramsey-says-suspicion-destroyed-family",
+          "title": "John Ramsey Says JonBenét Ramsey Murder Investigation Financially, Emotionally \"Destroyed\" Family",
+          "source": "Oxygen",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://11alive.com/article/news/crime/true-crime/jonbent-ramsey-atlanta-ties-from-her-birth-in-atlanta-to-her-final-resting-place-in-marietta/85-5b3d0ad2-77b2-4923-be42-923767864dd4",
+          "title": "JonBenét Ramsey's Atlanta ties: From her birth in Atlanta to her final resting place in Marietta",
+          "source": "11Alive",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://keyt.com/lifestyle/entertainment/cnn-entertainment/2026/12/08/a-new-jonbenet-ramsey-series-arrives-at-a-major-milestone-why-has-the-case-endured/",
+          "title": "A new JonBenét Ramsey series arrives at a major milestone. Why has the case endured?",
+          "source": "CNN",
+          "date": "2026-12-08"
+        }
+      ],
+      "researched_on": "2026-12-11",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Killing%20of%20JonBen%C3%A9t%20Ramsey&hl=en"
+      }
+    },
+    {
+      "rank": 9,
       "title": "Avengers: Doomsday",
       "display_title": "<i>Avengers: Doomsday</i>",
       "description": "Upcoming Marvel Studios film",
       "extract": "Avengers: Doomsday is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Doctor Doom. In the film, the Avengers, Wakandans, New Avengers, Fantastic Four, and the X-Men converge from different universes to face Doom amidst the collapse of the multiverse.",
-      "views": 102535,
+      "views": 112083,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -357,93 +402,48 @@
       }
     },
     {
-      "rank": 9,
-      "title": "Eetha",
-      "display_title": "<i>Eetha</i>",
-      "description": "2026 Indian film by Laxman Utekar",
-      "extract": "Eetha is a 2026 Indian Hindi-language musical dance biographical film directed by Laxman Utekar, who also co-produced with Dinesh Vijan and Karishma Sharma under Maddock Films and Kathputli Creations. It stars Shraddha Kapoor in the titular role as the Tamasha and Lavani artist Vithabai Bhau Mang Narayangaonkar, alongside Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan and Anant Joshi.",
-      "views": 98589,
-      "url": "https://en.wikipedia.org/wiki/Eetha",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 283,
-        "height": 354
-      },
-      "researched_on": "2026-12-05",
-      "summary": "Eetha is drawing readers because it opened in Indian cinemas on 4 December 2026, and its release has been tied up in a legal dispute from the family of the Tamasha artist it portrays. The Bombay High Court refused to stop the film but asked the Union government to decide a complaint from Vithabai's family, who say the film distorts her life and contains casteist dialogue in its promotional material. Early reactions on X are sharply divided, with praise for Shraddha Kapoor's Lavani performances and Ajay-Atul's music alongside criticism of the screenplay and pacing.",
-      "news": [
-        {
-          "url": "https://www.newsbytesapp.com/news/entertainment/bombay-high-court-decision-on-eetha-release/story",
-          "title": "Vithabai's family plea: Bombay HC refuses to stay 'Eetha' release",
-          "source": "NewsBytes",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://www.thestatesman.com/entertainment/bollywood/film-released-fight-continues-bombay-hc-sends-vithabai-narayangaonkar-familys-plea-against-eetha-to-centre-1503670584.html",
-          "title": "Film released, fight continues: Bombay HC sends Vithabai Narayangaonkar family's plea against 'Eetha' to Centre",
-          "source": "The Statesman",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://observerbd.com/news/610922",
-          "title": "Bombay HC refuses to stay 'Eetha' release, seeks Centre's decision",
-          "source": "Observer BD",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://www.outlookindia.com/art-entertainment/movie-review/eetha-review-shraddha-kapoor-dances-to-the-beat-but-the-story-misses-a-step",
-          "title": "Eetha Movie Review: Shraddha Kapoor's Lavani Biopic",
-          "source": "Outlook India",
-          "date": "2026-12-04"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Eetha&hl=en"
-      }
-    },
-    {
       "rank": 10,
-      "title": "Maatrubhumi: May War Rest in Peace",
-      "display_title": "<i>Maatrubhumi: May War Rest in Peace</i>",
-      "description": "2026 Indian film by Apoorva Lakhia",
-      "extract": "Maatrubhumi: May War Rest in Peace is a 2026 Indian Hindi-language war film directed by Apoorva Lakhia and produced by Salman Khan under Salman Khan Films banner. The film stars Salman Khan in the lead role, alongside Chitrangada Singh, Anoop Bikram Shahi, Zeyn Shaw and Prashant Tamang in his final film appearance following his death in January 2026.",
-      "views": 95703,
-      "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
+      "title": "Ramayana (2026 film)",
+      "display_title": "<i>Ramayana</i> (2026 film)",
+      "description": "Indian film by Nitesh Tiwari",
+      "extract": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu epic Ramayana by Valmiki. It is the first installment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile. The first part features an ensemble cast that includes Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Anupam Kher, Lara Dutta, Shobana, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi, Kunal Kapoor, Arun Govil, Adinath Kothare.",
+      "views": 103101,
+      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
       "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/f/f0/Maatrubhumi_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
         "width": 283,
         "height": 354
       },
-      "researched_on": "2026-12-05",
-      "summary": "The film Maatrubhumi: May War Rest in Peace opened in Indian cinemas on 4 December 2026, the day its page views peaked, after rumours of a postponement were dismissed by its star and producer, Salman Khan. Interest also reflects its Galwan Valley subject, a long run of delays, and mixed-to-positive early audience reactions on X. Salman Khan's own posts on X about the release and a women's reservation bill added to the attention.",
+      "researched_on": "2026-12-04",
+      "summary": "Interest is most likely driven by the film's record-setting theatrical run, which has passed ₹1,800 crore worldwide and $200 million, alongside a Supreme Court dismissal of a petition to ban it on 3 December. The Supreme Court rejected a plea that alleged the film distorted the Hindu epic, and the film also won a Best Movie award at an entertainment festival in Mumbai. Its Part 2 is scheduled for Diwali 2027, and the film's success keeps it in the headlines.",
       "news": [
         {
-          "url": "https://www.indiatvnews.com/entertainment/news/maatrubhumi-x-review-salman-khan-earns-praise-from-fans-internet-users-say-he-is-in-his-element-2026-12-04-1061044",
-          "title": "Maatrubhumi X Review: Salman Khan earns praise from fans, internet users say he is 'in his element'",
-          "source": "India TV News",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://www.bollywoodhungama.com/news/features/salman-khan-connects-maatrubhumi-with-women-reservation-bill-maatrubhumi-celebrates-the-spirit-and-strength-of-women/",
-          "title": "Salman Khan connects Maatrubhumi with Women Reservation Bill: \"Maatrubhumi celebrates the spirit and strength of women\"",
-          "source": "Bollywood Hungama",
-          "date": "2026-12-04"
-        },
-        {
-          "url": "https://www.theweek.in/news/entertainment/2026/12/03/salman-khan-confirms-maatrubhumi-release-date.html",
-          "title": "'Maatrubhumi' Advance Booking: Salman Khan confirms Dec 4 release, denies rescheduling rumours",
+          "url": "https://www.theweek.in/news/entertainment/2026/12/03/supreme-court-dismisses-ramayana-movie-ban-plea.html",
+          "title": "'Ramayana: Part 1': Supreme Court dismisses plea seeking ban on Ranbir Kapoor-starrer",
           "source": "The Week",
           "date": "2026-12-03"
         },
         {
-          "url": "https://www.deccanherald.com/entertainment/salman-khan-confirms-maatrubhumi-release-on-december-4-dismisses-delay-rumours-4241241",
-          "title": "Salman Khan confirms 'Maatrubhumi' release on December 4, dismisses delay rumours",
-          "source": "Deccan Herald",
+          "url": "https://deadline.com/2026/12/ramayana-rise-of-a-legend-box-office-record-1237238736/",
+          "title": "'Ramayana' Crosses $200M WW Box Office, India's 4th Highest Film Ever",
+          "source": "Deadline",
           "date": "2026-12-03"
+        },
+        {
+          "url": "https://theopenpress.in/article/ramayana-best-movie-2026-ott-india-fest",
+          "title": "Ramayana Best Movie 2026: Ranbir Kapoor Yash Epic Wins First Award at OTT India Fest",
+          "source": "The Open Press",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.etvbharat.com/en/entertainment/ramayana-box-office-collection-day-25-biggest-indian-film-without-china-but-can-it-beat-dangal-enn26112904791",
+          "title": "Ramayana Box Office Collection Day 25: Biggest Indian Film Without China, But Can It Beat Dangal?",
+          "source": "ETV Bharat",
+          "date": "2026-11-29"
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Maatrubhumi%3A%20May%20War%20Rest%20in%20Peace&hl=en"
+        "news": "https://news.google.com/search?q=Ramayana%20%282026%20film%29&hl=en"
       }
     }
   ]
