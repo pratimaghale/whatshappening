@@ -2,7 +2,7 @@
   "lang": "en",
   "date": "2026-12-11",
   "views_date": "2026-12-10",
-  "generated_at": "2026-12-11T04:07:52-08:00",
+  "generated_at": "2026-12-11T13:07:47-08:00",
   "articles": [
     {
       "rank": 1,
@@ -17,6 +17,7 @@
         "width": 330,
         "height": 518
       },
+      "researched_on": "2026-12-11",
       "summary": "Eamonn Holmes, the Northern Irish broadcaster, died in Belfast on 10 December 2026 at the age of 67, and his death is the reason his article is being read so heavily. His family confirmed the death in a statement to the Press Association, and his former partner Ruth Langsford also announced it on Instagram. Tributes came from colleagues across Sky News and GB News, including Piers Morgan, and the reports noted that he had suffered two falls in May 2025.",
       "news": [
         {
@@ -44,7 +45,6 @@
           "date": "2026-12-10"
         }
       ],
-      "researched_on": "2026-12-11",
       "search_links": {
         "news": "https://news.google.com/search?q=Eamonn%20Holmes&hl=en"
       }
@@ -99,7 +99,7 @@
       "title": "Don McLean",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Don McLean</span></span>",
       "description": "American musician (1945–2026)",
-      "extract": "Donald McLean was an American musician. Known as the \"American Troubadour\" or \"King of the Trail\", he was best known for his 1971 hit \"American Pie\", an eight-and-a-half-minute folk rock song that has been referred to as a \"cultural touchstone\". His other hit singles include \"Vincent\", \"Dreidel\", \"Castles in the Air\", and \"Wonderful Baby\", as well as renditions of Roy Orbison's \"Crying\" and the Skyliners' \"Since I Don't Have You\".",
+      "extract": "Donald McLean was an American musician. Known as the \"American Troubadour\" or \"King of the Trail\", he was best known for his 1971 hit \"American Pie\", an eight-and-a-half-minute folk rock song that has been called a \"cultural touchstone\". His other hits include \"Vincent\", \"Dreidel\", \"Castles in the Air\", and \"Wonderful Baby\", as well as covers of Roy Orbison's \"Crying\" and the Skyliners' \"Since I Don't Have You\".",
       "views": 192046,
       "url": "https://en.wikipedia.org/wiki/Don_McLean",
       "thumbnail": {
@@ -107,6 +107,7 @@
         "width": 330,
         "height": 431
       },
+      "researched_on": "2026-12-11",
       "summary": "Singer-songwriter Don McLean, best known for the 1971 hit \"American Pie,\" died on 10 December 2026 at age 81, and readers are turning to his article in the wake of that news. His death from cardiac arrest was confirmed by his brand manager and by a statement on his official Instagram account. Coverage also highlighted his other well-known songs, such as \"Vincent,\" and noted a farewell tour he had announced for 2027.",
       "news": [
         {
@@ -134,7 +135,6 @@
           "date": "2026-12-10"
         }
       ],
-      "researched_on": "2026-12-11",
       "search_links": {
         "news": "https://news.google.com/search?q=Don%20McLean&hl=en"
       }
@@ -144,7 +144,7 @@
       "title": "Killing of Jacky Jie Cai Liang",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Killing of Jacky Jie Cai Liang</span></span>",
       "description": "2026 killing in Brooklyn, New York",
-      "extract": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen, and chef who had moved to New York City in 2022, was attacked and killed by three adolescents while riding the New York City Subway. Beaten unconscious, he suffered severe blunt force injuries to the head and died at Maimonides Medical Center on December 4, after spending nine days in a coma while paralyzed following the attack.",
+      "extract": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen, United States permanent resident, and chef who had moved to New York City in 2022, was attacked and killed by three adolescents while riding the New York City Subway. Beaten unconscious, he suffered severe blunt force injuries to the head and died at Maimonides Medical Center on December 4, after spending nine days in a coma while paralyzed following the attack.",
       "views": 175043,
       "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
       "thumbnail": {
@@ -189,7 +189,7 @@
       "title": "Benjamin Netanyahu",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Benjamin Netanyahu</span></span>",
       "description": "Prime Minister of Israel (1996–1999; 2009–2021; 2022–2026)",
-      "extract": "Benjamin \"Bibi\" Netanyahu is an Israeli politician and diplomat who served as prime minister of Israel from 2022 to 2026. Having previously served in the role from 1996 to 1999 and from 2009 to 2021, he is Israel's longest-serving prime minister.",
+      "extract": "Benjamin \"Bibi\" Netanyahu is an Israeli politician and diplomat who served as Prime Minister of Israel for three periods from 1996 to 2026, most recently from 2022 to 2026. Having previously served in the role from 1996 to 1999 and from 2009 to 2021, he is Israel's longest-serving prime minister.",
       "views": 158409,
       "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
       "thumbnail": {
@@ -197,6 +197,7 @@
         "width": 330,
         "height": 452
       },
+      "researched_on": "2026-12-11",
       "summary": "Netanyahu's removal from the prime ministership on December 10, 2026, is the most likely driver of readership, since parliament's confidence vote handed the office to Gadi Eisenkot. Coverage describes the ouster as the end of the longest premiership in Israeli history, which prompted renewed interest in his career. Reports from the following day said he planned to lead protests against the new government from the opposition benches.",
       "news": [
         {
@@ -224,7 +225,6 @@
           "date": "2026-12-10"
         }
       ],
-      "researched_on": "2026-12-11",
       "search_links": {
         "news": "https://news.google.com/search?q=Benjamin%20Netanyahu&hl=en"
       }
@@ -275,10 +275,11 @@
       "title": "Jake Dickert",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jake Dickert</span></span>",
       "description": "American football player and coach (born 1983)",
-      "extract": "Jacob Dickert is an American college football coach. He has served as the head football coach at Wake Forest University since 2025 and will become the head coach at the University of Michigan in 2027. He was previously the head coach at Washington State University from 2021 to 2024, and played at the University of Wisconsin–Stevens Point.",
+      "extract": "Jacob Dickert is an American college football coach, currently the head football coach at the University of Michigan. He was previously the coach of Wake Forest University from 2025 until 2026, as well as Washington State University from 2021 to 2024. He played at the University of Wisconsin–Stevens Point.",
       "views": 140057,
       "url": "https://en.wikipedia.org/wiki/Jake_Dickert",
       "thumbnail": null,
+      "researched_on": "2026-12-11",
       "summary": "Jake Dickert is in the news because on December 10, 2026, Wake Forest confirmed that he accepted the head coaching job at Michigan, a move that drew heavy reader interest in his biography. Reports said Michigan would introduce him after he finishes his duties at Wake Forest, which is still in the College Football Playoff. The AP reported that he signed a six-year contract with Michigan. He was named 2026 ACC Coach of the Year after leading Wake Forest to an 11-1 regular season and a 21-5 record over two seasons.",
       "news": [
         {
@@ -306,7 +307,6 @@
           "date": "2026-12-10"
         }
       ],
-      "researched_on": "2026-12-11",
       "search_links": {
         "news": "https://news.google.com/search?q=Jake%20Dickert&hl=en"
       }
@@ -324,6 +324,7 @@
         "width": 301,
         "height": 331
       },
+      "researched_on": "2026-12-11",
       "summary": "Interest is mainly driven by Netflix's new scripted miniseries \"The Murder of JonBenét Ramsey,\" which premiered on December 10, 2026, dramatizing the 1996 killing as its 30th anniversary approaches. The renewed attention has also brought new interviews with the family, including her father John Ramsey and her brother Burke, who again denied any involvement. Boulder police and the district attorney's office still treat the case as active, and on December 8 they said a 2023 cold case review had produced new leads. No one has been charged.",
       "news": [
         {
@@ -351,7 +352,6 @@
           "date": "2026-12-08"
         }
       ],
-      "researched_on": "2026-12-11",
       "search_links": {
         "news": "https://news.google.com/search?q=Killing%20of%20JonBen%C3%A9t%20Ramsey&hl=en"
       }
