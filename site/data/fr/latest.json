@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "date": "2026-12-11",
-  "views_date": "2026-12-10",
-  "generated_at": "2026-12-11T13:07:47-08:00",
+  "date": "2026-12-12",
+  "views_date": "2026-12-11",
+  "generated_at": "2026-12-12T04:08:50-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">David Lisnard</span></span>",
       "description": "homme politique français",
       "extract": "David Lisnard, né le 2 février 1969 à Limoges (Haute-Vienne), est un homme politique français.",
-      "views": 134927,
+      "views": 87691,
       "url": "https://fr.wikipedia.org/wiki/David_Lisnard",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/330px-David_Lisnard_en_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -51,92 +51,86 @@
     },
     {
       "rank": 2,
-      "title": "Ginette Kolinka",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ginette Kolinka</span></span>",
-      "description": "survivante du camp de concentration d'Auschwitz-Birkenau et passeuse de mémoire de la Shoah",
-      "extract": "Ginette Kolinka est une survivante de la Shoah, née le 4 février 1925 dans le 4e arrondissement de Paris et morte le 9 décembre 2026 dans le 7e arrondissement de la même ville. Rescapée du camp de concentration et d'extermination d'Auschwitz-Birkenau, elle devient, à partir des années 2000, passeuse de mémoire de la Shoah, consacrant son temps à témoigner dans les établissements d'enseignement secondaire en France.",
-      "views": 110155,
-      "url": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
+      "title": "LP (chanteuse)",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">LP (chanteuse)</span></span>",
+      "description": "chanteuse américano-italienne",
+      "extract": "Laura Pergolizzi, dite LP, née le 18 mars 1981 à Huntington sur l'île de Long Island, est une chanteuse, auteure-compositrice-interprète et musicienne américano-italienne.",
+      "views": 50695,
+      "url": "https://fr.wikipedia.org/wiki/LP_(chanteuse)",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ginette_Kolinka_lors_d%E2%80%99un_t%C3%A9moigne_devant_des_lyc%C3%A9ens_%C3%A0_Dunkerque%2C_le_21_mai_2019.jpg/330px-Ginette_Kolinka_lors_d%E2%80%99un_t%C3%A9moigne_devant_des_lyc%C3%A9ens_%C3%A0_Dunkerque%2C_le_21_mai_2019.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Ohana2019-44_%2849679394197%29_%28cropped%29.jpg/330px-Ohana2019-44_%2849679394197%29_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 220
+        "height": 496
       },
-      "researched_on": "2026-12-10",
-      "summary": "Ginette Kolinka, survivante d'Auschwitz-Birkenau devenue passeuse de mémoire de la Shoah, est morte le 9 décembre 2026 à l'âge de 101 ans, ce qui explique l'afflux de lecteurs sur sa page. La famille a fait connaître le décès auprès de France Télévisions, et Emmanuel Macron a rendu hommage à la défunte sur le réseau X. Déportée en 1944 alors qu'elle avait dix-neuf ans, elle comptait parmi les dernières rescapées du camp d'extermination et avait consacré une grande partie de sa vie à témoigner auprès des élèves en France.",
+      "summary": "Aucun événement daté du 11 décembre 2026 n'a pu être identifié, mais l'intérêt semble surtout lié à la sortie de l'album Room 12, prévue le 2 septembre 2026, et à la tournée qui l'accompagne. Ce huitième album studio de la chanteuse mêle pop, sonorités acoustiques et influences latines. La tournée All Is Not Lost comprend des concerts en Europe, dont un à l'Olympia de Paris le 15 novembre 2026 et un à Lyon, ainsi qu'une date à Riga le 7 décembre. Les sources trouvées ne permettent pas de confirmer quel élément précis a provoqué le pic de consultations ce jour-là.",
       "news": [
         {
-          "url": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html",
-          "title": "Ginette Kolinka, rescapée d'Auschwitz devenue passeuse de la mémoire de la Shoah, est morte à l'âge de 101 ans",
-          "source": "franceinfo",
-          "date": "2026-12-09"
+          "url": "https://lurlo.news/lp-room-12-nuovo-album-laura-pergolizzi-2-settembre-2026/",
+          "title": "LP, arriva “Room 12”: il nuovo album di Laura Pergolizzi dopo Love Lines",
+          "source": "Lurlo News",
+          "date": ""
         },
         {
-          "url": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
-          "title": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
-          "source": "France 24",
-          "date": "2026-12-09"
+          "url": "https://www.infoconcert.com/actualites/lp-en-concert-a-paris-et-lyon-la-chanteuse-americano-italienne-a-la-voix-rauque-fera-son-retour-sur-scene-en-novembre-2026-22179",
+          "title": "LP en concert à Paris et Lyon ! La chanteuse americano-italienne à la voix rauque fera son retour sur scène en novembre 2026",
+          "source": "Infoconcert",
+          "date": ""
         },
         {
-          "url": "https://www.publicsenat.fr/actualites/societe/ginette-kolinka-survivante-dauschwitz-birkenau-est-morte-a-101-ans",
-          "title": "Ginette Kolinka, survivante d'Auschwitz-Birkenau, est morte à 101 ans",
-          "source": "Public Sénat",
-          "date": "2026-12-09"
+          "url": "https://rigathisweek.lv/event/cultural_agenda/gigs/lp-laura-pergolizzi/1446",
+          "title": "LP Laura Pergolizzi - Riga This Week",
+          "source": "Riga This Week",
+          "date": ""
         },
         {
-          "url": "https://www.rts.ch/info/monde/2026/article/ginette-kolinka-survivante-d-auschwitz-est-morte-a-101-ans-29443444.html",
-          "title": "Ginette Kolinka, survivante d'Auschwitz, est morte à 101 ans",
-          "source": "RTS",
-          "date": "2026-12-09"
+          "url": "https://www.musikblog.de/2026/09/lp-room-12/",
+          "title": "LP - Room 12 - MusikBlog",
+          "source": "MusikBlog",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-12",
       "search_links": {
-        "news": "https://news.google.com/search?q=Ginette%20Kolinka&hl=fr"
+        "news": "https://news.google.com/search?q=LP%20%28chanteuse%29&hl=fr"
       }
     },
     {
       "rank": 3,
-      "title": "Richard Kolinka",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Richard Kolinka</span></span>",
-      "description": "batteur de rock français",
-      "extract": "Richard Kolinka, né le 7 juillet 1953 à Paris, est un batteur français avec le groupe Téléphone puis avec Jean-Louis Aubert et Louis Bertignac. De 2015 à 2017, il est en tournée avec le groupe Les Insus, groupe composé des membres de Téléphone sans la bassiste Corine Marienneau.",
-      "views": 89161,
-      "url": "https://fr.wikipedia.org/wiki/Richard_Kolinka",
+      "title": "Marie Curie",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Marie Curie</span></span>",
+      "description": "physicienne et chimiste polono-française",
+      "extract": "Marie Curie, née le 7 novembre 1867 à Varsovie et morte le 4 juillet 1934 à Passy (Haute-Savoie), dans le sanatorium de Sancellemoz, est une physicienne et chimiste polonaise, naturalisée française par son mariage avec le physicien Pierre Curie en 1895. Scientifique d'exception, elle est la première femme à avoir reçu le prix Nobel et la seule femme à en avoir reçu deux. Elle reste la seule personne à avoir été récompensée dans deux domaines scientifiques distincts. Elle est également la première femme lauréate, avec son mari, de la médaille Davy de 1903 pour ses travaux sur le radium. En France, Marie Curie est la première femme à enseigner à la Sorbonne, et la première femme honorée pour ses propres mérites à reposer au Panthéon.",
+      "views": 48481,
+      "url": "https://fr.wikipedia.org/wiki/Marie_Curie",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Festival_des_Vieilles_Charrues_2016_-_Les_Insus_-_001_%28cropped%29.jpg/330px-Festival_des_Vieilles_Charrues_2016_-_Les_Insus_-_001_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Marie_Curie_c1920.jpg/330px-Marie_Curie_c1920.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 430
+        "height": 448
       },
-      "researched_on": "2026-12-10",
-      "summary": "Richard Kolinka, batteur du groupe Téléphone, suscite de l'intérêt après l'annonce, le 9 décembre 2026, de la mort de sa mère, Ginette Kolinka, à l'âge de 101 ans. Rescapée d'Auschwitz-Birkenau, elle était l'une des dernières survivantes françaises du camp et s'était consacrée pendant des décennies à la transmission de la mémoire de la Shoah. La presse nationale a relayé cette nouvelle, ce qui explique la forte hausse de consultation de la fiche de son fils.",
+      "summary": "Aucun événement récent précis n'a été identifié pour expliquer cette forte fréquentation, qui semble surtout liée à la notoriété durable de Marie Curie, double lauréate du prix Nobel. Une création théâtrale consacrée à sa vie est programmée au Musée Curie à Paris le 12 décembre 2026, ce qui peut rappeler son nom au public. Le tableau reste celui d'une consultation de fond plutôt que d'un pic lié à une actualité médiatique.",
       "news": [
         {
-          "url": "https://fr.news.yahoo.com/sport/richard-kolinka-vient-perdre-m%C3%A8re-205400817.html",
-          "title": "Richard Kolinka vient de perdre sa mère, une femme dont le parcours est ancré dans l'Histoire",
-          "source": "Yahoo! Actualités",
-          "date": "2026-12-09"
+          "url": "https://musee.curie.fr/visiter/au-programme/activites-pour-individuels/marie-curie-piece-theatre",
+          "title": "Pièce de théâtre sur Marie Curie - Musée Curie",
+          "source": "Musée Curie",
+          "date": "2026-12-12"
         },
         {
-          "url": "https://actu.orange.fr/france/ginette-kolinka-rescapee-de-la-shoah-est-morte-a-101-ans-l-express-via-6medias-CNT000002ufBS4.html",
-          "title": "Ginette Kolinka, rescapée de la Shoah, est morte à 101 ans",
-          "source": "Orange Actualités",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://www.purepeople.com/article/richard-kolinka-vient-de-perdre-sa-mere-une-femme-dont-le-parcours-est-ancre-dans-lhistoire_a556887/1",
-          "title": "Richard Kolinka vient de perdre sa mère, une femme dont le parcours est ancré dans l'Histoire",
-          "source": "Purepeople",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://www.nostalgie.fr/artistes/telephone/actus/richard-kolinka-invite-de-philippe-vandel-dans-nostalgie-vinyle-club-70251349",
-          "title": "Richard Kolinka invité de Philippe Vandel dans Nostalgie Vinyle Club",
-          "source": "Nostalgie",
+          "url": "https://www.paris-centre.cnrs.fr/fr/evenement/musee-curie-programmation-culturelle-2026",
+          "title": "Musée Curie : programmation culturelle 2026",
+          "source": "CNRS Paris Centre",
           "date": ""
+        },
+        {
+          "url": "https://curie.fr/actualites",
+          "title": "Les actualités de l'Institut Curie",
+          "source": "Institut Curie",
+          "date": "2026-12-10"
         }
       ],
+      "researched_on": "2026-12-12",
       "search_links": {
-        "news": "https://news.google.com/search?q=Richard%20Kolinka&hl=fr"
+        "news": "https://news.google.com/search?q=Marie%20Curie&hl=fr"
       }
     },
     {
@@ -145,7 +139,7 @@
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
       "description": "page de liste de Wikimédia",
       "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 18 avril 2027 et 2 mai 2027.",
-      "views": 50896,
+      "views": 48302,
       "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
       "thumbnail": null,
       "researched_on": "2026-11-29",
@@ -182,101 +176,11 @@
     },
     {
       "rank": 5,
-      "title": "Sarah Knafo",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sarah Knafo</span></span>",
-      "description": "femme politique française",
-      "extract": "Sarah Knafo, née le 24 avril 1993 aux Pavillons-sous-Bois (Seine-Saint-Denis), est une femme politique française.",
-      "views": 47461,
-      "url": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1719930258552_20240702_KNAFO_Sarah_FR_021.jpg/330px-1719930258552_20240702_KNAFO_Sarah_FR_021.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 424
-      },
-      "researched_on": "2026-12-04",
-      "summary": "Sarah Knafo attire l'attention au début de décembre 2026 après l'annonce de son prix Edgar Faure 2026 du livre politique, décerné pour son essai « Le Casse du siècle ». Le livre, paru chez Fayard en septembre, nourrit une tournée de dédicaces qui se poursuit avec des étapes à Annecy, à Paris et dans les Côtes-d'Armor. L'intérêt s'inscrit aussi dans une forte couverture médiatique de l'eurodéputée Reconquête, notamment le reportage de « Complément d'enquête » diffusé en octobre et ses échanges polémiques avec des journalistes.",
-      "news": [
-        {
-          "url": "https://www.opinion-internationale.com/2026/12/03/sarah-knafo-heritiere-dedgar-faure-son-discours-lors-de-la-remise-du-prix-edgar-faure-2026-du-livre-politique_145207.html",
-          "title": "Sarah Knafo, héritière d'Edgar Faure ? Son discours lors de la remise du Prix Edgar Faure 2026 du livre politique",
-          "source": "Opinion Internationale",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://www.ouest-france.fr/politique/reconquete/annulee-fin-octobre-sous-la-pression-la-venue-de-leurodeputee-reconquete-sarah-knafo-reannoncee-en-cotes-darmor-fe5b9d48-e334-11f1-a3b1-0c6de532ce7d",
-          "title": "Annulée fin octobre sous la pression, la venue de l'eurodéputée Reconquête Sarah Knafo réannoncée en Côtes-d'Armor",
-          "source": "Ouest-France",
-          "date": ""
-        },
-        {
-          "url": "https://fr.finance.yahoo.com/actualites/entre-100-000-200-000-090657504.html",
-          "title": "« Entre 100 000 et 200 000 euros », Sarah Knafo interpelle le journaliste de Complément d'Enquête sur le coût du reportage qui lui est consacré",
-          "source": "Capital (via Yahoo Finance)",
-          "date": ""
-        },
-        {
-          "url": "https://www.jeanmarcmorandini.com/actualite-sarah-knafo.html",
-          "title": "Sarah Knafo va porter plainte contre Jean-Michel Aphatie pour injures publiques",
-          "source": "Jean-Marc Morandini",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Sarah%20Knafo&hl=fr"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Roman Kolinka",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Roman Kolinka</span></span>",
-      "description": "acteur et restaurateur français",
-      "extract": "Roman Kolinka est un acteur et restaurateur français, né le 16 septembre 1986 à Clamart.",
-      "views": 36095,
-      "url": "https://fr.wikipedia.org/wiki/Roman_Kolinka",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Roman_Kolinka_Deauville_2019.jpg/330px-Roman_Kolinka_Deauville_2019.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 495
-      },
-      "researched_on": "2026-12-11",
-      "summary": "L'intérêt pour Roman Kolinka semble lié au décès de sa grand-mère paternelle, Ginette Kolinka, survenu le 9 décembre 2026 à l'âge de 101 ans. Rescapée d'Auschwitz-Birkenau et figure de la transmission de la mémoire de la Shoah, elle était la mère du batteur du groupe Téléphone, Richard Kolinka. Les articles consacrés à sa disparition rappellent aussi que son petit-fils est acteur et fils de Marie Trintignant, ce qui pousse les lecteurs vers sa fiche. Un reportage sur sa vie discrète dans les Cévennes, où il tient un restaurant, a également attiré l'attention sur lui.",
-      "news": [
-        {
-          "url": "https://portail.free.fr/divertissement/cinema/qui-est-roman-kolinka-petit-fils-de-ginette-kolinka-la-rescapee-dauschwitz-decedee-a-101-ans/",
-          "title": "Qui est Roman Kolinka, petit-fils de Ginette Kolinka, la rescapée d'Auschwitz décédée à 101 ans ?",
-          "source": "Free Divertissement",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://www.purepeople.com/article/richard-kolinka-vient-de-perdre-sa-mere-une-femme-dont-le-parcours-est-ancre-dans-lhistoire_a556887/1",
-          "title": "Richard Kolinka vient de perdre sa mère, une femme dont le parcours est ancré dans l'Histoire",
-          "source": "Purepeople",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://actualitte.com/article/135805/edition/disparition-de-ginette-kolinka-son-premier-roman-paraitra-en-janvier",
-          "title": "Disparition de Ginette Kolinka : son premier roman paraîtra en janvier",
-          "source": "ActuaLitté",
-          "date": ""
-        },
-        {
-          "url": "https://fr.news.yahoo.com/sport/roman-kolinka-fils-richard-kolinka-055100891.html",
-          "title": "Roman Kolinka : Le fils de Richard Kolinka et de Marie Trintignant vit dans les Cévennes, il tient une adresse très prisée",
-          "source": "Yahoo! Actualités",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Roman%20Kolinka&hl=fr"
-      }
-    },
-    {
-      "rank": 7,
       "title": "Gadi Eisenkot",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gadi Eisenkot</span></span>",
       "description": "homme d'État israélien",
       "extract": "Gadi Eisenkot, né le 19 mai 1960 à Tibériade, est un militaire et homme politique israélien. Il est Premier ministre d'Israël depuis le 10 décembre 2026.",
-      "views": 31408,
+      "views": 44883,
       "url": "https://fr.wikipedia.org/wiki/Gadi_Eisenkot",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/330px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -316,12 +220,143 @@
       }
     },
     {
+      "rank": 6,
+      "title": "Richard Kolinka",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Richard Kolinka</span></span>",
+      "description": "batteur de rock français",
+      "extract": "Richard Kolinka, né le 7 juillet 1953 à Paris, est un batteur français avec le groupe Téléphone puis avec Jean-Louis Aubert et Louis Bertignac. De 2015 à 2017, il est en tournée avec le groupe Les Insus, groupe composé des membres de Téléphone sans la bassiste Corine Marienneau.",
+      "views": 41953,
+      "url": "https://fr.wikipedia.org/wiki/Richard_Kolinka",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Festival_des_Vieilles_Charrues_2016_-_Les_Insus_-_001_%28cropped%29.jpg/330px-Festival_des_Vieilles_Charrues_2016_-_Les_Insus_-_001_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 430
+      },
+      "researched_on": "2026-12-10",
+      "summary": "Richard Kolinka, batteur du groupe Téléphone, suscite de l'intérêt après l'annonce, le 9 décembre 2026, de la mort de sa mère, Ginette Kolinka, à l'âge de 101 ans. Rescapée d'Auschwitz-Birkenau, elle était l'une des dernières survivantes françaises du camp et s'était consacrée pendant des décennies à la transmission de la mémoire de la Shoah. La presse nationale a relayé cette nouvelle, ce qui explique la forte hausse de consultation de la fiche de son fils.",
+      "news": [
+        {
+          "url": "https://fr.news.yahoo.com/sport/richard-kolinka-vient-perdre-m%C3%A8re-205400817.html",
+          "title": "Richard Kolinka vient de perdre sa mère, une femme dont le parcours est ancré dans l'Histoire",
+          "source": "Yahoo! Actualités",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://actu.orange.fr/france/ginette-kolinka-rescapee-de-la-shoah-est-morte-a-101-ans-l-express-via-6medias-CNT000002ufBS4.html",
+          "title": "Ginette Kolinka, rescapée de la Shoah, est morte à 101 ans",
+          "source": "Orange Actualités",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.purepeople.com/article/richard-kolinka-vient-de-perdre-sa-mere-une-femme-dont-le-parcours-est-ancre-dans-lhistoire_a556887/1",
+          "title": "Richard Kolinka vient de perdre sa mère, une femme dont le parcours est ancré dans l'Histoire",
+          "source": "Purepeople",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.nostalgie.fr/artistes/telephone/actus/richard-kolinka-invite-de-philippe-vandel-dans-nostalgie-vinyle-club-70251349",
+          "title": "Richard Kolinka invité de Philippe Vandel dans Nostalgie Vinyle Club",
+          "source": "Nostalgie",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Richard%20Kolinka&hl=fr"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Ginette Kolinka",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ginette Kolinka</span></span>",
+      "description": "survivante du camp de concentration d'Auschwitz-Birkenau et passeuse de mémoire de la Shoah",
+      "extract": "Ginette Kolinka est une survivante de la Shoah, née le 4 février 1925 à Paris 4e de Paris et morte le 9 décembre 2026 à Paris 7e. Rescapée du camp de concentration et d'extermination d'Auschwitz-Birkenau, elle devient, à partir des années 2000, passeuse de mémoire de la Shoah, consacrant son temps à témoigner dans les établissements d'enseignement secondaire en France.",
+      "views": 39031,
+      "url": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ginette_Kolinka_lors_d%E2%80%99un_t%C3%A9moigne_devant_des_lyc%C3%A9ens_%C3%A0_Dunkerque%2C_le_21_mai_2019.jpg/330px-Ginette_Kolinka_lors_d%E2%80%99un_t%C3%A9moigne_devant_des_lyc%C3%A9ens_%C3%A0_Dunkerque%2C_le_21_mai_2019.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 220
+      },
+      "researched_on": "2026-12-10",
+      "summary": "Ginette Kolinka, survivante d'Auschwitz-Birkenau devenue passeuse de mémoire de la Shoah, est morte le 9 décembre 2026 à l'âge de 101 ans, ce qui explique l'afflux de lecteurs sur sa page. La famille a fait connaître le décès auprès de France Télévisions, et Emmanuel Macron a rendu hommage à la défunte sur le réseau X. Déportée en 1944 alors qu'elle avait dix-neuf ans, elle comptait parmi les dernières rescapées du camp d'extermination et avait consacré une grande partie de sa vie à témoigner auprès des élèves en France.",
+      "news": [
+        {
+          "url": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html",
+          "title": "Ginette Kolinka, rescapée d'Auschwitz devenue passeuse de la mémoire de la Shoah, est morte à l'âge de 101 ans",
+          "source": "franceinfo",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
+          "title": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
+          "source": "France 24",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/societe/ginette-kolinka-survivante-dauschwitz-birkenau-est-morte-a-101-ans",
+          "title": "Ginette Kolinka, survivante d'Auschwitz-Birkenau, est morte à 101 ans",
+          "source": "Public Sénat",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.rts.ch/info/monde/2026/article/ginette-kolinka-survivante-d-auschwitz-est-morte-a-101-ans-29443444.html",
+          "title": "Ginette Kolinka, survivante d'Auschwitz, est morte à 101 ans",
+          "source": "RTS",
+          "date": "2026-12-09"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Ginette%20Kolinka&hl=fr"
+      }
+    },
+    {
       "rank": 8,
+      "title": "125, rue Montmartre",
+      "display_title": "<i>125, rue Montmartre</i>",
+      "description": "film de Gilles Grangier, sorti en 1959",
+      "extract": "125, rue Montmartre est un film policier français réalisé par Gilles Grangier, sorti en 1959. Le scénario est l’adaptation du roman du même nom d’André Gillois, prix du Quai des Orfèvres publié en 1958.",
+      "views": 27902,
+      "url": "https://fr.wikipedia.org/wiki/125%2C_rue_Montmartre",
+      "thumbnail": null,
+      "summary": "L'article attire surtout l'attention parce que le film est diffusé sur France 5 le vendredi 11 décembre 2026 à 21h05. Il s'agit d'un polar de Gilles Grangier sorti en 1959, avec Lino Ventura dans le rôle d'un vendeur de journaux pris dans une machination. Le film, adapté du roman d'André Gillois, avait déjà été programmé sur d'autres chaînes en 2026, ce qui entretient un regain de consultations autour de cette diffusion.",
+      "news": [
+        {
+          "url": "https://www.feminactu.com/2026/12/125-rue-montmartre-sur-france-5/",
+          "title": "« 125 rue Montmartre » sur France 5 : pourquoi ce polar avec Lino Ventura mérite votre soirée",
+          "source": "Femin Actu",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://toutelatele.ouest-france.fr/125-rue-montmartre-une-histoire-vraie-pour-le-film-avec-lino-ventura-192028",
+          "title": "125 rue Montmartre : une histoire vraie pour le film avec Lino Ventura ?",
+          "source": "Ouest-France",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.moustique.be/television/2026/12/11/les-films-a-la-tele-du-11-decembre-de-prometheus-aux-mysteres-de-125-rue-montmartre-notre-selection-pour-votre-soiree-cinema-CI4QLP5TLBHJRPYG55BCRXZHRU/",
+          "title": "Les films à la télé du 11 décembre : de Prometheus aux mystères de 125, rue Montmartre, notre sélection pour votre soirée cinéma",
+          "source": "Moustique",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.sortiraparis.com/loisirs/cinema/articles/360468-125-rue-montmartre-ce-soir-sur-france-5-le-polar-avec-lino-ventura",
+          "title": "125, rue Montmartre ce soir sur France 5 : le polar avec Lino Ventura",
+          "source": "Sortiraparis.com",
+          "date": "2026-12-10"
+        }
+      ],
+      "researched_on": "2026-12-12",
+      "search_links": {
+        "news": "https://news.google.com/search?q=125%2C%20rue%20Montmartre&hl=fr"
+      }
+    },
+    {
+      "rank": 9,
       "title": "Sylvain Durif",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sylvain Durif</span></span>",
       "description": "personnalité médiatique française",
       "extract": "Sylvain Durif, né le 23 août 1969 à Nantua, est un vidéaste web français, connu notamment sous les appellations de « Christ cosmique » et de « Grand Monarque ». Il acquiert une notoriété sur l'Internet francophone en décembre 2012, lors de la médiatisation des prédictions de fin du monde associées au village de Bugarach, dans l'Aude.",
-      "views": 24390,
+      "views": 22598,
       "url": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png/330px-Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -343,93 +378,48 @@
       }
     },
     {
-      "rank": 9,
-      "title": "Éric Zemmour",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Éric Zemmour</span></span>",
-      "description": "journaliste, écrivain et homme politique français",
-      "extract": "Éric Zemmour, né le 31 août 1958 à Montreuil (Seine), est un journaliste, écrivain, essayiste, éditorialiste, chroniqueur, polémiste et homme politique français d'extrême droite.",
-      "views": 18433,
-      "url": "https://fr.wikipedia.org/wiki/%C3%89ric_Zemmour",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg/330px-Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 462
-      },
-      "researched_on": "2026-12-11",
-      "summary": "Éric Zemmour est très consulté en ce moment parce que le candidat à la présidentielle a dû interrompre sa visite du marché de Noël d'Amiens le 5 décembre 2026, après avoir été visé par des projectiles. Des manifestants, selon les médias surtout des lycéens et des étudiants, ont lancé des œufs et scandé des slogans hostiles ; il s'est réfugié dans la cathédrale avant d'être évacué par la police, et trois protestataires ont été interpellés. L'incident a ravivé la polémique : Zemmour reproche à l'État et au préfet de ne pas avoir garanti sa sécurité, tandis que Laurent Nuñez lui a reproché de chercher à faire le buzz.",
-      "news": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-05/cest-absolument-scandaleux-eric-zemmour-contraint-decourter-sa-visite-au-marche",
-          "title": "«C'est absolument scandaleux» : Éric Zemmour contraint d'écourter sa visite au marché de Noël d'Amiens après des jets de projectiles",
-          "source": "CNews",
-          "date": "2026-12-05"
-        },
-        {
-          "url": "https://www.bvoltaire.fr/eric-zemmour-agresse-nunez-lui-reproche-davoir-voulu-faire-le-buzz/",
-          "title": "Éric Zemmour agressé, Nuñez lui reproche d'avoir voulu « faire le buzz »",
-          "source": "Boulevard Voltaire",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://particle.news/story/zemmour-pelted-with-projectiles-in-amiens-visit-and-shelters-in-cathedral",
-          "title": "Zemmour Pelted with Projectiles in Amiens Visit and Shelters in Cathedral",
-          "source": "Particle",
-          "date": "2026-12-06"
-        },
-        {
-          "url": "https://www.newsminimalist.com/articles/zemmour-pelted-with-eggs-at-amiens-christmas-market-9cc7c424",
-          "title": "Zemmour pelted with eggs at Amiens Christmas market",
-          "source": "NewsMinimalist",
-          "date": "2026-12-05"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=%C3%89ric%20Zemmour&hl=fr"
-      }
-    },
-    {
       "rank": 10,
-      "title": "Michèle Cotta",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michèle Cotta</span></span>",
-      "description": "journaliste française",
-      "extract": "Michèle Cotta, née le 15 juin 1937 à Nice dans les Alpes-Maritimes, est une journaliste et écrivaine française. Figure de la presse et des médias d'informations français, elle commence sa carrière dans la presse écrite au sein de journaux reconnus comme Combat ou L'Express et dans les médias radiophoniques où elle fut par exemple rédactrice en chef de la station RTL.",
-      "views": 17440,
-      "url": "https://fr.wikipedia.org/wiki/Mich%C3%A8le_Cotta",
+      "title": "Pierre Curie",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pierre Curie</span></span>",
+      "description": "physicien français",
+      "extract": "Pierre Curie, né le 15 mai 1859 à Paris et mort le 19 avril 1906 dans la même ville, est un physicien français, connu pour ses travaux en radioactivité, en magnétisme et en piézoélectricité. Avec Marie Curie, son épouse, ils furent les pionniers de l'étude des radiations, et reçurent une moitié du prix Nobel de physique de 1903 « en reconnaissance des services extraordinaires qu'ils ont rendus par leur effort conjoint de recherches sur les phénomènes des radiations découvertes par le professeur Henri Becquerel ».",
+      "views": 20683,
+      "url": "https://fr.wikipedia.org/wiki/Pierre_Curie",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Mich%C3%A8le_Cotta-FIG_1993.jpg/330px-Mich%C3%A8le_Cotta-FIG_1993.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Pierre_Curie_by_Dujardin_c1906.jpg/330px-Pierre_Curie_by_Dujardin_c1906.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 342
+        "height": 465
       },
-      "researched_on": "2026-12-11",
-      "summary": "Aucun événement majeur récent n'a été identifié ; l'intérêt semble surtout alimenté par la couverture people autour de la journaliste. Des sites people ont relayé en novembre 2026 une rumeur de décès ainsi que des informations sur sa vie privée, dont une visite supposée chez un bijoutier qui a nourri des spéculations sur un mariage. Un sondage présentant Michèle Cotta comme une personnalité appréciée des Français a également circulé autour du 10 décembre 2026.",
+      "summary": "Aucun événement précis lié à Pierre Curie n'apparaît dans les sources récentes trouvées, donc l'intérêt semble surtout venir d'un regain de couverture médiatique sur la découverte de la radioactivité. Début décembre 2026, plusieurs articles reviennent sur les plaques photographiques de Henri Becquerel en 1896, point de départ des travaux que Pierre Curie mena avec Marie Curie. Ces articles replacent les Curie dans ce contexte, ce qui peut conduire les lecteurs vers leurs biographies. Cette explication reste probable mais non confirmée.",
       "news": [
         {
-          "url": "https://fr.mediamass.net/people/michele-cotta/plus-gros-salaire.html",
-          "title": "Michèle Cotta, la journaliste française la mieux payée en 2026",
-          "source": "Médiamass",
-          "date": "2026-12-10"
+          "url": "https://www.futura-sciences.com/sciences/actualites/physique-1896-ciel-nuageux-gache-experience-physicien-il-range-tout-tiroir-decouvre-radioactivite-prf21-139462/",
+          "title": "En 1896, un ciel nuageux gâche l'expérience d'un physicien. Il range tout dans un tiroir et découvre la radioactivité",
+          "source": "Futura Sciences",
+          "date": "2026-12-03"
         },
         {
-          "url": "https://fortune-celebrites.fr/celebrite/michele-cotta/",
-          "title": "Fortune de Michèle Cotta 2026 : ce que l'on sait",
-          "source": "Fortune Célébrités",
-          "date": "2026-12-09"
+          "url": "https://dailygeekshow.com/becquerel-decouverte-radioactivite-1896",
+          "title": "Becquerel n'a pas tout compris en ouvrant son tiroir, mais ses plaques voilées de mars 1896 ont lancé l'ère atomique",
+          "source": "Daily Geek Show",
+          "date": ""
         },
         {
-          "url": "https://fr.mediamass.net/people/michele-cotta/fiance.html",
-          "title": "Michèle Cotta fiancée ?",
-          "source": "Médiamass (page de suivi)",
-          "date": "2026-11-09"
+          "url": "https://www.sortiraparis.com/loisirs/cinema/articles/208618-radioactive-ce-soir-sur-arte-rosamund-pike-incarne-marie-curie",
+          "title": "Radioactive ce soir sur Arte : Rosamund Pike incarne Marie Curie",
+          "source": "Sortiraparis.com",
+          "date": "2026-12-11"
         },
         {
-          "url": "https://lepointactu.fr/technologie/michele-cotta-biographie-carriere-vie-privee/",
-          "title": "Michèle Cotta : biographie, carrière et vie privée",
-          "source": "LePointActu",
+          "url": "https://www.coulisses-tv.fr/index.php/cin%C3%A9ma/item/57921-radioactive-,-le-bopic-sur-les-combats-de-marie-curie-diffus%C3%A9-sur-arte-vendredi-11-d%C3%A9cembre-2026-vid%C3%A9o",
+          "title": "« Radioactive », le biopic sur les combats de Marie Curie diffusé sur Arte vendredi 11 décembre 2026 (vidéo)",
+          "source": "Coulisses TV",
           "date": ""
         }
       ],
+      "researched_on": "2026-12-12",
       "search_links": {
-        "news": "https://news.google.com/search?q=Mich%C3%A8le%20Cotta&hl=fr"
+        "news": "https://news.google.com/search?q=Pierre%20Curie&hl=fr"
       }
     }
   ]

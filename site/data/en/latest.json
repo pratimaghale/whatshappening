@@ -1,106 +1,61 @@
 {
   "lang": "en",
-  "date": "2026-12-11",
-  "views_date": "2026-12-10",
-  "generated_at": "2026-12-11T13:07:47-08:00",
+  "date": "2026-12-12",
+  "views_date": "2026-12-11",
+  "generated_at": "2026-12-12T04:07:46-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Eamonn Holmes",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Eamonn Holmes</span></span>",
-      "description": "Northern Irish television presenter (1959–2026)",
-      "extract": "Eamonn Holmes was a Northern Irish broadcaster and journalist.",
-      "views": 490657,
-      "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
+      "title": "The Game Awards 2026",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">The Game Awards 2026</span></span>",
+      "description": "Video game awards show",
+      "extract": "The Game Awards 2026 was an award show honoring the best video games of 2026. It was the thirteenth show hosted by Geoff Keighley, creator and producer of the Game Awards, and held with a live audience at the Peacock Theater in Los Angeles, California, and live streamed across online platforms globally on December 10, 2026. It featured presentations from celebrity guests including Giancarlo Esposito, Josef Fares, Shinji Mikami, and Keanu Reeves, and musical performances from Bear McCreary, Michael McDonald, and the Weeknd.",
+      "views": 403393,
+      "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Eamon_Holmes_%28cropped%29.jpg/330px-Eamon_Holmes_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/The_Game_Awards_2026_poster.jpg/330px-The_Game_Awards_2026_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 518
+        "height": 186
       },
-      "researched_on": "2026-12-11",
-      "summary": "Eamonn Holmes, the Northern Irish broadcaster, died in Belfast on 10 December 2026 at the age of 67, and his death is the reason his article is being read so heavily. His family confirmed the death in a statement to the Press Association, and his former partner Ruth Langsford also announced it on Instagram. Tributes came from colleagues across Sky News and GB News, including Piers Morgan, and the reports noted that he had suffered two falls in May 2025.",
+      "summary": "The article is trending because The Game Awards 2026 took place on December 10, 2026, and Rockstar's Grand Theft Auto VI won Game of the Year and the most awards in the show's history. Readers are likely looking up the ceremony's results, which included ten wins for GTA VI and a list of winners across major categories. The broadcast also featured guest presenters such as Keanu Reeves and Giancarlo Esposito, along with performances by the Weeknd and Michael McDonald.",
       "news": [
         {
-          "url": "https://www.itv.com/news/2026-12-10/broadcaster-eamonn-holmes-dies-aged-67",
-          "title": "Broadcaster Eamonn Holmes dies aged 67",
-          "source": "ITV News",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158848/game-awards-2026-winners-nominees",
+          "title": "What went down at the 2026 Game Awards: winners, nominees and biggest reveals",
+          "source": "NPR",
           "date": "2026-12-10"
         },
         {
-          "url": "https://www.gbnews.com/celebrity/eamonn-holmes-dead-statement-tributes",
-          "title": "Eamonn Holmes dies aged 67 as family pays heartbreaking tribute to GB News legend",
-          "source": "GB News",
-          "date": "2026-12-10"
+          "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+          "title": "The Game Awards 2026 Winners: 'GTA 6' Dominates With 10 Wins (Full List)",
+          "source": "Variety",
+          "date": ""
         },
         {
-          "url": "https://www.rte.ie/entertainment/2026/1210/1602493-broadcaster-eamonn-holmes-has-died-aged-67/",
-          "title": "Broadcaster Eamonn Holmes dies aged 67",
-          "source": "RTÉ",
-          "date": "2026-12-10"
+          "url": "https://www.thepinknews.com/2026/12/11/gta-vi-game-awards-2026/",
+          "title": "The Game Awards 2026 winners: full list as GTA 6 sweeps",
+          "source": "PinkNews",
+          "date": "2026-12-11"
         },
         {
-          "url": "https://deadline.com/2026/12/eamonn-holmes-dead-aged-67-1237246631/",
-          "title": "Eamonn Holmes Dies: Former BBC & ITV News Presenter Was 67",
-          "source": "Deadline",
-          "date": "2026-12-10"
+          "url": "https://comicbook.com/gaming/news/game-awards-2026-winners-game-of-the-year/",
+          "title": "The Game Awards 2026 - Full List of Winners for Every Category, Including Game of the Year",
+          "source": "ComicBook.com",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-12",
       "search_links": {
-        "news": "https://news.google.com/search?q=Eamonn%20Holmes&hl=en"
+        "news": "https://news.google.com/search?q=The%20Game%20Awards%202026&hl=en"
       }
     },
     {
       "rank": 2,
-      "title": "Gadi Eisenkot",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gadi Eisenkot</span></span>",
-      "description": "Prime Minister of Israel since 2026",
-      "extract": "Gad \"Gadi\" Eisenkot is an Israeli politician and former military officer who has served as Prime Minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics. In 2023, he was appointed a minister without portfolio in the war cabinet formed after the October 7 attacks. After resigning, he founded the Yashar party to contest the 2026 Knesset election.",
-      "views": 263558,
-      "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/330px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "researched_on": "2026-12-08",
-      "summary": "Interest is most likely driven by Gadi Eisenkot's effort to form Israel's next government after his Yashar party's campaign against Benjamin Netanyahu in the October 27 election. He has reportedly signed coalition agreements with Naftali Bennett's B'Yachad and Yair Lapid's Yesh Atid, and he told President Isaac Herzog that he had formed a government that will go to the Knesset for approval. Recent coverage has centred on whether the coalition can win that vote, including the unresolved position of the haredi UTJ party.",
-      "news": [
-        {
-          "url": "https://abc.net.au/news/2026-12-07/gadi-eisenkot-set-to-unseat-benjamin-netanyahu-/107469754",
-          "title": "Who is Gadi Eisenkot? The ex-war cabinet member set to unseat Benjamin Netanyahu",
-          "source": "ABC News",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition",
-          "title": "Who is Israel's Gadi Eisenkot, and who might be in his government?",
-          "source": "Al Jazeera",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://www.timesofisrael.com/eisenkot-meets-yashar-mk-who-reportedly-plans-to-vote-against-government-rather-than-resign/",
-          "title": "Eisenkot meets Yashar MK who reportedly plans to vote against government rather than resign",
-          "source": "The Times of Israel",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230",
-          "title": "Gadi Eisenkot tells Isaac Herzog he has formed gov't, will submit to Knesset for approval",
-          "source": "The Jerusalem Post",
-          "date": "2026-12-06"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Gadi%20Eisenkot&hl=en"
-      }
-    },
-    {
-      "rank": 3,
       "title": "Don McLean",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Don McLean</span></span>",
       "description": "American musician (1945–2026)",
       "extract": "Donald McLean was an American musician. Known as the \"American Troubadour\" or \"King of the Trail\", he was best known for his 1971 hit \"American Pie\", an eight-and-a-half-minute folk rock song that has been called a \"cultural touchstone\". His other hits include \"Vincent\", \"Dreidel\", \"Castles in the Air\", and \"Wonderful Baby\", as well as covers of Roy Orbison's \"Crying\" and the Skyliners' \"Since I Don't Have You\".",
-      "views": 192046,
+      "views": 393476,
       "url": "https://en.wikipedia.org/wiki/Don_McLean",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Don_McLean_1976.JPG/330px-Don_McLean_1976.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -140,48 +95,93 @@
       }
     },
     {
-      "rank": 4,
-      "title": "Killing of Jacky Jie Cai Liang",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Killing of Jacky Jie Cai Liang</span></span>",
-      "description": "2026 killing in Brooklyn, New York",
-      "extract": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen, United States permanent resident, and chef who had moved to New York City in 2022, was attacked and killed by three adolescents while riding the New York City Subway. Beaten unconscious, he suffered severe blunt force injuries to the head and died at Maimonides Medical Center on December 4, after spending nine days in a coma while paralyzed following the attack.",
-      "views": 175043,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+      "rank": 3,
+      "title": "Gadi Eisenkot",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gadi Eisenkot</span></span>",
+      "description": "Prime Minister of Israel since 2026",
+      "extract": "Gad \"Gadi\" Eisenkot is an Israeli politician and former military officer who has served as the prime minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics. In 2023, he was appointed a minister without portfolio in the war cabinet formed after the October 7 attacks. After resigning, he founded the Yashar party to contest the 2026 Knesset election.",
+      "views": 371420,
+      "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
       "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/f/fc/Jacky_Liang.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 327,
-        "height": 305
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gadi_Eisenkot_2_%28cropped2%29.jpg/330px-Gadi_Eisenkot_2_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 436
       },
       "researched_on": "2026-12-08",
-      "summary": "Interest is driven by the death of Jacky Jie Cai Liang, a 42-year-old Chinese citizen and chef, who died on December 4, 2026, nine days after he was beaten on a Brooklyn subway platform. The case has drawn wide attention because three teenagers have been charged, one of them with murder, and thousands of people have marched in protest. A GoFundMe campaign for his family has also raised several million dollars, and coverage has spread internationally.",
+      "summary": "Interest is most likely driven by Gadi Eisenkot's effort to form Israel's next government after his Yashar party's campaign against Benjamin Netanyahu in the October 27 election. He has reportedly signed coalition agreements with Naftali Bennett's B'Yachad and Yair Lapid's Yesh Atid, and he told President Isaac Herzog that he had formed a government that will go to the Knesset for approval. Recent coverage has centred on whether the coalition can win that vote, including the unresolved position of the haredi UTJ party.",
       "news": [
         {
-          "url": "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/",
-          "title": "17-year-old indicted on murder charge in New York beating death of Chinese chef",
-          "source": "The Washington Post",
+          "url": "https://abc.net.au/news/2026-12-07/gadi-eisenkot-set-to-unseat-benjamin-netanyahu-/107469754",
+          "title": "Who is Gadi Eisenkot? The ex-war cabinet member set to unseat Benjamin Netanyahu",
+          "source": "ABC News",
           "date": "2026-12-07"
         },
         {
-          "url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/",
-          "title": "Murder charges filed in Brooklyn subway beating of Jacky Liang",
-          "source": "NBC New York",
-          "date": ""
+          "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition",
+          "title": "Who is Israel's Gadi Eisenkot, and who might be in his government?",
+          "source": "Al Jazeera",
+          "date": "2026-12-07"
         },
         {
-          "url": "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878",
-          "title": "13-year-old to face murder charge as thousands demand justice for chef killed in NYC subway attack",
-          "source": "ABC News",
-          "date": ""
+          "url": "https://www.timesofisrael.com/eisenkot-meets-yashar-mk-who-reportedly-plans-to-vote-against-government-rather-than-resign/",
+          "title": "Eisenkot meets Yashar MK who reportedly plans to vote against government rather than resign",
+          "source": "The Times of Israel",
+          "date": "2026-12-07"
         },
         {
-          "url": "https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727",
-          "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
-          "source": "CBC News",
-          "date": ""
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230",
+          "title": "Gadi Eisenkot tells Isaac Herzog he has formed gov't, will submit to Knesset for approval",
+          "source": "The Jerusalem Post",
+          "date": "2026-12-06"
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Killing%20of%20Jacky%20Jie%20Cai%20Liang&hl=en"
+        "news": "https://news.google.com/search?q=Gadi%20Eisenkot&hl=en"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Killing of JonBenét Ramsey",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Killing of JonBenét Ramsey</span></span>",
+      "description": "1996 unsolved murder in Boulder, Colorado, US",
+      "extract": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported missing early on December 26, and her body was found about seven hours later in the basement of the house. Her skull had an 8.5 inch fracture on the right side of her head, and a garrote was tied around her neck. The autopsy determined that the cause of death was asphyxia by strangulation associated with craniocerebral trauma, and the case was ruled a homicide.",
+      "views": 226294,
+      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 301,
+        "height": 331
+      },
+      "researched_on": "2026-12-11",
+      "summary": "Interest is mainly driven by Netflix's new scripted miniseries \"The Murder of JonBenét Ramsey,\" which premiered on December 10, 2026, dramatizing the 1996 killing as its 30th anniversary approaches. The renewed attention has also brought new interviews with the family, including her father John Ramsey and her brother Burke, who again denied any involvement. Boulder police and the district attorney's office still treat the case as active, and on December 8 they said a 2023 cold case review had produced new leads. No one has been charged.",
+      "news": [
+        {
+          "url": "https://time.com/article/2026/12/10/the-murder-of-jonbenet-ramsey-netflix-true-story",
+          "title": "The Devastating True Story Behind 'The Murder of JonBenét Ramsey'",
+          "source": "Time",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://www.oxygen.com/crime-news/jonbenet-ramsey-case-john-ramsey-says-suspicion-destroyed-family",
+          "title": "John Ramsey Says JonBenét Ramsey Murder Investigation Financially, Emotionally \"Destroyed\" Family",
+          "source": "Oxygen",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://11alive.com/article/news/crime/true-crime/jonbent-ramsey-atlanta-ties-from-her-birth-in-atlanta-to-her-final-resting-place-in-marietta/85-5b3d0ad2-77b2-4923-be42-923767864dd4",
+          "title": "JonBenét Ramsey's Atlanta ties: From her birth in Atlanta to her final resting place in Marietta",
+          "source": "11Alive",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://keyt.com/lifestyle/entertainment/cnn-entertainment/2026/12/08/a-new-jonbenet-ramsey-series-arrives-at-a-major-milestone-why-has-the-case-endured/",
+          "title": "A new JonBenét Ramsey series arrives at a major milestone. Why has the case endured?",
+          "source": "CNN",
+          "date": "2026-12-08"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Killing%20of%20JonBen%C3%A9t%20Ramsey&hl=en"
       }
     },
     {
@@ -189,8 +189,8 @@
       "title": "Benjamin Netanyahu",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Benjamin Netanyahu</span></span>",
       "description": "Prime Minister of Israel (1996–1999; 2009–2021; 2022–2026)",
-      "extract": "Benjamin \"Bibi\" Netanyahu is an Israeli politician and diplomat who served as Prime Minister of Israel for three periods from 1996 to 2026, most recently from 2022 to 2026. Having previously served in the role from 1996 to 1999 and from 2009 to 2021, he is Israel's longest-serving prime minister.",
-      "views": 158409,
+      "extract": "Benjamin \"Bibi\" Netanyahu is an Israeli politician and diplomat who served as the prime minister of Israel for three periods from 1996 to 2026, most recently from 2022 to 2026, and currently serves as leader of the opposition. Having previously served in the role from 1996 to 1999 and from 2009 to 2021, he is Israel's longest-serving prime minister.",
+      "views": 206154,
       "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/330px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -231,11 +231,142 @@
     },
     {
       "rank": 6,
+      "title": "Punch the Monkey",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Punch the Monkey</span></span>",
+      "description": "Japanese macaque (2025–2026)",
+      "extract": "Punch-kun , or simply Punch, sometimes also referred to as Punch Monkey or Punch the Monkey, was a baby Japanese macaque, or snow monkey, at the Ichikawa City Zoo in Japan. He gained global attention on social media for his attachment to a large orangutan stuffed toy. Punch's Internet popularity led to a surge in visitors to the zoo starting in February 2026. He died later that year on December 11 at 16 months old after being suspected of having contracted a parasitic illness.",
+      "views": 164041,
+      "url": "https://en.wikipedia.org/wiki/Punch_the_Monkey",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Punch_the_Monkey_Ichikawa_City_Zoo_2026_2.png/330px-Punch_the_Monkey_Ichikawa_City_Zoo_2026_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 413
+      },
+      "summary": "Punch, a Japanese macaque at Ichikawa City Zoo near Tokyo who became an internet sensation for clinging to a stuffed orangutan, died on December 11, 2026, at 16 months old, which has drawn renewed attention to his story. Zoo officials said he lost his appetite days earlier and that his heart weakened despite treatment, and the cause of death was still under investigation. He was abandoned by his mother after birth in July 2025, and images of him posted by the zoo drew tens of thousands of visitors, many from overseas.",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/world/article/punch-the-monkey-who-went-viral-for-cuddling-a-stuffed-orangutan-dies-at-1-095333601.html",
+          "title": "Punch the monkey, who went viral for cuddling a stuffed orangutan, dies at 1",
+          "source": "Yahoo News",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.reviewjournal.com/news/nation-and-world/punch-the-orphaned-monkey-that-moved-many-worldwide-has-died-3925654/",
+          "title": "Punch, monkey at Ichikawa City Zoological and Botanical Gardens, has died",
+          "source": "Las Vegas Review-Journal",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.sfgate.com/news/article/punch-monkey-death-22576702.php",
+          "title": "Punch, the little monkey the world took to heart, dies at 16 months",
+          "source": "SFGATE",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.tokyoweekender.com/japan-life/news-and-opinion/punch-monkey-ichikawa-zoo-dies/",
+          "title": "Japan's Beloved Punch the Monkey Passes Away at Ichikawa City Zoo",
+          "source": "Tokyo Weekender",
+          "date": "2026-12-11"
+        }
+      ],
+      "researched_on": "2026-12-12",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Punch%20the%20Monkey&hl=en"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Eamonn Holmes",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Eamonn Holmes</span></span>",
+      "description": "Northern Irish television presenter (1959–2026)",
+      "extract": "Eamonn Holmes was a Northern Irish broadcaster and journalist.",
+      "views": 160008,
+      "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Eamon_Holmes_%28cropped%29.jpg/330px-Eamon_Holmes_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 518
+      },
+      "researched_on": "2026-12-11",
+      "summary": "Eamonn Holmes, the Northern Irish broadcaster, died in Belfast on 10 December 2026 at the age of 67, and his death is the reason his article is being read so heavily. His family confirmed the death in a statement to the Press Association, and his former partner Ruth Langsford also announced it on Instagram. Tributes came from colleagues across Sky News and GB News, including Piers Morgan, and the reports noted that he had suffered two falls in May 2025.",
+      "news": [
+        {
+          "url": "https://www.itv.com/news/2026-12-10/broadcaster-eamonn-holmes-dies-aged-67",
+          "title": "Broadcaster Eamonn Holmes dies aged 67",
+          "source": "ITV News",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://www.gbnews.com/celebrity/eamonn-holmes-dead-statement-tributes",
+          "title": "Eamonn Holmes dies aged 67 as family pays heartbreaking tribute to GB News legend",
+          "source": "GB News",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://www.rte.ie/entertainment/2026/1210/1602493-broadcaster-eamonn-holmes-has-died-aged-67/",
+          "title": "Broadcaster Eamonn Holmes dies aged 67",
+          "source": "RTÉ",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://deadline.com/2026/12/eamonn-holmes-dead-aged-67-1237246631/",
+          "title": "Eamonn Holmes Dies: Former BBC & ITV News Presenter Was 67",
+          "source": "Deadline",
+          "date": "2026-12-10"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Eamonn%20Holmes&hl=en"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Manni L. Perez",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Manni L. Perez</span></span>",
+      "description": "American actress (born 1992)",
+      "extract": "Manni L. Perez is an American actress. She is best known for her role as Lucia Caminos in the video game Grand Theft Auto VI, for which she won Best Performance at the Game Awards 2026.",
+      "views": 155217,
+      "url": "https://en.wikipedia.org/wiki/Manni_L._Perez",
+      "thumbnail": null,
+      "summary": "Manni L. Perez is drawing readers after winning Best Performance at The Game Awards 2026 for voicing Lucia Caminos in Grand Theft Auto VI, her first public remarks about the game. She accepted the award at the Thursday ceremony and used her speech to praise real creatives over AI-generated work. Coverage of the win has spread across gaming and entertainment outlets, and interest in the GTA VI cast has been rising since the game's November release and the reveal of her role.",
+      "news": [
+        {
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives/",
+          "title": "Lucia actor Manni L Perez wins Best Performance at The Game Awards, says GTA 6 is a testament to the work of 'actual artists, real people, real creatives'",
+          "source": "PC Gamer",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.complex.com/pop-culture/a/jose-martinez/manni-perez-gta-vi-lucia-best-performance-win",
+          "title": "'GTA VI' Lucia Actress Manni L. Perez Wins Best Performance at The Game Awards 2026",
+          "source": "Complex",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.infobae.com/america/agencias/2026/12/11/manni-l-perez-gana-un-game-award-por-su-interpretacion-como-lucia-caminos-en-gta-vi/",
+          "title": "Manni L. Perez gana un Game Award por su interpretación como Lucia Caminos en 'GTA VI'",
+          "source": "Infobae",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://variety.com/2026/gaming/news/gta-6-jason-lucia-actors-uta-manni-perez-dylan-rourke-1236967857/",
+          "title": "GTA 6 Jason and Lucia Actors Sign With UTA: Manni Perez, Dylan Rourke",
+          "source": "Variety",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-12",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Manni%20L.%20Perez&hl=en"
+      }
+    },
+    {
+      "rank": 9,
       "title": "Deaths in 2026",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
       "description": "",
       "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
-      "views": 147983,
+      "views": 149513,
       "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
       "thumbnail": null,
       "researched_on": "2026-12-01",
@@ -271,12 +402,12 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "Jake Dickert",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jake Dickert</span></span>",
       "description": "American football player and coach (born 1983)",
       "extract": "Jacob Dickert is an American college football coach, currently the head football coach at the University of Michigan. He was previously the coach of Wake Forest University from 2025 until 2026, as well as Washington State University from 2021 to 2024. He played at the University of Wisconsin–Stevens Point.",
-      "views": 140057,
+      "views": 129110,
       "url": "https://en.wikipedia.org/wiki/Jake_Dickert",
       "thumbnail": null,
       "researched_on": "2026-12-11",
@@ -309,141 +440,6 @@
       ],
       "search_links": {
         "news": "https://news.google.com/search?q=Jake%20Dickert&hl=en"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Killing of JonBenét Ramsey",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Killing of JonBenét Ramsey</span></span>",
-      "description": "1996 unsolved murder in Boulder, Colorado, US",
-      "extract": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported missing early on December 26, and her body was found about seven hours later in the basement of the house. Her skull had an 8.5 inch fracture on the right side of her head, and a garrote was tied around her neck. The autopsy determined that the cause of death was asphyxia by strangulation associated with craniocerebral trauma, and the case was ruled a homicide.",
-      "views": 139972,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 301,
-        "height": 331
-      },
-      "researched_on": "2026-12-11",
-      "summary": "Interest is mainly driven by Netflix's new scripted miniseries \"The Murder of JonBenét Ramsey,\" which premiered on December 10, 2026, dramatizing the 1996 killing as its 30th anniversary approaches. The renewed attention has also brought new interviews with the family, including her father John Ramsey and her brother Burke, who again denied any involvement. Boulder police and the district attorney's office still treat the case as active, and on December 8 they said a 2023 cold case review had produced new leads. No one has been charged.",
-      "news": [
-        {
-          "url": "https://time.com/article/2026/12/10/the-murder-of-jonbenet-ramsey-netflix-true-story",
-          "title": "The Devastating True Story Behind 'The Murder of JonBenét Ramsey'",
-          "source": "Time",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://www.oxygen.com/crime-news/jonbenet-ramsey-case-john-ramsey-says-suspicion-destroyed-family",
-          "title": "John Ramsey Says JonBenét Ramsey Murder Investigation Financially, Emotionally \"Destroyed\" Family",
-          "source": "Oxygen",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://11alive.com/article/news/crime/true-crime/jonbent-ramsey-atlanta-ties-from-her-birth-in-atlanta-to-her-final-resting-place-in-marietta/85-5b3d0ad2-77b2-4923-be42-923767864dd4",
-          "title": "JonBenét Ramsey's Atlanta ties: From her birth in Atlanta to her final resting place in Marietta",
-          "source": "11Alive",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://keyt.com/lifestyle/entertainment/cnn-entertainment/2026/12/08/a-new-jonbenet-ramsey-series-arrives-at-a-major-milestone-why-has-the-case-endured/",
-          "title": "A new JonBenét Ramsey series arrives at a major milestone. Why has the case endured?",
-          "source": "CNN",
-          "date": "2026-12-08"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Killing%20of%20JonBen%C3%A9t%20Ramsey&hl=en"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Avengers: Doomsday",
-      "display_title": "<i>Avengers: Doomsday</i>",
-      "description": "Upcoming Marvel Studios film",
-      "extract": "Avengers: Doomsday is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Doctor Doom. In the film, the Avengers, Wakandans, New Avengers, Fantastic Four, and the X-Men converge from different universes to face Doom amidst the collapse of the multiverse.",
-      "views": 112083,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 250,
-        "height": 371
-      },
-      "researched_on": "2026-12-09",
-      "summary": "Readers are likely looking up Avengers: Doomsday ahead of its December 18, 2026 release, with its Los Angeles premiere set for December 14. The final trailer, released on November 23, drew about 563 million views in a day, and advance ticket tracking points to a possible record December opening. The film also opens the same day as Dune: Part Three, a head-to-head release that has drawn wide press attention.",
-      "news": [
-        {
-          "url": "https://www.abc.net.au/news/2026-12-09/avengers-doomsday-marvel-cinematic-universe/107474422",
-          "title": "Can Avengers: Doomsday and its cast of old favourites save the Marvel Cinematic Universe?",
-          "source": "ABC News",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://www.space.com/entertainment/space-movies-shows/everything-we-know-about-avengers-doomsday",
-          "title": "Avengers: Doomsday: Release date, plot, cast, & everything else we know about the next big MCU showdown",
-          "source": "Space.com",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday",
-          "title": "Marvel Studios' Avengers: Doomsday Arrives Exclusively In Theaters December 18",
-          "source": "Disney+",
-          "date": "2026-12-01"
-        },
-        {
-          "url": "https://abcnews.com/GMA/Culture/avengers-doomsday-final-trailer-released/story?id=138375955",
-          "title": "What we know from the new 'Avengers: Doomsday' trailer",
-          "source": "ABC News",
-          "date": "2026-11-25"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Avengers%3A%20Doomsday&hl=en"
-      }
-    },
-    {
-      "rank": 10,
-      "title": "Ramayana (2026 film)",
-      "display_title": "<i>Ramayana</i> (2026 film)",
-      "description": "Indian film by Nitesh Tiwari",
-      "extract": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu epic Ramayana by Valmiki. It is the first installment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile. The first part features an ensemble cast that includes Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Anupam Kher, Lara Dutta, Shobana, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi, Kunal Kapoor, Arun Govil, Adinath Kothare.",
-      "views": 103101,
-      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 283,
-        "height": 354
-      },
-      "researched_on": "2026-12-04",
-      "summary": "Interest is most likely driven by the film's record-setting theatrical run, which has passed ₹1,800 crore worldwide and $200 million, alongside a Supreme Court dismissal of a petition to ban it on 3 December. The Supreme Court rejected a plea that alleged the film distorted the Hindu epic, and the film also won a Best Movie award at an entertainment festival in Mumbai. Its Part 2 is scheduled for Diwali 2027, and the film's success keeps it in the headlines.",
-      "news": [
-        {
-          "url": "https://www.theweek.in/news/entertainment/2026/12/03/supreme-court-dismisses-ramayana-movie-ban-plea.html",
-          "title": "'Ramayana: Part 1': Supreme Court dismisses plea seeking ban on Ranbir Kapoor-starrer",
-          "source": "The Week",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://deadline.com/2026/12/ramayana-rise-of-a-legend-box-office-record-1237238736/",
-          "title": "'Ramayana' Crosses $200M WW Box Office, India's 4th Highest Film Ever",
-          "source": "Deadline",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://theopenpress.in/article/ramayana-best-movie-2026-ott-india-fest",
-          "title": "Ramayana Best Movie 2026: Ranbir Kapoor Yash Epic Wins First Award at OTT India Fest",
-          "source": "The Open Press",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://www.etvbharat.com/en/entertainment/ramayana-box-office-collection-day-25-biggest-indian-film-without-china-but-can-it-beat-dangal-enn26112904791",
-          "title": "Ramayana Box Office Collection Day 25: Biggest Indian Film Without China, But Can It Beat Dangal?",
-          "source": "ETV Bharat",
-          "date": "2026-11-29"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Ramayana%20%282026%20film%29&hl=en"
       }
     }
   ]
