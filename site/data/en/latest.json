@@ -1,151 +1,106 @@
 {
   "lang": "en",
-  "date": "2026-12-12",
-  "views_date": "2026-12-11",
-  "generated_at": "2026-12-12T13:07:48-08:00",
+  "date": "2026-12-13",
+  "views_date": "2026-12-12",
+  "generated_at": "2026-12-13T04:07:51-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "The Game Awards 2026",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">The Game Awards 2026</span></span>",
-      "description": "Video game awards show",
-      "extract": "The Game Awards 2026 was an award show honoring the best video games of 2026. It was the thirteenth show hosted by Geoff Keighley, creator and producer of the Game Awards, and held with a live audience at the Peacock Theater in Los Angeles, California, and live streamed across online platforms globally on December 10, 2026. It featured presentations from celebrity guests including Giancarlo Esposito, Josef Fares, Shinji Mikami, and Keanu Reeves, and musical performances from Bear McCreary, Michael McDonald, and the Weeknd.",
-      "views": 403393,
-      "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+      "title": "Anthony Joshua",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Anthony Joshua</span></span>",
+      "description": "British boxer (born 1989)",
+      "extract": "Anthony Oluwafemi Olaseni Joshua is a British professional boxer. He is a three-time heavyweight champion, having held the World Boxing Association (WBA) title since December 2026. He previously held the unified heavyweight championship twice between 2017 and 2021. He also held the International Boxing Organization (IBO) title during his reigns as champion. At regional level, he held the British and Commonwealth heavyweight titles from 2015 to 2016.",
+      "views": 440358,
+      "url": "https://en.wikipedia.org/wiki/Anthony_Joshua",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/The_Game_Awards_2026_poster.jpg/330px-The_Game_Awards_2026_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Anthony_Joshua_Press_Conference_%28cropped%29.jpg/330px-Anthony_Joshua_Press_Conference_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 186
+        "height": 391
       },
-      "researched_on": "2026-12-12",
-      "summary": "The article is trending because The Game Awards 2026 took place on December 10, 2026, and Rockstar's Grand Theft Auto VI won Game of the Year and the most awards in the show's history. Readers are likely looking up the ceremony's results, which included ten wins for GTA VI and a list of winners across major categories. The broadcast also featured guest presenters such as Keanu Reeves and Giancarlo Esposito, along with performances by the Weeknd and Michael McDonald.",
+      "summary": "Anthony Joshua is trending because he beat Tyson Fury by majority decision on 11 December 2026 in Cardiff to win the WBA heavyweight title, making him a three-time heavyweight champion. The fight was staged at Principality Stadium as a Netflix-streamed event, and it drew heavy coverage and interest from fans. Readers are likely looking up Joshua's career and the result of the rivalry bout.",
       "news": [
         {
-          "url": "https://www.npr.org/2026/12/10/g-s1-158848/game-awards-2026-winners-nominees",
-          "title": "What went down at the 2026 Game Awards: winners, nominees and biggest reveals",
-          "source": "NPR",
-          "date": "2026-12-10"
+          "url": "https://www.espn.co.uk/boxing/story/_/id/50750696/tyson-fury-anthony-joshua-live-updates-boxing",
+          "title": "Anthony Joshua beats Tyson Fury to claim WBA heavyweight title -- as it happened",
+          "source": "ESPN",
+          "date": "2026-12-12"
         },
         {
-          "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
-          "title": "The Game Awards 2026 Winners: 'GTA 6' Dominates With 10 Wins (Full List)",
-          "source": "Variety",
-          "date": ""
+          "url": "https://thesource.com/2026/12/12/anthony-joshua-defeats-tyson-fury-majority-decision/",
+          "title": "Anthony Joshua Beats Tyson Fury to Become Three-Time Heavyweight Champion",
+          "source": "The Source",
+          "date": "2026-12-12"
         },
         {
-          "url": "https://www.thepinknews.com/2026/12/11/gta-vi-game-awards-2026/",
-          "title": "The Game Awards 2026 winners: full list as GTA 6 sweeps",
-          "source": "PinkNews",
-          "date": "2026-12-11"
+          "url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight",
+          "title": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight",
+          "source": "Al Jazeera",
+          "date": "2026-12-12"
         },
         {
-          "url": "https://comicbook.com/gaming/news/game-awards-2026-winners-game-of-the-year/",
-          "title": "The Game Awards 2026 - Full List of Winners for Every Category, Including Game of the Year",
-          "source": "ComicBook.com",
-          "date": ""
+          "url": "https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing",
+          "title": "Anthony Joshua defeats Tyson Fury, but fans left unimpressed",
+          "source": "ESPN",
+          "date": "2026-12-12"
         }
       ],
+      "researched_on": "2026-12-13",
       "search_links": {
-        "news": "https://news.google.com/search?q=The%20Game%20Awards%202026&hl=en"
+        "news": "https://news.google.com/search?q=Anthony%20Joshua&hl=en"
       }
     },
     {
       "rank": 2,
-      "title": "Don McLean",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Don McLean</span></span>",
-      "description": "American musician (1945–2026)",
-      "extract": "Donald McLean III was an American musician. Known as the \"American Troubadour\" or \"King of the Trail\", he was best known for his 1971 hit \"American Pie\", an eight-and-a-half-minute folk rock song that has been called a \"cultural touchstone\". His other hits include \"Vincent\", \"Dreidel\", \"Castles in the Air\", and \"Wonderful Baby\", as well as covers of Roy Orbison's \"Crying\" and the Skyliners' \"Since I Don't Have You\".",
-      "views": 393476,
-      "url": "https://en.wikipedia.org/wiki/Don_McLean",
+      "title": "Tyson Fury",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tyson Fury</span></span>",
+      "description": "British boxer (born 1988)",
+      "extract": "Tyson Luke Fury is a British professional boxer. He has held multiple world heavyweight championships, including unified titles from 2015 to 2016, the Ring magazine title twice between 2015 and 2022, and the World Boxing Council (WBC) title from 2020 to 2024. He also held the International Boxing Organization (IBO) title during his first reign as champion.",
+      "views": 384550,
+      "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Don_McLean_1976.JPG/330px-Don_McLean_1976.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_%28cropped%29.jpg/330px-Tyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 431
+        "height": 399
       },
-      "researched_on": "2026-12-11",
-      "summary": "Singer-songwriter Don McLean, best known for the 1971 hit \"American Pie,\" died on 10 December 2026 at age 81, and readers are turning to his article in the wake of that news. His death from cardiac arrest was confirmed by his brand manager and by a statement on his official Instagram account. Coverage also highlighted his other well-known songs, such as \"Vincent,\" and noted a farewell tour he had announced for 2027.",
+      "summary": "Tyson Fury is trending because he lost to Anthony Joshua by majority decision in their long-awaited all-British heavyweight bout at Principality Stadium in Cardiff on 11 December 2026. The fight was streamed live on Netflix, and it followed a face-off and press conferences earlier that week. Fury has said he already has a fight booked for early 2027, so interest in his career is likely to stay high.",
       "news": [
         {
-          "url": "https://www.abc.net.au/news/2026-12-11/don-mclean-american-pie-singer-dead-at-81/107487700",
-          "title": "American Pie singer Don McLean dies aged 81",
-          "source": "ABC News",
-          "date": "2026-12-11"
+          "url": "https://sports.yahoo.com/boxing/live/tyson-fury-vs-anthony-joshua-live-results-round-by-round-updates-ring-walks-for-todays-netflix-fight-140000082.html",
+          "title": "Anthony Joshua wins dreadful fight over Tyson Fury in long-awaited 'Battle of Britain'",
+          "source": "Yahoo Sports",
+          "date": "2026-12-12"
         },
         {
-          "url": "https://holler.country/news/breaking/don-mclean-dies-aged-81",
-          "title": "Don McLean Dies Aged 81",
-          "source": "Holler Country",
-          "date": "2026-12-11"
+          "url": "https://boxingnews.com/news/tyson-fury-vs-anthony-joshua-result-and-reaction",
+          "title": "Anthony Joshua beats Tyson Fury by MD on 12 December 2026",
+          "source": "Boxing News",
+          "date": "2026-12-12"
         },
         {
-          "url": "https://www.rollingstone.com/music/music-news/don-mclean-american-pie-singer-songwriter-dead-obituary-1235673836/",
-          "title": "Don McLean, 'American Pie' Singer-Songwriter, Dead at 81",
-          "source": "Rolling Stone",
-          "date": "2026-12-10"
+          "url": "https://www.clickondetroit.com/sports/2026/12/09/tyson-fury-and-anthony-joshua-trade-barbs-at-press-conference-and-ring-walk-settled-with-coin-toss/",
+          "title": "Tyson Fury and Anthony Joshua trade barbs at press conference and ring walk settled with coin toss",
+          "source": "ClickOnDetroit (AP)",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://variety.com/2026/music/news/don-mclean-dead-american-pie-1236971742/",
-          "title": "Don McLean, Singer and Writer of 'American Pie' and 'Vincent,' Dies at 81",
-          "source": "Variety",
-          "date": "2026-12-10"
+          "url": "https://www.skysports.com/boxing/news/13621429/tyson-fury-aims-to-dismantle-anthony-joshua-on-friday-and-then-plans-to-fight-again-early-in-2027",
+          "title": "Tyson Fury aims to 'dismantle' Anthony Joshua on Friday and then plans to fight again early in 2027",
+          "source": "Sky Sports",
+          "date": "2026-12-08"
         }
       ],
+      "researched_on": "2026-12-13",
       "search_links": {
-        "news": "https://news.google.com/search?q=Don%20McLean&hl=en"
+        "news": "https://news.google.com/search?q=Tyson%20Fury&hl=en"
       }
     },
     {
       "rank": 3,
-      "title": "Gadi Eisenkot",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gadi Eisenkot</span></span>",
-      "description": "Prime Minister of Israel since 2026",
-      "extract": "Gad \"Gadi\" Eisenkot is an Israeli politician and former military officer who has served as the Prime Minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics. In 2023, he was appointed a minister without portfolio in the war cabinet formed after the October 7 attacks. After resigning, he founded the Yashar party to contest the 2026 Knesset election.",
-      "views": 371420,
-      "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gadi_Eisenkot_2_%28cropped2%29.jpg/330px-Gadi_Eisenkot_2_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 436
-      },
-      "researched_on": "2026-12-08",
-      "summary": "Interest is most likely driven by Gadi Eisenkot's effort to form Israel's next government after his Yashar party's campaign against Benjamin Netanyahu in the October 27 election. He has reportedly signed coalition agreements with Naftali Bennett's B'Yachad and Yair Lapid's Yesh Atid, and he told President Isaac Herzog that he had formed a government that will go to the Knesset for approval. Recent coverage has centred on whether the coalition can win that vote, including the unresolved position of the haredi UTJ party.",
-      "news": [
-        {
-          "url": "https://abc.net.au/news/2026-12-07/gadi-eisenkot-set-to-unseat-benjamin-netanyahu-/107469754",
-          "title": "Who is Gadi Eisenkot? The ex-war cabinet member set to unseat Benjamin Netanyahu",
-          "source": "ABC News",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition",
-          "title": "Who is Israel's Gadi Eisenkot, and who might be in his government?",
-          "source": "Al Jazeera",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://www.timesofisrael.com/eisenkot-meets-yashar-mk-who-reportedly-plans-to-vote-against-government-rather-than-resign/",
-          "title": "Eisenkot meets Yashar MK who reportedly plans to vote against government rather than resign",
-          "source": "The Times of Israel",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230",
-          "title": "Gadi Eisenkot tells Isaac Herzog he has formed gov't, will submit to Knesset for approval",
-          "source": "The Jerusalem Post",
-          "date": "2026-12-06"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Gadi%20Eisenkot&hl=en"
-      }
-    },
-    {
-      "rank": 4,
       "title": "Killing of JonBenét Ramsey",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Killing of JonBenét Ramsey</span></span>",
       "description": "1996 unsolved murder in Boulder, Colorado, US",
       "extract": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported missing early on December 26, and her body was found about seven hours later in the basement of the house. Her skull had an 8.5 inch fracture on the right side of her head, and a garrote was tied around her neck. The autopsy determined that the cause of death was asphyxia by strangulation associated with craniocerebral trauma, and the case was ruled a homicide.",
-      "views": 226294,
+      "views": 262032,
       "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -185,188 +140,188 @@
       }
     },
     {
-      "rank": 5,
-      "title": "Benjamin Netanyahu",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Benjamin Netanyahu</span></span>",
-      "description": "Prime Minister of Israel (1996–1999; 2009–2021; 2022–2026)",
-      "extract": "Benjamin \"Bibi\" Netanyahu is an Israeli politician and diplomat who served as prime minister of Israel from 1996 to 1999, from 2009 to 2021 and from 2022 to 2026. He is Israel's longest-serving prime minister.",
-      "views": 206154,
-      "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/330px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 452
-      },
-      "researched_on": "2026-12-11",
-      "summary": "Netanyahu's removal from the prime ministership on December 10, 2026, is the most likely driver of readership, since parliament's confidence vote handed the office to Gadi Eisenkot. Coverage describes the ouster as the end of the longest premiership in Israeli history, which prompted renewed interest in his career. Reports from the following day said he planned to lead protests against the new government from the opposition benches.",
+      "rank": 4,
+      "title": "Martin Bakole",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Martin Bakole</span></span>",
+      "description": "Congolese boxer (born 1993)",
+      "extract": "Martin Bakole Ilunga is a Congolese professional boxer. He has challenged once for the WBO interim heavyweight world title in 2025. He is the younger brother of former cruiserweight boxing world champion, Ilunga Makabu.",
+      "views": 231750,
+      "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
+      "thumbnail": null,
+      "summary": "Martin Bakole is in the news because he knocked out former heavyweight champion Deontay Wilder in the third round on December 11, 2026, on the undercard of Tyson Fury vs. Anthony Joshua in Cardiff. He took the bout at short notice after Jai Opetaia withdrew, and the win came after a 2025 loss to Joseph Parker and a draw with Efe Ajagba. Interest is likely also tied to the Netflix broadcast of the Fury–Joshua card and to his stated push for a world title shot.",
       "news": [
         {
-          "url": "https://www.abc.net.au/news/2026-12-11/israel-longest-prime-minister-benjamin-netanyahu-out-of-power/107350086",
-          "title": "Benjamin Netanyahu is out. What now for Israel's longest-serving prime minister?",
-          "source": "ABC News",
+          "url": "https://www.maxboxing.com/fighters/martin-bakole-record-fights-and-profile",
+          "title": "Martin Bakole: record, fights and profile",
+          "source": "Max Boxing",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.cbssports.com/boxing/news/martin-bakole-knockout-deontay-wilder-on-tyson-fury-vs-anthony-joshua-undercard/",
+          "title": "Martin Bakole scores crushing third-round KO of Deontay Wilder on Tyson Fury vs. Anthony Joshua undercard",
+          "source": "CBS Sports",
           "date": "2026-12-11"
         },
         {
-          "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot",
-          "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
-          "source": "Al Jazeera",
-          "date": "2026-12-11"
+          "url": "https://espn.com/boxing/story/_/id/50756097/deontay-wilder-martin-bakole-fury-joshua",
+          "title": "Deontay Wilder KO'd by Martin Bakole on undercard",
+          "source": "ESPN",
+          "date": ""
         },
         {
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/10/netanyahu-told-to-vacate-knesset-office-as-eisenkot-prepares-to-take-power/",
-          "title": "Netanyahu leaves office saying he's 'changed the Middle East'",
-          "source": "The National",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683",
-          "title": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
-          "source": "CBC News",
-          "date": "2026-12-10"
+          "url": "https://sportnewsafrica.com/en/alerts/martin-bakole-i-dont-see-wilder-beating-me/",
+          "title": "Martin Bakole: 'I don't see Wilder beating me'",
+          "source": "Sport News Africa",
+          "date": "2026-12-03"
         }
       ],
+      "researched_on": "2026-12-13",
       "search_links": {
-        "news": "https://news.google.com/search?q=Benjamin%20Netanyahu&hl=en"
+        "news": "https://news.google.com/search?q=Martin%20Bakole&hl=en"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Deontay Wilder",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deontay Wilder</span></span>",
+      "description": "American boxer (born 1985)",
+      "extract": "Deontay Leshun Wilder is an American professional boxer. He held the World Boxing Council (WBC) heavyweight title from 2015 to 2020. By winning the title, Wilder became the first American world heavyweight champion since 2007, which was the longest period of time in boxing history without an American heavyweight champion.",
+      "views": 215453,
+      "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Deontay_Wilder_2018_%28cropped%29.jpg/330px-Deontay_Wilder_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 493
+      },
+      "summary": "Deontay Wilder is being read heavily because he was stopped by Martin Bakole in the third round of a fight in Cardiff on 11 December 2026, on the Tyson Fury v Anthony Joshua undercard. The bout was a late replacement after Jai Opetaia withdrew with a hand injury. Wilder, 41, had hoped to face the winner of the main event, and commentators are now raising the possibility that he may retire.",
+      "news": [
+        {
+          "url": "https://www.badlefthook.com/boxing-results/121017/deontay-wilder-knocked-out-by-bakole-fury-vs-joshua-undercard-results-boxing-news-2026",
+          "title": "Deontay Wilder knocked out by Martin Bakole on Fury vs Joshua undercard",
+          "source": "Bad Left Hook",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.maxboxing.com/fighters/deontay-wilder-record-fights-and-profile",
+          "title": "Deontay Wilder: record, fights and profile",
+          "source": "Max Boxing",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.boxingscene.com/fighters/deontay-wilder",
+          "title": "Deontay Wilder: Record, Next Fight & Latest News",
+          "source": "BoxingScene",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.fightbookmma.com/deontay-wilder-martin-bakole-fury-joshua-december-11-2026/",
+          "title": "Deontay Wilder vs. Martin Bakole Confirmed for Fury–Joshua December 11 Undercard",
+          "source": "FightBook MMA",
+          "date": "2026-11-23"
+        }
+      ],
+      "researched_on": "2026-12-13",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Deontay%20Wilder&hl=en"
       }
     },
     {
       "rank": 6,
-      "title": "Punch the Monkey",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Punch the Monkey</span></span>",
-      "description": "Japanese macaque (2025–2026)",
-      "extract": "Punch-kun , or simply Punch, sometimes also referred to as Punch Monkey or Punch the Monkey, was a baby Japanese macaque, or snow monkey, at the Ichikawa City Zoo in Japan. He gained global attention on social media for his attachment to a large orangutan stuffed toy. Punch's Internet popularity led to a surge in visitors to the zoo starting in February 2026. He died later that year on December 11 at 16 months old after being suspected of having contracted a parasitic illness.",
-      "views": 164041,
-      "url": "https://en.wikipedia.org/wiki/Punch_the_Monkey",
+      "title": "Wrestlepalooza (2026)",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Wrestlepalooza (2026)</span></span>",
+      "description": "WWE professional wrestling event",
+      "extract": "The 2026 Wrestlepalooza, also promoted as Wrestlepalooza: Perth, was a professional wrestling premium live event (PLE) produced by the American company WWE, held for wrestlers from the promotion's main roster brands, Raw and SmackDown. It was WWE's second annual Wrestlepalooza, and the sixth Wrestlepalooza overall, and took place on Saturday, December 12, 2026, at RAC Arena in Perth, Western Australia, Australia. The event aired live at 8:00 p.m. Australian Western Time with the first hour simulcast on ESPN's linear channel in the United States.",
+      "views": 206907,
+      "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Punch_the_Monkey_Ichikawa_City_Zoo_2026_2.png/330px-Punch_the_Monkey_Ichikawa_City_Zoo_2026_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 413
+        "url": "https://upload.wikimedia.org/wikipedia/en/6/65/WWE_Wrestlepalooza_2026_Poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 283,
+        "height": 358
       },
-      "researched_on": "2026-12-12",
-      "summary": "Punch, a Japanese macaque at Ichikawa City Zoo near Tokyo who became an internet sensation for clinging to a stuffed orangutan, died on December 11, 2026, at 16 months old, which has drawn renewed attention to his story. Zoo officials said he lost his appetite days earlier and that his heart weakened despite treatment, and the cause of death was still under investigation. He was abandoned by his mother after birth in July 2025, and images of him posted by the zoo drew tens of thousands of visitors, many from overseas.",
+      "summary": "The article is trending because WWE's Wrestlepalooza event took place on December 12, 2026, at RAC Arena in Perth, Australia, its first Wrestlepalooza held outside North America. Coverage in the days before the show focused on its start time in the United States, where the first hour was simulcast on ESPN, and on the match card, which included championship bouts. Reports after the event covered the results, including Sami Zayn and Tiffany Stratton retaining their titles and the outcomes of the main matches.",
       "news": [
         {
-          "url": "https://www.yahoo.com/news/world/article/punch-the-monkey-who-went-viral-for-cuddling-a-stuffed-orangutan-dies-at-1-095333601.html",
-          "title": "Punch the monkey, who went viral for cuddling a stuffed orangutan, dies at 1",
-          "source": "Yahoo News",
-          "date": "2026-12-11"
+          "url": "https://bleacherreport.com/articles/25544180-wwe-wrestlepalooza-2026-winners-live-grades-reaction-and-highlights",
+          "title": "WWE Wrestlepalooza 2026 Winners, Live Grades, Reaction and Highlights",
+          "source": "Bleacher Report",
+          "date": "2026-12-12"
         },
         {
-          "url": "https://www.reviewjournal.com/news/nation-and-world/punch-the-orphaned-monkey-that-moved-many-worldwide-has-died-3925654/",
-          "title": "Punch, monkey at Ichikawa City Zoological and Botanical Gardens, has died",
-          "source": "Las Vegas Review-Journal",
-          "date": "2026-12-11"
+          "url": "https://www.espn.com/wwe/story/_/id/50747180/wwe-wrestlepalooza-2026-live-results-analysis",
+          "title": "WWE Wrestlepalooza 2026 results -- Zayn retains; The 946 wins",
+          "source": "ESPN",
+          "date": ""
         },
         {
-          "url": "https://www.sfgate.com/news/article/punch-monkey-death-22576702.php",
-          "title": "Punch, the little monkey the world took to heart, dies at 16 months",
-          "source": "SFGATE",
-          "date": "2026-12-11"
+          "url": "https://sports.yahoo.com/wrestling/articles/wwe-wrestlepalooza-2026-results-hits-202701265.html",
+          "title": "WWE Wrestlepalooza 2026 Results, Hits And Misses",
+          "source": "Yahoo Sports",
+          "date": ""
         },
         {
-          "url": "https://www.tokyoweekender.com/japan-life/news-and-opinion/punch-monkey-ichikawa-zoo-dies/",
-          "title": "Japan's Beloved Punch the Monkey Passes Away at Ichikawa City Zoo",
-          "source": "Tokyo Weekender",
-          "date": "2026-12-11"
+          "url": "https://www.forbes.com/sites/brianmazique/2026/12/07/wwes-next-premium-live-event-is-on-saturday-but-american-fans-will-need-an-alarm-clock-to-watch-it/",
+          "title": "WWE's Next Premium Live Event Is On Saturday, But American Fans Will Need An Alarm Clock To Watch It",
+          "source": "Forbes",
+          "date": "2026-12-07"
         }
       ],
+      "researched_on": "2026-12-13",
       "search_links": {
-        "news": "https://news.google.com/search?q=Punch%20the%20Monkey&hl=en"
+        "news": "https://news.google.com/search?q=Wrestlepalooza%20%282026%29&hl=en"
       }
     },
     {
       "rank": 7,
-      "title": "Eamonn Holmes",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Eamonn Holmes</span></span>",
-      "description": "Northern Irish television presenter (1959–2026)",
-      "extract": "Eamonn Holmes was a Northern Irish broadcaster and journalist.",
-      "views": 160008,
-      "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
+      "title": "Oleksandr Usyk",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Oleksandr Usyk</span></span>",
+      "description": "Ukrainian boxer (born 1987)",
+      "extract": "Oleksandr Oleksandrovych Usyk is a Ukrainian professional boxer. He was the undisputed world heavyweight champion twice in 2024 and 2025 and held the unified heavyweight championship from 2021 until vacating his sanctioning body titles in June 2026, and has held The Ring heavyweight title since 2022. He held the undisputed championship in two weight classes—cruiserweight and heavyweight—and is the first male boxer to become a three-time undisputed champion in the \"four-belt era\". Undefeated at the time of relinquishing his belts, Usyk is still considered to be lineal heavyweight champion of the world.",
+      "views": 171394,
+      "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Eamon_Holmes_%28cropped%29.jpg/330px-Eamon_Holmes_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/2022_-_Centre_Stage_EN1_4500_%2852471602047%29_%28cropped%29.jpg/330px-2022_-_Centre_Stage_EN1_4500_%2852471602047%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 518
+        "height": 440
       },
-      "researched_on": "2026-12-11",
-      "summary": "Eamonn Holmes, the Northern Irish broadcaster, died in Belfast on 10 December 2026 at the age of 67, and his death is the reason his article is being read so heavily. His family confirmed the death in a statement to the Press Association, and his former partner Ruth Langsford also announced it on Instagram. Tributes came from colleagues across Sky News and GB News, including Piers Morgan, and the reports noted that he had suffered two falls in May 2025.",
+      "summary": "Interest in Oleksandr Usyk appears to be driven by Anthony Joshua's recent victory over Tyson Fury, after which Usyk discussed a possible third heavyweight fight. Usyk has since commented on the Fury-Joshua bout and named his preferred options for a return. Reports also say he plans to be back in 2027.",
       "news": [
         {
-          "url": "https://www.itv.com/news/2026-12-10/broadcaster-eamonn-holmes-dies-aged-67",
-          "title": "Broadcaster Eamonn Holmes dies aged 67",
-          "source": "ITV News",
-          "date": "2026-12-10"
+          "url": "https://boxingnewsonline.net/news/usyk-on-fury-performance-joshua",
+          "title": "Oleksandr Usyk gives honest verdict on what Tyson Fury got wrong against Anthony Joshua",
+          "source": "Boxing News Online",
+          "date": "2026-12-13"
         },
         {
-          "url": "https://www.gbnews.com/celebrity/eamonn-holmes-dead-statement-tributes",
-          "title": "Eamonn Holmes dies aged 67 as family pays heartbreaking tribute to GB News legend",
-          "source": "GB News",
-          "date": "2026-12-10"
+          "url": "https://sports.yahoo.com/boxing/articles/oleksandr-usyk-open-tyson-fury-230014618.html",
+          "title": "Oleksandr Usyk open to Tyson Fury trilogy after revealing only two options for next fight",
+          "source": "Yahoo Sports",
+          "date": "2026-12-11"
         },
         {
-          "url": "https://www.rte.ie/entertainment/2026/1210/1602493-broadcaster-eamonn-holmes-has-died-aged-67/",
-          "title": "Broadcaster Eamonn Holmes dies aged 67",
-          "source": "RTÉ",
-          "date": "2026-12-10"
+          "url": "https://unn.ua/en/news/usyk-confirms-his-return-in-2027-and-names-his-preferred-opponents",
+          "title": "Usyk confirms his return in 2027 and names his preferred opponents",
+          "source": "UNN",
+          "date": "2026-12-11"
         },
         {
-          "url": "https://deadline.com/2026/12/eamonn-holmes-dead-aged-67-1237246631/",
-          "title": "Eamonn Holmes Dies: Former BBC & ITV News Presenter Was 67",
-          "source": "Deadline",
-          "date": "2026-12-10"
+          "url": "https://www.dazn.com/en-CA/news/boxing/fury-vs-joshua-usyk-third-fight-enemy-fury-joshua-dubois-highlights/1aj006ja1hneh1dowhim0if3fo",
+          "title": "Fury vs. Joshua: Usyk targets third fight with former enemy but is it Fury, Joshua, or Dubois?",
+          "source": "DAZN",
+          "date": "2026-12-11"
         }
       ],
+      "researched_on": "2026-12-13",
       "search_links": {
-        "news": "https://news.google.com/search?q=Eamonn%20Holmes&hl=en"
+        "news": "https://news.google.com/search?q=Oleksandr%20Usyk&hl=en"
       }
     },
     {
       "rank": 8,
-      "title": "Manni L. Perez",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Manni L. Perez</span></span>",
-      "description": "American actress (born 1992)",
-      "extract": "Manni L. Perez is an American actress, born and raised in Hudson Valley’s, Port Jervis, New York. She is best known for her role as Lucia Caminos in the video game Grand Theft Auto VI, for which she won Best Performance at the Game Awards 2026.",
-      "views": 155217,
-      "url": "https://en.wikipedia.org/wiki/Manni_L._Perez",
-      "thumbnail": null,
-      "researched_on": "2026-12-12",
-      "summary": "Manni L. Perez is drawing readers after winning Best Performance at The Game Awards 2026 for voicing Lucia Caminos in Grand Theft Auto VI, her first public remarks about the game. She accepted the award at the Thursday ceremony and used her speech to praise real creatives over AI-generated work. Coverage of the win has spread across gaming and entertainment outlets, and interest in the GTA VI cast has been rising since the game's November release and the reveal of her role.",
-      "news": [
-        {
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives/",
-          "title": "Lucia actor Manni L Perez wins Best Performance at The Game Awards, says GTA 6 is a testament to the work of 'actual artists, real people, real creatives'",
-          "source": "PC Gamer",
-          "date": "2026-12-11"
-        },
-        {
-          "url": "https://www.complex.com/pop-culture/a/jose-martinez/manni-perez-gta-vi-lucia-best-performance-win",
-          "title": "'GTA VI' Lucia Actress Manni L. Perez Wins Best Performance at The Game Awards 2026",
-          "source": "Complex",
-          "date": "2026-12-11"
-        },
-        {
-          "url": "https://www.infobae.com/america/agencias/2026/12/11/manni-l-perez-gana-un-game-award-por-su-interpretacion-como-lucia-caminos-en-gta-vi/",
-          "title": "Manni L. Perez gana un Game Award por su interpretación como Lucia Caminos en 'GTA VI'",
-          "source": "Infobae",
-          "date": "2026-12-11"
-        },
-        {
-          "url": "https://variety.com/2026/gaming/news/gta-6-jason-lucia-actors-uta-manni-perez-dylan-rourke-1236967857/",
-          "title": "GTA 6 Jason and Lucia Actors Sign With UTA: Manni Perez, Dylan Rourke",
-          "source": "Variety",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Manni%20L.%20Perez&hl=en"
-      }
-    },
-    {
-      "rank": 9,
       "title": "Deaths in 2026",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
       "description": "",
       "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
-      "views": 149513,
+      "views": 132011,
       "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
       "thumbnail": null,
       "researched_on": "2026-12-01",
@@ -402,44 +357,93 @@
       }
     },
     {
-      "rank": 10,
-      "title": "Jake Dickert",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jake Dickert</span></span>",
-      "description": "American football player and coach (born 1983)",
-      "extract": "Jacob Dickert is an American college football coach, currently the head football coach at the University of Michigan. He was previously the coach of Wake Forest University from 2025 until 2026, as well as Washington State University from 2021 to 2024. He played at the University of Wisconsin–Stevens Point.",
-      "views": 129110,
-      "url": "https://en.wikipedia.org/wiki/Jake_Dickert",
-      "thumbnail": null,
-      "researched_on": "2026-12-11",
-      "summary": "Jake Dickert is in the news because on December 10, 2026, Wake Forest confirmed that he accepted the head coaching job at Michigan, a move that drew heavy reader interest in his biography. Reports said Michigan would introduce him after he finishes his duties at Wake Forest, which is still in the College Football Playoff. The AP reported that he signed a six-year contract with Michigan. He was named 2026 ACC Coach of the Year after leading Wake Forest to an 11-1 regular season and a 21-5 record over two seasons.",
+      "rank": 9,
+      "title": "Killing of Jacky Jie Cai Liang",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Killing of Jacky Jie Cai Liang</span></span>",
+      "description": "2026 killing in Brooklyn, New York",
+      "extract": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen, was attacked and killed by three adolescents while riding the New York City Subway. Beaten unconscious, he suffered severe blunt force injuries to the head and died at Maimonides Medical Center on December 4, after spending nine days in a coma while paralyzed following the attack. Liang was a US permanent resident, having moved to New York City working as a chef in 2022.",
+      "views": 120297,
+      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/f/fc/Jacky_Liang.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 327,
+        "height": 305
+      },
+      "researched_on": "2026-12-08",
+      "summary": "Interest is driven by the death of Jacky Jie Cai Liang, a 42-year-old Chinese citizen and chef, who died on December 4, 2026, nine days after he was beaten on a Brooklyn subway platform. The case has drawn wide attention because three teenagers have been charged, one of them with murder, and thousands of people have marched in protest. A GoFundMe campaign for his family has also raised several million dollars, and coverage has spread internationally.",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50744343/sources-michigan-finalizing-deal-wake-forest-dickert",
-          "title": "Jake Dickert accepts Michigan job; expected to stay at Wake for CFP, sources say",
-          "source": "ESPN",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://www.wral.com/news/ap/57673-michigan-makes-offer-to-wake-forest-coach-jake-dickert-to-lead-the-wolverines-ap-source-says/",
-          "title": "Wake Forest's Jake Dickert signs a 6-year contract to take over as coach at Michigan, AP source says",
-          "source": "WRAL.com (AP)",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://www.washingtonpost.com/sports/colleges/2026/12/10/wake-forest-dickert-michigan/bb17d9ac-f4c3-11f1-86fa-1c77a3d526b5_story.html",
-          "title": "Wake Forest faces uncertainty on Dickert's status amid rush of CFP run, Lopez as Heisman finalist",
+          "url": "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/",
+          "title": "17-year-old indicted on murder charge in New York beating death of Chinese chef",
           "source": "The Washington Post",
-          "date": "2026-12-10"
+          "date": "2026-12-07"
         },
         {
-          "url": "https://www.cbssports.com/college-football/news/michigan-hires-jake-dickert-winners-losers/",
-          "title": "Winners, losers as Jake Dickert takes Michigan job: Wolverines may have locked in long-term stability",
-          "source": "CBS Sports",
-          "date": "2026-12-10"
+          "url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/",
+          "title": "Murder charges filed in Brooklyn subway beating of Jacky Liang",
+          "source": "NBC New York",
+          "date": ""
+        },
+        {
+          "url": "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878",
+          "title": "13-year-old to face murder charge as thousands demand justice for chef killed in NYC subway attack",
+          "source": "ABC News",
+          "date": ""
+        },
+        {
+          "url": "https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727",
+          "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
+          "source": "CBC News",
+          "date": ""
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Jake%20Dickert&hl=en"
+        "news": "https://news.google.com/search?q=Killing%20of%20Jacky%20Jie%20Cai%20Liang&hl=en"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Avengers: Doomsday",
+      "display_title": "<i>Avengers: Doomsday</i>",
+      "description": "Upcoming Marvel Studios film",
+      "extract": "Avengers: Doomsday is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Doctor Doom. In the film, the Avengers, Wakandans, New Avengers, Fantastic Four, and the X-Men converge from different universes to face Doom amidst the collapse of the multiverse.",
+      "views": 115046,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 250,
+        "height": 371
+      },
+      "researched_on": "2026-12-09",
+      "summary": "Readers are likely looking up Avengers: Doomsday ahead of its December 18, 2026 release, with its Los Angeles premiere set for December 14. The final trailer, released on November 23, drew about 563 million views in a day, and advance ticket tracking points to a possible record December opening. The film also opens the same day as Dune: Part Three, a head-to-head release that has drawn wide press attention.",
+      "news": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-09/avengers-doomsday-marvel-cinematic-universe/107474422",
+          "title": "Can Avengers: Doomsday and its cast of old favourites save the Marvel Cinematic Universe?",
+          "source": "ABC News",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.space.com/entertainment/space-movies-shows/everything-we-know-about-avengers-doomsday",
+          "title": "Avengers: Doomsday: Release date, plot, cast, & everything else we know about the next big MCU showdown",
+          "source": "Space.com",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday",
+          "title": "Marvel Studios' Avengers: Doomsday Arrives Exclusively In Theaters December 18",
+          "source": "Disney+",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://abcnews.com/GMA/Culture/avengers-doomsday-final-trailer-released/story?id=138375955",
+          "title": "What we know from the new 'Avengers: Doomsday' trailer",
+          "source": "ABC News",
+          "date": "2026-11-25"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Avengers%3A%20Doomsday&hl=en"
       }
     }
   ]
