@@ -2,7 +2,7 @@
   "lang": "en",
   "date": "2026-12-13",
   "views_date": "2026-12-12",
-  "generated_at": "2026-12-13T04:07:51-08:00",
+  "generated_at": "2026-12-13T13:07:51-08:00",
   "articles": [
     {
       "rank": 1,
@@ -17,6 +17,7 @@
         "width": 330,
         "height": 391
       },
+      "researched_on": "2026-12-13",
       "summary": "Anthony Joshua is trending because he beat Tyson Fury by majority decision on 11 December 2026 in Cardiff to win the WBA heavyweight title, making him a three-time heavyweight champion. The fight was staged at Principality Stadium as a Netflix-streamed event, and it drew heavy coverage and interest from fans. Readers are likely looking up Joshua's career and the result of the rivalry bout.",
       "news": [
         {
@@ -44,7 +45,6 @@
           "date": "2026-12-12"
         }
       ],
-      "researched_on": "2026-12-13",
       "search_links": {
         "news": "https://news.google.com/search?q=Anthony%20Joshua&hl=en"
       }
@@ -62,6 +62,7 @@
         "width": 330,
         "height": 399
       },
+      "researched_on": "2026-12-13",
       "summary": "Tyson Fury is trending because he lost to Anthony Joshua by majority decision in their long-awaited all-British heavyweight bout at Principality Stadium in Cardiff on 11 December 2026. The fight was streamed live on Netflix, and it followed a face-off and press conferences earlier that week. Fury has said he already has a fight booked for early 2027, so interest in his career is likely to stay high.",
       "news": [
         {
@@ -89,7 +90,6 @@
           "date": "2026-12-08"
         }
       ],
-      "researched_on": "2026-12-13",
       "search_links": {
         "news": "https://news.google.com/search?q=Tyson%20Fury&hl=en"
       }
@@ -144,10 +144,11 @@
       "title": "Martin Bakole",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Martin Bakole</span></span>",
       "description": "Congolese boxer (born 1993)",
-      "extract": "Martin Bakole Ilunga is a Congolese professional boxer. He has challenged once for the WBO interim heavyweight world title in 2025. He is the younger brother of former cruiserweight boxing world champion, Ilunga Makabu.",
+      "extract": "Martin Bakole Ilunga is a Congolese professional boxer. He is the current WBA gold heavyweight champion. He is the younger brother of former cruiserweight boxing world champion, Ilunga Makabu.",
       "views": 231750,
       "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
       "thumbnail": null,
+      "researched_on": "2026-12-13",
       "summary": "Martin Bakole is in the news because he knocked out former heavyweight champion Deontay Wilder in the third round on December 11, 2026, on the undercard of Tyson Fury vs. Anthony Joshua in Cardiff. He took the bout at short notice after Jai Opetaia withdrew, and the win came after a 2025 loss to Joseph Parker and a draw with Efe Ajagba. Interest is likely also tied to the Netflix broadcast of the Fury–Joshua card and to his stated push for a world title shot.",
       "news": [
         {
@@ -175,7 +176,6 @@
           "date": "2026-12-03"
         }
       ],
-      "researched_on": "2026-12-13",
       "search_links": {
         "news": "https://news.google.com/search?q=Martin%20Bakole&hl=en"
       }
@@ -193,6 +193,7 @@
         "width": 330,
         "height": 493
       },
+      "researched_on": "2026-12-13",
       "summary": "Deontay Wilder is being read heavily because he was stopped by Martin Bakole in the third round of a fight in Cardiff on 11 December 2026, on the Tyson Fury v Anthony Joshua undercard. The bout was a late replacement after Jai Opetaia withdrew with a hand injury. Wilder, 41, had hoped to face the winner of the main event, and commentators are now raising the possibility that he may retire.",
       "news": [
         {
@@ -220,7 +221,6 @@
           "date": "2026-11-23"
         }
       ],
-      "researched_on": "2026-12-13",
       "search_links": {
         "news": "https://news.google.com/search?q=Deontay%20Wilder&hl=en"
       }
@@ -238,6 +238,7 @@
         "width": 283,
         "height": 358
       },
+      "researched_on": "2026-12-13",
       "summary": "The article is trending because WWE's Wrestlepalooza event took place on December 12, 2026, at RAC Arena in Perth, Australia, its first Wrestlepalooza held outside North America. Coverage in the days before the show focused on its start time in the United States, where the first hour was simulcast on ESPN, and on the match card, which included championship bouts. Reports after the event covered the results, including Sami Zayn and Tiffany Stratton retaining their titles and the outcomes of the main matches.",
       "news": [
         {
@@ -265,7 +266,6 @@
           "date": "2026-12-07"
         }
       ],
-      "researched_on": "2026-12-13",
       "search_links": {
         "news": "https://news.google.com/search?q=Wrestlepalooza%20%282026%29&hl=en"
       }
@@ -283,6 +283,7 @@
         "width": 330,
         "height": 440
       },
+      "researched_on": "2026-12-13",
       "summary": "Interest in Oleksandr Usyk appears to be driven by Anthony Joshua's recent victory over Tyson Fury, after which Usyk discussed a possible third heavyweight fight. Usyk has since commented on the Fury-Joshua bout and named his preferred options for a return. Reports also say he plans to be back in 2027.",
       "news": [
         {
@@ -310,7 +311,6 @@
           "date": "2026-12-11"
         }
       ],
-      "researched_on": "2026-12-13",
       "search_links": {
         "news": "https://news.google.com/search?q=Oleksandr%20Usyk&hl=en"
       }
@@ -361,7 +361,7 @@
       "title": "Killing of Jacky Jie Cai Liang",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Killing of Jacky Jie Cai Liang</span></span>",
       "description": "2026 killing in Brooklyn, New York",
-      "extract": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen, was attacked and killed by three adolescents while riding the New York City Subway. Beaten unconscious, he suffered severe blunt force injuries to the head and died at Maimonides Medical Center on December 4, after spending nine days in a coma while paralyzed following the attack. Liang was a US permanent resident, having moved to New York City working as a chef in 2022.",
+      "extract": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen, was attacked and killed by three adolescents while riding the New York City Subway. Beaten unconscious, he suffered severe blunt force injuries to the head and died at Maimonides Medical Center on December 4, after spending nine days in a coma while paralyzed following the attack. Liang was a US permanent resident, and moved to New York City as a chef in 2022.",
       "views": 120297,
       "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
       "thumbnail": {
