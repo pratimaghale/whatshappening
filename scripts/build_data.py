@@ -132,6 +132,9 @@ def fetch_most_read(feed_day: dt.date, lang: str = "en") -> tuple[str, list[dict
         except urllib.error.HTTPError as e:
             log.warning("[%s] Feed %s returned HTTP %s", lang, url, e.code)
             continue
+        except ValueError as e:  # a 200 that isn't JSON: an error page or a cut-off body
+            log.warning("[%s] Feed %s wasn't valid JSON: %s", lang, url, e)
+            continue
         most_read = feed.get("mostread") or {}
         articles = most_read.get("articles") or []
         if articles:
@@ -170,10 +173,17 @@ def article_record(a: dict, lang: str = "en") -> dict:
 # Claude research
 # ---------------------------------------------------------------------------
 
+# Query parameters that only track clicks; any other parameter can pick the story
+# (e.g. article.php?id=123), so it stays part of the URL's identity.
+TRACKING_PARAMS = ("utm_", "fbclid", "gclid", "mc_cid", "mc_eid", "ocid", "cmpid")
+
+
 def normalize_url(url: str) -> str:
     p = urllib.parse.urlsplit(url.strip())
     host = p.netloc.lower().removeprefix("www.").removeprefix("old.")
-    return f"{host}{p.path.rstrip('/')}"
+    query = sorted((k, v) for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True)
+                   if not k.lower().startswith(TRACKING_PARAMS))
+    return f"{host}{p.path.rstrip('/')}" + (f"?{urllib.parse.urlencode(query)}" if query else "")
 
 
 def extract_json(text: str) -> dict:
@@ -182,15 +192,16 @@ def extract_json(text: str) -> dict:
     return json.loads(candidate)
 
 
-def collect_search_urls(content) -> set[str]:
-    seen = set()
+def collect_search_urls(content) -> dict[str, str]:
+    """Map each search result's normalized URL to the URL exactly as returned."""
+    seen = {}
     for block in content:
         if getattr(block, "type", None) == "web_search_tool_result":
             results = block.content
             if isinstance(results, list):  # an error result is a single object
                 for r in results:
                     if getattr(r, "url", None):
-                        seen.add(normalize_url(r.url))
+                        seen.setdefault(normalize_url(r.url), r.url)
     return seen
 
 
@@ -198,7 +209,7 @@ def collect_search_urls(content) -> set[str]:
 EXCLUDED_HOSTS = ("reddit.com", "redd.it", "x.com", "twitter.com")
 
 
-def clean_links(items, seen: set[str], fields: tuple[str, ...] = ("title", "source", "date")) -> list[dict]:
+def clean_links(items, seen: dict[str, str], fields: tuple[str, ...] = ("title", "source", "date")) -> list[dict]:
     out, used = [], set()
     for item in items or []:
         if not isinstance(item, dict):
@@ -214,7 +225,7 @@ def clean_links(items, seen: set[str], fields: tuple[str, ...] = ("title", "sour
         if any(host == h or host.endswith("." + h) for h in EXCLUDED_HOSTS):
             continue
         used.add(key)
-        rec = {"url": url}
+        rec = {"url": seen[key]}  # publish the search result's own URL, not Claude's copy
         for f in fields:
             rec[f] = str(item.get(f, "") or "").strip()
         out.append(rec)
@@ -249,7 +260,7 @@ def research(client: anthropic.Anthropic, article: dict, views_date: str, lang: 
     )
     usage = usage if usage is not None else Usage()
     messages = [{"role": "user", "content": prompt}]
-    seen: set[str] = set()
+    seen: dict[str, str] = {}
 
     turn = run_turn(client, messages, usage=usage)
     seen |= collect_search_urls(turn.content)
@@ -429,11 +440,14 @@ def load_cache(out: Path, lang: str, day: dt.date) -> dict[str, dict]:
 
     Reads the archived lists from REUSE_DAYS-1 days ago up to today (a second
     run on the same day reuses that day's research too); the most recent
-    research for an article wins. Only articles whose research succeeded (have
+    research for an article wins, as long as it was itself done within the past
+    REUSE_DAYS days (each run copies reused research forward, so a file's date
+    isn't the research's age). Only articles whose research succeeded (have
     a summary) are cached, so a failed article is researched again instead of
     carrying the failure forward.
     """
     cache = {}
+    oldest = (day - dt.timedelta(days=REUSE_DAYS - 1)).isoformat()
     for back in range(REUSE_DAYS - 1, -1, -1):  # oldest first; later days overwrite
         d = day - dt.timedelta(days=back)
         path = out / lang / "archive" / f"{d.isoformat()}.json"
@@ -442,10 +456,16 @@ def load_cache(out: Path, lang: str, day: dt.date) -> dict[str, dict]:
         except (OSError, ValueError):
             continue
         for a in data.get("articles") or []:
-            if isinstance(a, dict) and a.get("summary"):
-                # Older files have no researched_on: their research is from that day.
-                cache[cache_key(a)] = {"researched_on": data.get("date") or d.isoformat(),
-                                       **{k: a[k] for k in RESEARCH_FIELDS if k in a}}
+            if not (isinstance(a, dict) and a.get("summary")):
+                continue
+            # Older files have no researched_on: their research is from that day.
+            entry = {"researched_on": data.get("date") or d.isoformat(),
+                     **{k: a[k] for k in RESEARCH_FIELDS if k in a}}
+            # Each run copies reused research forward, so the file's date isn't
+            # its age: research older than the window is redone, not reused.
+            if str(entry["researched_on"]) < oldest:
+                continue
+            cache[cache_key(a)] = entry
     return cache
 
 
@@ -552,8 +572,8 @@ def main(argv=None) -> int:
         try:
             if build_language(client, day, lang, args.out, feed_day, totals):
                 written.append(lang)
-        except (RuntimeError, urllib.error.URLError, OSError) as e:
-            log.error("[%s] Skipped: %s", lang, e)
+        except Exception as e:  # noqa: BLE001 - any failure skips only this language
+            log.exception("[%s] Skipped: %s", lang, e)
         # Keep at most ARCHIVE_DAYS of dated files, even for a language that failed today.
         prune_archive(args.out, lang, day)
 

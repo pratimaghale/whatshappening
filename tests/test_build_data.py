@@ -81,7 +81,7 @@ def test_extract_json_fenced_and_bare():
 
 
 def test_clean_links_keeps_only_seen_news_urls():
-    seen = {bd.normalize_url(u) for u in [
+    seen = {bd.normalize_url(u): u for u in [
         "https://www.bbc.com/news/1", "https://www.reddit.com/r/news/comments/abc/x/",
         "https://x.com/someone/status/123", "https://apnews.com/a",
     ]}
@@ -95,6 +95,22 @@ def test_clean_links_keeps_only_seen_news_urls():
         {"url": "https://apnews.com/a", "title": "AP", "source": "AP"},
     ]
     assert [n["title"] for n in bd.clean_links(items, seen)] == ["BBC", "AP"]
+
+
+def test_clean_links_matches_the_query_and_publishes_the_search_results_url():
+    search_results = [
+        "https://news.example.com/article.php?id=1&utm_source=feed",
+        "https://news.example.com/article.php?id=2",
+    ]
+    seen = {bd.normalize_url(u): u for u in search_results}
+    items = [
+        {"url": "https://news.example.com/article.php?id=999", "title": "guessed id"},
+        {"url": "https://www.news.example.com/article.php?id=1", "title": "one"},
+        {"url": "https://news.example.com/article.php?id=2&utm_campaign=x", "title": "two"},
+    ]
+    out = bd.clean_links(items, seen)
+    assert [n["title"] for n in out] == ["one", "two"]  # different ids are different stories
+    assert [n["url"] for n in out] == search_results  # exactly as the search returned them
 
 
 def test_article_record_maps_feed_fields():
@@ -274,6 +290,37 @@ def test_only_english_spanish_and_french(tmp_path, monkeypatch):
     assert seen_langs == ["en", "es"]
 
 
+def test_a_feed_that_isnt_json_skips_only_that_language(tmp_path, monkeypatch):
+    def feeds(url):
+        if "/es/" in url:
+            raise json.JSONDecodeError("Expecting value", "<html>", 0)  # an error page
+        if "/fr/" in url:
+            raise ValueError("something unexpected")
+        return _feed(["A"])
+    monkeypatch.setattr(bd, "http_get_json", feeds)
+    monkeypatch.setattr(bd, "research", lambda c, a, v, l, usage=None: {"summary": "s", "news": []})
+    monkeypatch.setattr(bd.anthropic, "Anthropic", lambda: types.SimpleNamespace())
+    assert bd.main(["--date", "2026-11-29", "--out", str(tmp_path)]) == 0
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["en"]
+
+
+def test_an_unexpected_error_in_one_language_does_not_stop_the_others(tmp_path, monkeypatch):
+    def research(client, article, views_date, lang, usage=None):
+        return {"summary": "s", "news": []}
+    real_build = bd.build_language
+
+    def build(client, day, lang, out, feed_day=None, totals=None):
+        if lang == "es":
+            raise KeyError("boom")
+        return real_build(client, day, lang, out, feed_day, totals)
+    monkeypatch.setattr(bd, "http_get_json", lambda url: _feed(["A"]))
+    monkeypatch.setattr(bd, "research", research)
+    monkeypatch.setattr(bd, "build_language", build)
+    monkeypatch.setattr(bd.anthropic, "Anthropic", lambda: types.SimpleNamespace())
+    assert bd.main(["--date", "2026-11-29", "--out", str(tmp_path)]) == 0
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["en", "fr"]
+
+
 # ---------------------------------------------------------------------------
 # Reusing research from the past 7 days
 # ---------------------------------------------------------------------------
@@ -296,6 +343,37 @@ def test_research_from_the_past_seven_days_is_reused(tmp_path, monkeypatch):
     assert by["Kept"]["researched_on"] == "2026-11-27"  # original research date carries forward
     assert by["Kept"]["rank"] == 3 and by["Kept"]["description"] == "fresh description Kept"
     assert by["New"]["researched_on"] == "2026-11-30"
+
+
+def test_research_older_than_seven_days_is_redone_even_if_carried_forward(tmp_path, monkeypatch):
+    # Yesterday's file still carries research first done 8 days before today.
+    _write_archive(tmp_path, "en", "2026-11-29", [
+        {"title": "Long runner", "url": "https://en.wikipedia.org/wiki/Long_runner", "summary": "stale",
+         "news": [], "researched_on": "2026-11-22"},
+        {"title": "Recent", "url": "https://en.wikipedia.org/wiki/Recent", "summary": "fresh",
+         "news": [], "researched_on": "2026-11-24"}])
+    calls, data = _run(tmp_path, monkeypatch, ["Long_runner", "Recent"])
+    assert calls == ["Long runner"]
+    by = {a["title"]: a for a in data["articles"]}
+    assert by["Long runner"]["summary"] == "new Long runner"
+    assert by["Long runner"]["researched_on"] == "2026-11-30"
+    assert by["Recent"]["summary"] == "fresh" and by["Recent"]["researched_on"] == "2026-11-24"
+
+
+def test_an_article_in_the_list_for_30_days_is_researched_once_a_week(tmp_path, monkeypatch):
+    calls = []
+    monkeypatch.setattr(bd, "http_get_json", lambda url: _feed(["Evergreen"]))
+    monkeypatch.setattr(bd, "research", _fake_research(calls))
+    monkeypatch.setattr(bd.anthropic, "Anthropic", lambda: types.SimpleNamespace())
+    start = bd.dt.date(2026, 11, 1)
+    days = []
+    for n in range(30):
+        day = (start + bd.dt.timedelta(days=n)).isoformat()
+        before = len(calls)
+        assert bd.main(["--date", day, "--langs", "en", "--out", str(tmp_path)]) == 0
+        if len(calls) > before:
+            days.append(day)
+    assert days == ["2026-11-01", "2026-11-08", "2026-11-15", "2026-11-22", "2026-11-29"]
 
 
 def test_most_recent_research_wins(tmp_path, monkeypatch):

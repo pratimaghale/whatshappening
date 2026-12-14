@@ -5,8 +5,8 @@ name: Update data
 #
 # Started twice a day by a Cloudflare Worker (cron/), at 4 AM and 1 PM
 # Pacific time; GitHub's own scheduler proved unreliable, so there is no
-# schedule here. Every start does a full run, but research already done
-# earlier today or yesterday is reused, so the 1 PM run only calls Claude
+# schedule here. Every start does a full run, but research done in the
+# past 7 days is reused, so the 1 PM run only calls Claude
 # for articles that haven't been researched yet (or whose research failed).
 # "Run workflow" in the Actions tab starts it by hand.
 
@@ -46,4 +46,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data
           git diff --cached --quiet || git commit -m "Update most-read data for $(date +%F)"
-          git push
+          # main may have moved during the build: replay this data commit on top
+          # rather than lose the run's research to a rejected push.
+          git pull --rebase origin main
+          git push origin HEAD:main
