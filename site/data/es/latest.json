@@ -1,52 +1,52 @@
 {
   "lang": "es",
-  "date": "2026-12-13",
-  "views_date": "2026-12-12",
-  "generated_at": "2026-12-13T13:07:52-08:00",
+  "date": "2026-12-14",
+  "views_date": "2026-12-13",
+  "generated_at": "2026-12-14T04:08:17-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Nuestra Señora de Guadalupe (México)",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nuestra Señora de Guadalupe (México)</span></span>",
-      "description": "advocación mariana de la Iglesia católica en México",
-      "extract": "Nuestra Señora de Guadalupe, conocida comúnmente como la Virgen de Guadalupe, es una aparición mariana de la Iglesia católica de origen mexicano, cuya imagen tiene su principal centro de culto en la Basílica de Guadalupe, ubicada en las faldas del cerro del Tepeyac, en el norte de la Ciudad de México.",
-      "views": 19023,
-      "url": "https://es.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Guadalupe_(M%C3%A9xico)",
+      "title": "Lee Majors",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lee Majors</span></span>",
+      "description": "actor estadounidense",
+      "extract": "Harvey Lee Yeary, conocido como Lee Majors, fue un actor estadounidense famoso por su papel como Steve Austin en la serie The Six Million Dollar Man, conocida en Hispanoamérica como El hombre nuclear, y también por la interpretación de Colt Seavers en la serie de televisión de acción The Fall Guy de 1981 a 1986. Estuvo casado con la actriz Farrah Fawcett, una de las protagonistas de Los Ángeles de Charlie.",
+      "views": 39294,
+      "url": "https://es.wikipedia.org/wiki/Lee_Majors",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/1531_Nuestra_Se%C3%B1ora_de_Guadalupe_anagoria.jpg/330px-1531_Nuestra_Se%C3%B1ora_de_Guadalupe_anagoria.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Lee_Majors_1973.JPG/330px-Lee_Majors_1973.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 495
+        "height": 409
       },
-      "researched_on": "2026-12-13",
-      "summary": "El artículo recibe tantas visitas porque el 12 de diciembre se celebra el Día de la Virgen de Guadalupe, y ese día el interés por su figura y su basílica alcanza su punto máximo en México. Según la cobertura de medios mexicanos, millones de fieles llegaron a la Basílica de Guadalupe en la Ciudad de México para cumplir promesas y participar en las celebraciones, con cierres viales y operativos especiales en la zona. Las peregrinaciones y la festividad se anunciaron con días de antelación, lo que también explica el aumento de lecturas en las jornadas previas.",
+      "summary": "Lee Majors, actor estadounidense conocido por El hombre nuclear y The Fall Guy, murió el 12 de diciembre de 2026 a los 87 años, lo que explica el fuerte aumento de visitas a su artículo. La noticia fue confirmada por su familia y reportada por medios de varios países. La causa de la muerte no se había especificado en los primeros reportes.",
       "news": [
         {
-          "url": "https://www.unotv.com/estados/ciudad-de-mexico/peregrinaciones-a-la-basilica-de-guadalupe-en-vivo-calles-cerradas-y-vias-alternas-para-hoy-11-y-12-de-diciembre-2026/",
-          "title": "Peregrinaciones a la Basílica de Guadalupe en vivo: calles cerradas y vías alternas para hoy, 11 y 12 de diciembre 2026",
-          "source": "UnoTV",
-          "date": "2026-12-12"
+          "url": "https://noticiasdegipuzkoa.eus/vivir/television/2026/12/14/fallece-lee-majors-protagonista-hombre-millones-11854747.html",
+          "title": "Fallece Lee Majors, protagonista de 'El hombre de los seis millones de dólares', a los 87 años",
+          "source": "Noticias de Gipuzkoa",
+          "date": "2026-12-14"
         },
         {
-          "url": "https://www.eluniversal.com.mx/metropoli/peregrinos-visitan-basilica-de-guadalupe-este-12-de-diciembre-hoy-se-puede-pasar-con-mas-calma-mas-a-gusto-dicen/",
-          "title": "Peregrinos visitan Basílica de Guadalupe este 12 de diciembre; \"hoy se puede pasar con más calma, más a gusto\", dicen",
-          "source": "El Universal",
-          "date": "2026-12-12"
+          "url": "https://oem.com.mx/elsoldemexico/gossip/muere-a-los-87-anos-lee-majors-estrella-de-el-hombre-nuclear-33578704",
+          "title": "Muere a los 87 años Lee Majors, estrella de \"El hombre nuclear\"",
+          "source": "El Sol de México",
+          "date": "2026-12-13"
         },
         {
-          "url": "https://www.publimetro.com.mx/noticias/2026/12/12/basilica-de-guadalupe-se-abarrota-con-casi-9-millones-de-peregrinos-por-el-dia-de-la-virgen/",
-          "title": "Basílica de Guadalupe se abarrota con casi 9 millones de peregrinos por el Día de la Virgen",
-          "source": "Publimetro",
-          "date": "2026-12-12"
+          "url": "https://es-us.noticias.yahoo.com/lee-majors-fallece-87-a%C3%B1os-130907246.html",
+          "title": "Lee Majors fallece a los 87 años",
+          "source": "Yahoo Noticias",
+          "date": ""
         },
         {
-          "url": "https://www.infobae.com/mexico/2026/12/08/calendario-de-peregrinaciones-a-la-basilica-de-guadalupe-por-el-dia-de-la-virgen/",
-          "title": "Calendario de peregrinaciones a la Basílica de Guadalupe por el Día de la Virgen",
-          "source": "Infobae",
-          "date": "2026-12-08"
+          "url": "https://rpp.pe/famosos/celebridades/muere-lee-majors-a-los-87-anos-icono-televisivo-en-el-hombre-nuclear-noticia-1722576",
+          "title": "Murió a los 87 años Lee Majors, icono televisivo en 'El hombre nuclear'",
+          "source": "RPP",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-14",
       "search_links": {
-        "news": "https://news.google.com/search?q=Nuestra%20Se%C3%B1ora%20de%20Guadalupe%20%28M%C3%A9xico%29&hl=es"
+        "news": "https://news.google.com/search?q=Lee%20Majors&hl=es"
       }
     },
     {
@@ -54,8 +54,8 @@
       "title": "Pasqual Maragall",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pasqual Maragall</span></span>",
       "description": "político español, expresidente de la Generalidad de Cataluña",
-      "extract": "Pasqual Maragall Mira es un jurista, economista y expolítico español. Fue presidente de la Generalidad de Cataluña entre 2003 y 2006. Ejerció como alcalde de Barcelona durante 15 años, entre 1982 y 1997. Bajo su alcaldía se celebraron los Juegos Olímpicos de Barcelona 1992.",
-      "views": 18304,
+      "extract": "Pasqual Maragall i Mira fue un jurista, economista y político español. Fue presidente de la Generalidad de Cataluña entre 2003 y 2006. Ejerció como alcalde de Barcelona durante 15 años, entre 1982 y 1997. Bajo su alcaldía se llevó a cabo la mayor transformación urbanística de Barcelona con motivo de la celebración de los Juegos Olímpicos de Barcelona 1992.",
+      "views": 32448,
       "url": "https://es.wikipedia.org/wiki/Pasqual_Maragall",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Pasqual_Maragall_-_Fotografia_oficial.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -100,7 +100,7 @@
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asesinato de JonBenét Ramsey</span></span>",
       "description": "caso de homicidio en Boulder, Colorado, Estados Unidos",
       "extract": "El asesinato de JonBenét Ramsey fue un caso de homicidio de una modelo y reina de belleza infantil estadounidense de seis años de edad llamada JonBenét Ramsey, que ocurrió dentro de su casa familiar en Boulder, Colorado el 26 de diciembre de 1996. En la casa se encontró una larga nota de rescate escrita a mano. Su padre, John, encontró el cuerpo de la niña en el sótano de su casa unas siete horas después de haber sido denunciada como persona desaparecida. Había sufrido una fractura de cráneo por un golpe en la cabeza y había sido estrangulada; se encontró un garrote atado alrededor de su cuello. El informe de la autopsia declaró que la causa oficial de la muerte de JonBenét fue \"asfixia por estrangulación asociada con trauma craneoencefálico\". Su muerte fue catalogada como homicidio. El caso generó interés público. El crimen aún no se ha resuelto y sigue siendo una investigación abierta con el Departamento de Policía de Boulder. El caso ganó atención pública y de los medios de comunicación a nivel nacional, en parte porque su madre Patsy Ramsey había inscrito a JonBenét en una serie de concursos de belleza infantil, además cuando no se presentaron cargos contra ningún sospechoso.",
-      "views": 17947,
+      "views": 30466,
       "url": "https://es.wikipedia.org/wiki/Asesinato_de_JonBen%C3%A9t_Ramsey",
       "thumbnail": null,
       "researched_on": "2026-12-12",
@@ -137,295 +137,313 @@
     },
     {
       "rank": 4,
-      "title": "Tyson Fury",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tyson Fury</span></span>",
-      "description": "boxeador británico",
-      "extract": "Tyson Luke Fury es un boxeador profesional británico de peso pesado. En noviembre de 2015, derrotó a Vladímir Klichkó para convertirse en el campeón unificado de peso pesado de WBA (Super), IBF, WBO, IBO y la revista The Ring. En febrero de 2020 derrotó a Deontay Wilder, convirtiéndose en el campeón del Consejo Mundial de Boxeo.",
-      "views": 17174,
-      "url": "https://es.wikipedia.org/wiki/Tyson_Fury",
+      "title": "Diego Lopes",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Diego Lopes</span></span>",
+      "description": "artista marcial mixto brasileño",
+      "extract": "Diego Lopes da Silva es un artista marcial mixto brasileño-mexicano que compite en la división de peso pluma de Ultimate Fighting Championship (UFC). El 12 de diciembre de 2026 obtuvo el cinturón BMF de UFC —baddest motherfucker— tras vencer a Charles Oliveira por KO en el UFC 335. Desde septiembre de 2025, está en la posición #2 del ranking de peso pluma de UFC. Anteriormente, fue campeón de los campeonatos de peso pluma en las promociones locales mexicanas LUX Fight League, Xtreme Fighters Latino y Jasaji Fighting League.",
+      "views": 18890,
+      "url": "https://es.wikipedia.org/wiki/Diego_Lopes",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_%28cropped%29.jpg/330px-Tyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/UFC_Freedom_250%2C_the_mixed_martial_arts_event_produced_by_the_Ultimate_Fighting_Championship%2C_Sunday%2C_June_14%2C_2026%2C_in_the_Grand_Foyer_of_the_White_House_-_31%28cropped%29.jpg/330px-thumbnail.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 399
+        "height": 469
       },
-      "researched_on": "2026-12-13",
-      "summary": "Tyson Fury está en las noticias por su pelea contra Anthony Joshua, celebrada el 11 de diciembre de 2026 en el Principality Stadium de Cardiff, que Joshua ganó por decisión mayoritaria. El combate, transmitido en directo por Netflix, enfrentó a dos excampeones mundiales británicos de peso pesado en un duelo que se había aplazado durante años. El interés en el artículo de Fury probablemente aumentó por la repercusión de esa derrota, la tercera de su carrera profesional.",
+      "summary": "Diego Lopes está en el centro de atención porque el 12 de diciembre de 2026 derrotó por KO a Charles Oliveira en el UFC 335 y se convirtió en campeón del título BMF de la UFC. La victoria llegó en el primer asalto, a los 58 segundos, en Las Vegas. Los medios internacionales cubrieron el combate como uno de los momentos destacados del evento, y el resultado ha reforzado su perfil en la división de peso pluma.",
       "news": [
         {
-          "url": "https://sports.yahoo.com/boxing/live/tyson-fury-vs-anthony-joshua-live-results-round-by-round-updates-ring-walks-for-todays-netflix-fight-140000082.html",
-          "title": "Tyson Fury vs. Anthony Joshua press conference highlights: Joshua calls Fury a 'sellout' heading into historic heavyweight fight",
-          "source": "Yahoo Sports",
-          "date": "2026-12-12"
+          "url": "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira",
+          "title": "UFC 335: Diego Lopes wins BMF title with 58-second KO of Charles Oliveira",
+          "source": "Al Jazeera",
+          "date": "2026-12-13"
         },
         {
-          "url": "https://boxingnews.com/news/tyson-fury-vs-anthony-joshua-result-and-reaction",
-          "title": "Anthony Joshua beats Tyson Fury by MD on 12 December 2026",
-          "source": "Boxing News",
-          "date": "2026-12-12"
+          "url": "https://www.espn.com/mma/story/_/id/50767424/diego-lopes-wins-bmf-title-ko-charles-oliveira-ufc-335",
+          "title": "Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335",
+          "source": "ESPN",
+          "date": ""
         },
         {
-          "url": "https://www.infobae.com/mexico/2026/12/10/tyson-fury-vs-anthony-joshua-en-vivo-desde-mexico-como-cuando-y-donde-ver-pelea/",
-          "title": "Infobae: Tyson Fury vs. Anthony Joshua EN VIVO desde México: cómo, cuándo y dónde ver pelea",
-          "source": "Infobae",
-          "date": "2026-12-10"
+          "url": "https://www.skysports.com/mma/news/13623254/ufc-335-diego-lopes-knocks-out-charles-oliveira-in-58-seconds-to-win-the-bmf-title",
+          "title": "UFC 335: Diego Lopes knocks out Charles Oliveira in 58 seconds to win the BMF title",
+          "source": "Sky Sports",
+          "date": ""
         },
         {
-          "url": "https://www.houstonchronicle.com/sports/article/tyson-fury-y-anthony-joshua-por-fin-se-enfrentan-22574257.php",
-          "title": "Tyson Fury y Anthony Joshua por fin se enfrentan en un ring",
-          "source": "Houston Chronicle",
-          "date": "2026-12-10"
+          "url": "https://www.cbssports.com/ufc/news/ufc-335-fight-card-date-charles-oliveira-diego-lopes-main-event/",
+          "title": "UFC 335 fight card, date, Charles Oliveira vs. Diego Lopes main event",
+          "source": "CBS Sports",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-14",
       "search_links": {
-        "news": "https://news.google.com/search?q=Tyson%20Fury&hl=es"
+        "news": "https://news.google.com/search?q=Diego%20Lopes&hl=es"
       }
     },
     {
       "rank": 5,
-      "title": "Anthony Joshua",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Anthony Joshua</span></span>",
-      "description": "boxeador británico",
-      "extract": " Anthony Oluwafemi Olaseni Joshua es un boxeador profesional británico. Ha sido dos veces campeón mundial de peso pesado de la IBF, supercampeón de la WBA, campeón de la IBO y campeón de la WBO.",
-      "views": 14228,
-      "url": "https://es.wikipedia.org/wiki/Anthony_Joshua",
+      "title": "Roberto Iniesta",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Roberto Iniesta</span></span>",
+      "description": "músico español",
+      "extract": "Roberto Iniesta Ojea, conocido simplemente como Robe, fue un cantante, guitarrista, compositor y poeta español, popular por ser fundador e imagen principal de la banda de rock Extremoduro.",
+      "views": 16653,
+      "url": "https://es.wikipedia.org/wiki/Roberto_Iniesta",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Anthony_Joshua_2017.png/330px-Anthony_Joshua_2017.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Robe_Iniesta_en_Valladolid_en_2014.jpg/330px-Robe_Iniesta_en_Valladolid_en_2014.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 413
+        "height": 266
       },
-      "researched_on": "2026-12-13",
-      "summary": "Anthony Joshua está en el centro de la atención tras vencer a Tyson Fury por decisión mayoritaria en Cardiff y hacerse con el título vacante de peso pesado de la AMB. El combate, transmitido por Netflix, fue su primera gran pelea tras un periodo de inactividad y reavivó el interés por su carrera. El público abucheó buena parte de la pelea, por su escaso intercambio de golpes, y el resultado fue ajustado en las tarjetas.",
+      "summary": "Robe Iniesta, fundador de Extremoduro, aparece en las listas de lectura por el primer aniversario de su muerte, ocurrida el 10 de diciembre de 2025. El documental \"Robe: el buen guerrero\" de RTVE se estrenó el 13 de diciembre de 2026 como homenaje al cantante. Además, se ha anunciado un sello conmemorativo de cinco euros con una tirada de 65.000 ejemplares.",
       "news": [
         {
-          "url": "https://www.vozpopuli.com/deportes/anthony-joshua-derrota-a-tyson-fury-y-convierte-en-tricampeon-de-peso-pesado.html",
-          "title": "Anthony Joshua derrota a Tyson Fury y se convierte en tricampeón de peso pesado",
-          "source": "Vozpopuli",
-          "date": "2026-12-12"
+          "url": "https://www.elpespunte.es/sevilla/ano-robe-iniesta-huella-imborrable-lider-extremoduro-sevilla/20261210093651167452.html",
+          "title": "Un año sin Robe Iniesta: la huella imborrable del líder de Extremoduro en Sevilla",
+          "source": "El Pespunte",
+          "date": "2026-12-10"
         },
         {
-          "url": "https://www.jornada.com.mx/noticia/2026/12/11/deportes/entre-abucheos-joshua-vence-a-fury-y-se-proclama-campeon-mundial-de-peso-pesado-por-tercera-vez",
-          "title": "Entre abucheos, Joshua vence a Fury y se proclama campeón mundial de peso pesado por tercera vez",
-          "source": "La Jornada",
-          "date": "2026-12-11"
+          "url": "https://www.elpespunte.es/television-entretenimiento/que-va-documental-robe-iniesta-asi-es-robe-buen-guerrero-homenaje-lider-extremoduro/20261213203538168302.html",
+          "title": "¿De qué va el documental de Robe Iniesta? Así es 'Robe: el buen guerrero', el homenaje al líder de Extremoduro",
+          "source": "El Pespunte",
+          "date": "2026-12-13"
         },
         {
-          "url": "https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448",
-          "title": "Anthony Joshua beats Tyson Fury in long-awaited heavyweight boxing fight",
-          "source": "ABC News",
-          "date": "2026-12-12"
+          "url": "https://www.telecinco.es/noticias/cultura/20261120/fabrica-moneda-homenaje-robe-iniesta-extremoduro-sello_18_020767640.html",
+          "title": "El homenaje a Robe Iniesta, fundador de Extremoduro, de la Fábrica de Moneda: estampará un sello con 65.000 ejemplares",
+          "source": "Telecinco",
+          "date": "2026-11-20"
         },
         {
-          "url": "https://www.que.es/2026/12/12/joshua-fury-tricampeon-mundial",
-          "title": "Joshua vence a Fury y tricampeón mundial de peso pesado",
-          "source": "Que.es",
-          "date": "2026-12-12"
+          "url": "https://laganzua.net/noticias/32992-robe-iniesta-voz-de-extremoduro-centra-un-programa-de-tve-imprescindibles-en-la-2",
+          "title": "Robe Iniesta, voz de Extremoduro, centra un programa de TVE: 'Imprescindibles', en La 2",
+          "source": "La Ganzúa",
+          "date": "2026-12-13"
         }
       ],
+      "researched_on": "2026-12-14",
       "search_links": {
-        "news": "https://news.google.com/search?q=Anthony%20Joshua&hl=es"
+        "news": "https://news.google.com/search?q=Roberto%20Iniesta&hl=es"
       }
     },
     {
       "rank": 6,
-      "title": "Carles Puigdemont",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Carles Puigdemont</span></span>",
-      "description": "político español",
-      "extract": "Carles Puigdemont i Casamajó es un político español que ejerció como presidente de la Generalidad de Cataluña entre 2016 y 2017 y como diputado no inscrito al Parlamento Europeo entre 2019 y 2024. Desde octubre de 2024 ocupa la presidencia del partido político Junts per Catalunya.",
-      "views": 14198,
-      "url": "https://es.wikipedia.org/wiki/Carles_Puigdemont",
+      "title": "Leonardo Ponzio",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Leonardo Ponzio</span></span>",
+      "description": "futbolista y entrenador argentino",
+      "extract": "Leonardo Daniel «Leo» Ponzio es un exfutbolista y entrenador argentino. Se desempeñaba como volante central. Desde 2026 dirige al Club Atlético River Plate de la Primera División de Argentina.",
+      "views": 14579,
+      "url": "https://es.wikipedia.org/wiki/Leonardo_Ponzio",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Carles_Puigdemont_2024.jpg/330px-Carles_Puigdemont_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Palestino_-_River_Plate_20190424_21.jpg/330px-Palestino_-_River_Plate_20190424_21.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 442
+        "height": 478
       },
-      "researched_on": "2026-12-13",
-      "summary": "El interés por Carles Puigdemont se debe sobre todo a su regreso a Cataluña el 12 de diciembre de 2026, tras nueve años de exilio autoimpuesto en Bélgica. El expresidente aterrizó en El Prat y compareció ante miles de simpatizantes en el parque de la Ciutadella, según cifras de los Mossos d'Esquadra. Su vuelta llega después de que el Tribunal Supremo aplicara la ley de amnistía en su caso, y está previsto que retome su actividad parlamentaria los días 15, 16 y 17 de diciembre.",
+      "summary": "Leonardo Ponzio está en el centro de la atención porque, tras ganar el Torneo Clausura 2026 con River Plate el 12 de diciembre, el presidente Stefano Di Carlo confirmó que seguirá como entrenador en 2027. El título fue el primero de Ponzio como DT del club, que lo había tomado como interino en plena crisis. La combinación de un campeonato inesperado y la continuidad anunciada explica el aumento de visitas a su biografía.",
       "news": [
         {
-          "url": "https://www.france24.com/es/europa/20261212-carles-puigdemont-regresa-a-catalu%C3%B1a-tras-nueve-a%C3%B1os-de-exilio-y-pide-relanzar-el-independentismo",
-          "title": "Puigdemont regresa a Cataluña tras nueve años de exilio y pide relanzar el independentismo",
-          "source": "France 24",
-          "date": "2026-12-12"
-        },
-        {
-          "url": "https://www.telecinco.es/noticias/espana/20261212/ultima-hora-regreso-carles-puigdemont-nueve-anos-despues-1-o_19_020948708.html",
-          "title": "Directo: el regreso de Puigdemont a Cataluña en Barcelona y Amer",
-          "source": "Telecinco",
-          "date": "2026-12-12"
-        },
-        {
-          "url": "https://elespanol.com/espana/20261212/puigdemont-vuelve-espana-directo-ultima-hora-reacciones-regreso-expresident-cataluna-amnistia/1003744492090_10.html",
-          "title": "Directo: reacciones políticas al regreso de Puigdemont a España",
-          "source": "El Español",
-          "date": "2026-12-12"
-        },
-        {
-          "url": "https://www.infobae.com/espana/2026/12/12/ultima-hora-del-regreso-de-carles-puigdemont-a-espana-en-directo-su-vuelo-va-ya-camino-de-barcelona/",
-          "title": "Directo: el líder de Junts llega al Parlament tras su vuelo desde Bruselas",
+          "url": "https://www.infobae.com/deportes/2026/12/13/stefano-di-carlo-confirmo-la-continuidad-de-leonardo-ponzio-como-entrenador-tras-el-titulo-en-el-torneo-clausura/",
+          "title": "Stefano Di Carlo confirmó la continuidad de Leonardo Ponzio como entrenador de River Plate tras el título en el Torneo Clausura",
           "source": "Infobae",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.lanacion.com.ar/deportes/futbol/river-plate/el-presidente-de-river-stefano-di-carlo-confirmo-que-leonardo-ponzio-seguira-en-el-cargo-en-2027-nid13122026/",
+          "title": "El presidente de River Stefano Di Carlo confirmó que Leonardo Ponzio seguirá en el cargo en 2027",
+          "source": "La Nación",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.vavel.com/ar/futbol-argentino/2026/12/13/riverplate/1283688-de-interino-en-plena-crisis-a-campeon-ponzio-gana-su-primer-titulo-como-dt-en-river.html",
+          "title": "De interino en plena crisis a campeón: Ponzio gana su primer título como DT en River",
+          "source": "VAVEL Argentina",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://noticiasargentinas.com/deportes/di-carlo-confirmo-a-ponzio-como-entrenador-de-river_a6b1df4772548d64eb9ae887d",
+          "title": "Di Carlo confirmó a Ponzio como entrenador de River",
+          "source": "Noticias Argentinas",
           "date": "2026-12-12"
         }
       ],
+      "researched_on": "2026-12-14",
       "search_links": {
-        "news": "https://news.google.com/search?q=Carles%20Puigdemont&hl=es"
+        "news": "https://news.google.com/search?q=Leonardo%20Ponzio&hl=es"
       }
     },
     {
       "rank": 7,
-      "title": "Cayetana Álvarez de Toledo",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cayetana Álvarez de Toledo</span></span>",
-      "description": "política, periodista y aristócrata española",
-      "extract": "Cayetana Álvarez de Toledo y Peralta-Ramos, xv Marquesa de Casa Fuerte, es doctora en Historia y política española. También posee nacionalidad argentina y francesa. Militante del Partido Popular, diputada en el Congreso por Madrid en las ix y x legislaturas de las Cortes Generales, por Barcelona en la xiv legislatura y desde 2023 es diputada por Madrid en la xv legislatura. Es directora del Área Internacional de la FAES y fue portavoz en el Congreso de los Diputados del Grupo Parlamentario Popular hasta su cese en agosto de 2020. Fue vicepresidenta segunda de la Comisión de Hacienda durante la xiv legislatura. Actualmente, es portavoz adjunta del Grupo Parlamentario Popular en el Congreso y portavoz en la Comisión Constitucional.",
-      "views": 13494,
-      "url": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%28Cayetana_%C3%81lvarez_de_Toledo%29_Presentaci%C3%B3n_de_los_n%C3%BAmero_1_al_congreso_por_cada_provincia._%2846489997335%29_%28cropped%29.jpg/330px-%28Cayetana_%C3%81lvarez_de_Toledo%29_Presentaci%C3%B3n_de_los_n%C3%BAmero_1_al_congreso_por_cada_provincia._%2846489997335%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "researched_on": "2026-12-12",
-      "summary": "Cayetana Álvarez de Toledo aparece entre los artículos más leídos porque viaja a Caracas el 11 de diciembre de 2026 para reunirse con la líder opositora venezolana María Corina Machado. El viaje coincide con las negociaciones entre el PP y Vox para formar gobierno tras las elecciones generales del 29 de noviembre, en las que los conservadores no lograron mayoría absoluta. Según las crónicas, la dirigente popular ofrecerá una rueda de prensa durante su estancia en Venezuela.",
+      "title": "Copa Libertadores 2027",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Libertadores 2027</span></span>",
+      "description": "",
+      "extract": "La Copa Libertadores 2027, denominada oficialmente Copa Conmebol Libertadores 2027, será la sexagésima octava edición del torneo de clubes más importante de América del Sur, organizado por la Conmebol. Participarán equipos de diez países sudamericanos: Argentina, Bolivia, Brasil, Chile, Colombia, Ecuador, Paraguay, Perú, Uruguay y Venezuela.",
+      "views": 13974,
+      "url": "https://es.wikipedia.org/wiki/Copa_Libertadores_2027",
+      "thumbnail": null,
+      "summary": "El artículo recibe visitas por la clasificación de River Plate a la Copa Libertadores 2027, que quedó asegurada al vencer a Rosario Central en la final del Torneo Clausura. Con ese resultado, 44 de los 47 participantes ya están definidos y los bombos de la fase de grupos empiezan a perfilarse. La fase preliminar, de tres rondas a partido de ida y vuelta, arrancará en febrero de 2027 y su sorteo se realizará el 17 de diciembre en la sede de la Conmebol en Luque, Paraguay.",
       "news": [
         {
-          "url": "https://eldiario.com/2026/12/11/cayetana-alvarez-de-toledo-machado-caracas/",
-          "title": "Cayetana Álvarez de Toledo se reunirá en Caracas con María Corina Machado",
-          "source": "elDiario.es",
-          "date": "2026-12-11"
+          "url": "https://www.lanacion.com.ar/deportes/futbol/asi-quedaron-las-clasificaciones-a-las-copas-libertadores-y-sudamericana-2027-nid13122026/",
+          "title": "Así quedaron las clasificaciones a las copas Libertadores y Sudamericana 2027",
+          "source": "La Nación",
+          "date": "2026-12-13"
         },
         {
-          "url": "https://noticiassin.com/mundo/mundo-general/2026/12/11/cayetana-alvarez-de-toledo-viajara-a-caracas-para-ver-a-maria-corina-machado-2187182",
-          "title": "Cayetana Álvarez de Toledo viajará a Caracas para ver a María Corina Machado",
-          "source": "Noticias SIN",
-          "date": "2026-12-11"
-        },
-        {
-          "url": "https://www.infobae.com/espana/2026/12/12/cayetana-alvarez-de-toledo-se-reune-con-maria-corina-machado-en-caracas-para-apoyar-a-la-lider-opositora-venezuela-tendra-en-el-gobierno-de-feijoo-su-mas-solido-y-activo-aliado/",
-          "title": "Cayetana Álvarez de Toledo se reúne con María Corina Machado en Caracas para apoyar a la líder opositora: “Venezuela tendrá en el Gobierno de Feijóo su más sólido y activo aliado”",
+          "url": "https://www.infobae.com/deportes/2026/12/13/river-plate-jugara-la-copa-libertadores-2027-se-definieron-los-7-clubes-argentinos-clasificados-al-torneo-internacional/",
+          "title": "River Plate jugará la Copa Libertadores 2027: se definieron los 7 clubes argentinos clasificados al torneo internacional",
           "source": "Infobae",
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         },
         {
-          "url": "https://www.cope.es/actualidad/espana/noticias/cayetana-alvarez-toledo-viaja-caracas-trasladar-maria-corina-machado-compromiso-pp-democratizacion-venezuela-20261211_3492592.html",
-          "title": "Cayetana Álvarez de Toledo viaja a Caracas para trasladar a María Corina Machado el compromiso del PP con “la democratización de Venezuela”",
-          "source": "COPE",
-          "date": "2026-12-11"
+          "url": "https://elintransigente.com/2026/12/13/copa-libertadores-2027-river-44-clasificados-como-quedaron-bombos/",
+          "title": "Copa Libertadores 2027: con River, los 44 clasificados y cómo quedaron los bombos",
+          "source": "El Intransigente",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.elhorizonte.mx/deportes/definen-horario-del-sorteo-de-fase-previa-de-la-copa-libertadores/7172559395",
+          "title": "Definen horario del sorteo de fase previa de la Copa Libertadores",
+          "source": "El Horizonte",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-14",
       "search_links": {
-        "news": "https://news.google.com/search?q=Cayetana%20%C3%81lvarez%20de%20Toledo&hl=es"
+        "news": "https://news.google.com/search?q=Copa%20Libertadores%202027&hl=es"
       }
     },
     {
       "rank": 8,
-      "title": "XXX",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">XXX</span></span>",
-      "description": "página de desambiguación de Wikimedia",
-      "extract": "XXX puede referirse a:Treinta en números romanos;\nXXX, película de acción estadounidense de 2002;\nXXX 2: estado de emergencia, película de acción estadounidense de 2005, continuación de la previa;\nXXX: Return of Xander Cage, película estadounidense de acción y continuación de las dos anteriores;\nXXX (1987), noveno álbum del cantante español Miguel Bosé;\nXXX (1999), álbum de la banda estadounidense ZZ Top;\nXXX (2012), álbum de la banda británica Asia;\nEl síndrome triple X;\nXXXTentacion, cantante estadounidense de rap y trap;\nTerminal Tres Cruces, terminal de ómnibus y centro comercial de Montevideo (Uruguay), en el barrio homónimo;\nXXX, designando pornografía;.\nXXX, del Siglo XXX.",
-      "views": 10715,
-      "url": "https://es.wikipedia.org/wiki/XXX",
-      "thumbnail": null,
-      "researched_on": "2026-12-13",
-      "summary": "El interés parece estar impulsado sobre todo por la actualidad de la película de acción xXx: Return of Xander Cage, cuyo primer tráiler y declaraciones de Vin Diesel tuvieron cobertura a comienzos de diciembre de 2026, aunque no se confirmó un único acontecimiento desencadenante. Como es una página de desambiguación, las visitas se reparten entre varios títulos homónimos. Durante la misma semana también circuló un video del rapero XXXTentacion, publicado horas antes de su asesinato en 2018, que reavivó la atención sobre el cantante. Las fuentes localizadas son limitadas y no permiten fechar con precisión cada noticia.",
+      "title": "Axel Werner",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Axel Werner</span></span>",
+      "description": "futbolista argentino",
+      "extract": "Axel Wilfredo Werner es un futbolista argentino. Juega de arquero en el C. A. Rosario Central de la Primera División de Argentina.",
+      "views": 13684,
+      "url": "https://es.wikipedia.org/wiki/Axel_Werner",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Loko-AM2018_tren_%289%29.jpg/330px-Loko-AM2018_tren_%289%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 382
+      },
+      "researched_on": "2026-12-08",
+      "summary": "El interés por Axel Werner se debe a su papel protagónico en el avance de Rosario Central en el Torneo Clausura 2026, donde detuvo dos penales ante Barracas Central y fue clave en el 2-0 sobre Boca Juniors que llevó al club a la final ante River. Werner regresó a Rosario Central a préstamo en julio de 2026 tras su paso por Aldosivi y recuperó la titularidad en el arco. La final se disputará el sábado 12 de diciembre en La Plata.",
       "news": [
         {
-          "url": "https://www.elnuevodia.com/entretenimiento/musica/notas/el-estremecedor-video-que-publico-xxxtentacion-antes-de-ser-asesinado/",
-          "title": "El estremecedor vídeo que publicó XXXTentacion antes de ser asesinado",
-          "source": "El Nuevo Día",
-          "date": ""
+          "url": "https://lacapital.com.ar/ovacion/axel-werner-sostuvo-la-victoria-central-un-primer-tiempo-dominado-boca-n10296163.html",
+          "title": "Axel Werner sostuvo la victoria de Central en un primer tiempo dominado por Boca",
+          "source": "La Capital",
+          "date": "2026-12-06"
         },
         {
-          "url": "https://screenrant.com/xander-cage-4-development-update-ruby-rose/",
-          "title": "Vin Diesel's Xander Cage 4 Gets Disappointing Update From Franchise Star",
-          "source": "Screen Rant",
-          "date": ""
+          "url": "https://elintransigente.com/2026/12/07/werner-fue-figura-llevo-rosario-central-final-clausura-boca-lamento-pasado/",
+          "title": "Werner fue figura, llevó a Rosario Central a la final del Clausura y Boca se lamentó de su pasado",
+          "source": "El Intransigente",
+          "date": "2026-12-07"
         },
         {
-          "url": "https://time.com/4414351/vin-diesel-xxx-return-of-xander-cage-trailer/",
-          "title": "Vin Diesel Is Back in 'XXX: Return of Xander Cage' Trailer",
-          "source": "Time",
-          "date": ""
+          "url": "https://qpaso.ar/noticias/tycsports/boca-juniors/axel-werner-ex-boca-figura-rosario-central-finalista-torneo-clausura-id774408.html",
+          "title": "Axel Werner, el ex-Boca que fue la figura del Rosario Central finalista del Torneo Clausura",
+          "source": "qpasó",
+          "date": "2026-12-07"
         },
         {
-          "url": "https://comicbook.com/comicbook/news/vin-diesels-xxx-return-of-xander-cage-trailer-released/",
-          "title": "Vin Diesel's xXx: Return Of Xander Cage Trailer Released",
-          "source": "ComicBook.com",
-          "date": ""
+          "url": "https://www.datadiario.com/deportes/axel-werner-volvio-al-arco-atajo-dos-penales-y-clasifico-a-rosario-central-a-semifinales-20261130920",
+          "title": "Axel Werner volvió al arco, atajó dos penales y clasificó a Rosario Central a semifinales",
+          "source": "Data Diario",
+          "date": "2026-11-30"
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=XXX&hl=es"
+        "news": "https://news.google.com/search?q=Axel%20Werner&hl=es"
       }
     },
     {
       "rank": 9,
-      "title": "Pornografía",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pornografía</span></span>",
-      "description": "representación de la forma del cuerpo humano o del comportamiento sexual humano con el objetivo de excitación sexual",
-      "extract": "El término pornografía o porno hace referencia a todo aquel material que representa actos sexuales o actos eróticos con el fin de provocar la excitación sexual del receptor. Desde la década de 1970, el cine pornográfico se ha desarrollado hasta convertirse en el género erótico más típico. A veces «pornografía» se entiende como «cine pornográfico», aunque en absoluto han desaparecido la literatura y el arte eróticos.",
-      "views": 10007,
-      "url": "https://es.wikipedia.org/wiki/Pornograf%C3%ADa",
+      "title": "Deen Castronovo",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deen Castronovo</span></span>",
+      "description": "músico estadounidense",
+      "extract": "Deen J. Castronovo fue un baterista y cantante estadounidense, reconocido por haber sido miembro de varias bandas de heavy metal y hard rock, destacando entre ellas Cacophony, Journey, Bad English, Revolution Saints y The Dead Daisies. Asimismo, ha sido músico de estudio y de giras para Ozzy Osbourne, Steve Vai y Paul Rodgers, entre otros.",
+      "views": 13311,
+      "url": "https://es.wikipedia.org/wiki/Deen_Castronovo",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Peep_Show_by_David_Shankbone.jpg/330px-Peep_Show_by_David_Shankbone.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Deen_Castronovo_2018_%28cropped%29.png/330px-Deen_Castronovo_2018_%28cropped%29.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 463
+        "height": 440
       },
-      "researched_on": "2026-12-13",
-      "summary": "No se ha identificado ningún acontecimiento reciente concreto que explique el interés por este artículo. Es probable que la lectura se deba al carácter general del tema, que suele generar consultas constantes sobre su definición, su historia y su relación con el cine y la literatura eróticos. Como las búsquedas no devolvieron cobertura periodística verificable, no se puede descartar que haya influido algún debate legal o mediático local sin confirmar.",
+      "summary": "Deen Castronovo, batería y cantante de Journey, murió el 12 de diciembre de 2026 a los 62 años tras una emergencia médica en el Scottsdale Stadium de Arizona, lo que explica el aumento de visitas a su artículo. Su fallecimiento se produjo pocos días después de que anunciara oficialmente que dejaba la banda por problemas de salud. Las autoridades indicaron que la investigación preliminar no halló indicios de delito, y su familia confirmó la noticia el domingo 13 de diciembre.",
       "news": [
         {
-          "url": "https://www.deia.eus/sucesos/2026/12/13/detenidos-mallorca-localizar-140-000-pornografia-infantil-11851411.html",
-          "title": "Dos detenidos en Mallorca tras localizar 140.000 archivos y 2.000 vídeos de pornografía infantil",
-          "source": "Deia",
+          "url": "https://www.rockfm.fm/al-dia/noticias/muere-deen-castronovo-bateria-journey-62-anos-cuatro-dias-abandonar-banda-20261214_75535.html",
+          "title": "Muere Deen Castronovo, batería de Journey, a los 62 años, cuatro días después de abandonar la banda",
+          "source": "Rock FM",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://www.emol.com/noticias/Espectaculos/2026/12/13/1219860/muere-deen-castronov.html",
+          "title": "Muere Deen Castronovo, músico de Journey: Familia revela su dolor por el \"repentino fallecimiento\"",
+          "source": "Emol",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.infobae.com/entretenimiento/2026/12/13/murio-deen-castronovo-baterista-de-journey-a-los-62-anos-tras-una-emergencia-medica-en-un-estadio-de-beisbol/",
+          "title": "Murió Deen Castronovo, baterista de Journey, a los 62 años tras una emergencia médica en un estadio de béisbol",
+          "source": "Infobae",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://losmejoresrock.com/deen-castronovo-fallece-cuatro-dias-despues-de-anunciar-su-salida-de-journey-oficialmente/",
+          "title": "Deen Castronovo fallece cuatro días después de anunciar su salida de Journey oficialmente",
+          "source": "Los Mejores Rock",
           "date": "2026-12-13"
         }
       ],
+      "researched_on": "2026-12-14",
       "search_links": {
-        "news": "https://news.google.com/search?q=Pornograf%C3%ADa&hl=es"
+        "news": "https://news.google.com/search?q=Deen%20Castronovo&hl=es"
       }
     },
     {
       "rank": 10,
-      "title": "Yassir Zabiri",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Yassir Zabiri</span></span>",
-      "description": "futbolista marroquí",
-      "extract": "Mohamed Yassir Zabiri es un futbolista marroquí que juega de delantero en el Real Racing Club de Santander de la Primera División de España.",
-      "views": 9774,
-      "url": "https://es.wikipedia.org/wiki/Yassir_Zabiri",
+      "title": "Lucía de Siracusa",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lucía de Siracusa</span></span>",
+      "description": "mártir cristiana",
+      "extract": "Santa Lucía fue una mártir cristiana de origen siciliano, que padeció el martirio durante la persecución de Diocleciano. Es venerada en la Iglesia católica, ortodoxa y luterana. Es una de las ocho mujeres conmemoradas explícitamente por los católicos en el Canon de la Misa. Es una de las vírgenes mártires más conocidas, junto con Ágata de Sicilia, Inés de Roma, Cecilia de Roma, Bárbara de Nicomedia y Catalina de Alejandría.",
+      "views": 11883,
+      "url": "https://es.wikipedia.org/wiki/Luc%C3%ADa_de_Siracusa",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Yassir_Zabiri_%28cropped%29.jpg/330px-Yassir_Zabiri_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Giovanni_D%C3%B2_-_Saint_Lucy_-_2014.7.1_-_Reading_Public_Museum.jpg/330px-Giovanni_D%C3%B2_-_Saint_Lucy_-_2014.7.1_-_Reading_Public_Museum.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 540
+        "height": 407
       },
-      "researched_on": "2026-12-13",
-      "summary": "Yassir Zabiri está en las páginas más leídas porque el 12 de diciembre de 2026 marcó su decimotercer gol de LaLiga en el empate 1-1 del Racing de Santander ante el Real Betis. El delantero marroquí, cedido por el Stade Rennais, figura entre los máximos goleadores del torneo y fue elegido mejor jugador de LaLiga del mes de noviembre. Su rendimiento también ha atraído el interés de clubes como el Barcelona, aunque el Racing ha descartado su salida en enero.",
+      "summary": "El interés se explica sobre todo por la festividad de Santa Lucía, que se celebra el 13 de diciembre y en 2026 cae en domingo. La fecha se conmemora con misas, procesiones y fiestas populares en numerosas localidades, como la Fiesta Nacional de Santa Lucía en San Juan (Argentina), que se desarrolla del 11 al 13 de diciembre. Las consultas sobre la santa, patrona de la vista y de los ciegos, suelen aumentar en esta fecha.",
       "news": [
         {
-          "url": "https://es.yabiladi.com/articles/details/210446/liga-yassir-zabiri-anota-decimotercer.html",
-          "title": "Liga: Yassir Zabiri anota su decimotercer gol y supera a Lamine Yamal",
-          "source": "Yabiladi",
-          "date": "2026-12-12"
+          "url": "https://showsanjuan.com/san-juan/la-fiesta-nacional-de-santa-lucia-llega-con-tres-noches-50-propuestas-y-entrada-gratuita",
+          "title": "La Fiesta Nacional de Santa Lucía llega con tres noches, 50 propuestas y entrada gratuita",
+          "source": "Show San Juan",
+          "date": "2026-12-11"
         },
         {
-          "url": "https://es-us.noticias.yahoo.com/deportes/v%C3%ADdeo-13-goles-freno-yassir-212311455.html",
-          "title": "Vídeo: 13 goles y sin freno, Yassir Zabiri sigue escribiendo su historia en España",
-          "source": "Yahoo Noticias",
-          "date": "2026-12-12"
+          "url": "https://www.sanjuan8.com/san-juan/finalmente-se-confirmaron-los-artistas-la-fiesta-santa-lucia-n1624300",
+          "title": "Finalmente se confirmaron los artistas para la Fiesta de Santa Lucía",
+          "source": "SanJuan8",
+          "date": ""
         },
         {
-          "url": "https://en.le360.ma/sports/racing-santander-rule-out-january-departure-for-yassir-zabiri_S7A6WL36TFEPPMLEWCFJOTD7N4/",
-          "title": "Racing Santander rule out January departure for Yassir Zabiri",
-          "source": "Le360",
-          "date": "2026-12-06"
+          "url": "https://queverenponferrada.com/santa-lucia-paradela-del-rio-2026/",
+          "title": "Santa Lucía en Paradela del Río 2026: baile, bollo preñado y charanga",
+          "source": "Qué ver en Ponferrada",
+          "date": ""
         },
         {
-          "url": "https://www.fichajes.com/a6689944496546797616-buenas-noticias-para-el-racing-de-santander-con-yassir-zabiri",
-          "title": "Buenas noticias para el Racing de Santander con Yassir Zabiri",
-          "source": "Fichajes.com",
-          "date": "2026-11-26"
+          "url": "https://www.diariodecuyo.com.ar/columnasdeopinion/santa-lucia-la-patrona-de-los-ojos-de-siracusa-italia-a-san-juan-1809639.html",
+          "title": "13 de diciembre de 2025 - Santa Lucía, la \"Patrona de los Ojos\": de Siracusa, Italia, a San Juan",
+          "source": "Diario de Cuyo",
+          "date": "2025-12-13"
         }
       ],
+      "researched_on": "2026-12-14",
       "search_links": {
-        "news": "https://news.google.com/search?q=Yassir%20Zabiri&hl=es"
+        "news": "https://news.google.com/search?q=Luc%C3%ADa%20de%20Siracusa&hl=es"
       }
     }
   ]

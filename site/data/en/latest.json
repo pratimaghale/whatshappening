@@ -1,106 +1,61 @@
 {
   "lang": "en",
-  "date": "2026-12-13",
-  "views_date": "2026-12-12",
-  "generated_at": "2026-12-13T13:07:51-08:00",
+  "date": "2026-12-14",
+  "views_date": "2026-12-13",
+  "generated_at": "2026-12-14T04:07:52-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Anthony Joshua",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Anthony Joshua</span></span>",
-      "description": "British boxer (born 1989)",
-      "extract": "Anthony Oluwafemi Olaseni Joshua is a British professional boxer. He is a three-time heavyweight champion, having held the World Boxing Association (WBA) title since December 2026. He previously held the unified heavyweight championship twice between 2017 and 2021. He also held the International Boxing Organization (IBO) title during his reigns as champion. At regional level, he held the British and Commonwealth heavyweight titles from 2015 to 2016.",
-      "views": 440358,
-      "url": "https://en.wikipedia.org/wiki/Anthony_Joshua",
+      "title": "Lee Majors",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lee Majors</span></span>",
+      "description": "American actor (1939–2026)",
+      "extract": "Harvey Lee Yeary, known professionally as Lee Majors, was an American actor. He portrayed the characters of Heath Barkley on the American television Western series The Big Valley (1965–1969), Colonel Steve Austin on the American television science-fiction action series The Six Million Dollar Man (1973–1978), and Colt Seavers on the American television action series The Fall Guy (1981–1986).",
+      "views": 735726,
+      "url": "https://en.wikipedia.org/wiki/Lee_Majors",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Anthony_Joshua_Press_Conference_%28cropped%29.jpg/330px-Anthony_Joshua_Press_Conference_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Lee_Majors_1973.JPG/330px-Lee_Majors_1973.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 391
+        "height": 409
       },
-      "researched_on": "2026-12-13",
-      "summary": "Anthony Joshua is trending because he beat Tyson Fury by majority decision on 11 December 2026 in Cardiff to win the WBA heavyweight title, making him a three-time heavyweight champion. The fight was staged at Principality Stadium as a Netflix-streamed event, and it drew heavy coverage and interest from fans. Readers are likely looking up Joshua's career and the result of the rivalry bout.",
+      "summary": "Interest is driven by the death of Lee Majors, the actor best known for The Six Million Dollar Man and The Fall Guy, who died at 87 on Saturday, 12 December 2026, according to his wife. Tributes from former co-stars such as Lindsay Wagner, William Shatner and Bruce Campbell spread across entertainment media on the following day. Majors also appeared early in his career in The Big Valley, and his role as a bionic astronaut made him one of television's most recognised stars of the 1970s.",
       "news": [
         {
-          "url": "https://www.espn.co.uk/boxing/story/_/id/50750696/tyson-fury-anthony-joshua-live-updates-boxing",
-          "title": "Anthony Joshua beats Tyson Fury to claim WBA heavyweight title -- as it happened",
-          "source": "ESPN",
-          "date": "2026-12-12"
+          "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
+          "title": "Lee Majors, \"Six Million Dollar Man\" actor, has died",
+          "source": "NPR",
+          "date": "2026-12-13"
         },
         {
-          "url": "https://thesource.com/2026/12/12/anthony-joshua-defeats-tyson-fury-majority-decision/",
-          "title": "Anthony Joshua Beats Tyson Fury to Become Three-Time Heavyweight Champion",
-          "source": "The Source",
-          "date": "2026-12-12"
+          "url": "https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/",
+          "title": "Lee Majors, 'Six Million Dollar Man' Star, Dies at 87",
+          "source": "Variety",
+          "date": "2026-12-13"
         },
         {
-          "url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight",
-          "title": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight",
-          "source": "Al Jazeera",
-          "date": "2026-12-12"
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554/",
+          "title": "Lee Majors Dead: 'Six Million Dollar Man,' 'Fall Guy' Star Was 87",
+          "source": "The Hollywood Reporter",
+          "date": "2026-12-13"
         },
         {
-          "url": "https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing",
-          "title": "Anthony Joshua defeats Tyson Fury, but fans left unimpressed",
-          "source": "ESPN",
-          "date": "2026-12-12"
+          "url": "https://abcnews.com/GMA/Culture/lee-majors-star-tvs-million-dollar-man-fall/story?id=138883983",
+          "title": "Lee Majors, star of TV's 'The Six Million Dollar Man' and 'The Fall Guy,' dead at 87",
+          "source": "ABC News",
+          "date": "2026-12-13"
         }
       ],
+      "researched_on": "2026-12-14",
       "search_links": {
-        "news": "https://news.google.com/search?q=Anthony%20Joshua&hl=en"
+        "news": "https://news.google.com/search?q=Lee%20Majors&hl=en"
       }
     },
     {
       "rank": 2,
-      "title": "Tyson Fury",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tyson Fury</span></span>",
-      "description": "British boxer (born 1988)",
-      "extract": "Tyson Luke Fury is a British professional boxer. He has held multiple world heavyweight championships, including unified titles from 2015 to 2016, the Ring magazine title twice between 2015 and 2022, and the World Boxing Council (WBC) title from 2020 to 2024. He also held the International Boxing Organization (IBO) title during his first reign as champion.",
-      "views": 384550,
-      "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_%28cropped%29.jpg/330px-Tyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 399
-      },
-      "researched_on": "2026-12-13",
-      "summary": "Tyson Fury is trending because he lost to Anthony Joshua by majority decision in their long-awaited all-British heavyweight bout at Principality Stadium in Cardiff on 11 December 2026. The fight was streamed live on Netflix, and it followed a face-off and press conferences earlier that week. Fury has said he already has a fight booked for early 2027, so interest in his career is likely to stay high.",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/boxing/live/tyson-fury-vs-anthony-joshua-live-results-round-by-round-updates-ring-walks-for-todays-netflix-fight-140000082.html",
-          "title": "Anthony Joshua wins dreadful fight over Tyson Fury in long-awaited 'Battle of Britain'",
-          "source": "Yahoo Sports",
-          "date": "2026-12-12"
-        },
-        {
-          "url": "https://boxingnews.com/news/tyson-fury-vs-anthony-joshua-result-and-reaction",
-          "title": "Anthony Joshua beats Tyson Fury by MD on 12 December 2026",
-          "source": "Boxing News",
-          "date": "2026-12-12"
-        },
-        {
-          "url": "https://www.clickondetroit.com/sports/2026/12/09/tyson-fury-and-anthony-joshua-trade-barbs-at-press-conference-and-ring-walk-settled-with-coin-toss/",
-          "title": "Tyson Fury and Anthony Joshua trade barbs at press conference and ring walk settled with coin toss",
-          "source": "ClickOnDetroit (AP)",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://www.skysports.com/boxing/news/13621429/tyson-fury-aims-to-dismantle-anthony-joshua-on-friday-and-then-plans-to-fight-again-early-in-2027",
-          "title": "Tyson Fury aims to 'dismantle' Anthony Joshua on Friday and then plans to fight again early in 2027",
-          "source": "Sky Sports",
-          "date": "2026-12-08"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Tyson%20Fury&hl=en"
-      }
-    },
-    {
-      "rank": 3,
       "title": "Killing of JonBenét Ramsey",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Killing of JonBenét Ramsey</span></span>",
       "description": "1996 unsolved murder in Boulder, Colorado, US",
       "extract": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported missing early on December 26, and her body was found about seven hours later in the basement of the house. Her skull had an 8.5 inch fracture on the right side of her head, and a garrote was tied around her neck. The autopsy determined that the cause of death was asphyxia by strangulation associated with craniocerebral trauma, and the case was ruled a homicide.",
-      "views": 262032,
+      "views": 305916,
       "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -140,188 +95,102 @@
       }
     },
     {
-      "rank": 4,
-      "title": "Martin Bakole",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Martin Bakole</span></span>",
-      "description": "Congolese boxer (born 1993)",
-      "extract": "Martin Bakole Ilunga is a Congolese professional boxer. He is the current WBA gold heavyweight champion. He is the younger brother of former cruiserweight boxing world champion, Ilunga Makabu.",
-      "views": 231750,
-      "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
-      "thumbnail": null,
-      "researched_on": "2026-12-13",
-      "summary": "Martin Bakole is in the news because he knocked out former heavyweight champion Deontay Wilder in the third round on December 11, 2026, on the undercard of Tyson Fury vs. Anthony Joshua in Cardiff. He took the bout at short notice after Jai Opetaia withdrew, and the win came after a 2025 loss to Joseph Parker and a draw with Efe Ajagba. Interest is likely also tied to the Netflix broadcast of the Fury–Joshua card and to his stated push for a world title shot.",
+      "rank": 3,
+      "title": "UFC 335",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">UFC 335</span></span>",
+      "description": "Mixed martial arts event in 2026",
+      "extract": "UFC 335: Oliveira vs. Lopes was a mixed martial arts event produced by the Ultimate Fighting Championship that took place on December 12, 2026, at the T-Mobile Arena in Paradise, Nevada, part of the Las Vegas Valley, United States.",
+      "views": 211554,
+      "url": "https://en.wikipedia.org/wiki/UFC_335",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/5/55/UFC_335_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 264,
+        "height": 379
+      },
+      "summary": "Interest is most likely driven by the UFC 335 card held at T-Mobile Arena in Las Vegas on December 12, 2026, where Diego Lopes stopped Charles Oliveira by knockout in the first round to take the BMF title. The article drew its traffic on December 13, the day after the event. The main card also featured Alex Pereira's heavyweight knockout win over Sergei Pavlovich, which added to the event's attention. Coverage described it as the final UFC event of 2026.",
       "news": [
         {
-          "url": "https://www.maxboxing.com/fighters/martin-bakole-record-fights-and-profile",
-          "title": "Martin Bakole: record, fights and profile",
-          "source": "Max Boxing",
+          "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-results",
+          "title": "UFC 335 Main Card Results: Oliveira vs Lopes",
+          "source": "UFC.com",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.espn.com/mma/fightcenter/_/id/600061401",
+          "title": "UFC 335: Oliveira vs. Lopes Live Fight Coverage",
+          "source": "ESPN",
           "date": "2026-12-12"
         },
         {
-          "url": "https://www.cbssports.com/boxing/news/martin-bakole-knockout-deontay-wilder-on-tyson-fury-vs-anthony-joshua-undercard/",
-          "title": "Martin Bakole scores crushing third-round KO of Deontay Wilder on Tyson Fury vs. Anthony Joshua undercard",
-          "source": "CBS Sports",
-          "date": "2026-12-11"
-        },
-        {
-          "url": "https://espn.com/boxing/story/_/id/50756097/deontay-wilder-martin-bakole-fury-joshua",
-          "title": "Deontay Wilder KO'd by Martin Bakole on undercard",
-          "source": "ESPN",
+          "url": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+          "title": "UFC 335 - Oliveira vs. Lopes",
+          "source": "Sherdog",
           "date": ""
         },
         {
-          "url": "https://sportnewsafrica.com/en/alerts/martin-bakole-i-dont-see-wilder-beating-me/",
-          "title": "Martin Bakole: 'I don't see Wilder beating me'",
-          "source": "Sport News Africa",
-          "date": "2026-12-03"
+          "url": "https://statsfight.com/schedule/ufc/ufc-335-oliveira-vs-lopes-41928/",
+          "title": "UFC 335: Oliveira vs. Lopes - Card, Schedule & Live Stats",
+          "source": "StatsFight",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-14",
       "search_links": {
-        "news": "https://news.google.com/search?q=Martin%20Bakole&hl=en"
+        "news": "https://news.google.com/search?q=UFC%20335&hl=en"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Deen Castronovo",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deen Castronovo</span></span>",
+      "description": "American drummer and singer (1964–2026)",
+      "extract": "Deen Joseph Castronovo was an American drummer and singer best known for being a member of hard rock acts Bad English, Hardline and Journey. He played drums and sang for the bands Generation Radio and Revolution Saints. He also played for Ozzy Osbourne, Steve Vai, Paul Rodgers, and GZR, with Black Sabbath's Geezer Butler.",
+      "views": 150053,
+      "url": "https://en.wikipedia.org/wiki/Deen_Castronovo",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Deen_Castronovo_2018_%28cropped%29.png/330px-Deen_Castronovo_2018_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "summary": "Deen Castronovo, the longtime drummer for Journey, died on December 12, 2026, at age 62, after a medical emergency at Scottsdale Stadium in Arizona, which is why his article is drawing so much traffic. Readers are also looking up his career after news of his death spread on December 13. He had announced only days earlier that he was stepping down from Journey to focus on his health and family. His death was confirmed by his family, and the Maricopa County Office of the Medical Examiner will determine the official cause.",
+      "news": [
+        {
+          "url": "https://abcnews.com/GMA/Culture/journey-drummer-deen-castronovo-dies-62-after-medical/story?id=138889712",
+          "title": "Journey drummer Deen Castronovo dies at 62 after medical emergency",
+          "source": "ABC News",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/music/music-news/deen-castronovo-dead-journey-drummer-1236775631/",
+          "title": "Deen Castronovo, Longtime Journey Drummer, Dies at 62",
+          "source": "The Hollywood Reporter",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.rollingstone.com/music/music-news/deen-castronovo-journey-drummer-dead-obituary-1235675345/",
+          "title": "Deen Castronovo, Longtime Journey Drummer, Dead at 62",
+          "source": "Rolling Stone",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://blabbermouth.net/news/longtime-journey-drummer-deen-castronovo-dead-at-62",
+          "title": "Longtime JOURNEY Drummer DEEN CASTRONOVO Dead At 62",
+          "source": "Blabbermouth.net",
+          "date": "2026-12-13"
+        }
+      ],
+      "researched_on": "2026-12-14",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Deen%20Castronovo&hl=en"
       }
     },
     {
       "rank": 5,
-      "title": "Deontay Wilder",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deontay Wilder</span></span>",
-      "description": "American boxer (born 1985)",
-      "extract": "Deontay Leshun Wilder is an American professional boxer. He held the World Boxing Council (WBC) heavyweight title from 2015 to 2020. By winning the title, Wilder became the first American world heavyweight champion since 2007, which was the longest period of time in boxing history without an American heavyweight champion.",
-      "views": 215453,
-      "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Deontay_Wilder_2018_%28cropped%29.jpg/330px-Deontay_Wilder_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 493
-      },
-      "researched_on": "2026-12-13",
-      "summary": "Deontay Wilder is being read heavily because he was stopped by Martin Bakole in the third round of a fight in Cardiff on 11 December 2026, on the Tyson Fury v Anthony Joshua undercard. The bout was a late replacement after Jai Opetaia withdrew with a hand injury. Wilder, 41, had hoped to face the winner of the main event, and commentators are now raising the possibility that he may retire.",
-      "news": [
-        {
-          "url": "https://www.badlefthook.com/boxing-results/121017/deontay-wilder-knocked-out-by-bakole-fury-vs-joshua-undercard-results-boxing-news-2026",
-          "title": "Deontay Wilder knocked out by Martin Bakole on Fury vs Joshua undercard",
-          "source": "Bad Left Hook",
-          "date": "2026-12-12"
-        },
-        {
-          "url": "https://www.maxboxing.com/fighters/deontay-wilder-record-fights-and-profile",
-          "title": "Deontay Wilder: record, fights and profile",
-          "source": "Max Boxing",
-          "date": "2026-12-12"
-        },
-        {
-          "url": "https://www.boxingscene.com/fighters/deontay-wilder",
-          "title": "Deontay Wilder: Record, Next Fight & Latest News",
-          "source": "BoxingScene",
-          "date": "2026-12-12"
-        },
-        {
-          "url": "https://www.fightbookmma.com/deontay-wilder-martin-bakole-fury-joshua-december-11-2026/",
-          "title": "Deontay Wilder vs. Martin Bakole Confirmed for Fury–Joshua December 11 Undercard",
-          "source": "FightBook MMA",
-          "date": "2026-11-23"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Deontay%20Wilder&hl=en"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Wrestlepalooza (2026)",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Wrestlepalooza (2026)</span></span>",
-      "description": "WWE professional wrestling event",
-      "extract": "The 2026 Wrestlepalooza, also promoted as Wrestlepalooza: Perth, was a professional wrestling premium live event (PLE) produced by the American company WWE, held for wrestlers from the promotion's main roster brands, Raw and SmackDown. It was WWE's second annual Wrestlepalooza, and the sixth Wrestlepalooza overall, and took place on Saturday, December 12, 2026, at RAC Arena in Perth, Western Australia, Australia. The event aired live at 8:00 p.m. Australian Western Time with the first hour simulcast on ESPN's linear channel in the United States.",
-      "views": 206907,
-      "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/6/65/WWE_Wrestlepalooza_2026_Poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 283,
-        "height": 358
-      },
-      "researched_on": "2026-12-13",
-      "summary": "The article is trending because WWE's Wrestlepalooza event took place on December 12, 2026, at RAC Arena in Perth, Australia, its first Wrestlepalooza held outside North America. Coverage in the days before the show focused on its start time in the United States, where the first hour was simulcast on ESPN, and on the match card, which included championship bouts. Reports after the event covered the results, including Sami Zayn and Tiffany Stratton retaining their titles and the outcomes of the main matches.",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25544180-wwe-wrestlepalooza-2026-winners-live-grades-reaction-and-highlights",
-          "title": "WWE Wrestlepalooza 2026 Winners, Live Grades, Reaction and Highlights",
-          "source": "Bleacher Report",
-          "date": "2026-12-12"
-        },
-        {
-          "url": "https://www.espn.com/wwe/story/_/id/50747180/wwe-wrestlepalooza-2026-live-results-analysis",
-          "title": "WWE Wrestlepalooza 2026 results -- Zayn retains; The 946 wins",
-          "source": "ESPN",
-          "date": ""
-        },
-        {
-          "url": "https://sports.yahoo.com/wrestling/articles/wwe-wrestlepalooza-2026-results-hits-202701265.html",
-          "title": "WWE Wrestlepalooza 2026 Results, Hits And Misses",
-          "source": "Yahoo Sports",
-          "date": ""
-        },
-        {
-          "url": "https://www.forbes.com/sites/brianmazique/2026/12/07/wwes-next-premium-live-event-is-on-saturday-but-american-fans-will-need-an-alarm-clock-to-watch-it/",
-          "title": "WWE's Next Premium Live Event Is On Saturday, But American Fans Will Need An Alarm Clock To Watch It",
-          "source": "Forbes",
-          "date": "2026-12-07"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Wrestlepalooza%20%282026%29&hl=en"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Oleksandr Usyk",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Oleksandr Usyk</span></span>",
-      "description": "Ukrainian boxer (born 1987)",
-      "extract": "Oleksandr Oleksandrovych Usyk is a Ukrainian professional boxer. He was the undisputed world heavyweight champion twice in 2024 and 2025 and held the unified heavyweight championship from 2021 until vacating his sanctioning body titles in June 2026, and has held The Ring heavyweight title since 2022. He held the undisputed championship in two weight classes—cruiserweight and heavyweight—and is the first male boxer to become a three-time undisputed champion in the \"four-belt era\". Undefeated at the time of relinquishing his belts, Usyk is still considered to be lineal heavyweight champion of the world.",
-      "views": 171394,
-      "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/2022_-_Centre_Stage_EN1_4500_%2852471602047%29_%28cropped%29.jpg/330px-2022_-_Centre_Stage_EN1_4500_%2852471602047%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "researched_on": "2026-12-13",
-      "summary": "Interest in Oleksandr Usyk appears to be driven by Anthony Joshua's recent victory over Tyson Fury, after which Usyk discussed a possible third heavyweight fight. Usyk has since commented on the Fury-Joshua bout and named his preferred options for a return. Reports also say he plans to be back in 2027.",
-      "news": [
-        {
-          "url": "https://boxingnewsonline.net/news/usyk-on-fury-performance-joshua",
-          "title": "Oleksandr Usyk gives honest verdict on what Tyson Fury got wrong against Anthony Joshua",
-          "source": "Boxing News Online",
-          "date": "2026-12-13"
-        },
-        {
-          "url": "https://sports.yahoo.com/boxing/articles/oleksandr-usyk-open-tyson-fury-230014618.html",
-          "title": "Oleksandr Usyk open to Tyson Fury trilogy after revealing only two options for next fight",
-          "source": "Yahoo Sports",
-          "date": "2026-12-11"
-        },
-        {
-          "url": "https://unn.ua/en/news/usyk-confirms-his-return-in-2027-and-names-his-preferred-opponents",
-          "title": "Usyk confirms his return in 2027 and names his preferred opponents",
-          "source": "UNN",
-          "date": "2026-12-11"
-        },
-        {
-          "url": "https://www.dazn.com/en-CA/news/boxing/fury-vs-joshua-usyk-third-fight-enemy-fury-joshua-dubois-highlights/1aj006ja1hneh1dowhim0if3fo",
-          "title": "Fury vs. Joshua: Usyk targets third fight with former enemy but is it Fury, Joshua, or Dubois?",
-          "source": "DAZN",
-          "date": "2026-12-11"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Oleksandr%20Usyk&hl=en"
-      }
-    },
-    {
-      "rank": 8,
       "title": "Deaths in 2026",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
       "description": "",
       "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
-      "views": 132011,
+      "views": 149864,
       "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
       "thumbnail": null,
       "researched_on": "2026-12-01",
@@ -357,12 +226,12 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "Killing of Jacky Jie Cai Liang",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Killing of Jacky Jie Cai Liang</span></span>",
       "description": "2026 killing in Brooklyn, New York",
-      "extract": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen, was attacked and killed by three adolescents while riding the New York City Subway. Beaten unconscious, he suffered severe blunt force injuries to the head and died at Maimonides Medical Center on December 4, after spending nine days in a coma while paralyzed following the attack. Liang was a US permanent resident, and moved to New York City as a chef in 2022.",
-      "views": 120297,
+      "extract": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen, was attacked and killed by three adolescents while riding the New York City Subway. Beaten unconscious, he suffered severe blunt force injuries to the head and died at Maimonides Medical Center on December 4, after spending nine days in a coma while paralyzed following the attack. Liang was a US permanent resident, who moved to New York City as a chef in 2022.",
+      "views": 137892,
       "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/f/fc/Jacky_Liang.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -402,12 +271,12 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "Avengers: Doomsday",
       "display_title": "<i>Avengers: Doomsday</i>",
       "description": "Upcoming Marvel Studios film",
       "extract": "Avengers: Doomsday is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Doctor Doom. In the film, the Avengers, Wakandans, New Avengers, Fantastic Four, and the X-Men converge from different universes to face Doom amidst the collapse of the multiverse.",
-      "views": 115046,
+      "views": 134678,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -444,6 +313,141 @@
       ],
       "search_links": {
         "news": "https://news.google.com/search?q=Avengers%3A%20Doomsday&hl=en"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Diego Lopes (fighter)",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Diego Lopes (fighter)</span></span>",
+      "description": "Brazilian mixed martial artist (born 1994)",
+      "extract": "Diego Lopes da Silva is a Brazilian professional mixed martial artist who currently competes in the Lightweight division of the Ultimate Fighting Championship (UFC), where he is the current symbolic UFC \"BMF\" titleholder. He formerly competed in the Featherweight division. A professional since 2012, Lopes formerly competed in the Mexican MMA promotion LUX Fight League, where he was a former LUX Featherweight Champion. As of 15 July 2026, he is #2 in the Meta UFC featherweight rankings.",
+      "views": 131677,
+      "url": "https://en.wikipedia.org/wiki/Diego_Lopes_(fighter)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/UFC_Freedom_250%2C_the_mixed_martial_arts_event_produced_by_the_Ultimate_Fighting_Championship%2C_Sunday%2C_June_14%2C_2026%2C_in_the_Grand_Foyer_of_the_White_House_-_31%28cropped%29.jpg/330px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 469
+      },
+      "summary": "Diego Lopes is being read widely because he won the UFC BMF title by knocking out Charles Oliveira in 58 seconds in the main event of UFC 335 in Las Vegas on December 12, 2026. The stoppage came in the first round and drew heavy coverage from MMA outlets. Attention has also turned to his next steps, including comments that he is open to a bout with UFC lightweight champion Justin Gaethje and a callout from Max Holloway.",
+      "news": [
+        {
+          "url": "https://www.espn.com/mma/story/_/id/50767424/diego-lopes-wins-bmf-title-ko-charles-oliveira-ufc-335",
+          "title": "Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335",
+          "source": "ESPN",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.ufc.com/athlete/diego-lopes",
+          "title": "Diego Lopes",
+          "source": "UFC.com",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://sports.yahoo.com/mma/articles/diego-lopes-open-fighting-ufc-173840520.html",
+          "title": "Diego Lopes Open to Fighting UFC Champion Justin Gaethje",
+          "source": "Yahoo Sports",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.sherdog.com/news/news/Diego-Lopes-leans-toward-staying-at-lightweight-after-Charles-Oliveira-KO-203985",
+          "title": "Diego Lopes leans toward staying at lightweight after Charles Oliveira KO",
+          "source": "Sherdog",
+          "date": "2026-12-12"
+        }
+      ],
+      "researched_on": "2026-12-14",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Diego%20Lopes%20%28fighter%29&hl=en"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Dick Van Dyke",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dick Van Dyke</span></span>",
+      "description": "American actor and comedian (born 1925)",
+      "extract": "Richard Wayne Van Dyke is an American actor, comedian, singer, dancer and writer. His work spans screen and stage, and his awards include six Emmy Awards, a Grammy Award, and a Tony Award. He was inducted into the Hollywood Walk of Fame in 1993, and then the Television Hall of Fame in 1995. He was recognized as a Disney Legend in 1998. He has been honored with the Screen Actors Guild Life Achievement Award in 2013, and the Kennedy Center Honors in 2020.",
+      "views": 130299,
+      "url": "https://en.wikipedia.org/wiki/Dick_Van_Dyke",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Dick_Van_Dyke_May_2024.jpg/330px-Dick_Van_Dyke_May_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 457
+      },
+      "summary": "Interest in Dick Van Dyke is most likely driven by his 101st birthday on December 13, 2026. Coverage focused on his longevity, his fitness routine and tributes from his wife, Arlene Silver.",
+      "news": [
+        {
+          "url": "https://www.aol.com/articles/dick-van-dyke-fans-beg-120000000.html",
+          "title": "Dick Van Dyke fans beg for him to 'take it easy' as he turns 101 but continues to workout",
+          "source": "AOL",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.today.com/life/dick-van-dyke-turns-101-key-to-longevity-rcna614332",
+          "title": "Dick Van Dyke Turns 101. His Key to Living a Long and Fulfilling Life",
+          "source": "Today",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.ibtimes.co.uk/dick-van-dyke-101st-birthday-longevity-1838510",
+          "title": "Dick Van Dyke Turns 101 After Admitting He Never Expected To Live Past 80, But Still Feels Young",
+          "source": "International Business Times UK",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.cbsnews.com/amp/news/dick-van-dyke-car-crash-malibu-collision",
+          "title": "Dick Van Dyke was involved in a car crash in Malibu earlier this month",
+          "source": "CBS News",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-14",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Dick%20Van%20Dyke&hl=en"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Farrah Fawcett",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Farrah Fawcett</span></span>",
+      "description": "American actress (1947–2009)",
+      "extract": "Mary Ferrah Leni Fawcett was an American actress. A four-time Primetime Emmy Award nominee and six-time Golden Globe Award nominee, Fawcett rose to international fame when she played a starring role in the first season of the television series Charlie's Angels.",
+      "views": 105455,
+      "url": "https://en.wikipedia.org/wiki/Farrah_Fawcett",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Farrah_Fawcett_1977.JPG/330px-Farrah_Fawcett_1977.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 415
+      },
+      "summary": "Interest in Farrah Fawcett's article appears to be driven by the death of Lee Majors, her former husband and the star of The Six Million Dollar Man, who died at 87 on 13 December 2026. Coverage of his death highlighted their marriage, which lasted nearly 32 years. Readers are also likely returning to her career, since 2026 marked 50 years since Charlie's Angels and her swimsuit poster.",
+      "news": [
+        {
+          "url": "https://www.cbs17.com/news/national-news/ap-lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87/",
+          "title": "Lee Majors, 'Six Million Dollar Man' star and former husband of Farrah Fawcett, dies at 87",
+          "source": "CBS17 (Associated Press)",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554",
+          "title": "Lee Majors Dead: 'Six Million Dollar Man,' 'Fall Guy' Star Was 87",
+          "source": "The Hollywood Reporter",
+          "date": ""
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/lee-majors-reveals-busy-career-162643514.html",
+          "title": "Lee Majors Reveals How His Busy Career Led to Divorce from Farrah Fawcett",
+          "source": "Yahoo (originally published by Parade)",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://dallas.culturemap.com/news/society/farrah-fawcett-foundation-fiesta-2026/",
+          "title": "Friends of Charlie's Angels honor Farrah Fawcett's legacy at Dallas gala",
+          "source": "CultureMap Dallas",
+          "date": "2026-10-01"
+        }
+      ],
+      "researched_on": "2026-12-14",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Farrah%20Fawcett&hl=en"
       }
     }
   ]

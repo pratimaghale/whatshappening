@@ -1,139 +1,57 @@
 {
   "lang": "fr",
-  "date": "2026-12-13",
-  "views_date": "2026-12-12",
-  "generated_at": "2026-12-13T13:07:56-08:00",
+  "date": "2026-12-14",
+  "views_date": "2026-12-13",
+  "generated_at": "2026-12-14T04:10:20-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Miss France",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miss France</span></span>",
-      "description": "concours de beauté féminine",
-      "extract": "Miss France est un concours de beauté destiné à des Françaises âgées de plus de 18 ans et mesurant au minimum 1,70 m, ouvrant droit pour sa gagnante au titre annuel du même nom. Le concours Miss France est, comme les autres concours similaires, largement controversé en raison de l'image de la femme qu'il véhicule. Il est de ce fait la cible de nombreuses attaques, notamment de la part du mouvement féministe.",
-      "views": 82734,
-      "url": "https://fr.wikipedia.org/wiki/Miss_France",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/a/a6/Miss-france.png/330px-Miss-france.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 248
-      },
-      "researched_on": "2026-12-13",
-      "summary": "La vvvingt-septième...",
+      "title": "Shana Mendes",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Shana Mendes</span></span>",
+      "description": "reine de beauté française",
+      "extract": "Shana Mendes, née le 5 décembre 2007 à Croix (Nord), est une reine de beauté française.",
+      "views": 172825,
+      "url": "https://fr.wikipedia.org/wiki/Shana_Mendes",
+      "thumbnail": null,
+      "summary": "Shana Mendes a été élue Miss France 2027 dans la nuit du 12 au 13 décembre 2026, ce qui explique l'afflux de lectures sur sa page le 13 décembre. Âgée de 19 ans, la Miss Nord-Pas-de-Calais succède à Hinaupoko Devèze, élue Miss France 2026, et devient la cinquième représentante de sa région à remporter le concours. Le couronnement, organisé à l'Arena Futuroscope de Poitiers et diffusé en direct sur TF1, a aussi entraîné la remontée d'un ancien message publié en 2018 qui a suscité des réactions.",
       "news": [
         {
-          "url": "https://www.cnews.fr/divertissement/2026-11-17/miss-france-2027-tout-savoir-sur-la-ceremonie-prevue-le-12-decembre",
-          "title": "Miss France 2027 : tout savoir sur la cérémonie prévue le 12 décembre au Futuroscope",
-          "source": "CNews",
-          "date": "2026-11-17"
+          "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html",
+          "title": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+          "source": "franceinfo",
+          "date": "2026-12-13"
         },
         {
-          "url": "https://www.ouest-france.fr/culture/people/miss-france/miss-france-2027-le-concours-aura-lieu-le-12-decembre-au-futuroscope-a184e516-c322-11f1-97ef-829bf84bf59f",
-          "title": "Miss France 2027 : le concours aura lieu le 12 décembre au Futuroscope",
-          "source": "Ouest-France",
+          "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/la-miss-nord-pas-de-calais-shana-mendes-devient-a-19-ans-miss-france-2027-3465425.html",
+          "title": "La Miss Nord-Pas-de-Calais Shana Mendes devient, à 19 ans, Miss France 2027",
+          "source": "France 3 Régions",
           "date": ""
+        },
+        {
+          "url": "https://www.ouest-france.fr/culture/people/miss-france/miss-france-2027-qui-est-shana-mendes-la-gagnante-du-concours-qui-a-ete-diffuse-ce-samedi-soir-sur-tf1-e8f5f38e-f687-11f1-b219-3f5f3696a494",
+          "title": "Miss France 2027 : ses études, ses passions, ses engagements... Qui est Shana Mendes, la gagnante du concours ?",
+          "source": "Ouest-France",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.ici.fr/hauts-de-france/nord-59/hem/decouvrez-qui-est-shana-mendes-miss-nord-pas-de-calais-elue-miss-france-2027-6389624",
+          "title": "Découvrez qui est Shana Mendes, Miss Nord-Pas-de-Calais, élue Miss France 2027",
+          "source": "ICI",
+          "date": "2026-12-12"
         }
       ],
+      "researched_on": "2026-12-14",
       "search_links": {
-        "news": "https://news.google.com/search?q=Miss%20France&hl=fr"
+        "news": "https://news.google.com/search?q=Shana%20Mendes&hl=fr"
       }
     },
     {
       "rank": 2,
-      "title": "Richard Kolinka",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Richard Kolinka</span></span>",
-      "description": "batteur de rock français",
-      "extract": "Richard Kolinka, né le 7 juillet 1953 à Paris, est un batteur français avec le groupe Téléphone puis avec Jean-Louis Aubert et Louis Bertignac. De 2015 à 2017, il est en tournée avec le groupe Les Insus, groupe composé des membres de Téléphone sans la bassiste Corine Marienneau.",
-      "views": 67797,
-      "url": "https://fr.wikipedia.org/wiki/Richard_Kolinka",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Festival_des_Vieilles_Charrues_2016_-_Les_Insus_-_001_%28cropped%29.jpg/330px-Festival_des_Vieilles_Charrues_2016_-_Les_Insus_-_001_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 430
-      },
-      "researched_on": "2026-12-10",
-      "summary": "Richard Kolinka, batteur du groupe Téléphone, suscite de l'intérêt après l'annonce, le 9 décembre 2026, de la mort de sa mère, Ginette Kolinka, à l'âge de 101 ans. Rescapée d'Auschwitz-Birkenau, elle était l'une des dernières survivantes françaises du camp et s'était consacrée pendant des décennies à la transmission de la mémoire de la Shoah. La presse nationale a relayé cette nouvelle, ce qui explique la forte hausse de consultation de la fiche de son fils.",
-      "news": [
-        {
-          "url": "https://fr.news.yahoo.com/sport/richard-kolinka-vient-perdre-m%C3%A8re-205400817.html",
-          "title": "Richard Kolinka vient de perdre sa mère, une femme dont le parcours est ancré dans l'Histoire",
-          "source": "Yahoo! Actualités",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://actu.orange.fr/france/ginette-kolinka-rescapee-de-la-shoah-est-morte-a-101-ans-l-express-via-6medias-CNT000002ufBS4.html",
-          "title": "Ginette Kolinka, rescapée de la Shoah, est morte à 101 ans",
-          "source": "Orange Actualités",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://www.purepeople.com/article/richard-kolinka-vient-de-perdre-sa-mere-une-femme-dont-le-parcours-est-ancre-dans-lhistoire_a556887/1",
-          "title": "Richard Kolinka vient de perdre sa mère, une femme dont le parcours est ancré dans l'Histoire",
-          "source": "Purepeople",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://www.nostalgie.fr/artistes/telephone/actus/richard-kolinka-invite-de-philippe-vandel-dans-nostalgie-vinyle-club-70251349",
-          "title": "Richard Kolinka invité de Philippe Vandel dans Nostalgie Vinyle Club",
-          "source": "Nostalgie",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Richard%20Kolinka&hl=fr"
-      }
-    },
-    {
-      "rank": 3,
-      "title": "Jean-Pierre Foucault",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jean-Pierre Foucault</span></span>",
-      "description": "animateur de télévision et radiophonique français",
-      "extract": "Jean-Pierre Foucault, né le 23 novembre 1947 à Marseille, est un animateur de radio et de télévision français.",
-      "views": 61615,
-      "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Foucault",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Jean-Pierre_Foucault_en_2018.jpg/330px-Jean-Pierre_Foucault_en_2018.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 394
-      },
-      "researched_on": "2026-12-13",
-      "summary": "Jean-Pierre Foucault est très consulté le 12 décembre 2026 parce qu'il anime la cérémonie Miss France 2027, diffusée en direct ce soir-là sur TF1. Les médias consacrent plusieurs articles à cette édition et à sa présence à l'antenne depuis plus de trente ans. Il a notamment évoqué, sur BFMTV le 6 décembre, des rumeurs de départ de l'émission, et Gala l'a interrogé sur sa vie près de Marseille.",
-      "news": [
-        {
-          "url": "https://fr.news.yahoo.com/sport/%C3%A0-25-km-marseille-jean-111000097.html",
-          "title": "À 25 km de Marseille, Jean-Pierre Foucault vit depuis plus de 30 ans dans une villa face à la Méditerranée",
-          "source": "Yahoo Actualités",
-          "date": "2026-12-12"
-        },
-        {
-          "url": "https://toutelatele.ouest-france.fr/miss-france-2027-si-tu-gagnes-j-arrete-l-aveu-cash-de-jean-pierre-foucault-191972",
-          "title": "Miss France 2027 : « Si tu gagnes, j'arrête ! », l'aveu cash de Jean-Pierre Foucault",
-          "source": "Ouest-France (Toutelatele)",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://fr.news.yahoo.com/sport/%C3%A0-79-ans-jean-pierre-204900795.html",
-          "title": "À 79 ans, Jean-Pierre Foucault évoque ses dernières volontés et sait déjà où sera son ultime demeure",
-          "source": "Yahoo Actualités",
-          "date": "2026-11-24"
-        },
-        {
-          "url": "https://portail.free.fr/divertissement/people/miss-france-2027-miss-provence-supplie-jean-pierre-foucault-de-rester/",
-          "title": "Miss France 2027 : Miss Provence supplie Jean-Pierre Foucault de rester",
-          "source": "Portail Free",
-          "date": "2026-12-12"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Jean-Pierre%20Foucault&hl=fr"
-      }
-    },
-    {
-      "rank": 4,
       "title": "David Lisnard",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">David Lisnard</span></span>",
       "description": "homme politique français",
       "extract": "David Lisnard, né le 2 février 1969 à Limoges (Haute-Vienne), est un homme politique français.",
-      "views": 56194,
+      "views": 124998,
       "url": "https://fr.wikipedia.org/wiki/David_Lisnard",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/330px-David_Lisnard_en_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -173,12 +91,12 @@
       }
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "Miss France 2027",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miss France 2027</span></span>",
       "description": "97e élection de Miss France, au Futuroscope en décembre 2026",
       "extract": "Miss France 2027 est la 97e élection de Miss France. Elle a eu lieu le 12 décembre 2026 à l'Arena Futuroscope, dans le département de la Vienne.",
-      "views": 50304,
+      "views": 99082,
       "url": "https://fr.wikipedia.org/wiki/Miss_France_2027",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/a/a6/Miss-france.png/330px-Miss-france.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -218,57 +136,158 @@
       }
     },
     {
-      "rank": 6,
-      "title": "Ginette Kolinka",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ginette Kolinka</span></span>",
-      "description": "survivante du camp de concentration d'Auschwitz-Birkenau et passeuse de mémoire de la Shoah",
-      "extract": "Ginette Kolinka est une survivante de la Shoah et autrice française, née Cherkasky le 4 février 1925 à Paris 4e (Seine) et morte le 9 décembre 2026 à Paris 7e. Rescapée du camp de concentration et d'extermination d'Auschwitz-Birkenau, elle devient, à partir des années 2000, passeuse de mémoire de la Shoah, consacrant son temps à témoigner dans les établissements d'enseignement secondaire en France.",
-      "views": 48626,
-      "url": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
+      "rank": 4,
+      "title": "Lee Majors",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lee Majors</span></span>",
+      "description": "acteur américain",
+      "extract": "Lee Majors est un acteur et producteur américain, né le 23 avril 1939 à Wyandotte (Michigan) et mort le 12 décembre 2026 à Houston (Texas).",
+      "views": 91234,
+      "url": "https://fr.wikipedia.org/wiki/Lee_Majors",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ginette_Kolinka_lors_d%E2%80%99un_t%C3%A9moigne_devant_des_lyc%C3%A9ens_%C3%A0_Dunkerque%2C_le_21_mai_2019.jpg/330px-Ginette_Kolinka_lors_d%E2%80%99un_t%C3%A9moigne_devant_des_lyc%C3%A9ens_%C3%A0_Dunkerque%2C_le_21_mai_2019.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Lee_Majors_1973.JPG/330px-Lee_Majors_1973.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 220
+        "height": 409
       },
-      "researched_on": "2026-12-10",
-      "summary": "Ginette Kolinka, survivante d'Auschwitz-Birkenau devenue passeuse de mémoire de la Shoah, est morte le 9 décembre 2026 à l'âge de 101 ans, ce qui explique l'afflux de lecteurs sur sa page. La famille a fait connaître le décès auprès de France Télévisions, et Emmanuel Macron a rendu hommage à la défunte sur le réseau X. Déportée en 1944 alors qu'elle avait dix-neuf ans, elle comptait parmi les dernières rescapées du camp d'extermination et avait consacré une grande partie de sa vie à témoigner auprès des élèves en France.",
+      "summary": "L'acteur américain Lee Majors est mort le 12 décembre 2026 à Houston, à l'âge de 87 ans, ce qui explique l'afflux de lecteurs sur sa page. Il était connu en France pour le rôle de Steve Austin dans « L'Homme qui valait trois milliards » et pour celui de Colt Seavers dans « L'Homme qui tombe à pic ». Selon son épouse Faith Majors, il s'est éteint paisiblement, entouré de l'affection des siens.",
       "news": [
         {
-          "url": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html",
-          "title": "Ginette Kolinka, rescapée d'Auschwitz devenue passeuse de la mémoire de la Shoah, est morte à l'âge de 101 ans",
-          "source": "franceinfo",
-          "date": "2026-12-09"
+          "url": "https://actu.orange.fr/societe/people/lee-majors-star-de-quot-l-homme-qui-valait-trois-milliards-quot-est-mort-selon-des-medias-CNT000002ugUoM.html",
+          "title": "Lee Majors, star de \"L'Homme qui valait trois milliards\", est mort, selon des médias",
+          "source": "Orange Actualités",
+          "date": ""
         },
         {
-          "url": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
-          "title": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
-          "source": "France 24",
-          "date": "2026-12-09"
+          "url": "https://www.foxnews.com/us/lee-majors-dead-87",
+          "title": "Lee Majors, star of 'The Fall Guy,' dead at 87",
+          "source": "Fox News",
+          "date": "2026-12-13"
+        }
+      ],
+      "researched_on": "2026-12-14",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Lee%20Majors&hl=fr"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Le Nom de la rose (film)",
+      "display_title": "<i>Le Nom de la rose</i> (film)",
+      "description": "film réalisé par Jean-Jacques Annaud et sorti en 1986",
+      "extract": "Le Nom de la rose est un film issu d'une coproduction cinématographique internationale germano-italo-française, réalisé par Jean-Jacques Annaud et sorti en 1986. Le scénario est adapté du roman de l'écrivain Umberto Eco, paru en 1980.",
+      "views": 59402,
+      "url": "https://fr.wikipedia.org/wiki/Le_Nom_de_la_rose_(film)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Le_Nom_de_la_rose_logo.webp/330px-Le_Nom_de_la_rose_logo.webp?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 283
+      },
+      "summary": "L'intérêt pour cet article semble lié à la sortie prochaine d'une nouvelle adaptation en série du roman d'Umberto Eco, annoncée sur Netflix pour décembre 2026 avec John Turturro, Damian Hardung et Rupert Everett. Le film de Jean-Jacques Annaud fête aussi ses 40 ans en 2026, ce qui a motivé des expositions à Sion consacrées à l'œuvre. Aucun autre événement précis n'a été relevé dans les sources trouvées.",
+      "news": [
+        {
+          "url": "https://www.allocine.fr/series/ficheserie-22858/saison-32443/",
+          "title": "Le Nom de la rose, Saison 1 : épisodes et casting",
+          "source": "AlloCiné",
+          "date": ""
         },
         {
-          "url": "https://www.publicsenat.fr/actualites/societe/ginette-kolinka-survivante-dauschwitz-birkenau-est-morte-a-101-ans",
-          "title": "Ginette Kolinka, survivante d'Auschwitz-Birkenau, est morte à 101 ans",
-          "source": "Public Sénat",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://www.rts.ch/info/monde/2026/article/ginette-kolinka-survivante-d-auschwitz-est-morte-a-101-ans-29443444.html",
-          "title": "Ginette Kolinka, survivante d'Auschwitz, est morte à 101 ans",
+          "url": "https://www.rts.ch/info/culture/arts-visuels/2026/article/deux-expositions-a-sion-celebrent-le-nom-de-la-rose-d-umberto-eco-29299140.html",
+          "title": "Sion célèbre doublement « Le nom de la rose », chef-d'œuvre signé Umberto Eco",
           "source": "RTS",
-          "date": "2026-12-09"
+          "date": ""
+        },
+        {
+          "url": "https://www.europe1.fr/emissions/la-prescription-culture/le-nom-de-la-rose-dumberto-eco-et-le-nouvel-album-du-groupe-archive-glass-minds-879707",
+          "title": "« Le Nom de la rose » d'Umberto Eco et le nouvel album du groupe Archive « Glass Minds »",
+          "source": "Europe 1",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-14",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Le%20Nom%20de%20la%20rose%20%28film%29&hl=fr"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Miss France",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miss France</span></span>",
+      "description": "concours de beauté féminine",
+      "extract": "Miss France est un concours de beauté destiné à des Françaises âgées de plus de 18 ans et mesurant au minimum 1,70 m, ouvrant droit pour sa gagnante au titre annuel du même nom. Le concours Miss France est, comme les autres concours similaires, largement controversé en raison de l'image de la femme qu'il véhicule. Il est de ce fait la cible de nombreuses attaques, notamment de la part du mouvement féministe.",
+      "views": 52871,
+      "url": "https://fr.wikipedia.org/wiki/Miss_France",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/a/a6/Miss-france.png/330px-Miss-france.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 248
+      },
+      "researched_on": "2026-12-13",
+      "summary": "La vvvingt-septième...",
+      "news": [
+        {
+          "url": "https://www.cnews.fr/divertissement/2026-11-17/miss-france-2027-tout-savoir-sur-la-ceremonie-prevue-le-12-decembre",
+          "title": "Miss France 2027 : tout savoir sur la cérémonie prévue le 12 décembre au Futuroscope",
+          "source": "CNews",
+          "date": "2026-11-17"
+        },
+        {
+          "url": "https://www.ouest-france.fr/culture/people/miss-france/miss-france-2027-le-concours-aura-lieu-le-12-decembre-au-futuroscope-a184e516-c322-11f1-97ef-829bf84bf59f",
+          "title": "Miss France 2027 : le concours aura lieu le 12 décembre au Futuroscope",
+          "source": "Ouest-France",
+          "date": ""
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Ginette%20Kolinka&hl=fr"
+        "news": "https://news.google.com/search?q=Miss%20France&hl=fr"
       }
     },
     {
       "rank": 7,
+      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
+      "description": "page de liste de Wikimédia",
+      "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 18 avril 2027 et 2 mai 2027.",
+      "views": 50343,
+      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+      "thumbnail": null,
+      "researched_on": "2026-11-29",
+      "summary": "La page est très consultée parce que de nouveaux sondages sur la présidentielle de 2027 ont été publiés fin novembre 2026, dont un sondage OpinionWay pour CNews qui place Marine Le Pen en tête avec 33 %. Jean-Luc Mélenchon reste second avec 16 % et David Lisnard progresse jusqu'à la troisième place dans ce même sondage. Le retrait de François Ruffin, le 21 novembre, et l'entrée en lice de nouveaux candidats comme Dominique de Villepin ont aussi alimenté l'attention autour de la course. Le scrutin doit se tenir les 18 avril et 2 mai 2027.",
+      "news": [
+        {
+          "url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
+          "title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
+          "source": "CNews",
+          "date": "2026-11-26"
+        },
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-a-50-chez-les-18-24-ans-contre-5-chez-les-plus-de-65-ans-189843",
+          "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
+          "source": "Le JDD",
+          "date": ""
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion",
+          "title": "Sondage : le vainqueur de l'élection présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
+          "source": "Public Sénat",
+          "date": ""
+        },
+        {
+          "url": "https://fr.news.yahoo.com/sport/francois-ruffin-retire-candidature-a-181352223.html",
+          "title": "François Ruffin retire sa candidature à la présidentielle 2027 face à « l'impasse » à gauche",
+          "source": "Yahoo! Actualités",
+          "date": "2026-11-21"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
+      }
+    },
+    {
+      "rank": 8,
       "title": "Miss France 2026",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miss France 2026</span></span>",
       "description": "96e élection de Miss France, à Amiens en décembre 2025",
       "extract": "Miss France 2026 est la 96e élection de Miss France. Elle a eu lieu le 6 décembre 2025 au Zénith d'Amiens dans le département de la Somme.",
-      "views": 47670,
+      "views": 47788,
       "url": "https://fr.wikipedia.org/wiki/Miss_France_2026",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hinaupoko_Dev%C3%A8ze.png/330px-Hinaupoko_Dev%C3%A8ze.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -308,85 +327,38 @@
       }
     },
     {
-      "rank": 8,
-      "title": "Évelyne Dhéliat",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Évelyne Dhéliat</span></span>",
-      "description": "présentatrice météo française",
-      "extract": "Évelyne Dhéliat, née le 19 avril 1948 à Cologne (Allemagne), est une présentatrice de télévision française.",
-      "views": 42698,
-      "url": "https://fr.wikipedia.org/wiki/%C3%89velyne_Dh%C3%A9liat",
-      "thumbnail": null,
-      "researched_on": "2026-12-13",
-      "summary": "Évelyne Dhéliat attire l'attention le 12 décembre 2026 parce qu'elle préside le jury de l'élection Miss France 2027, dont la cérémonie a été diffusée ce soir-là sur TF1. Le public a réagi à son apparition dès l'ouverture de la soirée. Des médias ont aussi relayé ses propos sur une éventuelle fin de carrière à la chaîne après plus de trente-cinq ans, ce qui a renforcé l'intérêt pour la présentatrice météo.",
-      "news": [
-        {
-          "url": "https://portail.free.fr/divertissement/people/miss-france-2027-evelyne-dheliat-presidente-du-jury-charme-le-public/",
-          "title": "Miss France 2027 : Évelyne Dhéliat, présidente du jury, charme le public",
-          "source": "Portail Free",
-          "date": "2026-12-12"
-        },
-        {
-          "url": "https://www.purepeople.com/article/a-presque-80-ans-evelyne-dheliat-evoque-la-fin-avec-tf1-apres-35-ans-ca-ne-depend-pas-que-de-moi_a556860/1",
-          "title": "A presque 80 ans, Evelyne Dhéliat évoque la fin avec TF1 après 35 ans : \"Ca ne dépend pas que de moi\"",
-          "source": "Purepeople",
-          "date": "2026-12-12"
-        },
-        {
-          "url": "https://toutelatele.ouest-france.fr/evelyne-dheliat-ne-fait-pas-de-miracles-sur-tf1-192035",
-          "title": "Évelyne Dhéliat ne fait pas de miracles sur TF1",
-          "source": "Ouest-France Tout La Télé",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://www.titrespresse.com/32274252603/tf1-evelyne-dheliat",
-          "title": "Évelyne Dhéliat ne fait pas de miracles sur TF1",
-          "source": "Titres Presse",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=%C3%89velyne%20Dh%C3%A9liat&hl=fr"
-      }
-    },
-    {
       "rank": 9,
-      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
-      "description": "page de liste de Wikimédia",
-      "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 18 avril 2027 et 2 mai 2027.",
-      "views": 42307,
-      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+      "title": "Frères (film, 2024)",
+      "display_title": "<i>Frères</i> (film, 2024)",
+      "description": "film français",
+      "extract": "Frères est un drame français écrit et réalisé par Olivier Casas et sorti en 2024.",
+      "views": 37685,
+      "url": "https://fr.wikipedia.org/wiki/Fr%C3%A8res_(film%2C_2024)",
       "thumbnail": null,
-      "researched_on": "2026-11-29",
-      "summary": "La page est très consultée parce que de nouveaux sondages sur la présidentielle de 2027 ont été publiés fin novembre 2026, dont un sondage OpinionWay pour CNews qui place Marine Le Pen en tête avec 33 %. Jean-Luc Mélenchon reste second avec 16 % et David Lisnard progresse jusqu'à la troisième place dans ce même sondage. Le retrait de François Ruffin, le 21 novembre, et l'entrée en lice de nouveaux candidats comme Dominique de Villepin ont aussi alimenté l'attention autour de la course. Le scrutin doit se tenir les 18 avril et 2 mai 2027.",
+      "summary": "L'article est très consulté le 13 décembre 2026, jour où France 2 diffuse en soirée le drame « Frères » d'Olivier Casas, avec Mathieu Kassovitz et Yvan Attal, pour une diffusion inédite à la télévision. Le film, sorti en 2024, est un drame français écrit et réalisé par Olivier Casas. La chaîne le programme à 21 h 10, ce qui explique le pic de lecture de la fiche consacrée au long métrage.",
       "news": [
         {
-          "url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
-          "title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
-          "source": "CNews",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-a-50-chez-les-18-24-ans-contre-5-chez-les-plus-de-65-ans-189843",
-          "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
-          "source": "Le JDD",
+          "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/311696-brothers-on-france-2-olivier-casas-s-drama-starring-mathieu-kassovitz-and-yvan-attal",
+          "title": "Frères on France 2: Olivier Casas's drama starring Mathieu Kassovitz and Yvan Attal",
+          "source": "Sortiraparis.com",
           "date": ""
         },
         {
-          "url": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion",
-          "title": "Sondage : le vainqueur de l'élection présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
-          "source": "Public Sénat",
-          "date": ""
+          "url": "https://www.stars-actu.fr/2026/12/freres-histoire-et-interpretes-du-film-inedit-ce-soir-sur-france-2-13-decembre-2026/",
+          "title": "« Frères » : histoire et interprètes du film inédit ce soir sur France 2 (13 décembre 2026)",
+          "source": "Stars Actu",
+          "date": "2026-12-13"
         },
         {
-          "url": "https://fr.news.yahoo.com/sport/francois-ruffin-retire-candidature-a-181352223.html",
-          "title": "François Ruffin retire sa candidature à la présidentielle 2027 face à « l'impasse » à gauche",
-          "source": "Yahoo! Actualités",
-          "date": "2026-11-21"
+          "url": "https://serieously.ouest-france.fr/freres-france-2-qui-sont-les-vrais-michel-et-patrice-qui-ont-inspire-le-film/",
+          "title": "Frères (France 2) : qui sont les vrais Michel et Patrice, qui ont inspiré le film ?",
+          "source": "Ouest-France Sérieusement",
+          "date": "2026-12-13"
         }
       ],
+      "researched_on": "2026-12-14",
       "search_links": {
-        "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
+        "news": "https://news.google.com/search?q=Fr%C3%A8res%20%28film%2C%202024%29&hl=fr"
       }
     },
     {
@@ -395,7 +367,7 @@
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hinaupoko Devèze</span></span>",
       "description": "reine de beauté française",
       "extract": "Hinaupoko Devèze, née le 17 mars 2002 à Papeete, est une reine de beauté française.",
-      "views": 27026,
+      "views": 32758,
       "url": "https://fr.wikipedia.org/wiki/Hinaupoko_Dev%C3%A8ze",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hinaupoko_Dev%C3%A8ze.png/330px-Hinaupoko_Dev%C3%A8ze.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
