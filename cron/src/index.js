@@ -2,7 +2,7 @@
 //
 // GitHub's own scheduler skipped runs, so Cloudflare's Cron Triggers start
 // the workflow instead, through GitHub's workflow_dispatch API. Both runs do
-// a full build; research done earlier today or yesterday is reused, so the
+// a full build; research done in the past 7 days is reused, so the
 // 1 PM run only calls Claude for articles that still need researching.
 
 export const RUN_HOURS = [4, 13]; // Pacific time
