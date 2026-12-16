@@ -2,7 +2,7 @@
   "lang": "fr",
   "date": "2026-12-16",
   "views_date": "2026-12-15",
-  "generated_at": "2026-12-16T04:08:42-08:00",
+  "generated_at": "2026-12-16T13:08:11-08:00",
   "articles": [
     {
       "rank": 1,
@@ -404,6 +404,7 @@
         "width": 330,
         "height": 259
       },
+      "researched_on": "2026-12-16",
       "summary": "L'intérêt pour ce film de 2009 semble lié à la sortie en salles, le 9 décembre 2026, de « Mariage au goût d'orange », le nouveau long métrage de Christophe Honoré, qui ramène l'attention sur sa filmographie. Aucune actualité récente ne porte directement sur « Non ma fille, tu n'iras pas danser ». Le nouveau film, présenté à Cannes dans la section Cannes Première, a été en partie tourné à Rennes et s'inscrit dans un travail autobiographique du réalisateur, originaire de Bretagne, région où se déroule aussi le film de 2009. Les lecteurs peuvent donc revenir vers ses œuvres antérieures, dont ce titre.",
       "news": [
         {
@@ -431,7 +432,6 @@
           "date": "2026-11-04"
         }
       ],
-      "researched_on": "2026-12-16",
       "search_links": {
         "news": "https://news.google.com/search?q=Non%20ma%20fille%2C%20tu%20n%27iras%20pas%20danser&hl=fr"
       }
