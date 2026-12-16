@@ -1,16 +1,57 @@
 {
   "lang": "fr",
-  "date": "2026-12-15",
-  "views_date": "2026-12-14",
-  "generated_at": "2026-12-15T13:07:53-08:00",
+  "date": "2026-12-16",
+  "views_date": "2026-12-15",
+  "generated_at": "2026-12-16T04:08:42-08:00",
   "articles": [
     {
       "rank": 1,
+      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
+      "description": "page de liste de Wikimédia",
+      "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 18 avril 2027 et 2 mai 2027.",
+      "views": 55533,
+      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+      "thumbnail": null,
+      "researched_on": "2026-11-29",
+      "summary": "La page est très consultée parce que de nouveaux sondages sur la présidentielle de 2027 ont été publiés fin novembre 2026, dont un sondage OpinionWay pour CNews qui place Marine Le Pen en tête avec 33 %. Jean-Luc Mélenchon reste second avec 16 % et David Lisnard progresse jusqu'à la troisième place dans ce même sondage. Le retrait de François Ruffin, le 21 novembre, et l'entrée en lice de nouveaux candidats comme Dominique de Villepin ont aussi alimenté l'attention autour de la course. Le scrutin doit se tenir les 18 avril et 2 mai 2027.",
+      "news": [
+        {
+          "url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
+          "title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
+          "source": "CNews",
+          "date": "2026-11-26"
+        },
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-a-50-chez-les-18-24-ans-contre-5-chez-les-plus-de-65-ans-189843",
+          "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
+          "source": "Le JDD",
+          "date": ""
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion",
+          "title": "Sondage : le vainqueur de l'élection présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
+          "source": "Public Sénat",
+          "date": ""
+        },
+        {
+          "url": "https://fr.news.yahoo.com/sport/francois-ruffin-retire-candidature-a-181352223.html",
+          "title": "François Ruffin retire sa candidature à la présidentielle 2027 face à « l'impasse » à gauche",
+          "source": "Yahoo! Actualités",
+          "date": "2026-11-21"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
+      }
+    },
+    {
+      "rank": 2,
       "title": "David Lisnard",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">David Lisnard</span></span>",
       "description": "homme politique français",
       "extract": "David Lisnard, né le 2 février 1969 à Limoges (Haute-Vienne), est un homme politique français.",
-      "views": 83444,
+      "views": 42947,
       "url": "https://fr.wikipedia.org/wiki/David_Lisnard",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/330px-David_Lisnard_en_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -50,272 +91,188 @@
       }
     },
     {
-      "rank": 2,
-      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
-      "description": "page de liste de Wikimédia",
-      "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 18 avril 2027 et 2 mai 2027.",
-      "views": 57592,
-      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-      "thumbnail": null,
-      "researched_on": "2026-11-29",
-      "summary": "La page est très consultée parce que de nouveaux sondages sur la présidentielle de 2027 ont été publiés fin novembre 2026, dont un sondage OpinionWay pour CNews qui place Marine Le Pen en tête avec 33 %. Jean-Luc Mélenchon reste second avec 16 % et David Lisnard progresse jusqu'à la troisième place dans ce même sondage. Le retrait de François Ruffin, le 21 novembre, et l'entrée en lice de nouveaux candidats comme Dominique de Villepin ont aussi alimenté l'attention autour de la course. Le scrutin doit se tenir les 18 avril et 2 mai 2027.",
-      "news": [
-        {
-          "url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
-          "title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
-          "source": "CNews",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-a-50-chez-les-18-24-ans-contre-5-chez-les-plus-de-65-ans-189843",
-          "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
-          "source": "Le JDD",
-          "date": ""
-        },
-        {
-          "url": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion",
-          "title": "Sondage : le vainqueur de l'élection présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
-          "source": "Public Sénat",
-          "date": ""
-        },
-        {
-          "url": "https://fr.news.yahoo.com/sport/francois-ruffin-retire-candidature-a-181352223.html",
-          "title": "François Ruffin retire sa candidature à la présidentielle 2027 face à « l'impasse » à gauche",
-          "source": "Yahoo! Actualités",
-          "date": "2026-11-21"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
-      }
-    },
-    {
       "rank": 3,
-      "title": "Lee Majors",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lee Majors</span></span>",
-      "description": "acteur et chanteur américain (1939–2026)",
-      "extract": "Lee Majors est un acteur et producteur américain, né le 23 avril 1939 à Wyandotte (Michigan) et mort le 12 décembre 2026 à Houston (Texas).",
-      "views": 45792,
-      "url": "https://fr.wikipedia.org/wiki/Lee_Majors",
+      "title": "General Sherman (arbre)",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">General Sherman (arbre)</span></span>",
+      "description": "arbre remarquable par ses dimensions, États-Unis",
+      "extract": "Le General Sherman est un séquoia géant situé dans la Giant Forest du parc national de Sequoia, en Californie, dans le Sud-Ouest des États-Unis. Il s'agit d'un arbre à un seul tronc, considéré comme l'organisme vivant le plus imposant en raison des 1 487 m3 de son tronc. Son âge est estimé à environ 2 200 ans.",
+      "views": 39524,
+      "url": "https://fr.wikipedia.org/wiki/General_Sherman_(arbre)",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Lee_Majors_1973.JPG/330px-Lee_Majors_1973.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/General_Sherman_en_californie_a_s%C3%A9quoia_parc.jpg/330px-General_Sherman_en_californie_a_s%C3%A9quoia_parc.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 409
+        "height": 495
       },
-      "researched_on": "2026-12-14",
-      "summary": "L'acteur américain Lee Majors est mort le 12 décembre 2026 à Houston, à l'âge de 87 ans, ce qui explique l'afflux de lecteurs sur sa page. Il était connu en France pour le rôle de Steve Austin dans « L'Homme qui valait trois milliards » et pour celui de Colt Seavers dans « L'Homme qui tombe à pic ». Selon son épouse Faith Majors, il s'est éteint paisiblement, entouré de l'affection des siens.",
+      "researched_on": "2026-12-02",
+      "summary": "Aucun événement récent clairement identifié ne semble expliquer cet intérêt : la hausse de consultation est probablement liée à l'attrait saisonnier du parc national de Sequoia, où le tronc du séquoia est un sujet de visite hivernale. Fin novembre 2026, le parc a fermé plusieurs routes secondaires à cause de tempêtes hivernales, et des guides de voyage et articles de vulgarisation consacrés à l'arbre ont été publiés ces dernières semaines. Les publications sociales retrouvées sont anciennes et ne montrent pas de pic récent.",
       "news": [
         {
-          "url": "https://actu.orange.fr/societe/people/lee-majors-star-de-quot-l-homme-qui-valait-trois-milliards-quot-est-mort-selon-des-medias-CNT000002ugUoM.html",
-          "title": "Lee Majors, star de \"L'Homme qui valait trois milliards\", est mort, selon des médias",
-          "source": "Orange Actualités",
-          "date": ""
+          "url": "https://gsmglobalnews.com/article/d20261125-ncw25b-outsequoia.html",
+          "title": "Winter Storm Impacts Close Side Roads in Sequoia and Kings Canyon National Parks, With Chain Controls on Other Roads",
+          "source": "GSM Global News",
+          "date": "2026-11-25"
         },
         {
-          "url": "https://www.foxnews.com/us/lee-majors-dead-87",
-          "title": "Lee Majors, star of 'The Fall Guy,' dead at 87",
-          "source": "Fox News",
-          "date": "2026-12-13"
+          "url": "https://www.discoverwildlife.com/plant-facts/trees/largest-tree-world",
+          "title": "It's older than the Roman Empire, taller than the Statue of Liberty and weights the same as 7 blue whales",
+          "source": "Discover Wildlife",
+          "date": "2026-11-01"
+        },
+        {
+          "url": "https://american-parks.com/en/news/magazine/the-world-s-tallest-tree/",
+          "title": "The World's Tallest Tree: Hyperion, General Sherman, and Methuselah",
+          "source": "American Parks",
+          "date": "2026-09-27"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/1-person-dead-near-sequoia-195957034.html",
+          "title": "1 person dead near Sequoia National Park's iconic General Sherman tree",
+          "source": "Yahoo News",
+          "date": "2026-07-24"
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Lee%20Majors&hl=fr"
+        "news": "https://news.google.com/search?q=General%20Sherman%20%28arbre%29&hl=fr"
       }
     },
     {
       "rank": 4,
-      "title": "Shana Mendes",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Shana Mendes</span></span>",
-      "description": "reine de beauté française née en 2007",
-      "extract": "Shana Mendes, née le 5 décembre 2007 à Croix (Nord), est une reine de beauté française.",
-      "views": 41762,
-      "url": "https://fr.wikipedia.org/wiki/Shana_Mendes",
+      "title": "Ginette Kolinka",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ginette Kolinka</span></span>",
+      "description": "survivante du camp de concentration d'Auschwitz-Birkenau et passeuse de mémoire de la Shoah",
+      "extract": "Ginette Kolinka est une survivante de la Shoah et autrice française, née Cherkasky le 4 février 1925 à Paris 4e (Seine) et morte le 9 décembre 2026 à Paris 7e. Rescapée du camp de concentration et d'extermination d'Auschwitz-Birkenau, elle devient, à partir des années 2000, passeuse de mémoire de la Shoah, consacrant son temps à témoigner dans les établissements d'enseignement secondaire en France.",
+      "views": 31805,
+      "url": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
       "thumbnail": null,
-      "researched_on": "2026-12-14",
-      "summary": "Shana Mendes a été élue Miss France 2027 dans la nuit du 12 au 13 décembre 2026, ce qui explique l'afflux de lectures sur sa page le 13 décembre. Âgée de 19 ans, la Miss Nord-Pas-de-Calais succède à Hinaupoko Devèze, élue Miss France 2026, et devient la cinquième représentante de sa région à remporter le concours. Le couronnement, organisé à l'Arena Futuroscope de Poitiers et diffusé en direct sur TF1, a aussi entraîné la remontée d'un ancien message publié en 2018 qui a suscité des réactions.",
+      "researched_on": "2026-12-10",
+      "summary": "Ginette Kolinka, survivante d'Auschwitz-Birkenau devenue passeuse de mémoire de la Shoah, est morte le 9 décembre 2026 à l'âge de 101 ans, ce qui explique l'afflux de lecteurs sur sa page. La famille a fait connaître le décès auprès de France Télévisions, et Emmanuel Macron a rendu hommage à la défunte sur le réseau X. Déportée en 1944 alors qu'elle avait dix-neuf ans, elle comptait parmi les dernières rescapées du camp d'extermination et avait consacré une grande partie de sa vie à témoigner auprès des élèves en France.",
       "news": [
         {
-          "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html",
-          "title": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+          "url": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html",
+          "title": "Ginette Kolinka, rescapée d'Auschwitz devenue passeuse de la mémoire de la Shoah, est morte à l'âge de 101 ans",
           "source": "franceinfo",
-          "date": "2026-12-13"
+          "date": "2026-12-09"
         },
         {
-          "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/la-miss-nord-pas-de-calais-shana-mendes-devient-a-19-ans-miss-france-2027-3465425.html",
-          "title": "La Miss Nord-Pas-de-Calais Shana Mendes devient, à 19 ans, Miss France 2027",
-          "source": "France 3 Régions",
-          "date": ""
+          "url": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
+          "title": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
+          "source": "France 24",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://www.ouest-france.fr/culture/people/miss-france/miss-france-2027-qui-est-shana-mendes-la-gagnante-du-concours-qui-a-ete-diffuse-ce-samedi-soir-sur-tf1-e8f5f38e-f687-11f1-b219-3f5f3696a494",
-          "title": "Miss France 2027 : ses études, ses passions, ses engagements... Qui est Shana Mendes, la gagnante du concours ?",
-          "source": "Ouest-France",
-          "date": "2026-12-12"
+          "url": "https://www.publicsenat.fr/actualites/societe/ginette-kolinka-survivante-dauschwitz-birkenau-est-morte-a-101-ans",
+          "title": "Ginette Kolinka, survivante d'Auschwitz-Birkenau, est morte à 101 ans",
+          "source": "Public Sénat",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://www.ici.fr/hauts-de-france/nord-59/hem/decouvrez-qui-est-shana-mendes-miss-nord-pas-de-calais-elue-miss-france-2027-6389624",
-          "title": "Découvrez qui est Shana Mendes, Miss Nord-Pas-de-Calais, élue Miss France 2027",
-          "source": "ICI",
-          "date": "2026-12-12"
+          "url": "https://www.rts.ch/info/monde/2026/article/ginette-kolinka-survivante-d-auschwitz-est-morte-a-101-ans-29443444.html",
+          "title": "Ginette Kolinka, survivante d'Auschwitz, est morte à 101 ans",
+          "source": "RTS",
+          "date": "2026-12-09"
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Shana%20Mendes&hl=fr"
+        "news": "https://news.google.com/search?q=Ginette%20Kolinka&hl=fr"
       }
     },
     {
       "rank": 5,
-      "title": "Le Vieil Homme et l'Enfant (film, 1967)",
-      "display_title": "<i>Le Vieil Homme et l'Enfant</i> (film, 1967)",
-      "description": "film sorti en 1967",
-      "extract": "Le Vieil Homme et l'Enfant est un film français réalisé par Claude Berri, sorti en 1967.",
-      "views": 39342,
-      "url": "https://fr.wikipedia.org/wiki/Le_Vieil_Homme_et_l'Enfant_(film%2C_1967)",
-      "thumbnail": null,
-      "researched_on": "2026-12-15",
-      "summary": "La page attire l'attention parce qu'Arte diffuse le film le lundi 14 décembre 2026 à 20h55 en prime time. Premier long-métrage de Claude Berri, ce drame quasi autobiographique met en scène Michel Simon qui recueille un jeune garçon sans savoir qu'il est juif. Le film, sorti en 1967, avait valu à Michel Simon un prix d'interprétation à Berlin.",
+      "title": "Sarah Knafo",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sarah Knafo</span></span>",
+      "description": "femme politique française",
+      "extract": "Sarah Knafo, née le 24 avril 1993 aux Pavillons-sous-Bois (Seine-Saint-Denis), est une femme politique française.",
+      "views": 31009,
+      "url": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1719930258552_20240702_KNAFO_Sarah_FR_021.jpg/330px-1719930258552_20240702_KNAFO_Sarah_FR_021.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 424
+      },
+      "researched_on": "2026-12-04",
+      "summary": "Sarah Knafo attire l'attention au début de décembre 2026 après l'annonce de son prix Edgar Faure 2026 du livre politique, décerné pour son essai « Le Casse du siècle ». Le livre, paru chez Fayard en septembre, nourrit une tournée de dédicaces qui se poursuit avec des étapes à Annecy, à Paris et dans les Côtes-d'Armor. L'intérêt s'inscrit aussi dans une forte couverture médiatique de l'eurodéputée Reconquête, notamment le reportage de « Complément d'enquête » diffusé en octobre et ses échanges polémiques avec des journalistes.",
       "news": [
         {
-          "url": "https://toutelatele.ouest-france.fr/le-vieil-homme-et-l-enfant-ca-m-a-fait-mal-pourquoi-cette-histoire-vraie-a-choque-la-veritable-raymonde-letournel-192114",
-          "title": "Le vieil homme et l'enfant : « Ça m'a fait mal », pourquoi cette histoire vraie a choqué la véritable Raymonde Letournel ?",
-          "source": "Tout La Télé (Ouest-France)",
+          "url": "https://www.opinion-internationale.com/2026/12/03/sarah-knafo-heritiere-dedgar-faure-son-discours-lors-de-la-remise-du-prix-edgar-faure-2026-du-livre-politique_145207.html",
+          "title": "Sarah Knafo, héritière d'Edgar Faure ? Son discours lors de la remise du Prix Edgar Faure 2026 du livre politique",
+          "source": "Opinion Internationale",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.ouest-france.fr/politique/reconquete/annulee-fin-octobre-sous-la-pression-la-venue-de-leurodeputee-reconquete-sarah-knafo-reannoncee-en-cotes-darmor-fe5b9d48-e334-11f1-a3b1-0c6de532ce7d",
+          "title": "Annulée fin octobre sous la pression, la venue de l'eurodéputée Reconquête Sarah Knafo réannoncée en Côtes-d'Armor",
+          "source": "Ouest-France",
           "date": ""
         },
         {
-          "url": "https://www.sortiraparis.com/loisirs/cinema/articles/360691-le-vieil-homme-et-l-enfant-ce-soir-sur-arte-le-premier-film-de-claude-berri",
-          "title": "Le Vieil Homme et l'Enfant ce soir sur Arte : le premier film de Claude Berri",
-          "source": "Sortiraparis.com",
+          "url": "https://fr.finance.yahoo.com/actualites/entre-100-000-200-000-090657504.html",
+          "title": "« Entre 100 000 et 200 000 euros », Sarah Knafo interpelle le journaliste de Complément d'Enquête sur le coût du reportage qui lui est consacré",
+          "source": "Capital (via Yahoo Finance)",
           "date": ""
         },
         {
-          "url": "https://www.coulisses-tv.fr/index.php/cin%C3%A9ma/item/57988-le-vieil-homme-et-l-enfant-de-claude-berri-avec-michel-simon-sur-arte-lundi-14-d%C3%A9cembre-2026",
-          "title": "« Le vieil homme et l'enfant » de Claude Berri avec Michel Simon sur Arte lundi 14 décembre 2026",
-          "source": "Les Coulisses de la Télévision",
+          "url": "https://www.jeanmarcmorandini.com/actualite-sarah-knafo.html",
+          "title": "Sarah Knafo va porter plainte contre Jean-Michel Aphatie pour injures publiques",
+          "source": "Jean-Marc Morandini",
           "date": ""
-        },
-        {
-          "url": "https://www.leblogtvnews.com/2026/11/le-vieil-homme-et-l-enfant-avec-michel-simon-bouleversant-rediffuse-avant-les-fetes-sur-arte.html",
-          "title": "Le vieil homme et l'enfant, avec Michel Simon bouleversant, diffusé ce soir sur ARTE",
-          "source": "LeBlogTVNews",
-          "date": "2026-11-01"
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Le%20Vieil%20Homme%20et%20l%27Enfant%20%28film%2C%201967%29&hl=fr"
+        "news": "https://news.google.com/search?q=Sarah%20Knafo&hl=fr"
       }
     },
     {
       "rank": 6,
-      "title": "Mourir peut attendre",
-      "display_title": "<i>Mourir peut attendre</i>",
-      "description": "film de Cary Joji Fukunaga, sorti en 2021",
-      "extract": "Mourir peut attendre est un film d'espionnage britannique sorti à l'automne 2021. Réalisé par Cary Joji Fukunaga et coécrit par ce dernier avec Neal Purvis, Robert Wade et Phoebe Waller-Bridge, il s'agit de la vingt-cinquième aventure cinématographique de James Bond, et surtout de l'ultime film à mettre en scène l'acteur Daniel Craig dans le rôle du brillant agent secret, concluant ainsi l'arc narratif entamé dans Casino Royale (2006) et poursuivi dans Quantum of Solace (2008), Skyfall (2012) puis 007 Spectre (2015). Premier grand succès commercial de l'ère post-Covid-19, le film est aussi reconnu pour sa qualité technique, qui confirme le virage de « prestige » opéré par les producteurs de James Bond dans les années 2010, en engageant une distribution et une équipe technique de plus en plus reconnues par la profession.",
-      "views": 27686,
-      "url": "https://fr.wikipedia.org/wiki/Mourir_peut_attendre",
+      "title": "Richard Kolinka",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Richard Kolinka</span></span>",
+      "description": "batteur de rock français né en 1953",
+      "extract": "Richard Kolinka, né le 7 juillet 1953 à Paris, est un batteur français avec le groupe Téléphone puis avec Jean-Louis Aubert et Louis Bertignac. De 2015 à 2017, il est en tournée avec le groupe Les Insus, groupe composé des membres de Téléphone sans la bassiste Corine Marienneau.",
+      "views": 25921,
+      "url": "https://fr.wikipedia.org/wiki/Richard_Kolinka",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/No_Time_To_Die_08.svg/langfr-330px-No_Time_To_Die_08.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Festival_des_Vieilles_Charrues_2016_-_Les_Insus_-_001_%28cropped%29.jpg/330px-Festival_des_Vieilles_Charrues_2016_-_Les_Insus_-_001_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 174
+        "height": 430
       },
-      "researched_on": "2026-12-15",
-      "summary": "Le film est rediffusé lundi 14 décembre 2026 sur France 3 à 21h10, ce qui explique très probablement le pic de consultations de sa page. Il s'agit du 25e opus de la saga, avec lequel Daniel Craig fait ses adieux au rôle de 007. L'intérêt est également nourri par l'annonce de Robert Pattinson comme nouveau James Bond et par le retour de la saga sur les plateformes de streaming en décembre.",
+      "researched_on": "2026-12-10",
+      "summary": "Richard Kolinka, batteur du groupe Téléphone, suscite de l'intérêt après l'annonce, le 9 décembre 2026, de la mort de sa mère, Ginette Kolinka, à l'âge de 101 ans. Rescapée d'Auschwitz-Birkenau, elle était l'une des dernières survivantes françaises du camp et s'était consacrée pendant des décennies à la transmission de la mémoire de la Shoah. La presse nationale a relayé cette nouvelle, ce qui explique la forte hausse de consultation de la fiche de son fils.",
       "news": [
         {
-          "url": "https://numero.com/culture/cinema/james-bond-mourir-peut-attendre/",
-          "title": "James Bond : 3 choses à savoir sur le film Mourir peut attendre",
-          "source": "Numéro",
-          "date": "2026-12-14"
+          "url": "https://fr.news.yahoo.com/sport/richard-kolinka-vient-perdre-m%C3%A8re-205400817.html",
+          "title": "Richard Kolinka vient de perdre sa mère, une femme dont le parcours est ancré dans l'Histoire",
+          "source": "Yahoo! Actualités",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://www.msn.com/fr-fr/actualite/other/mourir-peut-attendre-france-3-la-fin-expliqu%C3%A9e-du-dernier-james-bond-avec-daniel-craig/ar-AA2jx8QT?ocid=BingNewsSerp",
-          "title": "Mourir peut attendre (France 3) : la fin expliquée du dernier James Bond avec Daniel Craig",
-          "source": "MSN",
-          "date": "2026-12-14"
+          "url": "https://actu.orange.fr/france/ginette-kolinka-rescapee-de-la-shoah-est-morte-a-101-ans-l-express-via-6medias-CNT000002ufBS4.html",
+          "title": "Ginette Kolinka, rescapée de la Shoah, est morte à 101 ans",
+          "source": "Orange Actualités",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://www.titrespresse.com/32770282603/daniel-craig-james",
-          "title": "Mourir peut attendre ce soir sur France 3 : les adieux de Daniel Craig à James Bond",
-          "source": "Titres Presse",
-          "date": "2026-12-13"
+          "url": "https://www.purepeople.com/article/richard-kolinka-vient-de-perdre-sa-mere-une-femme-dont-le-parcours-est-ancre-dans-lhistoire_a556887/1",
+          "title": "Richard Kolinka vient de perdre sa mère, une femme dont le parcours est ancré dans l'Histoire",
+          "source": "Purepeople",
+          "date": "2026-12-09"
         },
         {
-          "url": "https://www.coulisses-tv.fr/index.php/cin%C3%A9ma/item/57984-mourir-peut-attendre-avec-daniel-craig-rediffus%C3%A9-sur-france-3-lundi-14-d%C3%A9cembre-2026-vid%C3%A9o",
-          "title": "\"Mourir peut attendre\" avec Daniel Craig rediffusé sur France 3 lundi 14 décembre 2026",
-          "source": "Coulisses TV",
+          "url": "https://www.nostalgie.fr/artistes/telephone/actus/richard-kolinka-invite-de-philippe-vandel-dans-nostalgie-vinyle-club-70251349",
+          "title": "Richard Kolinka invité de Philippe Vandel dans Nostalgie Vinyle Club",
+          "source": "Nostalgie",
           "date": ""
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Mourir%20peut%20attendre&hl=fr"
+        "news": "https://news.google.com/search?q=Richard%20Kolinka&hl=fr"
       }
     },
     {
       "rank": 7,
-      "title": "Michel Simon",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michel Simon</span></span>",
-      "description": "acteur suisse de théâtre et de cinéma (1895-1975)",
-      "extract": "Michel Simon, né le 9 avril 1895 à Genève (Suisse) et mort le 30 mai 1975 à Bry-sur-Marne (Val-de-Marne), est un acteur suisse.",
-      "views": 25133,
-      "url": "https://fr.wikipedia.org/wiki/Michel_Simon",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Michel_Simon%2C_Gen%C3%A8ve%2C_1972.jpg/330px-Michel_Simon%2C_Gen%C3%A8ve%2C_1972.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 404
-      },
-      "researched_on": "2026-12-15",
-      "summary": "Aucun événement récent précis lié à Michel Simon n'a pu être identifié à la date du 14 décembre 2026. L'intérêt est probablement lié à la diffusion télévisée ou à la redécouverte de ses films, comme *Boudu sauvé des eaux*, *L'Atalante* ou *Le Quai des brumes*. Il peut aussi s'agir d'un regain de curiosité ponctuel pour cet acteur suisse, figure majeure du cinéma français des années 1930 à 1970.",
-      "news": [],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Michel%20Simon&hl=fr"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "JonBenét Ramsey",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">JonBenét Ramsey</span></span>",
-      "description": "mini-miss américaine assassinée à l'âge de six ans dans des circonstances non élucidées",
-      "extract": "JonBenét Patricia Ramsey née le 6 août 1990 à Atlanta, en Géorgie, et morte le 26 décembre 1996 à l'âge de 6 ans à Boulder, Colorado (États-Unis) est une célèbre minimiss américaine retrouvée morte dans sa maison familiale par un assassinat non élucidé.",
-      "views": 23065,
-      "url": "https://fr.wikipedia.org/wiki/JonBen%C3%A9t_Ramsey",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/JonBen%C3%A9t_Ramsey_grave.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 329,
-        "height": 438
-      },
-      "researched_on": "2026-12-15",
-      "summary": "L'intérêt pour cet article est très probablement lié à la sortie, le 10 décembre 2026, de la minisérie Netflix « The Murder of JonBenét Ramsey », diffusée à l'occasion du 30e anniversaire du meurtre de la fillette. La série, créée par Richard LaGravenese, Harrison Query et Tommy Wallach, reconstitue plusieurs scénarios possibles de la mort de l'enfant survenue à Boulder, dans le Colorado, à Noël 1996. L'affaire demeure non élucidée : la police de Boulder la traite toujours comme une enquête active et personne n'a été inculpé ni condamné.",
-      "news": [
-        {
-          "url": "https://time.com/article/2026/12/10/the-murder-of-jonbenet-ramsey-netflix-true-story/",
-          "title": "The Devastating True Story Behind 'The Murder of JonBenét Ramsey'",
-          "source": "TIME",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://keyt.com/lifestyle/entertainment/cnn-entertainment/2026/12/08/a-new-jonbenet-ramsey-series-arrives-at-a-major-milestone-why-has-the-case-endured/",
-          "title": "A new JonBenét Ramsey series arrives at a major milestone. Why has the case endured?",
-          "source": "KEYT (CNN)",
-          "date": "2026-12-08"
-        },
-        {
-          "url": "https://www.axios.com/local/boulder/2026/12/10/boulder-netflix-jonbenet-ramsey-series-release-delay",
-          "title": "Netflix's JonBenét Ramsey series debuts after delays",
-          "source": "Axios Boulder",
-          "date": "2026-12-10"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=JonBen%C3%A9t%20Ramsey&hl=fr"
-      }
-    },
-    {
-      "rank": 9,
       "title": "Raoni Metuktire",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Raoni Metuktire</span></span>",
       "description": "chef amérindien brésilien",
       "extract": "Raoni Metuktire, de son vrai nom Ropni Metuktire, né vers 1932 au Brésil et mort le 14 décembre 2026, est un leader indigène brésilien et l'un des grands chefs du peuple kayapo vivant au cœur du territoire indigène de Capoto-Jarina, terre indigène homologuée protégée sur le territoire du Brésil. Il est une figure internationale de la lutte pour la préservation de la forêt amazonienne et de la culture indigène.",
-      "views": 20529,
+      "views": 22245,
       "url": "https://fr.wikipedia.org/wiki/Raoni_Metuktire",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Cacique_Raoni_%282013%29.jpg/330px-Cacique_Raoni_%282013%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -355,26 +312,128 @@
       }
     },
     {
-      "rank": 10,
-      "title": "Alain Cohen (acteur)",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alain Cohen (acteur)</span></span>",
-      "description": "acteur français né en 1958",
-      "extract": "Alain Cohen est un acteur français né à Boulogne-Billancourt (Seine) le 10 janvier 1958.",
-      "views": 20448,
-      "url": "https://fr.wikipedia.org/wiki/Alain_Cohen_(acteur)",
-      "thumbnail": null,
+      "rank": 8,
+      "title": "JonBenét Ramsey",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">JonBenét Ramsey</span></span>",
+      "description": "mini-miss américaine assassinée à l'âge de six ans dans des circonstances non élucidées",
+      "extract": "JonBenét Patricia Ramsey née le 6 août 1990 à Atlanta, en Géorgie, et morte le 26 décembre 1996 à l'âge de 6 ans à Boulder, Colorado (États-Unis) est une célèbre minimiss américaine retrouvée morte dans sa maison familiale par un assassinat non élucidé.",
+      "views": 22243,
+      "url": "https://fr.wikipedia.org/wiki/JonBen%C3%A9t_Ramsey",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/JonBen%C3%A9t_Ramsey_grave.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 329,
+        "height": 438
+      },
       "researched_on": "2026-12-15",
-      "summary": "Aucun événement récent précis n'a été relevé pour expliquer cette forte consultation ; l'intérêt semble plus probablement lié à une actualité autour de la carrière de l'acteur, sans confirmation dans la presse. La fiche AlloCiné de l'acteur affiche des éléments datés de début décembre 2026, dont une bande-annonce d'un film dans lequel il joue, ce qui peut avoir ravivé la curiosité des lecteurs. Les recherches n'ont pas permis de trouver de couverture journalistique dédiée à l'acteur à cette date.",
+      "summary": "L'intérêt pour cet article est très probablement lié à la sortie, le 10 décembre 2026, de la minisérie Netflix « The Murder of JonBenét Ramsey », diffusée à l'occasion du 30e anniversaire du meurtre de la fillette. La série, créée par Richard LaGravenese, Harrison Query et Tommy Wallach, reconstitue plusieurs scénarios possibles de la mort de l'enfant survenue à Boulder, dans le Colorado, à Noël 1996. L'affaire demeure non élucidée : la police de Boulder la traite toujours comme une enquête active et personne n'a été inculpé ni condamné.",
       "news": [
         {
-          "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=21445.html",
-          "title": "Alain Cohen - AlloCiné",
-          "source": "AlloCiné",
-          "date": ""
+          "url": "https://time.com/article/2026/12/10/the-murder-of-jonbenet-ramsey-netflix-true-story/",
+          "title": "The Devastating True Story Behind 'The Murder of JonBenét Ramsey'",
+          "source": "TIME",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://keyt.com/lifestyle/entertainment/cnn-entertainment/2026/12/08/a-new-jonbenet-ramsey-series-arrives-at-a-major-milestone-why-has-the-case-endured/",
+          "title": "A new JonBenét Ramsey series arrives at a major milestone. Why has the case endured?",
+          "source": "KEYT (CNN)",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.axios.com/local/boulder/2026/12/10/boulder-netflix-jonbenet-ramsey-series-release-delay",
+          "title": "Netflix's JonBenét Ramsey series debuts after delays",
+          "source": "Axios Boulder",
+          "date": "2026-12-10"
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Alain%20Cohen%20%28acteur%29&hl=fr"
+        "news": "https://news.google.com/search?q=JonBen%C3%A9t%20Ramsey&hl=fr"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Shana Mendes",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Shana Mendes</span></span>",
+      "description": "reine de beauté française née en 2007",
+      "extract": "Shana Mendes, née le 5 décembre 2007 à Croix (Nord), est une reine de beauté française.",
+      "views": 21022,
+      "url": "https://fr.wikipedia.org/wiki/Shana_Mendes",
+      "thumbnail": null,
+      "researched_on": "2026-12-14",
+      "summary": "Shana Mendes a été élue Miss France 2027 dans la nuit du 12 au 13 décembre 2026, ce qui explique l'afflux de lectures sur sa page le 13 décembre. Âgée de 19 ans, la Miss Nord-Pas-de-Calais succède à Hinaupoko Devèze, élue Miss France 2026, et devient la cinquième représentante de sa région à remporter le concours. Le couronnement, organisé à l'Arena Futuroscope de Poitiers et diffusé en direct sur TF1, a aussi entraîné la remontée d'un ancien message publié en 2018 qui a suscité des réactions.",
+      "news": [
+        {
+          "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html",
+          "title": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+          "source": "franceinfo",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/la-miss-nord-pas-de-calais-shana-mendes-devient-a-19-ans-miss-france-2027-3465425.html",
+          "title": "La Miss Nord-Pas-de-Calais Shana Mendes devient, à 19 ans, Miss France 2027",
+          "source": "France 3 Régions",
+          "date": ""
+        },
+        {
+          "url": "https://www.ouest-france.fr/culture/people/miss-france/miss-france-2027-qui-est-shana-mendes-la-gagnante-du-concours-qui-a-ete-diffuse-ce-samedi-soir-sur-tf1-e8f5f38e-f687-11f1-b219-3f5f3696a494",
+          "title": "Miss France 2027 : ses études, ses passions, ses engagements... Qui est Shana Mendes, la gagnante du concours ?",
+          "source": "Ouest-France",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.ici.fr/hauts-de-france/nord-59/hem/decouvrez-qui-est-shana-mendes-miss-nord-pas-de-calais-elue-miss-france-2027-6389624",
+          "title": "Découvrez qui est Shana Mendes, Miss Nord-Pas-de-Calais, élue Miss France 2027",
+          "source": "ICI",
+          "date": "2026-12-12"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Shana%20Mendes&hl=fr"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Non ma fille, tu n'iras pas danser",
+      "display_title": "<i>Non ma fille, tu n'iras pas danser</i>",
+      "description": "film de Christophe Honoré, sorti en 2009",
+      "extract": "Non ma fille, tu n'iras pas danser est un film français réalisé par Christophe Honoré en 2009 et qui est sorti sur les écrans le 2 septembre 2009. Ce film est inspiré du roman Week-end de chasse à la mère de Geneviève Brisac qui en est également la coscénariste.",
+      "views": 16563,
+      "url": "https://fr.wikipedia.org/wiki/Non_ma_fille%2C_tu_n'iras_pas_danser",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Four_Breton_Women_Paul_Gauguin_1886.jpg/330px-Four_Breton_Women_Paul_Gauguin_1886.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 259
+      },
+      "summary": "L'intérêt pour ce film de 2009 semble lié à la sortie en salles, le 9 décembre 2026, de « Mariage au goût d'orange », le nouveau long métrage de Christophe Honoré, qui ramène l'attention sur sa filmographie. Aucune actualité récente ne porte directement sur « Non ma fille, tu n'iras pas danser ». Le nouveau film, présenté à Cannes dans la section Cannes Première, a été en partie tourné à Rennes et s'inscrit dans un travail autobiographique du réalisateur, originaire de Bretagne, région où se déroule aussi le film de 2009. Les lecteurs peuvent donc revenir vers ses œuvres antérieures, dont ce titre.",
+      "news": [
+        {
+          "url": "https://www.rennes-infos-autrement.fr/tourne-a-rennes-le-nouveau-film-de-christophe-honore-sort-en-salle-ce-mercredi/",
+          "title": "Tourné à Rennes, le nouveau film de Christophe Honoré sort en salle ce mercredi",
+          "source": "Rennes Infos Autrement",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://numero.com/culture/cinema/mariage-au-gout-dorange-critique/",
+          "title": "Faut-il voir Mariage au goût d'orange, le grand roman familial de Christophe Honoré ?",
+          "source": "Numéro",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000236360.html",
+          "title": "Mariage au goût d'orange est-il un bon film ? Que pensent les spectateurs du nouveau film de Christophe Honoré avec Adèle Exarchopoulos ?",
+          "source": "AlloCiné",
+          "date": ""
+        },
+        {
+          "url": "https://www.ouest-france.fr/bretagne/rennes-35000/le-realisateur-christophe-honore-presentera-au-cine-tnb-de-rennes-son-nouveau-film-tourne-dans-la-capitale-bretonne-3207b31e-d851-11f1-a1e1-ae8104d72c9a",
+          "title": "Le réalisateur Christophe Honoré présentera au Ciné TNB de Rennes son nouveau film tourné dans la capitale bretonne",
+          "source": "Ouest-France",
+          "date": "2026-11-04"
+        }
+      ],
+      "researched_on": "2026-12-16",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Non%20ma%20fille%2C%20tu%20n%27iras%20pas%20danser&hl=fr"
       }
     }
   ]

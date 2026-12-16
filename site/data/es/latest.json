@@ -1,16 +1,61 @@
 {
   "lang": "es",
-  "date": "2026-12-15",
-  "views_date": "2026-12-14",
-  "generated_at": "2026-12-15T13:07:53-08:00",
+  "date": "2026-12-16",
+  "views_date": "2026-12-15",
+  "generated_at": "2026-12-16T04:08:28-08:00",
   "articles": [
     {
       "rank": 1,
+      "title": "Jorge Fernández Díaz",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jorge Fernández Díaz</span></span>",
+      "description": "político e inspector de trabajo español (1950-)",
+      "extract": "Jorge Fernández Díaz es un expolítico español del Partido Popular, ministro de Interior del Primer Gobierno Rajoy.",
+      "views": 34351,
+      "url": "https://es.wikipedia.org/wiki/Jorge_Fern%C3%A1ndez_D%C3%ADaz",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%28Jorge_Fern%C3%A1ndez_D%C3%ADaz%29_S%C3%A1enz_de_Santamar%C3%ADa_y_el_ministro_del_Interior_reciben_al_vicepresidente_del_Consejo_de_Ministros_y_ministro_del_Interior_del_Gobierno_de_Italia._Pool_Moncloa._25_de_noviembre_de_2013_%28cropped%29.jpeg/330px-thumbnail.jpeg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 439
+      },
+      "summary": "El exministro del Interior Jorge Fernández Díaz figura en las búsquedas porque la Audiencia Nacional lo condenó el 15 de diciembre de 2026 a 12 años y tres meses de prisión. La sentencia se dicta en el caso Kitchen, una operación para recuperar documentos sobre el extesorero del PP Luis Bárcenas. Fernández Díaz fue titular de Interior entre 2011 y 2016, en el primer Gobierno de Mariano Rajoy, y la condena coincide con el pico de lecturas de su artículo en la Wikipedia en español.",
+      "news": [
+        {
+          "url": "https://es-us.noticias.yahoo.com/exministro-interior-espa%C3%B1ol-jorge-fern%C3%A1ndez-135812459.html",
+          "title": "El exministro del Interior español Jorge Fernández Díaz es condenado a 12 años de prisión",
+          "source": "Reuters (Yahoo Noticias)",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13736609.html",
+          "title": "Así te hemos contado la última hora sobre la actualidad política del 15 de diciembre de 2026",
+          "source": "elDiario.es",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://www.elsaltodiario.com/partidos-politicos/exministro-fernandez-diaz-es-condenado-12-anos-prision-operacion-salvar-al-pp-rajoy",
+          "title": "El exministro Fernández Díaz es condenado a 12 años de prisión por la operación para salvar al PP de Rajoy",
+          "source": "El Salto",
+          "date": ""
+        },
+        {
+          "url": "https://www.infobae.com/espana/2026/12/15/la-audiencia-nacional-condena-a-12-anos-y-tres-meses-de-carcel-al-exministro-del-interior-jorge-fernandez-diaz-por-la-operacion-kitchen/",
+          "title": "La Audiencia Nacional condena a 12 años y tres meses de cárcel al exministro del Interior Jorge Fernández Díaz por la ‘Operación Kitchen’",
+          "source": "Infobae",
+          "date": "2026-12-15"
+        }
+      ],
+      "researched_on": "2026-12-16",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Jorge%20Fern%C3%A1ndez%20D%C3%ADaz&hl=es"
+      }
+    },
+    {
+      "rank": 2,
       "title": "Pasqual Maragall",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pasqual Maragall</span></span>",
       "description": "político español",
       "extract": "Pasqual Maragall i Mira fue un jurista, economista y político español. Fue presidente de la Generalidad de Cataluña entre 2003 y 2006. Ejerció como alcalde de Barcelona durante 15 años, entre 1982 y 1997. Bajo su alcaldía se llevó a cabo la mayor transformación urbanística de la historia de Barcelona con motivo de los Juegos Olímpicos de Barcelona de 1992.",
-      "views": 76540,
+      "views": 25907,
       "url": "https://es.wikipedia.org/wiki/Pasqual_Maragall",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Pasqual_Maragall_-_Fotografia_oficial.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -50,233 +95,12 @@
       }
     },
     {
-      "rank": 2,
-      "title": "Joel Huiqui",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joel Huiqui</span></span>",
-      "description": "entrenador de fútbol mexicano",
-      "extract": "Joel Adrián Huiqui Andrade es un exfutbolista y entrenador mexicano. Jugaba de defensa y actualmente dirige al C. F. Cruz Azul de la Primera División de México. Fue jugador internacional absoluto con la selección mexicana desde 2005 hasta 2019.",
-      "views": 58829,
-      "url": "https://es.wikipedia.org/wiki/Joel_Huiqui",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Joel_Huiqui_%28cropped%29.jpg/330px-Joel_Huiqui_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 413
-      },
-      "researched_on": "2026-12-12",
-      "summary": "Joel Huiqui atrae lectores porque dirige a Cruz Azul, que llegó a su segunda final consecutiva de la Liga MX y puede conseguir el bicampeonato. El entrenador ya había ganado el Clausura 2026 con el club tras ser nombrado interino en abril. Las noticias recientes destacan su trayectoria como exjugador de las fuerzas básicas que ahora pelea por un segundo título seguido.",
-      "news": [
-        {
-          "url": "https://www.infobae.com/mexico/2026/12/09/la-historia-inedita-de-joel-huiqui-con-cruz-azul-salio-a-comprar-pan-y-ahora-busca-el-bicampeonato-con-la-maquina/",
-          "title": "La historia inédita de Joel Huiqui con Cruz Azul: salió a comprar pan y ahora busca el bicampeonato con La Máquina",
-          "source": "Infobae",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://www.telemundo.com/deportes/liga-mx/joel-huiqui-sigue-haciendo-historia-en-cruz-azul-y-apunta-al-bicampeon-rcna613154",
-          "title": "Joel Huiqui sigue haciendo historia en Cruz Azul y apunta al bicampeonato",
-          "source": "Telemundo",
-          "date": "2026-12-06"
-        },
-        {
-          "url": "https://www.record.com.mx/futbol/jugador/joel-huiqui-10160816",
-          "title": "Noticias de Joel Huiqui",
-          "source": "Récord",
-          "date": ""
-        },
-        {
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17607260/joel-huiqui-cruz-azul-dos-finales-bicampeonato-2026",
-          "title": "Joel Huiqui, dos finales de Liga MX en 35 partidos",
-          "source": "ESPN",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Joel%20Huiqui&hl=es"
-      }
-    },
-    {
       "rank": 3,
-      "title": "Andrés Gudiño",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andrés Gudiño</span></span>",
-      "description": "futbolista mexicano",
-      "extract": "Andrés Guillermo Gudiño Portillo es un futbolista mexicano que se desempeña como guardameta y su equipo actual es el Cruz Azul de la Primera División de México.",
-      "views": 40144,
-      "url": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Gudi%C3%B1o",
-      "thumbnail": null,
-      "researched_on": "2026-12-15",
-      "summary": "Andrés Gudiño, portero de Cruz Azul, despierta interés por la final del Apertura 2026 de la Liga MX contra Chivas, disputada el 13 de diciembre de 2026, en la que el club podía conseguir su undécima estrella y él su tercer título de liga. Llegaba a esa final como el arquero con más minutos sin recibir gol en la liga (136), y varios medios publicaron perfiles sobre su trayectoria desde Yucatán. Como la consulta corresponde al día siguiente del partido, el aumento de lectura probablemente se relaciona con su desenlace, aunque las fuentes consultadas no confirman el resultado.",
-      "news": [
-        {
-          "url": "https://www.yucatan.com.mx/deportes/2026/12/09/andres-gudino-yucateco-haria-historia-cruz-azul-final-chivas-liga-mx.html",
-          "title": "Andrés Gudiño, el yucateco que haría historia con el Cruz Azul en la final de la Liga MX",
-          "source": "Diario de Yucatán",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://heraldodemexico.com.mx/deportes/2026/12/10/andres-gudino-y-el-record-que-persigue-en-cruz-azul-podria-ser-tricampeon-de-liga-mx-2930762.html",
-          "title": "Andrés Gudiño y el récord que persigue en Cruz Azul: podría ser tricampeón de Liga MX",
-          "source": "El Heraldo de México",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://www.mediotiempo.com/futbol/liga-mx/andres-gudino-tricampeon-liga-cruz-azul-46-anos",
-          "title": "Andrés Gudiño es tricampeón de Liga con Cruz Azul; el 1ro en 46 años",
-          "source": "Mediotiempo",
-          "date": "2026-12-14"
-        },
-        {
-          "url": "https://www.record.com.mx/historia/una-muralla-la-impresionante-actuacion-de-andres-gudino-que-acerca-a-cruz-azul-al-titulo-2026121403500129170",
-          "title": "¡Una muralla! La impresionante actuación de Andrés Gudiño que acerca a Cruz Azul al título",
-          "source": "Récord",
-          "date": "2026-12-14"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Andr%C3%A9s%20Gudi%C3%B1o&hl=es"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "Club de Fútbol Cruz Azul",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club de Fútbol Cruz Azul</span></span>",
-      "description": "club de fútbol de Ciudad de México, México",
-      "extract": "El Club de Futbol Cruz Azul S. A. de C. V., mejor conocido como Cruz Azul, es un club de fútbol profesional mexicano con sede en la Ciudad de México, que disputa la Primera División de México, máxima competición futbolística en dicho país. Junto con América, Guadalajara y Universidad Nacional, es uno de los llamados «cuatro grandes del fútbol mexicano».",
-      "views": 28235,
-      "url": "https://es.wikipedia.org/wiki/Club_de_F%C3%BAtbol_Cruz_Azul",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Club_de_F%C3%BAtbol_Cruz_Azul_logo.svg/langes-330px-Club_de_F%C3%BAtbol_Cruz_Azul_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 330
-      },
-      "researched_on": "2026-12-15",
-      "summary": "Cruz Azul se consagró bicampeón de la Liga MX al vencer a Chivas en la tanda de penales de la final del Apertura 2026, lo que explica el aumento de visitas a su artículo en Wikipedia en español. Tras la final, miles de aficionados celebraron el título en el Ángel de la Independencia de la Ciudad de México. El club también se convirtió en el primer invitado al Campeón de Campeones 2026-27, y el interés se suma al título del Clausura 2026 obtenido en mayo frente a Pumas.",
-      "news": [
-        {
-          "url": "https://excelsior.com.mx/deportes/cruz-azul-festeja-bicampeonato-con-gente-angel-independencia",
-          "title": "Cruz Azul festeja el bicampeonato con su gente en el Ángel de la Independencia",
-          "source": "Excélsior",
-          "date": "2026-12-14"
-        },
-        {
-          "url": "https://www.jornada.com.mx/noticia/2026/12/13/deportes/cruz-azul-se-consagra-bicampeon-de-la-liga-mx-tras-vencer-54-en-penales-a-las-chivas",
-          "title": "Cruz Azul repite la gloria",
-          "source": "La Jornada",
-          "date": "2026-12-13"
-        },
-        {
-          "url": "https://www.elfinanciero.com.mx/deportes/2026/12/13/chivas-vs-cruz-azul-en-vivo-quien-es-campeon-del-apertura-2026-en-la-liga-mx/",
-          "title": "¡Pita 'La Máquina'! Cruz Azul es BICAMPEÓN de Liga MX tras vencer a Chivas en penaltis",
-          "source": "El Financiero",
-          "date": "2026-12-13"
-        },
-        {
-          "url": "https://cnnespanol.cnn.com/2026/05/24/deportes/live-news/resultado-pumas-cruz-azul-final-clausura-orix",
-          "title": "Cruz Azul campeón del Clausura 2026 de la Liga MX tras vencer 2-1 a Pumas: resumen del 24 de mayo de 2026",
-          "source": "CNN en Español",
-          "date": "2026-05-24"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Club%20de%20F%C3%BAtbol%20Cruz%20Azul&hl=es"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "Lee Majors",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lee Majors</span></span>",
-      "description": "actor y cantante estadounidense",
-      "extract": "Harvey Lee Yeary, conocido como Lee Majors, fue un actor estadounidense famoso por su papel como Steve Austin en la serie The Six Million Dollar Man, conocida en Hispanoamérica como El hombre nuclear, y también por la interpretación de Colt Seavers en la serie de televisión de acción The Fall Guy de 1981 a 1986. Estuvo casado con la actriz Farrah Fawcett, una de las protagonistas de Los Ángeles de Charlie.",
-      "views": 26938,
-      "url": "https://es.wikipedia.org/wiki/Lee_Majors",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Lee_Majors_1973.JPG/330px-Lee_Majors_1973.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 409
-      },
-      "researched_on": "2026-12-14",
-      "summary": "Lee Majors, actor estadounidense conocido por El hombre nuclear y The Fall Guy, murió el 12 de diciembre de 2026 a los 87 años, lo que explica el fuerte aumento de visitas a su artículo. La noticia fue confirmada por su familia y reportada por medios de varios países. La causa de la muerte no se había especificado en los primeros reportes.",
-      "news": [
-        {
-          "url": "https://noticiasdegipuzkoa.eus/vivir/television/2026/12/14/fallece-lee-majors-protagonista-hombre-millones-11854747.html",
-          "title": "Fallece Lee Majors, protagonista de 'El hombre de los seis millones de dólares', a los 87 años",
-          "source": "Noticias de Gipuzkoa",
-          "date": "2026-12-14"
-        },
-        {
-          "url": "https://oem.com.mx/elsoldemexico/gossip/muere-a-los-87-anos-lee-majors-estrella-de-el-hombre-nuclear-33578704",
-          "title": "Muere a los 87 años Lee Majors, estrella de \"El hombre nuclear\"",
-          "source": "El Sol de México",
-          "date": "2026-12-13"
-        },
-        {
-          "url": "https://es-us.noticias.yahoo.com/lee-majors-fallece-87-a%C3%B1os-130907246.html",
-          "title": "Lee Majors fallece a los 87 años",
-          "source": "Yahoo Noticias",
-          "date": ""
-        },
-        {
-          "url": "https://rpp.pe/famosos/celebridades/muere-lee-majors-a-los-87-anos-icono-televisivo-en-el-hombre-nuclear-noticia-1722576",
-          "title": "Murió a los 87 años Lee Majors, icono televisivo en 'El hombre nuclear'",
-          "source": "RPP",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Lee%20Majors&hl=es"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Primera División de México",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Primera División de México</span></span>",
-      "description": "máxima categoría de la liga mexicana de fútbol masculino",
-      "extract": "La Primera División de México también conocida simplemente como Liga MX o por motivos de patrocinio Liga BBVA MX, es la máxima categoría masculina del sistema de ligas de México y la principal competición de clubes del país. Desde el año 2012 cuenta con una organización autónoma respecto a la Federación Mexicana de Fútbol. Se juegan dos torneos cortos por ciclo anual futbolístico denominados Apertura y Clausura, antes llamados Invierno y Verano respectivamente. El campeonato se define por medio de una fase final posterior a cada fase regular, conocida como liguilla.",
-      "views": 25918,
-      "url": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Liga_MX_logo.svg/langes-330px-Liga_MX_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 260
-      },
-      "researched_on": "2026-12-15",
-      "summary": "El interés se debe a que la Liga MX acaba de decidir el campeonato del Apertura 2026 en una final entre Cruz Azul y Chivas, que Cruz Azul ganó en tanda de penales tras empatar 3-3 en el global. La serie se jugó en diciembre: el partido de ida, el 10 de diciembre, terminó 2-1 a favor de Cruz Azul en el Estadio Banorte, y la vuelta se disputó el domingo 13 en el Estadio Akron. Con este título, Cruz Azul se convirtió en bicampeón de la liga, ya que también había ganado el Clausura 2026, lo que mantuvo a la competición en el centro de la atención de los aficionados.",
-      "news": [
-        {
-          "url": "https://www.infobae.com/mexico/deportes/2026/12/14/como-va-la-final-chivas-vs-cruz-azul-del-apertura-2026-de-la-liga-mx/",
-          "title": "Quién ganó la final Chivas vs Cruz Azul del Apertura 2026 de la Liga MX",
-          "source": "Infobae",
-          "date": "2026-12-14"
-        },
-        {
-          "url": "https://www.milenio.com/futbol/liga-mx/chivas-vs-cruz-azul-en-vivo-final-vuelta-apertura-2026-liga-mx",
-          "title": "Chivas vs Cruz Azul: Quién ganó la FINAL de la Liga MX 2026",
-          "source": "Grupo Milenio",
-          "date": "2026-12-13"
-        },
-        {
-          "url": "https://www.tudn.com/futbol/liga-mx/cruz-azul-vs-chivas-en-vivo-ida-de-final-apertura-2026-de-liga-mx-minuto-a-minuto-del-partido",
-          "title": "Cruz Azul vs. Chivas EN VIVO Ida de Final Apertura 2026 de Liga MX: minuto a minuto del partido",
-          "source": "TUDN",
-          "date": ""
-        },
-        {
-          "url": "https://www.telemundo.com/deportes/liga-mx/cruz-azul-remonta-ante-chivas-y-toma-ventaja-en-la-final-del-apertura-rcna614016",
-          "title": "Cruz Azul remonta ante Chivas y toma ventaja en la final del Apertura 2026 de la Liga MX",
-          "source": "Telemundo",
-          "date": "2026-12-10"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Primera%20Divisi%C3%B3n%20de%20M%C3%A9xico&hl=es"
-      }
-    },
-    {
-      "rank": 7,
       "title": "Asesinato de JonBenét Ramsey",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asesinato de JonBenét Ramsey</span></span>",
       "description": "caso de homicidio en Boulder, Colorado, Estados Unidos",
       "extract": "El asesinato de JonBenét Ramsey fue un caso de homicidio de una modelo y reina de belleza infantil estadounidense de seis años de edad llamada JonBenét Ramsey, que ocurrió dentro de su casa familiar en Boulder, Colorado el 26 de diciembre de 1996. En la casa se encontró una larga nota de rescate escrita a mano. Su padre, John, encontró el cuerpo de la niña en el sótano de su casa unas siete horas después de haber sido denunciada como persona desaparecida. Había sufrido una fractura de cráneo por un golpe en la cabeza y había sido estrangulada; se encontró un garrote atado alrededor de su cuello. El informe de la autopsia declaró que la causa oficial de la muerte de JonBenét fue \"asfixia por estrangulación asociada con trauma craneoencefálico\". Su muerte fue catalogada como homicidio. El caso generó interés público. El crimen aún no se ha resuelto y sigue siendo una investigación abierta con el Departamento de Policía de Boulder. El caso ganó atención pública y de los medios de comunicación a nivel nacional, en parte porque su madre Patsy Ramsey había inscrito a JonBenét en una serie de concursos de belleza infantil, además cuando no se presentaron cargos contra ningún sospechoso.",
-      "views": 25059,
+      "views": 22262,
       "url": "https://es.wikipedia.org/wiki/Asesinato_de_JonBen%C3%A9t_Ramsey",
       "thumbnail": null,
       "researched_on": "2026-12-12",
@@ -312,12 +136,12 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 4,
       "title": "G20",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">G20</span></span>",
       "description": "foro internacional de consulta e intercambio",
       "extract": "El G20 o Grupo de los Veinte es un foro internacional de gobernantes y presidentes de bancos centrales, que tiene como meta discutir sobre políticas relacionadas con la promoción de la estabilidad financiera internacional, siendo el principal espacio de deliberación política y económica del mundo. Creado en 1999, está integrado por veinte países industrializados y emergentes de todos los continentes: Alemania, Arabia Saudita, Argentina, Australia, Brasil, Canadá, China, Corea del Sur, Estados Unidos, Francia, India, Indonesia, Italia, Japón, México, Reino Unido, Rusia, Sudáfrica, Turquía, la Unión Europea y la Unión Africana. España participa como invitado permanente en la cumbre. En conjunto, las entidades políticas representadas en el G20 reúnen el 66% de la población mundial y el 85% del producto bruto mundial.",
-      "views": 22007,
+      "views": 20508,
       "url": "https://es.wikipedia.org/wiki/G20",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/G20_2023_map.svg/langes-330px-G20_2023_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -357,12 +181,184 @@
       }
     },
     {
+      "rank": 5,
+      "title": "Joel Huiqui",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joel Huiqui</span></span>",
+      "description": "entrenador de fútbol mexicano",
+      "extract": "Joel Adrián Huiqui Andrade es un exfutbolista y entrenador mexicano. Jugaba de defensa y actualmente dirige al C. F. Cruz Azul de la Primera División de México.",
+      "views": 18644,
+      "url": "https://es.wikipedia.org/wiki/Joel_Huiqui",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Joel_Huiqui_%28cropped%29.jpg/330px-Joel_Huiqui_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 413
+      },
+      "researched_on": "2026-12-12",
+      "summary": "Joel Huiqui atrae lectores porque dirige a Cruz Azul, que llegó a su segunda final consecutiva de la Liga MX y puede conseguir el bicampeonato. El entrenador ya había ganado el Clausura 2026 con el club tras ser nombrado interino en abril. Las noticias recientes destacan su trayectoria como exjugador de las fuerzas básicas que ahora pelea por un segundo título seguido.",
+      "news": [
+        {
+          "url": "https://www.infobae.com/mexico/2026/12/09/la-historia-inedita-de-joel-huiqui-con-cruz-azul-salio-a-comprar-pan-y-ahora-busca-el-bicampeonato-con-la-maquina/",
+          "title": "La historia inédita de Joel Huiqui con Cruz Azul: salió a comprar pan y ahora busca el bicampeonato con La Máquina",
+          "source": "Infobae",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.telemundo.com/deportes/liga-mx/joel-huiqui-sigue-haciendo-historia-en-cruz-azul-y-apunta-al-bicampeon-rcna613154",
+          "title": "Joel Huiqui sigue haciendo historia en Cruz Azul y apunta al bicampeonato",
+          "source": "Telemundo",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.record.com.mx/futbol/jugador/joel-huiqui-10160816",
+          "title": "Noticias de Joel Huiqui",
+          "source": "Récord",
+          "date": ""
+        },
+        {
+          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17607260/joel-huiqui-cruz-azul-dos-finales-bicampeonato-2026",
+          "title": "Joel Huiqui, dos finales de Liga MX en 35 partidos",
+          "source": "ESPN",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Joel%20Huiqui&hl=es"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Avengers: Doomsday",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Doomsday</span></span>",
+      "description": "próxima película estadounidense de 2026",
+      "extract": "Avengers: Doomsday es una película de superhéroes estadounidense de 2026 basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, está destinada a ser la quinta película de la hexalogía de Avengers, después de Avengers: Endgame (2019), y la película número 39 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo y escrita por Michael Waldron, Stephen McFeely, Chris McKenna y Erik Sommers, la película cuenta con un reparto coral liderado por Robert Downey Jr. como Doctor Doom. En la película, los Vengadores, los wakandianos, los Nuevos Vengadores, los Cuatro Fantásticos y los X-Men convergen desde diferentes universos para enfrentarse a Doom en medio del colapso del multiverso.",
+      "views": 16217,
+      "url": "https://es.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Avengers_Doomsday_logo.png/330px-Avengers_Doomsday_logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 131
+      },
+      "summary": "El interés parece deberse al estreno de Avengers: Doomsday en cines, previsto para el 18 de diciembre de 2026, apenas tres días después de la fecha de consulta. Algunos medios latinoamericanos citan el 17 de diciembre, pero Marvel y Disney indican el 18 en Estados Unidos. La promoción reciente, con un nuevo tráiler y la venta de entradas ya abierta, suma atención al título. Las coberturas destacan el reparto coral encabezado por Robert Downey Jr. como Doctor Doom y la reunión de personajes de distintos universos.",
+      "news": [
+        {
+          "url": "https://www.eluniversal.com.co/farandula/2026/12/15/vengadores-doomsday-fecha-de-estreno-reparto-y-detalles-de-la-pelicula-de-marvel/",
+          "title": "‘Vengadores: Doomsday’: fecha de estreno, reparto y detalles de la película de Marvel",
+          "source": "El Universal",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://www.infobae.com/entretenimiento/2026/11/26/tres-franquicias-un-solo-universo-todo-lo-que-se-sabe-sobre-el-estreno-de-avengers-doomsday/",
+          "title": "Tres franquicias, un solo universo: todo lo que se sabe sobre el estreno de “Avengers: Doomsday”",
+          "source": "Infobae",
+          "date": "2026-11-26"
+        },
+        {
+          "url": "https://www.sensacine.com.mx/noticias/noticia-1000235509/",
+          "title": "De los Vengadores a los X-Men: todo lo que sabemos de 'Avengers: Doomsday'",
+          "source": "SensaCine México",
+          "date": ""
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/articles/cu-ndo-se-estrena-avengers-200221387.html",
+          "title": "¿Cuándo se estrena Avengers: Doomsday? Esto es lo que sabemos",
+          "source": "Yahoo Entretenimiento",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-16",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Avengers%3A%20Doomsday&hl=es"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Club Esportiu Europa",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Esportiu Europa</span></span>",
+      "description": "club de fútbol masculino de Barcelona, España",
+      "extract": "El Club Esportiu Europa es un club de fútbol español de la ciudad de Barcelona. Vinculado al barrio de Gracia, fue fundado en 1907 y desde la temporada 2025-26 participa en la Primera Federación. Se trata de uno de los históricos del fútbol catalán y que cuenta con una importante masa social. Es conocido principalmente por su primer equipo de fútbol masculino, aunque en los últimos años el primer equipo femenino ha vivido diversos ascensos que lo han llevado a la Primera Federación Femenina.",
+      "views": 14237,
+      "url": "https://es.wikipedia.org/wiki/Club_Esportiu_Europa",
+      "thumbnail": null,
+      "summary": "El CE Europa, equipo de Primera Federación, ganó 1-0 al Málaga el 15 de diciembre de 2026 en los dieciseisavos de final de la Copa del Rey y se clasificó para octavos, lo que probablemente explica el aumento de visitas a su artículo ese día. El tanto llegó en el minuto 81 y el partido se disputó en el Nou Sardenya de Barcelona. El interés también se alimenta de la eliminatoria previa, en la que el club dejó fuera al Rayo Vallecano tras un empate 4-4 y una tanda de penaltis en el mismo estadio.",
+      "news": [
+        {
+          "url": "https://www.diariodesantiago.es/deportes/1-0-el-europa-tambien-puede-con-el-malaga-y-se-gana-otra-noche-de-copa/",
+          "title": "1-0. El Europa también puede con el Málaga y se gana otra noche de Copa",
+          "source": "Diario de Santiago",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://www.dazn.com/es-ES/news/futbol/ce-europa-vs-malaga-dieciseisavos-copa-rey-202627-cuando-se-juega-horario-canal-tv-espana/1hihqex0ftxfe13vy4yf3u73uf",
+          "title": "CE Europa vs Málaga de dieciseisavos de Copa del Rey 2026/27: cuándo se juega, horario y canal de TV en España",
+          "source": "DAZN",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/el-rayo-vallecano-de-la-ilusion-a-la-decepcion-en-la-copa-del-rey/",
+          "title": "El Rayo Vallecano, de la ilusión a la decepción en la Copa del Rey",
+          "source": "Infobae",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://tribuna.com/amp/es/news/2026-12-02-el-europa-elimina-al-rayo-vallecano-en-los-penaltis-43-tras-un-44-en-la-segunda-ronda-de/",
+          "title": "El Europa elimina al Rayo Vallecano en los penaltis (4-3) tras un 4-4 en la segunda ronda de la Copa del Rey",
+          "source": "Tribuna.com",
+          "date": "2026-12-02"
+        }
+      ],
+      "researched_on": "2026-12-16",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Club%20Esportiu%20Europa&hl=es"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Caso Kitchen",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Caso Kitchen</span></span>",
+      "description": "investigación por supuesta corrupción",
+      "extract": "El caso Kitchen u operación Kitchen es la séptima pieza separada de la operación Tándem, una investigación llevada por la Fiscalía Anticorrupción española sobre una operación del Ministerio del Interior bajo la presidencia de Mariano Rajoy llevada a cabo entre 2013 y 2015, para sustraer información sensible al extesorero del Partido Popular, Luis Bárcenas, que pudiera perjudicar a altos cargos de este partido político.",
+      "views": 11858,
+      "url": "https://es.wikipedia.org/wiki/Caso_Kitchen",
+      "thumbnail": null,
+      "summary": "El interés se debe sobre todo a que la Audiencia Nacional condenó el 15 de diciembre de 2026 al exministro del Interior Jorge Fernández Díaz y a su exsecretario de Estado de Seguridad Francisco Martínez a 12 años y tres meses de prisión por la operación Kitchen. El tribunal también condenó a otros acusados, entre ellos el excomisario Villarejo, y absolvió a cuatro más, por delitos de descubrimiento y revelación de secretos, encubrimiento y malversación. Al día siguiente, el expresidente Mariano Rajoy respondió que las responsabilidades políticas ya se habían depurado hace años, mientras el fallo puede todavía recurrirse.",
+      "news": [
+        {
+          "url": "https://www.articulo14.es/politica/consulta-la-sentencia-integra-de-la-audiencia-nacional-sobre-el-caso-kitchen-20261215.html",
+          "title": "Consulta la sentencia íntegra de la Audiencia Nacional sobre el 'caso Kitchen'",
+          "source": "Artículo 14",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://www.elliberal.cat/2026/12/15/sentencia-operacion-kitchen-condena-fernandez-diaz-villarejo/",
+          "title": "Kitchen: 12 años y tres meses de cárcel para Fernández Díaz",
+          "source": "El Liberal",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://www.elplural.com/sociedad/tribunales/exministro-fernandez-diaz-condenado-12-anos-carcel-trama-kitchen_807257102",
+          "title": "El exministro Fernández Díaz, condenado a 12 años de cárcel por la trama Kitchen",
+          "source": "El Plural",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/12/16/rajoy-dice-que-las-responsabilidades-politicas-por-la-kitchen-se-sustanciaron-hace-anos/",
+          "title": "Rajoy dice que las responsabilidades políticas por la Kitchen \"se sustanciaron hace años\"",
+          "source": "Infobae (EFE)",
+          "date": "2026-12-16"
+        }
+      ],
+      "researched_on": "2026-12-16",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Caso%20Kitchen&hl=es"
+      }
+    },
+    {
       "rank": 9,
       "title": "Javier González Ferrari",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Javier González Ferrari</span></span>",
       "description": "periodista español",
       "extract": "Eduardo Javier González Ferrari fue un periodista español.",
-      "views": 16694,
+      "views": 11384,
       "url": "https://es.wikipedia.org/wiki/Javier_Gonz%C3%A1lez_Ferrari",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Javier_Gonz%C3%A1lez_Ferrari_%282011%29.jpg/330px-Javier_Gonz%C3%A1lez_Ferrari_%282011%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -403,47 +399,43 @@
     },
     {
       "rank": 10,
-      "title": "Diana Garrigosa Laspeñas",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Diana Garrigosa Laspeñas</span></span>",
-      "description": "",
-      "extract": "Diana Garrigosa Laspeñas fue una economista y profesora de informática española, esposa del presidente de la Generalidad de Cataluña, Pasqual Maragall (2003-2006).",
-      "views": 14818,
-      "url": "https://es.wikipedia.org/wiki/Diana_Garrigosa_Laspe%C3%B1as",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Pasqual_Maragall-DIana_Garrigosa_Acte_Medalla_Enric_Tru%C3%B1%C3%B3_8692_%28cropped%29.jpg/330px-Pasqual_Maragall-DIana_Garrigosa_Acte_Medalla_Enric_Tru%C3%B1%C3%B3_8692_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 477
-      },
-      "researched_on": "2026-12-15",
-      "summary": "El interés parece deberse a la muerte de Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat, que murió a los 85 años y estuvo casado con Diana Garrigosa. Garrigosa, economista y profesora, falleció en febrero de 2020 y era presidenta de la Fundació Pasqual Maragall, creada por ambos en 2008 para investigar el alzhéimer. La combinación de ambas noticias puede explicar que los lectores busquen también su biografía.",
+      "title": "Real Zaragoza",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Real Zaragoza</span></span>",
+      "description": "club de fútbol español de la ciudad de Zaragoza, en Aragón",
+      "extract": "El Real Zaragoza, S. A. D. es un club de fútbol español de la ciudad de Zaragoza, la capital de Aragón. Fue fundado en 1932, tras el acuerdo de formar un único club que cogiera el testigo del Iberia Sport Club y el Zaragoza Club Deportivo, los dos equipos más importantes de la ciudad hasta ese momento. Nació bajo el nombre de Zaragoza Foot-ball Club y con los colores de la Federación Aragonesa de Fútbol, azul y blanco, en su indumentaria principal, como señales de identidad. El origen de dicha idea, de club único y referente en la ciudad, se remonta a 1903, con la creación del Zaragoza Foot-Ball Club, primer club de fútbol fundado en Zaragoza y Aragón.",
+      "views": 10620,
+      "url": "https://es.wikipedia.org/wiki/Real_Zaragoza",
+      "thumbnail": null,
+      "summary": "El interés se explica sobre todo por la eliminación del Real Zaragoza en los dieciseisavos de la Copa del Rey, derrotado 0-3 por el FC Barcelona el 15 de diciembre de 2026 en el Ibercaja Estadio. El encuentro atrajo a 19.708 espectadores, una cifra récord para el estadio, y los goles de Gabriel Jesús (doblete) y Karim Adeyemi decidieron el marcador. La expulsión de João Cancelo en la segunda parte también marcó el partido. Antes de la cita copera, el club ya había centrado la atención de los aficionados por su difícil temporada liguera.",
       "news": [
         {
-          "url": "https://www.eleconomista.es/informalia/famosos/noticias/14035965/12/26/muere-pasqual-maragall-a-los-85-anos-asi-fue-la-vida-del-alcalde-de-la-barcelona-olimpica-y-ex-presidente-de-la-generalitat.html",
-          "title": "Muere a los 85 años Pasqual Maragall, el alcalde de la Barcelona Olímpica, y éste es el testimonio de sus hijos",
-          "source": "El Economista",
-          "date": ""
+          "url": "https://diariodezaragoza.es/real-zaragoza-barcelona-0-3-copa-del-rey-record-ibercaja-estadio/",
+          "title": "El Real Zaragoza cae 0-3 ante el Barcelona y se despide de la Copa con récord de público",
+          "source": "Diario de Zaragoza",
+          "date": "2026-12-15"
         },
         {
-          "url": "https://www.infolibre.es/politica/muere-diana-garrigosa-presidenta-fundacio-pasqual-maragall-esposa-expresident_1_1179997.html",
-          "title": "Muere Diana Garrigosa, presidenta de la Fundació Pasqual Maragall y esposa del expresident",
-          "source": "infoLibre",
-          "date": "2020-02-10"
+          "url": "https://okdiario.com/deportes/real-zaragoza-barcelona-directo-como-va-donde-ver-vivo-resultado-ultima-hora-online-gratis-partido-copa-del-rey-21402508",
+          "title": "Resultado Real Zaragoza – Barcelona: cómo ha quedado, goles y última hora del partido de la Copa del Rey en vivo hoy",
+          "source": "OKDiario",
+          "date": "2026-12-15"
         },
         {
-          "url": "https://www.elespanol.com/espana/20261213/pasqual-maragall-expresidente-cataluna-muere-anos-barcelona-sufria-alzheimer/1003744492544_0.html",
-          "title": "Muere Pasqual Maragall a los 85 años, el alcalde de Barcelona de los JJOO y primer socialista en presidir la Generalitat",
-          "source": "El Español",
-          "date": "2026-12-13"
+          "url": "https://www.eurosport.es/futbol/copa-del-rey/2026-2027/zaragoza-barcelona_mtc22012954/live-commentary.shtml",
+          "title": "Real Zaragoza - FC Barcelona: Info en vivo, vídeo resumen, ganador y resultado - Dieciseisavos - Copa del Rey 2026/2027",
+          "source": "Eurosport",
+          "date": "2026-12-15"
         },
         {
-          "url": "https://www.infobae.com/espana/2026/12/13/muere-pasqual-maragall-a-los-85-anos-artifice-de-la-transformacion-olimpica-de-barcelona-y-expresidente-de-la-generalitat/",
-          "title": "Muere Pasqual Maragall a los 85 años, artífice de la transformación olímpica de Barcelona y expresidente de la Generalitat",
-          "source": "Infobae",
-          "date": "2026-12-13"
+          "url": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/real-zaragoza-despedira-2026-hercules-19-diciembre/20261202132733164046.html",
+          "title": "El Real Zaragoza despedirá 2026 ante el Hércules el 19 de diciembre",
+          "source": "Sport Aragón",
+          "date": "2026-12-02"
         }
       ],
+      "researched_on": "2026-12-16",
       "search_links": {
-        "news": "https://news.google.com/search?q=Diana%20Garrigosa%20Laspe%C3%B1as&hl=es"
+        "news": "https://news.google.com/search?q=Real%20Zaragoza&hl=es"
       }
     }
   ]
