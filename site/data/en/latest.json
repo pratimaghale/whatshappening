@@ -1,16 +1,16 @@
 {
   "lang": "en",
-  "date": "2026-12-16",
-  "views_date": "2026-12-15",
-  "generated_at": "2026-12-16T13:08:07-08:00",
+  "date": "2026-12-17",
+  "views_date": "2026-12-16",
+  "generated_at": "2026-12-17T04:07:49-08:00",
   "articles": [
     {
       "rank": 1,
       "title": "Avengers: Doomsday",
       "display_title": "<i>Avengers: Doomsday</i>",
       "description": "2026 Marvel Studios film",
-      "extract": "Avengers: Doomsday is a 2026 American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Doctor Doom. In the film, the Avengers, Wakandans, New Avengers, Fantastic Four, and the X-Men converge from different universes to face Doom amidst the collapse of the multiverse.",
-      "views": 595017,
+      "extract": "Avengers: Doomsday is a 2026 American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Victor von Doom / Doctor Doom. After Doom triggers the collapse of the multiverse, members of the Avengers, Fantastic Four, and X-Men from three surviving universes unite in an attempt to save their respective worlds.",
+      "views": 1499071,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -51,11 +51,56 @@
     },
     {
       "rank": 2,
+      "title": "Ah Meng",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ah Meng</span></span>",
+      "description": "Sumatran orangutan and Singapore tourism icon (1960–2008)",
+      "extract": "Ah Meng was a female Sumatran orangutan and a tourism icon of Singapore. Ah Meng was originally from Indonesia and was kept illegally in Singapore as a domestic pet before being recovered by a veterinarian in 1971. She was then eleven years old and was given a home at the Singapore Zoo.",
+      "views": 383741,
+      "url": "https://en.wikipedia.org/wiki/Ah_Meng",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/AhMeng_%28cropped%29.JPG/330px-AhMeng_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 239
+      },
+      "summary": "No specific news event from the weeks before 16 December 2026 was found, so the likeliest driver is renewed attention to Ah Meng's lineage after the Singapore Zoo announced a new orangutan birth in May 2026. The newborn, Ayaan, is Ah Meng's great-grandson and was conceived through artificial insemination and delivered by caesarean section. Seasonal visitor interest in the zoo's orangutans around the year-end holidays may also play a part.",
+      "news": [
+        {
+          "url": "https://asianews.network/baby-orangutan-ayaan-ah-mengs-great-grandson-born-after-artificial-insemination-at-singapores-mandai/",
+          "title": "Baby orangutan Ayaan, Ah Meng's great-grandson, born after artificial insemination at Singapore's Mandai",
+          "source": "Asia News Network",
+          "date": "2026-05-22"
+        },
+        {
+          "url": "https://alvinology.com/2026/05/24/singapore-zoo-welcomes-rare-sumatran-orangutan-birth-following-landmark-caesarean-procedure/",
+          "title": "Singapore Zoo Welcomes Rare Sumatran Orangutan Birth Following Landmark Caesarean Procedure",
+          "source": "Alvinology",
+          "date": "2026-05-24"
+        },
+        {
+          "url": "https://mustsharenews.com/orangutan-birth-singapore-zoo/",
+          "title": "Singapore Zoo goes behind-the-scenes of historic C-section birth of orangutan",
+          "source": "Must Share News",
+          "date": ""
+        },
+        {
+          "url": "https://deeparrival.com/news/singapore-zoo-christmas-orangutan-december-25-27-2026/",
+          "title": "When Are Singapore Zoo's Dec. 25 to 27 Orangutan Sessions?",
+          "source": "Deep Arrival",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-17",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Ah%20Meng&hl=en"
+      }
+    },
+    {
+      "rank": 3,
       "title": "Killing of JonBenét Ramsey",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Killing of JonBenét Ramsey</span></span>",
       "description": "1996 unsolved murder in Boulder, Colorado, US",
       "extract": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported missing early on December 26, and her body was found about seven hours later in the basement of the house. Her skull had an 8.5 in (220 mm) fracture on the right side of her head, and a garrote was tied around her neck. The autopsy determined that the cause of death was asphyxia by strangulation associated with craniocerebral trauma, and the case was ruled a homicide.",
-      "views": 238596,
+      "views": 210496,
       "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -95,12 +140,192 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "title": "Dune: Part Three",
+      "display_title": "<i>Dune: Part Three</i>",
+      "description": "2026 film by Denis Villeneuve",
+      "extract": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Legendary Pictures. Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary's Mary Parent and Cale Boyter. Timothée Chalamet leads an ensemble cast as Paul Atreides, the despotic Emperor of the Known Universe forced to contend with the fallout of his ascent to the throne, including threats of an insurgency and visions of widespread pandemonium. Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach de Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, and Javier Bardem also star.",
+      "views": 188172,
+      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 260,
+        "height": 385
+      },
+      "researched_on": "2026-12-16",
+      "summary": "Interest is likely driven by the release of Dune: Part Three, the final film in Denis Villeneuve's trilogy, which opens in US cinemas on December 18, 2026, just as reviews appear and box office forecasts are published. Early-screening reviews began appearing around December 15–16, and the film's Los Angeles premiere took place on December 2. Analysts expect a domestic opening of roughly $91–115 million, a franchise record that would run alongside Avengers: Doomsday's opening weekend.",
+      "news": [
+        {
+          "url": "https://abc.net.au/news/2026-12-16/dune-part-three-review-zendaya-timothee-chalamet/107500282",
+          "title": "Dune: Part Three soars visually but can't stick the landing",
+          "source": "ABC News",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
+          "title": "Doomsday & Dune 3 $612M+ WW Presales Point To $1.1B Combined Opening Weekend",
+          "source": "Deadline",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.slashfilm.com/2327399/dune-part-three-box-office-preview/",
+          "title": "Dune 3 Will Set A Box Office Record For The Franchise (But It Can't Compete With Doomsday)",
+          "source": "SlashFilm",
+          "date": ""
+        },
+        {
+          "url": "https://screenrant.com/dune-part-3-los-angeles-premiere-postponed/",
+          "title": "Dune 3 Premiere Postponed",
+          "source": "Screen Rant",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Dune%3A%20Part%20Three&hl=en"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Anna's Archive",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Anna&#039;s Archive</span></span>",
+      "description": "Shadow library search engine",
+      "extract": "Anna's Archive was a search engine for shadow libraries launched in 2022 by the pseudonymous Anna. It indexed records from Z-Library, Sci-Hub, and Library Genesis, and linked users to third-party sources. The site had faced legal action and blocking measures over alleged copyright infringement. It ceased operation on December 16, 2026.",
+      "views": 174912,
+      "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Annasarchivehome_1.15.25.png/330px-Annasarchivehome_1.15.25.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 272
+      },
+      "summary": "Anna's Archive is in the news because the shadow library announced on December 16, 2026 that it had effectively shut down after losing access to its servers, which its operators attributed to an apparent enforcement action. The farewell notice said the team was locked out of its servers and data and that this would likely be the end of the project, while volunteers and a few companies hold backups of most of the archive. The closure followed months of legal pressure, including a $322 million default judgment in a music piracy case in April and a $19.5 million judgment for publishers in May, though no authority had publicly claimed responsibility for the shutdown.",
+      "news": [
+        {
+          "url": "https://aroundprague.cz/en/news/us/anna-s-archive-shuts-down-what-we-know-after-the-server-lockout",
+          "title": "Anna's Archive Shuts Down: What We Know After the Server Lockout",
+          "source": "Around Prague",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.medianama.com/2026/12/223-annas-archive-servers-locked-out-enforcement-action/",
+          "title": "Anna's Archive shuts down following suspected enforcement action",
+          "source": "MediaNama",
+          "date": "2026-12-17"
+        },
+        {
+          "url": "https://www.digitalmusicnews.com/2026/12/16/annas-archive-enforcement-action/",
+          "title": "Anna's Archive Admins Admit Enforcement Action Against Website",
+          "source": "Digital Music News",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.heise.de/en/news/Shadow-library-Anna-s-Archive-loses-servers-and-shuts-down-11563855.html",
+          "title": "Shadow library: Anna's Archive loses servers and shuts down",
+          "source": "heise online",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-17",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Anna%27s%20Archive&hl=en"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Avengers: Secret Wars",
+      "display_title": "<i>Avengers: Secret Wars</i>",
+      "description": "Upcoming Marvel Studios film",
+      "extract": "Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be a direct sequel to Avengers: Doomsday (2026) and the 40th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Michael Waldron, Stephen McFeely, and the team of Chris McKenna and Erik Sommers, the film features an ensemble cast including Robert Downey Jr., Chris Evans, Pedro Pascal, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Simu Liu, Joseph Quinn, Letitia Wright, Benedict Cumberbatch, Hayley Atwell, Sadie Sink, Paul Bettany, Ryan Gosling, Noah Jupe, and Samuel L. Jackson.",
+      "views": 163040,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Avengers_Secret_Wars_logo.jpg/330px-Avengers_Secret_Wars_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 139
+      },
+      "summary": "Interest is most likely driven by the imminent theatrical release of Avengers: Doomsday, the film directly before Secret Wars, which opens on December 18, 2026, two days after this page's view spike. Its world premiere took place in Los Angeles on December 14, and the wider marketing push has kept the franchise in the news. Reports from December 15 also said Marvel president Kevin Feige confirmed that some Secret Wars footage was shot during Doomsday production, which renewed attention on the sequel's timeline.",
+      "news": [
+        {
+          "url": "https://wdwnt.com/2026/12/some-of-avengers-secret-wars-was-filmed-during-avengers-doomsday/",
+          "title": "Some of 'Avengers: Secret Wars' Was Filmed During 'Avengers: Doomsday'",
+          "source": "WDW News Today",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://abcnews.com/GMA/Culture/avengers-doomsday-film-what-to-know/story?id=138856236",
+          "title": "'Avengers: Doomsday' is almost here: Everything to know about the film",
+          "source": "ABC News",
+          "date": ""
+        },
+        {
+          "url": "https://www.marvel.com/doomsdaypremiere",
+          "title": "Avengers: Doomsday World Premiere",
+          "source": "Marvel.com",
+          "date": ""
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-almost-everything-know-220740536.html",
+          "title": "'Avengers: Doomsday' is almost here: Everything to know about the film",
+          "source": "Yahoo Entertainment",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-17",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Avengers%3A%20Secret%20Wars&hl=en"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Bucky Irving",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bucky Irving</span></span>",
+      "description": "American football player (born 2002)",
+      "extract": "Mar'Keise \"Bucky\" Irving is an American professional football running back for the Tampa Bay Buccaneers of the National Football League (NFL). He played college football for the Minnesota Golden Gophers and Oregon Ducks, and was selected by the Buccaneers in the fourth round of the 2024 NFL Draft.",
+      "views": 160013,
+      "url": "https://en.wikipedia.org/wiki/Bucky_Irving",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Washington_Commanders_at_Tampa_Bay_Buccaneers_%2853989153328%29_%28cropped%29.jpg/330px-Washington_Commanders_at_Tampa_Bay_Buccaneers_%2853989153328%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 509
+      },
+      "summary": "Interest is likely driven by Tampa Bay Buccaneers running back Bucky Irving's social media posts on December 15–16, 2026, which appeared to signal that he was retiring from the NFL, and by the team's decision to excuse him from practice. Irving, 24, wrote on Instagram that he was closing a chapter that meant everything to him, then deleted most of his posts and stopped following his teammates there. Coach Todd Bowles said the team is aware of his statements, remains in contact with him, and is treating the situation as fluid, with Irving also dealing with a sore ankle from Sunday's win at Baltimore. Irving ranks fourth in the NFL with 1,170 rushing yards, so his availability for Sunday's game against New Orleans remains uncertain.",
+      "news": [
+        {
+          "url": "https://abcnews.com/Sports/wireStory/tampa-bay-buccaneers-running-back-bucky-irving-social-138974990",
+          "title": "Tampa Bay Buccaneers running back Bucky Irving says he's 'closing a chapter'",
+          "source": "ABC News",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.skysports.com/nfl/news/13624434/bucky-irving-tampa-bay-buccaneers-running-back-looks-set-to-retire-closing-a-chapter-that-meant-everything-to-me",
+          "title": "Bucky Irving: Tampa Bay Buccaneers running back looks set to retire",
+          "source": "Sky Sports",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.upi.com/Sports_News/NFL/2026/12/16/Buccaneers-Bucky-Irving-closing-chapter-retirement/8251797426420",
+          "title": "Buccaneers' Bucky Irving excused from practice amid retirement rumors, injury",
+          "source": "UPI",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.nbcchicago.com/news/sports/nfl/bucky-irving-apparent-retirement-announcement-buccaneers/4030018/",
+          "title": "Buccaneers' Bucky Irving makes apparent retirement announcement",
+          "source": "NBC Chicago",
+          "date": "2026-12-16"
+        }
+      ],
+      "researched_on": "2026-12-17",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Bucky%20Irving&hl=en"
+      }
+    },
+    {
+      "rank": 8,
       "title": "Deaths in 2026",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
       "description": "",
       "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
-      "views": 144993,
+      "views": 140260,
       "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
       "thumbnail": null,
       "researched_on": "2026-12-01",
@@ -136,98 +361,12 @@
       }
     },
     {
-      "rank": 4,
-      "title": "The Lord of the Rings: The Hunt for Gollum",
-      "display_title": "<i>The Lord of the Rings: The Hunt for Gollum</i>",
-      "description": "Upcoming 2027 fantasy film by Andy Serkis",
-      "extract": "The Lord of the Rings: The Hunt for Gollum is an upcoming fantasy film directed by Andy Serkis, written by Fran Walsh, Philippa Boyens, Phoebe Gittins, and Arty Papageorgiou, and based on characters created by J. R. R. Tolkien. Expanding on producer Peter Jackson's The Lord of the Rings (2001–2003) and The Hobbit (2012–2014) film trilogies, it follows Strider's hunt for Gollum between the events of the two trilogies and during the film The Lord of the Rings: The Fellowship of the Ring (2001). Serkis stars as Gollum alongside returning cast members Ian McKellen, Lee Pace, and Elijah Wood, with Kate Winslet, Jamie Dornan, Leo Woodall and Anya Taylor-Joy joining the cast.",
-      "views": 140450,
-      "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum",
-      "thumbnail": null,
-      "researched_on": "2026-12-15",
-      "summary": "Interest is most likely tied to late-November 2026 news that filming had wrapped on the film, which was announced with a teaser. The release has been set for December 2027, after earlier plans pointed to 2026. The project is a Warner Bros. release directed by and starring Andy Serkis as Gollum, and it is set between the events of The Hobbit and The Lord of the Rings.",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/hunt-gollum-teaser-video-gives-192508488.html",
-          "title": "The Hunt for Gollum Teaser Video Gives LOTR Fans the News They've Been Waiting For",
-          "source": "Yahoo Entertainment",
-          "date": ""
-        },
-        {
-          "url": "https://variety.com/2024/film/news/lord-of-the-rings-movie-2026-release-warner-bros-1235997102/",
-          "title": "Warner Bros. to Release New 'Lord of the Rings' Movie 'The Hunt for Gollum' in 2026, Peter Jackson to Produce and Andy Serkis to Direct",
-          "source": "Variety",
-          "date": ""
-        },
-        {
-          "url": "https://www.darkhorizons.com/teaser-lord-of-the-rings-the-hunt-for-gollum/",
-          "title": "Teaser: 'Lord of the Rings: The Hunt for Gollum' - Dark Horizons",
-          "source": "Dark Horizons",
-          "date": "2026-12-14"
-        },
-        {
-          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/the-lord-of-the-rings-the-hunt-for-gollum-teaser-trailer-1235675697/",
-          "title": "The Lord of the Rings: The Hunt for Gollum Teaser Trailer",
-          "source": "Rolling Stone",
-          "date": "2026-12-14"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=The%20Lord%20of%20the%20Rings%3A%20The%20Hunt%20for%20Gollum&hl=en"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "Killing of Jacky Liang",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Killing of Jacky Liang</span></span>",
-      "description": "2026 killing in Brooklyn, New York",
-      "extract": "On November 25, 2026, Jacky Liang, a 42-year-old Chinese citizen who worked as a chef in New York City, was fatally attacked while riding the New York City Subway. Two boys, ages 12 and 17, were accused of beating Liang unconscious and stomping on his head. Liang died of his injuries on December 4, after spending nine days paralyzed and in a coma.",
-      "views": 133012,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Liang",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/6/62/Jacky_Liang_head_stomp_by_attacker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 294,
-        "height": 339
-      },
-      "summary": "Interest appears to be driven by renewed news coverage of the case: a 17-year-old accused in the fatal subway beating of Brooklyn chef Jacky Liang pleaded not guilty on December 14, 2026, after a judge ruled he will be tried as an adult. Prosecutors also released surveillance video of the lead-up to the attack, which shows Liang being taunted by teenagers on a train before he was beaten on a platform. Liang died on December 4 after nine days in a coma, and demonstrators have gathered to demand justice.",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/newyork/news/jacky-liang-nyc-subway-attack-teen-suspects-court/",
-          "title": "17-year-old accused of killing Jacky Liang in NYC subway attack pleads not guilty",
-          "source": "CBS New York",
-          "date": "2026-12-14"
-        },
-        {
-          "url": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099",
-          "title": "Judge rules 17-year-old will be tried as adult in Jacky Liang killing",
-          "source": "NBC News",
-          "date": ""
-        },
-        {
-          "url": "https://www.foxnews.com/us/newly-released-subway-video-appears-show-teens-harass-surround-jacky-liang-fatal-beating",
-          "title": "Jacky Liang subway beating video shows teens taunting chef before death",
-          "source": "Fox News",
-          "date": ""
-        },
-        {
-          "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
-          "title": "Brooklyn chef Jacky Jie Cai Liang dies after vicious subway attack, DA's office says",
-          "source": "ABC7 New York",
-          "date": ""
-        }
-      ],
-      "researched_on": "2026-12-16",
-      "search_links": {
-        "news": "https://news.google.com/search?q=Killing%20of%20Jacky%20Liang&hl=en"
-      }
-    },
-    {
-      "rank": 6,
+      "rank": 9,
       "title": "Jeff Bezos",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jeff Bezos</span></span>",
       "description": "American businessman (born 1964)",
       "extract": "Jeffrey Preston Bezos is an American businessman, and the founder, executive chairman, and former president and CEO of Amazon, the world's largest e-commerce and cloud computing company. According to the Bloomberg Billionaires Index and Forbes, he was the world's wealthiest person from 2017 to 2021, and in 2026, his net worth was approximately US$284 billion. He is commonly considered part of the global elite.",
-      "views": 124754,
+      "views": 97143,
       "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg/330px-260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -267,183 +406,42 @@
       }
     },
     {
-      "rank": 7,
-      "title": "Lee Majors",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lee Majors</span></span>",
-      "description": "American television and film actor ( born 1939 ) known as the Six Million Dollar Man",
-      "extract": "Harvey Lee Yeary, known professionally as Lee Majors, was an American actor. He portrayed the characters of Heath Barkley on the American television Western series The Big Valley (1965–1969), Colonel Steve Austin on the American television science-fiction action series The Six Million Dollar Man (1973–1978), and Colt Seavers on the American television action series The Fall Guy (1981–1986).",
-      "views": 121015,
-      "url": "https://en.wikipedia.org/wiki/Lee_Majors",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Lee_Majors_1973.JPG/330px-Lee_Majors_1973.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 409
-      },
-      "researched_on": "2026-12-14",
-      "summary": "Interest is driven by the death of Lee Majors, the actor best known for The Six Million Dollar Man and The Fall Guy, who died at 87 on Saturday, 12 December 2026, according to his wife. Tributes from former co-stars such as Lindsay Wagner, William Shatner and Bruce Campbell spread across entertainment media on the following day. Majors also appeared early in his career in The Big Valley, and his role as a bionic astronaut made him one of television's most recognised stars of the 1970s.",
-      "news": [
-        {
-          "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
-          "title": "Lee Majors, \"Six Million Dollar Man\" actor, has died",
-          "source": "NPR",
-          "date": "2026-12-13"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/",
-          "title": "Lee Majors, 'Six Million Dollar Man' Star, Dies at 87",
-          "source": "Variety",
-          "date": "2026-12-13"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554/",
-          "title": "Lee Majors Dead: 'Six Million Dollar Man,' 'Fall Guy' Star Was 87",
-          "source": "The Hollywood Reporter",
-          "date": "2026-12-13"
-        },
-        {
-          "url": "https://abcnews.com/GMA/Culture/lee-majors-star-tvs-million-dollar-man-fall/story?id=138883983",
-          "title": "Lee Majors, star of TV's 'The Six Million Dollar Man' and 'The Fall Guy,' dead at 87",
-          "source": "ABC News",
-          "date": "2026-12-13"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Lee%20Majors&hl=en"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "G20",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">G20</span></span>",
-      "description": "Forum of the world's largest economies",
-      "extract": "The Group of 20 (G20) is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU). It works to address major issues related to the global economy, such as international financial stability, climate change mitigation and sustainable development, through annual meetings of heads of state and heads of government.",
-      "views": 114516,
-      "url": "https://en.wikipedia.org/wiki/G20",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/G20_2023_map.svg/330px-G20_2023_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 168
-      },
-      "researched_on": "2026-12-15",
-      "summary": "The G20 Leaders' Summit opened on 14 December 2026 at Trump National Doral Miami, which has drawn readers to the forum's article. Leaders debated the Russia-Ukraine war, global trade and artificial intelligence, with Vladimir Putin joining only by video and Saudi Crown Prince Mohammed bin Salman skipping the meeting. Trump announced a Christmas ceasefire between Russia and Ukraine in his opening remarks, and a Trump-Xi meeting was scheduled for the final day.",
-      "news": [
-        {
-          "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
-          "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine",
-          "source": "ABC News",
-          "date": "2026-12-14"
-        },
-        {
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
-          "title": "Trump's Florida G20 summit begins Monday with some notable absences",
-          "source": "NPR",
-          "date": "2026-12-14"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
-          "title": "What to know as G20 summit kicks off at Trump's Doral, Florida, resort",
-          "source": "CBS News",
-          "date": "2026-12-13"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/g20-summit-2026-trump-s-golf-resort-gathering-won-t-have-putin-in-attendance",
-          "title": "G20 Summit 2026: Trump's Golf Resort Gathering Won't Have Putin in Attendance",
-          "source": "Bloomberg",
-          "date": "2026-12-13"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=G20&hl=en"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "King (2026 film)",
-      "display_title": "<i>King</i> (2026 film)",
-      "description": "Upcoming Indian film by Siddharth Anand",
-      "extract": "King is an upcoming Indian Hindi-language action thriller film directed by Siddharth Anand, who co-wrote the screenplay with Sujoy Ghosh and Suresh Nair. Produced by Gauri Khan and Mamta Anand under Red Chillies Entertainment and Marflix Pictures, the film stars Shah Rukh Khan, Suhana Khan, Abhishek Bachchan, Deepika Padukone, Anil Kapoor, Rani Mukerji, Jaideep Ahlawat, Jackie Shroff, Arshad Warsi, Raghav Juyal and Abhay Verma.",
-      "views": 108216,
-      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 283,
-        "height": 354
-      },
-      "researched_on": "2026-12-16",
-      "summary": "Interest is likely driven by the first trailer for King, the Shah Rukh Khan and Suhana Khan action thriller, which was released on 15 December 2026 ahead of its 24 December theatrical opening. The trailer marks Suhana Khan's first theatrical film and sets up a revenge story spanning 15 years. Coverage in the days before the trailer, including teasers and a new poster, had already built anticipation for the release.",
-      "news": [
-        {
-          "url": "https://www.indiatvnews.com/entertainment/news/king-trailer-out-now-shah-rukh-khan-unleashes-beast-mode-daughter-suhana-joins-the-action-2026-12-15-1061820",
-          "title": "King trailer out now: Shah Rukh Khan unleashes beast mode, daughter Suhana joins the action",
-          "source": "India TV News",
-          "date": "2026-12-15"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926/",
-          "title": "Shah Rukh Khan Unveils Action Packed Trailer for 'King'",
-          "source": "Variety",
-          "date": "2026-12-15"
-        },
-        {
-          "url": "https://www.deccanherald.com/entertainment/king-trailer-shah-rukh-khan-turns-ruthless-mentor-for-suhana-khans-revenge-mission-jackie-shroff-rani-mukerji-raghav-juyal-abhishek-bachchan-raghav-juyal-4254769",
-          "title": "'King' trailer: Shah Rukh Khan turns ruthless mentor for Suhana's revenge mission",
-          "source": "Deccan Herald",
-          "date": "2026-12-14"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-overseas-advance-bookings-1236962949/",
-          "title": "Shah Rukh Khan's 'King' Opens Overseas Advance Bookings",
-          "source": "Variety",
-          "date": "2026-12-01"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=King%20%282026%20film%29&hl=en"
-      }
-    },
-    {
       "rank": 10,
-      "title": "Dune: Part Three",
-      "display_title": "<i>Dune: Part Three</i>",
-      "description": "2026 film by Denis Villeneuve",
-      "extract": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Legendary Pictures. Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary's Mary Parent and Cale Boyter. Timothée Chalamet leads an ensemble cast as Paul Atreides, the despotic Emperor of the Known Universe forced to contend with the fallout of his ascent to the throne, including threats of an insurgency and visions of widespread pandemonium. Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach de Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, and Javier Bardem also star.",
-      "views": 106709,
-      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+      "title": ".xyz",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">.xyz</span></span>",
+      "description": "Internet top-level domain",
+      "extract": ".xyz is a top-level domain name introduced through ICANN's new generic top-level domain (gTLD) Program. Its name consists of the last three letters of the Latin-script alphabet. XYZ.com and CentralNic are the registries for the domain, which was created by entrepreneur Daniel Negari. It became available to the general public on June 2, 2014, thereafter becoming widely used by tech startups, creators, and Web3 projects.",
+      "views": 89637,
+      "url": "https://en.wikipedia.org/wiki/.xyz",
       "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 260,
-        "height": 385
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/.xyz_logo.svg/330px-.xyz_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 193
       },
-      "researched_on": "2026-12-16",
-      "summary": "Interest is likely driven by the release of Dune: Part Three, the final film in Denis Villeneuve's trilogy, which opens in US cinemas on December 18, 2026, just as reviews appear and box office forecasts are published. Early-screening reviews began appearing around December 15–16, and the film's Los Angeles premiere took place on December 2. Analysts expect a domestic opening of roughly $91–115 million, a franchise record that would run alongside Avengers: Doomsday's opening weekend.",
+      "summary": "No single confirmed news event explains the spike, and the coverage found does not point to a specific trigger on or just before 16 December 2026. Interest is most plausibly tied to the domain's ongoing expansion, including XYZ.com's late-2026 registry report and its new top-level domain applications. Recent company-published items highlight businesses using .xyz addresses, which may also be drawing readers.",
       "news": [
         {
-          "url": "https://abc.net.au/news/2026-12-16/dune-part-three-review-zendaya-timothee-chalamet/107500282",
-          "title": "Dune: Part Three soars visually but can't stick the landing",
-          "source": "ABC News",
-          "date": "2026-12-16"
+          "url": "https://gen.xyz/",
+          "title": "XYZ Registry Domains Report – November 2026",
+          "source": "XYZ.com (company blog)",
+          "date": "2026-12-15"
         },
         {
-          "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
-          "title": "Doomsday & Dune 3 $612M+ WW Presales Point To $1.1B Combined Opening Weekend",
-          "source": "Deadline",
-          "date": "2026-12-16"
+          "url": "https://domainnamewire.com/tag/xyz/",
+          "title": "XYZ revs up with 139 top level domain name applications",
+          "source": "Domain Name Wire",
+          "date": "2026-10-07"
         },
         {
-          "url": "https://www.slashfilm.com/2327399/dune-part-three-box-office-preview/",
-          "title": "Dune 3 Will Set A Box Office Record For The Franchise (But It Can't Compete With Doomsday)",
-          "source": "SlashFilm",
-          "date": ""
-        },
-        {
-          "url": "https://screenrant.com/dune-part-3-los-angeles-premiere-postponed/",
-          "title": "Dune 3 Premiere Postponed",
-          "source": "Screen Rant",
-          "date": ""
+          "url": "https://therealdeal.com/magazine/may-2026/distressed-domains/",
+          "title": "Tech Entrepreneur Daniel Negari's Bet on SoCal Real Estate",
+          "source": "The Real Deal",
+          "date": "2026-05-04"
         }
       ],
+      "researched_on": "2026-12-17",
       "search_links": {
-        "news": "https://news.google.com/search?q=Dune%3A%20Part%20Three&hl=en"
+        "news": "https://news.google.com/search?q=.xyz&hl=en"
       }
     }
   ]

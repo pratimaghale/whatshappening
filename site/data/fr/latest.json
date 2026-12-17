@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "date": "2026-12-16",
-  "views_date": "2026-12-15",
-  "generated_at": "2026-12-16T13:08:11-08:00",
+  "date": "2026-12-17",
+  "views_date": "2026-12-16",
+  "generated_at": "2026-12-17T04:08:50-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
       "description": "page de liste de Wikimédia",
       "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 18 avril 2027 et 2 mai 2027.",
-      "views": 55533,
+      "views": 54357,
       "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
       "thumbnail": null,
       "researched_on": "2026-11-29",
@@ -47,101 +47,11 @@
     },
     {
       "rank": 2,
-      "title": "David Lisnard",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">David Lisnard</span></span>",
-      "description": "homme politique français",
-      "extract": "David Lisnard, né le 2 février 1969 à Limoges (Haute-Vienne), est un homme politique français.",
-      "views": 42947,
-      "url": "https://fr.wikipedia.org/wiki/David_Lisnard",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/330px-David_Lisnard_en_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "researched_on": "2026-11-29",
-      "summary": "David Lisnard, maire de Cannes, est très lu parce qu'il est candidat à l'élection présidentielle de 2027 et que sa popularité a fortement progressé dans les sondages et sur les réseaux sociaux à la fin novembre 2026. Il a été réélu à la présidence de l'Association des maires de France le 25 novembre avec environ 72 % des voix, ce qui a provoqué des débats politiques. Son mouvement Nouvelle Énergie a aussi organisé le « LisnaRun », une course à pied à Paris le 29 novembre, qui a mobilisé plusieurs centaines de sympathisants.",
-      "news": [
-        {
-          "url": "https://www.cnews.fr/france/2026-11-28/lisnarun-pres-de-500-soutiens-de-david-lisnard-trottent-sur-les-quais-de-seine",
-          "title": "«LisnaRun» : près de 500 soutiens de David Lisnard ont couru ce dimanche à Paris pour soutenir le candidat",
-          "source": "CNEWS",
-          "date": "2026-11-29"
-        },
-        {
-          "url": "https://entrevue.fr/person/david-lisnard/",
-          "title": "David Lisnard largement réélu à la tête de l'AMF avec 72 % des voix",
-          "source": "Entrevue",
-          "date": "2026-11-25"
-        },
-        {
-          "url": "https://www.rts.ch/info/monde/2026/article/presidentielle-francaise-la-percee-surprise-de-david-lisnard-a-11-29429083.html",
-          "title": "Présidentielle française: la percée surprise de David Lisnard à 11%",
-          "source": "RTS",
-          "date": ""
-        },
-        {
-          "url": "https://www.lessentiel.lu/fr/story/presidentielle-francaise-david-lisnard-le-candidat-inattendu-qui-grimpe-dans-les-sondages-103674423",
-          "title": "David Lisnard grimpe à 11% dans les sondages de la présidentielle française",
-          "source": "L'essentiel",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=David%20Lisnard&hl=fr"
-      }
-    },
-    {
-      "rank": 3,
-      "title": "General Sherman (arbre)",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">General Sherman (arbre)</span></span>",
-      "description": "arbre remarquable par ses dimensions, États-Unis",
-      "extract": "Le General Sherman est un séquoia géant situé dans la Giant Forest du parc national de Sequoia, en Californie, dans le Sud-Ouest des États-Unis. Il s'agit d'un arbre à un seul tronc, considéré comme l'organisme vivant le plus imposant en raison des 1 487 m3 de son tronc. Son âge est estimé à environ 2 200 ans.",
-      "views": 39524,
-      "url": "https://fr.wikipedia.org/wiki/General_Sherman_(arbre)",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/General_Sherman_en_californie_a_s%C3%A9quoia_parc.jpg/330px-General_Sherman_en_californie_a_s%C3%A9quoia_parc.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 495
-      },
-      "researched_on": "2026-12-02",
-      "summary": "Aucun événement récent clairement identifié ne semble expliquer cet intérêt : la hausse de consultation est probablement liée à l'attrait saisonnier du parc national de Sequoia, où le tronc du séquoia est un sujet de visite hivernale. Fin novembre 2026, le parc a fermé plusieurs routes secondaires à cause de tempêtes hivernales, et des guides de voyage et articles de vulgarisation consacrés à l'arbre ont été publiés ces dernières semaines. Les publications sociales retrouvées sont anciennes et ne montrent pas de pic récent.",
-      "news": [
-        {
-          "url": "https://gsmglobalnews.com/article/d20261125-ncw25b-outsequoia.html",
-          "title": "Winter Storm Impacts Close Side Roads in Sequoia and Kings Canyon National Parks, With Chain Controls on Other Roads",
-          "source": "GSM Global News",
-          "date": "2026-11-25"
-        },
-        {
-          "url": "https://www.discoverwildlife.com/plant-facts/trees/largest-tree-world",
-          "title": "It's older than the Roman Empire, taller than the Statue of Liberty and weights the same as 7 blue whales",
-          "source": "Discover Wildlife",
-          "date": "2026-11-01"
-        },
-        {
-          "url": "https://american-parks.com/en/news/magazine/the-world-s-tallest-tree/",
-          "title": "The World's Tallest Tree: Hyperion, General Sherman, and Methuselah",
-          "source": "American Parks",
-          "date": "2026-09-27"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/1-person-dead-near-sequoia-195957034.html",
-          "title": "1 person dead near Sequoia National Park's iconic General Sherman tree",
-          "source": "Yahoo News",
-          "date": "2026-07-24"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=General%20Sherman%20%28arbre%29&hl=fr"
-      }
-    },
-    {
-      "rank": 4,
       "title": "Ginette Kolinka",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ginette Kolinka</span></span>",
       "description": "survivante du camp de concentration d'Auschwitz-Birkenau et passeuse de mémoire de la Shoah",
       "extract": "Ginette Kolinka est une survivante de la Shoah et autrice française, née Cherkasky le 4 février 1925 à Paris 4e (Seine) et morte le 9 décembre 2026 à Paris 7e. Rescapée du camp de concentration et d'extermination d'Auschwitz-Birkenau, elle devient, à partir des années 2000, passeuse de mémoire de la Shoah, consacrant son temps à témoigner dans les établissements d'enseignement secondaire en France.",
-      "views": 31805,
+      "views": 44294,
       "url": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
       "thumbnail": null,
       "researched_on": "2026-12-10",
@@ -177,57 +87,12 @@
       }
     },
     {
-      "rank": 5,
-      "title": "Sarah Knafo",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sarah Knafo</span></span>",
-      "description": "femme politique française",
-      "extract": "Sarah Knafo, née le 24 avril 1993 aux Pavillons-sous-Bois (Seine-Saint-Denis), est une femme politique française.",
-      "views": 31009,
-      "url": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1719930258552_20240702_KNAFO_Sarah_FR_021.jpg/330px-1719930258552_20240702_KNAFO_Sarah_FR_021.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 424
-      },
-      "researched_on": "2026-12-04",
-      "summary": "Sarah Knafo attire l'attention au début de décembre 2026 après l'annonce de son prix Edgar Faure 2026 du livre politique, décerné pour son essai « Le Casse du siècle ». Le livre, paru chez Fayard en septembre, nourrit une tournée de dédicaces qui se poursuit avec des étapes à Annecy, à Paris et dans les Côtes-d'Armor. L'intérêt s'inscrit aussi dans une forte couverture médiatique de l'eurodéputée Reconquête, notamment le reportage de « Complément d'enquête » diffusé en octobre et ses échanges polémiques avec des journalistes.",
-      "news": [
-        {
-          "url": "https://www.opinion-internationale.com/2026/12/03/sarah-knafo-heritiere-dedgar-faure-son-discours-lors-de-la-remise-du-prix-edgar-faure-2026-du-livre-politique_145207.html",
-          "title": "Sarah Knafo, héritière d'Edgar Faure ? Son discours lors de la remise du Prix Edgar Faure 2026 du livre politique",
-          "source": "Opinion Internationale",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://www.ouest-france.fr/politique/reconquete/annulee-fin-octobre-sous-la-pression-la-venue-de-leurodeputee-reconquete-sarah-knafo-reannoncee-en-cotes-darmor-fe5b9d48-e334-11f1-a3b1-0c6de532ce7d",
-          "title": "Annulée fin octobre sous la pression, la venue de l'eurodéputée Reconquête Sarah Knafo réannoncée en Côtes-d'Armor",
-          "source": "Ouest-France",
-          "date": ""
-        },
-        {
-          "url": "https://fr.finance.yahoo.com/actualites/entre-100-000-200-000-090657504.html",
-          "title": "« Entre 100 000 et 200 000 euros », Sarah Knafo interpelle le journaliste de Complément d'Enquête sur le coût du reportage qui lui est consacré",
-          "source": "Capital (via Yahoo Finance)",
-          "date": ""
-        },
-        {
-          "url": "https://www.jeanmarcmorandini.com/actualite-sarah-knafo.html",
-          "title": "Sarah Knafo va porter plainte contre Jean-Michel Aphatie pour injures publiques",
-          "source": "Jean-Marc Morandini",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Sarah%20Knafo&hl=fr"
-      }
-    },
-    {
-      "rank": 6,
+      "rank": 3,
       "title": "Richard Kolinka",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Richard Kolinka</span></span>",
       "description": "batteur de rock français né en 1953",
       "extract": "Richard Kolinka, né le 7 juillet 1953 à Paris, est un batteur français avec le groupe Téléphone puis avec Jean-Louis Aubert et Louis Bertignac. De 2015 à 2017, il est en tournée avec le groupe Les Insus, groupe composé des membres de Téléphone sans la bassiste Corine Marienneau.",
-      "views": 25921,
+      "views": 38383,
       "url": "https://fr.wikipedia.org/wiki/Richard_Kolinka",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Festival_des_Vieilles_Charrues_2016_-_Les_Insus_-_001_%28cropped%29.jpg/330px-Festival_des_Vieilles_Charrues_2016_-_Les_Insus_-_001_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -267,173 +132,312 @@
       }
     },
     {
-      "rank": 7,
-      "title": "Raoni Metuktire",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Raoni Metuktire</span></span>",
-      "description": "chef amérindien brésilien",
-      "extract": "Raoni Metuktire, de son vrai nom Ropni Metuktire, né vers 1932 au Brésil et mort le 14 décembre 2026, est un leader indigène brésilien et l'un des grands chefs du peuple kayapo vivant au cœur du territoire indigène de Capoto-Jarina, terre indigène homologuée protégée sur le territoire du Brésil. Il est une figure internationale de la lutte pour la préservation de la forêt amazonienne et de la culture indigène.",
-      "views": 22245,
-      "url": "https://fr.wikipedia.org/wiki/Raoni_Metuktire",
+      "rank": 4,
+      "title": "Avengers: Doomsday",
+      "display_title": "<i><span lang=\"en\">Avengers: Doomsday</span></i>",
+      "description": "film sorti en 2026",
+      "extract": "Avengers: Doomsday ou Avengers : Docteur Doom au Québec est un film américain réalisé par Anthony et Joe Russo et sorti en 2026.",
+      "views": 35598,
+      "url": "https://fr.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Cacique_Raoni_%282013%29.jpg/330px-Cacique_Raoni_%282013%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Avengers-_Doomsday_Logoart.webp/330px-Avengers-_Doomsday_Logoart.webp?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 435
+        "height": 131
       },
-      "researched_on": "2026-12-15",
-      "summary": "Le chef indigène brésilien Raoni Metuktire est mort le 14 décembre 2026 à 94 ans, ce qui explique l'afflux de lecteurs sur sa page ce jour-là. Son petit-fils Roiti Metuktire a annoncé ce décès à l'Agence France-Presse. Le président Lula a ensuite décrété trois jours de deuil officiel au Brésil, tandis que les hommages se multiplient pour cet emblème de la défense de la forêt amazonienne.",
+      "summary": "L'intérêt pour cet article s'explique par la sortie imminente du film en salles, prévue le 18 décembre 2026. La première mondiale s'est tenue à Los Angeles le 14 décembre, et un aperçu spécial est proposé sur Disney+ avant la sortie. Le film sort le même jour au Japon, où les billets pour les premières séances étaient en vente depuis le 6 décembre ; il s'agit du premier film Avengers depuis Endgame, sorti il y a sept ans, avec Robert Downey Jr. dans le rôle de Docteur Doom.",
       "news": [
         {
-          "url": "https://www.ouest-france.fr/necrologie/le-chef-raoni-metuktire-grand-defenseur-de-lamazonie-et-des-peuples-indigenes-est-mort-6e7af1ca-695d-11f1-a957-8132d97a74be",
-          "title": "Le chef Raoni Metuktire, grand défenseur de l'Amazonie et des peuples indigènes, est mort",
-          "source": "Ouest-France",
+          "url": "https://abc.com/news/9e7bd791-cf36-4092-b086-81f944c36b32/category/2743918",
+          "title": "See 'Avengers: Doomsday' in Theaters December 18. Watch the Marvel Cinematic Universe Anytime on Disney+.",
+          "source": "ABC",
           "date": "2026-12-14"
         },
         {
-          "url": "https://mesinfos.fr/le-chef-raoni-metuktire-defenseur-de-l-amazonie-est-mort-345354.html",
-          "title": "Le chef Raoni Metuktire, défenseur de l'Amazonie, est mort",
-          "source": "mesinfos",
-          "date": "2026-12-14"
+          "url": "https://metropolisjapan.com/events/avengers-doomsday-opens-in-japan-december-18/",
+          "title": "Avengers: Doomsday opens in Japan on December 18, 2026",
+          "source": "Metropolis",
+          "date": ""
         },
         {
-          "url": "https://libnanews.com/mort-du-chef-raoni-defenseur-de-lamazonie-et-des-peuples-autochtones/",
-          "title": "Mort du chef Raoni, défenseur de l'Amazonie et des peuples autochtones",
-          "source": "Libnanews",
-          "date": "2026-12-14"
+          "url": "https://www.marvel.com/movies/avengers-doomsday",
+          "title": "Avengers: Doomsday (2026)",
+          "source": "Marvel.com",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-17",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Avengers%3A%20Doomsday&hl=fr"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "David Lisnard",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">David Lisnard</span></span>",
+      "description": "homme politique français",
+      "extract": "David Lisnard, né le 2 février 1969 à Limoges (Haute-Vienne), est un homme politique français.",
+      "views": 32054,
+      "url": "https://fr.wikipedia.org/wiki/David_Lisnard",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/330px-David_Lisnard_en_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "researched_on": "2026-11-29",
+      "summary": "David Lisnard, maire de Cannes, est très lu parce qu'il est candidat à l'élection présidentielle de 2027 et que sa popularité a fortement progressé dans les sondages et sur les réseaux sociaux à la fin novembre 2026. Il a été réélu à la présidence de l'Association des maires de France le 25 novembre avec environ 72 % des voix, ce qui a provoqué des débats politiques. Son mouvement Nouvelle Énergie a aussi organisé le « LisnaRun », une course à pied à Paris le 29 novembre, qui a mobilisé plusieurs centaines de sympathisants.",
+      "news": [
+        {
+          "url": "https://www.cnews.fr/france/2026-11-28/lisnarun-pres-de-500-soutiens-de-david-lisnard-trottent-sur-les-quais-de-seine",
+          "title": "«LisnaRun» : près de 500 soutiens de David Lisnard ont couru ce dimanche à Paris pour soutenir le candidat",
+          "source": "CNEWS",
+          "date": "2026-11-29"
         },
         {
-          "url": "https://laminute.info/2026/12/14/bresil-raoni-metuktire-figure-emblematique-de-la-defense-de-lamazonie-est-mort-a-94-ans/",
-          "title": "Brésil : Raoni Metuktire, figure emblématique de la défense de l'Amazonie, est mort à 94 ans",
-          "source": "La Minute",
-          "date": "2026-12-14"
+          "url": "https://entrevue.fr/person/david-lisnard/",
+          "title": "David Lisnard largement réélu à la tête de l'AMF avec 72 % des voix",
+          "source": "Entrevue",
+          "date": "2026-11-25"
+        },
+        {
+          "url": "https://www.rts.ch/info/monde/2026/article/presidentielle-francaise-la-percee-surprise-de-david-lisnard-a-11-29429083.html",
+          "title": "Présidentielle française: la percée surprise de David Lisnard à 11%",
+          "source": "RTS",
+          "date": ""
+        },
+        {
+          "url": "https://www.lessentiel.lu/fr/story/presidentielle-francaise-david-lisnard-le-candidat-inattendu-qui-grimpe-dans-les-sondages-103674423",
+          "title": "David Lisnard grimpe à 11% dans les sondages de la présidentielle française",
+          "source": "L'essentiel",
+          "date": ""
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Raoni%20Metuktire&hl=fr"
+        "news": "https://news.google.com/search?q=David%20Lisnard&hl=fr"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "General Sherman (arbre)",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">General Sherman (arbre)</span></span>",
+      "description": "arbre remarquable par ses dimensions, États-Unis",
+      "extract": "Le General Sherman est un séquoia géant situé dans la Giant Forest du parc national de Sequoia, en Californie, dans le Sud-Ouest des États-Unis. Il s'agit d'un arbre à un seul tronc, considéré comme l'organisme vivant le plus imposant en raison des 1 487 m3 de son tronc. Son âge est estimé à environ 2 200 ans.",
+      "views": 28930,
+      "url": "https://fr.wikipedia.org/wiki/General_Sherman_(arbre)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/General_Sherman_en_californie_a_s%C3%A9quoia_parc.jpg/330px-General_Sherman_en_californie_a_s%C3%A9quoia_parc.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "researched_on": "2026-12-02",
+      "summary": "Aucun événement récent clairement identifié ne semble expliquer cet intérêt : la hausse de consultation est probablement liée à l'attrait saisonnier du parc national de Sequoia, où le tronc du séquoia est un sujet de visite hivernale. Fin novembre 2026, le parc a fermé plusieurs routes secondaires à cause de tempêtes hivernales, et des guides de voyage et articles de vulgarisation consacrés à l'arbre ont été publiés ces dernières semaines. Les publications sociales retrouvées sont anciennes et ne montrent pas de pic récent.",
+      "news": [
+        {
+          "url": "https://gsmglobalnews.com/article/d20261125-ncw25b-outsequoia.html",
+          "title": "Winter Storm Impacts Close Side Roads in Sequoia and Kings Canyon National Parks, With Chain Controls on Other Roads",
+          "source": "GSM Global News",
+          "date": "2026-11-25"
+        },
+        {
+          "url": "https://www.discoverwildlife.com/plant-facts/trees/largest-tree-world",
+          "title": "It's older than the Roman Empire, taller than the Statue of Liberty and weights the same as 7 blue whales",
+          "source": "Discover Wildlife",
+          "date": "2026-11-01"
+        },
+        {
+          "url": "https://american-parks.com/en/news/magazine/the-world-s-tallest-tree/",
+          "title": "The World's Tallest Tree: Hyperion, General Sherman, and Methuselah",
+          "source": "American Parks",
+          "date": "2026-09-27"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/1-person-dead-near-sequoia-195957034.html",
+          "title": "1 person dead near Sequoia National Park's iconic General Sherman tree",
+          "source": "Yahoo News",
+          "date": "2026-07-24"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=General%20Sherman%20%28arbre%29&hl=fr"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Mamelodi Sundowns Football Club",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mamelodi Sundowns Football Club</span></span>",
+      "description": "club sud-africain de football",
+      "extract": "Le Mamelodi Sundowns Football Club est un club de football sud-africain fondé en 1970 et basé dans la ville de Pretoria.",
+      "views": 27685,
+      "url": "https://fr.wikipedia.org/wiki/Mamelodi_Sundowns_Football_Club",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/1/1c/Mamelodi_Sundowns_%28logo%29.svg/langfr-330px-Mamelodi_Sundowns_%28logo%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 201
+      },
+      "summary": "L'article est très consulté le 16 décembre 2026 parce que le club affronte le Paris Saint-Germain en finale de la Coupe intercontinentale de la FIFA 2026, à Doha, match que le PSG remporte 2-0. Champion d'Afrique en titre après son deuxième sacre en Ligue des champions de la CAF, le club avait auparavant battu Palmeiras aux tirs au but le 12 décembre, en Coupe du défi de la FIFA, ce qui lui avait ouvert la voie de cette finale. La défaite a également suscité une réaction officielle du gouvernement sud-africain, qui a salué la prestation des Sundowns.",
+      "news": [
+        {
+          "url": "https://www.culturepsg.com/news/match/psg-mamelodi-sundowns-2-0-le-resume-et-les-buts-en-video/61927",
+          "title": "PSG/Mamelodi Sundowns (2-0), le résumé et les buts en vidéo",
+          "source": "CulturePSG",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.cafonline.com/news/mamelodi-sundowns-finish-runners-up-after-spirited-display-in-fifa-intercontinental-cup-final/",
+          "title": "Mamelodi Sundowns finish runners-up after spirited display in FIFA Intercontinental Cup final",
+          "source": "CAF Online",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://briefly.co.za/sports/football/262104-south-african-government-sends-message-mamelodi-sundowns-psg-defeat",
+          "title": "South African Government Sends Message to Mamelodi Sundowns After PSG Defeat",
+          "source": "Briefly.co.za",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.fifa.com/fr/tournaments/mens/intercontinentalcup/2026/articles/mamelodi-sundowns-psg-reve",
+          "title": "Les Mamelodi Sundowns et l'inimaginable rêve",
+          "source": "FIFA",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-17",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Mamelodi%20Sundowns%20Football%20Club&hl=fr"
       }
     },
     {
       "rank": 8,
-      "title": "JonBenét Ramsey",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">JonBenét Ramsey</span></span>",
-      "description": "mini-miss américaine assassinée à l'âge de six ans dans des circonstances non élucidées",
-      "extract": "JonBenét Patricia Ramsey née le 6 août 1990 à Atlanta, en Géorgie, et morte le 26 décembre 1996 à l'âge de 6 ans à Boulder, Colorado (États-Unis) est une célèbre minimiss américaine retrouvée morte dans sa maison familiale par un assassinat non élucidé.",
-      "views": 22243,
-      "url": "https://fr.wikipedia.org/wiki/JonBen%C3%A9t_Ramsey",
+      "title": "Coupe intercontinentale de la FIFA",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Coupe intercontinentale de la FIFA</span></span>",
+      "description": "compétition internationale de clubs de football",
+      "extract": "La Coupe intercontinentale de la FIFA est une compétition annuelle de football s'adressant aux clubs de football masculin, organisée par la Fédération internationale de football association (FIFA).",
+      "views": 27230,
+      "url": "https://fr.wikipedia.org/wiki/Coupe_intercontinentale_de_la_FIFA",
       "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/JonBen%C3%A9t_Ramsey_grave.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 329,
-        "height": 438
+        "url": "https://upload.wikimedia.org/wikipedia/fr/1/1b/2025_FIFA_Intercontinental_Cup.webp?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 279,
+        "height": 267
       },
-      "researched_on": "2026-12-15",
-      "summary": "L'intérêt pour cet article est très probablement lié à la sortie, le 10 décembre 2026, de la minisérie Netflix « The Murder of JonBenét Ramsey », diffusée à l'occasion du 30e anniversaire du meurtre de la fillette. La série, créée par Richard LaGravenese, Harrison Query et Tommy Wallach, reconstitue plusieurs scénarios possibles de la mort de l'enfant survenue à Boulder, dans le Colorado, à Noël 1996. L'affaire demeure non élucidée : la police de Boulder la traite toujours comme une enquête active et personne n'a été inculpé ni condamné.",
+      "summary": "L'article attire un grand nombre de lecteurs le 16 décembre 2026, jour où le Paris Saint-Germain a battu Mamelodi Sundowns (2-0) en finale de la Coupe intercontinentale de la FIFA et conservé son titre. Les buts de Ferran Torres (44e) et de Quentin Ndjantou (87e) ont décidé de la rencontre, disputée au stade Ahmad-bin-Ali à Al Rayyan, au Qatar. Ce succès donne au club parisien un second sacre consécutif dans cette compétition, un an après sa victoire contre Flamengo.",
       "news": [
         {
-          "url": "https://time.com/article/2026/12/10/the-murder-of-jonbenet-ramsey-netflix-true-story/",
-          "title": "The Devastating True Story Behind 'The Murder of JonBenét Ramsey'",
-          "source": "TIME",
-          "date": "2026-12-10"
+          "url": "https://www.eurosport.fr/football/coupe-intercontinentale-de-la-fifa/2026/finale-de-la-coupe-intercontinentale-de-la-fifa-le-psg-conserve-son-trophee-grace-a-sa-victoire-sur-les-mamelodi-sundowns-2-0_sto23365308/story.shtml",
+          "title": "Finale de la Coupe Intercontinentale de la FIFA : Le PSG conserve son trophée grâce à sa victoire sur les Mamelodi Sundowns (2-0)",
+          "source": "Eurosport",
+          "date": "2026-12-16"
         },
         {
-          "url": "https://keyt.com/lifestyle/entertainment/cnn-entertainment/2026/12/08/a-new-jonbenet-ramsey-series-arrives-at-a-major-milestone-why-has-the-case-endured/",
-          "title": "A new JonBenét Ramsey series arrives at a major milestone. Why has the case endured?",
-          "source": "KEYT (CNN)",
-          "date": "2026-12-08"
+          "url": "https://www.ouest-france.fr/sport/football/paris-sg/direct-psg-mamelodi-sundowns-suivez-la-finale-de-la-coupe-intercontinentale-en-live-f4cede99-cec2-403c-b13f-da1c202dee75",
+          "title": "Vainqueur du Mamelodi Sundowns avec maîtrise, le PSG remporte sa deuxième Coupe intercontinentale d'affilée",
+          "source": "Ouest-France",
+          "date": "2026-12-16"
         },
         {
-          "url": "https://www.axios.com/local/boulder/2026/12/10/boulder-netflix-jonbenet-ramsey-series-release-delay",
-          "title": "Netflix's JonBenét Ramsey series debuts after delays",
-          "source": "Axios Boulder",
-          "date": "2026-12-10"
+          "url": "https://www.footmercato.net/live/4913419416551196320-paris-saint-germain-vs-mamelodi-sundowns",
+          "title": "Résultat PSG - Sundowns (2-0) Finale de Coupe intercontinentale de la FIFA 2026 16/12",
+          "source": "Footmercato",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns",
+          "title": "PSG beat Mamelodi Sundowns to win Intercontinental Cup title",
+          "source": "ESPN",
+          "date": "2026-12-16"
         }
       ],
+      "researched_on": "2026-12-17",
       "search_links": {
-        "news": "https://news.google.com/search?q=JonBen%C3%A9t%20Ramsey&hl=fr"
+        "news": "https://news.google.com/search?q=Coupe%20intercontinentale%20de%20la%20FIFA&hl=fr"
       }
     },
     {
       "rank": 9,
-      "title": "Shana Mendes",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Shana Mendes</span></span>",
-      "description": "reine de beauté française née en 2007",
-      "extract": "Shana Mendes, née le 5 décembre 2007 à Croix (Nord), est une reine de beauté française.",
-      "views": 21022,
-      "url": "https://fr.wikipedia.org/wiki/Shana_Mendes",
-      "thumbnail": null,
-      "researched_on": "2026-12-14",
-      "summary": "Shana Mendes a été élue Miss France 2027 dans la nuit du 12 au 13 décembre 2026, ce qui explique l'afflux de lectures sur sa page le 13 décembre. Âgée de 19 ans, la Miss Nord-Pas-de-Calais succède à Hinaupoko Devèze, élue Miss France 2026, et devient la cinquième représentante de sa région à remporter le concours. Le couronnement, organisé à l'Arena Futuroscope de Poitiers et diffusé en direct sur TF1, a aussi entraîné la remontée d'un ancien message publié en 2018 qui a suscité des réactions.",
+      "title": "Sarah Knafo",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sarah Knafo</span></span>",
+      "description": "femme politique française",
+      "extract": "Sarah Knafo, née le 24 avril 1993 aux Pavillons-sous-Bois (Seine-Saint-Denis), est une femme politique française.",
+      "views": 25780,
+      "url": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1719930258552_20240702_KNAFO_Sarah_FR_021.jpg/330px-1719930258552_20240702_KNAFO_Sarah_FR_021.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 424
+      },
+      "researched_on": "2026-12-04",
+      "summary": "Sarah Knafo attire l'attention au début de décembre 2026 après l'annonce de son prix Edgar Faure 2026 du livre politique, décerné pour son essai « Le Casse du siècle ». Le livre, paru chez Fayard en septembre, nourrit une tournée de dédicaces qui se poursuit avec des étapes à Annecy, à Paris et dans les Côtes-d'Armor. L'intérêt s'inscrit aussi dans une forte couverture médiatique de l'eurodéputée Reconquête, notamment le reportage de « Complément d'enquête » diffusé en octobre et ses échanges polémiques avec des journalistes.",
       "news": [
         {
-          "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html",
-          "title": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
-          "source": "franceinfo",
-          "date": "2026-12-13"
+          "url": "https://www.opinion-internationale.com/2026/12/03/sarah-knafo-heritiere-dedgar-faure-son-discours-lors-de-la-remise-du-prix-edgar-faure-2026-du-livre-politique_145207.html",
+          "title": "Sarah Knafo, héritière d'Edgar Faure ? Son discours lors de la remise du Prix Edgar Faure 2026 du livre politique",
+          "source": "Opinion Internationale",
+          "date": "2026-12-03"
         },
         {
-          "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/la-miss-nord-pas-de-calais-shana-mendes-devient-a-19-ans-miss-france-2027-3465425.html",
-          "title": "La Miss Nord-Pas-de-Calais Shana Mendes devient, à 19 ans, Miss France 2027",
-          "source": "France 3 Régions",
+          "url": "https://www.ouest-france.fr/politique/reconquete/annulee-fin-octobre-sous-la-pression-la-venue-de-leurodeputee-reconquete-sarah-knafo-reannoncee-en-cotes-darmor-fe5b9d48-e334-11f1-a3b1-0c6de532ce7d",
+          "title": "Annulée fin octobre sous la pression, la venue de l'eurodéputée Reconquête Sarah Knafo réannoncée en Côtes-d'Armor",
+          "source": "Ouest-France",
           "date": ""
         },
         {
-          "url": "https://www.ouest-france.fr/culture/people/miss-france/miss-france-2027-qui-est-shana-mendes-la-gagnante-du-concours-qui-a-ete-diffuse-ce-samedi-soir-sur-tf1-e8f5f38e-f687-11f1-b219-3f5f3696a494",
-          "title": "Miss France 2027 : ses études, ses passions, ses engagements... Qui est Shana Mendes, la gagnante du concours ?",
-          "source": "Ouest-France",
-          "date": "2026-12-12"
+          "url": "https://fr.finance.yahoo.com/actualites/entre-100-000-200-000-090657504.html",
+          "title": "« Entre 100 000 et 200 000 euros », Sarah Knafo interpelle le journaliste de Complément d'Enquête sur le coût du reportage qui lui est consacré",
+          "source": "Capital (via Yahoo Finance)",
+          "date": ""
         },
         {
-          "url": "https://www.ici.fr/hauts-de-france/nord-59/hem/decouvrez-qui-est-shana-mendes-miss-nord-pas-de-calais-elue-miss-france-2027-6389624",
-          "title": "Découvrez qui est Shana Mendes, Miss Nord-Pas-de-Calais, élue Miss France 2027",
-          "source": "ICI",
-          "date": "2026-12-12"
+          "url": "https://www.jeanmarcmorandini.com/actualite-sarah-knafo.html",
+          "title": "Sarah Knafo va porter plainte contre Jean-Michel Aphatie pour injures publiques",
+          "source": "Jean-Marc Morandini",
+          "date": ""
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Shana%20Mendes&hl=fr"
+        "news": "https://news.google.com/search?q=Sarah%20Knafo&hl=fr"
       }
     },
     {
       "rank": 10,
-      "title": "Non ma fille, tu n'iras pas danser",
-      "display_title": "<i>Non ma fille, tu n'iras pas danser</i>",
-      "description": "film de Christophe Honoré, sorti en 2009",
-      "extract": "Non ma fille, tu n'iras pas danser est un film français réalisé par Christophe Honoré en 2009 et qui est sorti sur les écrans le 2 septembre 2009. Ce film est inspiré du roman Week-end de chasse à la mère de Geneviève Brisac qui en est également la coscénariste.",
-      "views": 16563,
-      "url": "https://fr.wikipedia.org/wiki/Non_ma_fille%2C_tu_n'iras_pas_danser",
+      "title": "Mystère à Venise",
+      "display_title": "<i>Mystère à Venise</i>",
+      "description": "film réalisé par Kenneth Branagh et sorti en 2023",
+      "extract": "Mystère à Venise est un film policier américano-britannique réalisé par Kenneth Branagh et sorti en 2023.",
+      "views": 21696,
+      "url": "https://fr.wikipedia.org/wiki/Myst%C3%A8re_%C3%A0_Venise",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Four_Breton_Women_Paul_Gauguin_1886.jpg/330px-Four_Breton_Women_Paul_Gauguin_1886.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/A_Haunting_in_Venice_logo.jpg/330px-A_Haunting_in_Venice_logo.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 259
+        "height": 223
       },
-      "researched_on": "2026-12-16",
-      "summary": "L'intérêt pour ce film de 2009 semble lié à la sortie en salles, le 9 décembre 2026, de « Mariage au goût d'orange », le nouveau long métrage de Christophe Honoré, qui ramène l'attention sur sa filmographie. Aucune actualité récente ne porte directement sur « Non ma fille, tu n'iras pas danser ». Le nouveau film, présenté à Cannes dans la section Cannes Première, a été en partie tourné à Rennes et s'inscrit dans un travail autobiographique du réalisateur, originaire de Bretagne, région où se déroule aussi le film de 2009. Les lecteurs peuvent donc revenir vers ses œuvres antérieures, dont ce titre.",
+      "summary": "Le film est diffusé en clair sur TF1 le mercredi 16 décembre 2026 à 21h10, ce qui explique très probablement l'afflux de lecteurs ce jour-là. La chaîne le présente comme un film inédit, et une rediffusion est annoncée le 23 décembre suivant. Le récit suit Hercule Poirot, qui accepte à Venise une séance de spiritisme dans un palais réputé hanté, en 1947.",
       "news": [
         {
-          "url": "https://www.rennes-infos-autrement.fr/tourne-a-rennes-le-nouveau-film-de-christophe-honore-sort-en-salle-ce-mercredi/",
-          "title": "Tourné à Rennes, le nouveau film de Christophe Honoré sort en salle ce mercredi",
-          "source": "Rennes Infos Autrement",
-          "date": "2026-12-08"
+          "url": "https://www.stars-actu.fr/2026/12/mystere-a-venise-histoire-et-interpretes-du-film-inedit-ce-soir-sur-tf1-16-decembre-2026/",
+          "title": "« Mystère à Venise » : histoire et interprètes du film inédit ce soir sur TF1 (16 décembre 2026)",
+          "source": "Stars Actu",
+          "date": "2026-12-16"
         },
         {
-          "url": "https://numero.com/culture/cinema/mariage-au-gout-dorange-critique/",
-          "title": "Faut-il voir Mariage au goût d'orange, le grand roman familial de Christophe Honoré ?",
-          "source": "Numéro",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000236360.html",
-          "title": "Mariage au goût d'orange est-il un bon film ? Que pensent les spectateurs du nouveau film de Christophe Honoré avec Adèle Exarchopoulos ?",
-          "source": "AlloCiné",
+          "url": "https://programmetv.ouest-france.fr/film/policier/mystere-a-venise-c234977709/",
+          "title": "Mystère à Venise mercredi 16 décembre 2026 sur TF1 : résumé et diffusions",
+          "source": "Ouest-France Programme TV",
           "date": ""
         },
         {
-          "url": "https://www.ouest-france.fr/bretagne/rennes-35000/le-realisateur-christophe-honore-presentera-au-cine-tnb-de-rennes-son-nouveau-film-tourne-dans-la-capitale-bretonne-3207b31e-d851-11f1-a1e1-ae8104d72c9a",
-          "title": "Le réalisateur Christophe Honoré présentera au Ciné TNB de Rennes son nouveau film tourné dans la capitale bretonne",
-          "source": "Ouest-France",
-          "date": "2026-11-04"
+          "url": "https://www.feminactu.com/2026/12/mystere-a-venise-ce-soir-sur-tf1/",
+          "title": "Mystère à Venise ce soir sur TF1 : Kenneth Branagh ramène Hercule Poirot dans un thriller hanté et inédit en clair",
+          "source": "Femin Actu",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://tf1pro.com/programmes/episode/mystere-venise-mystere-venise",
+          "title": "Mystère à Venise - TF1 : prochaine diffusion le 16/12/2026 à 21:10",
+          "source": "TF1 Pro",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-17",
       "search_links": {
-        "news": "https://news.google.com/search?q=Non%20ma%20fille%2C%20tu%20n%27iras%20pas%20danser&hl=fr"
+        "news": "https://news.google.com/search?q=Myst%C3%A8re%20%C3%A0%20Venise&hl=fr"
       }
     }
   ]
