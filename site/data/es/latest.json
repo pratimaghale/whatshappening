@@ -2,7 +2,7 @@
   "lang": "es",
   "date": "2026-12-18",
   "views_date": "2026-12-17",
-  "generated_at": "2026-12-18T04:08:24-08:00",
+  "generated_at": "2026-12-18T13:08:10-08:00",
   "articles": [
     {
       "rank": 1,
@@ -62,6 +62,7 @@
         "width": 330,
         "height": 424
       },
+      "researched_on": "2026-12-18",
       "summary": "Es probable que el interés se deba a la implicación de Jorge Buxadé en el primer frente penal de Vox, según un reportaje de eldiario.es que lo sitúa en el centro de ese asunto. Buxadé es eurodiputado de Vox desde 2019 y presidió el grupo Patriotas por Europa entre 2020 y 2024, cargos que suelen atraer lectores cuando su nombre aparece en la prensa. No se han podido confirmar los detalles del caso ni la fecha exacta del reportaje, por lo que esta explicación es provisional.",
       "news": [
         {
@@ -89,7 +90,6 @@
           "date": "2026-12-16"
         }
       ],
-      "researched_on": "2026-12-18",
       "search_links": {
         "news": "https://news.google.com/search?q=Jorge%20Buxad%C3%A9&hl=es"
       }
@@ -103,6 +103,7 @@
       "views": 28519,
       "url": "https://es.wikipedia.org/wiki/Real_%C3%81vila_Club_de_F%C3%BAtbol",
       "thumbnail": null,
+      "researched_on": "2026-12-18",
       "summary": "El Real Ávila despierta interés porque se enfrenta al Real Madrid en dieciseisavos de final de la Copa del Rey, tras eliminar al Getafe CF el 4 de diciembre de 2026. La victoria por 1-0 en el Estadio Municipal Adolfo Suárez fue la primera vez que el club llega a esta ronda en su historia. Los partidos de dieciseisavos se disputan entre el 15 y el 17 de diciembre, y el club anunció ese mismo día un patrocinio oficial vinculado a este encuentro.",
       "news": [
         {
@@ -130,7 +131,6 @@
           "date": "2026-12-17"
         }
       ],
-      "researched_on": "2026-12-18",
       "search_links": {
         "news": "https://news.google.com/search?q=Real%20%C3%81vila%20Club%20de%20F%C3%BAtbol&hl=es"
       }
@@ -316,8 +316,34 @@
         "width": 330,
         "height": 570
       },
-      "summary": null,
-      "news": [],
+      "summary": "El interés parece impulsado por el título de la Liga BetPlay II-2026 que Hugo Rodallega ganó con Independiente Santa Fe. Anotó el gol del 3-3 ante Bucaramanga en la final, y el equipo se impuso luego en la tanda de penaltis. Además, su futuro está en debate, porque su contrato con Santa Fe vence en diciembre y se ha especulado con un posible regreso al Deportes Quindío.",
+      "news": [
+        {
+          "url": "https://www.publimetro.co/deportes/2026/12/17/hugo-rodallega-confeso-en-que-otro-equipo-del-fpc-quiere-jugar-tras-coronarse-campeon-con-santa-fe-se-va/",
+          "title": "Hugo Rodallega confesó en qué otro equipo del FPC quiere jugar tras coronarse campeón con Santa Fe ¿Se va?",
+          "source": "Publimetro",
+          "date": "2026-12-17"
+        },
+        {
+          "url": "https://www.noticiasrcn.com/deportes/hugo-rodallega-hablo-de-su-regreso-al-deportes-quindio-1092873",
+          "title": "¿Hora de volver a Deportes Quindío? Esto respondió Hugo Rodallega tras salir campeón con Santa Fe",
+          "source": "Noticias RCN",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.elcolombiano.com/deportes/futbol/hugo-rodallega-campeon-santa-fe-que-viene-para-el-final-liga-betplay-familia-penalti-gol-CP44962213",
+          "title": "“Ojalá me permitan seguir jugando”: el deseo de Hugo Rodallega tras ser campeón con Santa Fe",
+          "source": "El Colombiano",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.semana.com/deportes/articulo/las-palabras-de-hugo-rodallega-tras-la-memorable-estrella-que-gano-santa-fe-en-bucaramanga/202619/",
+          "title": "Las palabras de Hugo Rodallega, tras la memorable estrella que ganó Santa Fe en Bucaramanga",
+          "source": "Semana",
+          "date": "2026-12-16"
+        }
+      ],
+      "researched_on": "2026-12-18",
       "search_links": {
         "news": "https://news.google.com/search?q=Hugo%20Rodallega&hl=es"
       }
@@ -335,6 +361,7 @@
         "width": 330,
         "height": 248
       },
+      "researched_on": "2026-12-18",
       "summary": "El artículo figura entre los más leídos porque el 17 de diciembre de 2026 se realizó en Luque (Paraguay) el sorteo de la primera fase de la Copa Sudamericana 2027. La edición reúne a 44 equipos de los diez países de la Conmebol, con los seis clubes de Argentina y Brasil entrando directamente a la fase de grupos. Según las fuentes, la primera fase se disputará a ida y vuelta entre el 3 y el 10 de marzo de 2027, y la final se jugará el 20 de noviembre de 2027 en Santa Cruz de la Sierra (Bolivia).",
       "news": [
         {
@@ -356,7 +383,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-18",
       "search_links": {
         "news": "https://news.google.com/search?q=Copa%20Sudamericana%202027&hl=es"
       }
@@ -374,6 +400,7 @@
         "width": 330,
         "height": 496
       },
+      "researched_on": "2026-12-18",
       "summary": "El exciclista Óscar Freire ha sido detenido por una presunta agresión a su exmujer y a un hombre que estaba con ella, lo que ha llevado a muchos lectores a consultar su biografía. El arresto, practicado por la Guardia Civil en Cantabria el 18 de diciembre de 2026, es el segundo en unos ocho meses. En abril ya había sido condenado por un delito leve de injurias tras una denuncia de su mujer. Freire, que tiene 50 años, es triple campeón del mundo de ciclismo en ruta (1999, 2001 y 2004), y ese historial deportivo explica el amplio seguimiento de la noticia.",
       "news": [
         {
@@ -401,7 +428,6 @@
           "date": "2026-12-17"
         }
       ],
-      "researched_on": "2026-12-18",
       "search_links": {
         "news": "https://news.google.com/search?q=%C3%93scar%20Freire&hl=es"
       }

@@ -2,7 +2,7 @@
   "lang": "en",
   "date": "2026-12-18",
   "views_date": "2026-12-17",
-  "generated_at": "2026-12-18T04:07:53-08:00",
+  "generated_at": "2026-12-18T13:07:51-08:00",
   "articles": [
     {
       "rank": 1,
@@ -287,6 +287,7 @@
         "width": 330,
         "height": 427
       },
+      "researched_on": "2026-12-18",
       "summary": "Howard Lutnick is attracting heavy readership because he testified for more than three hours before the Senate Banking Committee on December 17, 2026, over Nvidia AI chips that reportedly reached China. Lawmakers from both parties pressed him on his department's export-control enforcement and his relationship with Nvidia CEO Jensen Huang. He also said he expected a Chinese businesswoman, Alice Huang, to be indicted soon, a claim the attorney general partly distanced himself from, and one senator called for his resignation.",
       "news": [
         {
@@ -314,7 +315,6 @@
           "date": "2026-12-17"
         }
       ],
-      "researched_on": "2026-12-18",
       "search_links": {
         "news": "https://news.google.com/search?q=Howard%20Lutnick&hl=en"
       }
@@ -373,6 +373,7 @@
         "width": 330,
         "height": 150
       },
+      "researched_on": "2026-12-18",
       "summary": "Interest is likely driven by a copyright lawsuit, filed in early December 2026, that accuses Anthropic CEO Dario Amodei of approving the torrenting of books from LibGen. Music publishers Universal Music Publishing Group, Concord and ABKCO amended their complaint on December 4 to name Amodei personally, citing admissions from discovery. The allegations, which remain unproven, drew wide coverage in the same week that TIME named Amodei its 2026 Person of the Year, and they have renewed attention on LibGen's legal troubles and its role in AI training.",
       "news": [
         {
@@ -400,7 +401,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-18",
       "search_links": {
         "news": "https://news.google.com/search?q=Library%20Genesis&hl=en"
       }
@@ -414,6 +414,7 @@
       "views": 110187,
       "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later",
       "thumbnail": null,
+      "researched_on": "2026-12-18",
       "summary": "Interest appears to be driven by renewed attention to post-quantum cryptography after the US National Security Agency advised owners and vendors of national security systems in early December 2026 to accelerate their move to quantum-resistant encryption. The article's own extract also cites a November 2026 warning from the US-China Economic and Security Review Commission that Chinese hacking groups were harvesting large numbers of encrypted Western files. IBM published an explainer on the attack on 10 December 2026, and vendor blogs and a press release on quantum-safe security followed in the days around 17 December.",
       "news": [
         {
@@ -441,7 +442,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-18",
       "search_links": {
         "news": "https://news.google.com/search?q=Harvest%20now%2C%20decrypt%20later&hl=en"
       }
