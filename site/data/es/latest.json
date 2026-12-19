@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "date": "2026-12-18",
-  "views_date": "2026-12-17",
-  "generated_at": "2026-12-18T13:08:10-08:00",
+  "date": "2026-12-19",
+  "views_date": "2026-12-18",
+  "generated_at": "2026-12-19T04:08:27-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Doomsday</span></span>",
       "description": "película de 2026 dirigida por Anthony Russo y Joe Russo",
       "extract": "Avengers: Doomsday es una película de superhéroes estadounidense de 2026 basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, está destinada a ser la quinta película de la hexalogía de Avengers, después de Avengers: Endgame (2019), y la película número 39 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo y escrita por Michael Waldron, Stephen McFeely, Chris McKenna y Erik Sommers, la película cuenta con un reparto coral liderado por Robert Downey Jr. como Doctor Doom. Después de que Doom desencadena el colapso del multiverso, miembros de los Vengadores, los Cuatro Fantásticos y los X-Men de tres universos supervivientes se unen en un intento por salvar sus respectivos mundos.",
-      "views": 59615,
+      "views": 48424,
       "url": "https://es.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Avengers_Doomsday_logo.png/330px-Avengers_Doomsday_logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -51,11 +51,138 @@
     },
     {
       "rank": 2,
+      "title": "Óscar Freire",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Óscar Freire</span></span>",
+      "description": "ciclista español",
+      "extract": "Óscar Freire Gómez es un exciclista español que posee el récord de victorias en el Campeonato Mundial de Ciclismo en Ruta (3) junto con Alfredo Binda, Eddy Merckx, Rik Van Steenbergen y Peter Sagan. También poseyó el récord Ruban Jaune (2010). Actualmente es comentarista de ciclismo en la Cadena COPE con Óscar Pereiro, Samuel Sánchez y «Matxin».",
+      "views": 22671,
+      "url": "https://es.wikipedia.org/wiki/%C3%93scar_Freire",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Oscar_Freire_2012.jpg/330px-Oscar_Freire_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 496
+      },
+      "researched_on": "2026-12-18",
+      "summary": "El exciclista Óscar Freire ha sido detenido por una presunta agresión a su exmujer y a un hombre que estaba con ella, lo que ha llevado a muchos lectores a consultar su biografía. El arresto, practicado por la Guardia Civil en Cantabria el 18 de diciembre de 2026, es el segundo en unos ocho meses. En abril ya había sido condenado por un delito leve de injurias tras una denuncia de su mujer. Freire, que tiene 50 años, es triple campeón del mundo de ciclismo en ruta (1999, 2001 y 2004), y ese historial deportivo explica el amplio seguimiento de la noticia.",
+      "news": [
+        {
+          "url": "https://www.elespanol.com/deportes/futbol/20261218/caida-oscar-freire-clasicomano-ciclismo-espanol-campeon-mundial-detenciones-meses/1003744498625_0.html",
+          "title": "La caída de Óscar Freire, el clasicómano del ciclismo español: de campeón mundial a dos detenciones en ocho meses",
+          "source": "El Español",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://www.eleconomista.es/informalia/famosos/noticias/14037755/12/26/los-detalles-del-atestado-de-la-agresion-del-exciclista-oscar-freire-a-su-ex-mujer-y-el-novio-de-esta-la-guardia-civil-encontro-un-jarron-de-cristal-roto-en-el-suelo-y-gotas-de-sangre.html",
+          "title": "El atestado de la agresión del exciclista Óscar Freire a su ex mujer y el novio de esta: un jarrón de cristal roto en el suelo y gotas de sangre",
+          "source": "El Economista",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://theobjective.com/gente/2026-12-17/oscar-freire-campeon-tres-mundiales-ciclismo-momento-dificil-vida-personal/",
+          "title": "Óscar Freire, el campeón de los tres mundiales de ciclismo que está en el punto de mira tras su detención: tiene tres hijos y creció en Cantabria",
+          "source": "The Objective",
+          "date": "2026-12-17"
+        },
+        {
+          "url": "https://www.sportlife.es/noticias/detenido-oscar-freire-por-una-presunta-agresion-a-un-hombre-en-la-vivienda-de-su-expareja_337969_102.html",
+          "title": "Detenido Óscar Freire por una presunta agresión a un hombre en la vivienda de su expareja",
+          "source": "Sportlife",
+          "date": "2026-12-17"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=%C3%93scar%20Freire&hl=es"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Club Esportiu Europa",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Esportiu Europa</span></span>",
+      "description": "club de fútbol masculino de Barcelona, España",
+      "extract": "El Club Esportiu Europa es un club de fútbol español de la ciudad de Barcelona. Vinculado al barrio de Gracia, fue fundado en 1907 y desde la temporada 2025-26 participa en la Primera Federación. Se trata de uno de los históricos del fútbol catalán y que cuenta con una importante masa social. Es conocido principalmente por su primer equipo de fútbol masculino, aunque en los últimos años el primer equipo femenino ha vivido diversos ascensos que lo han llevado a la Primera Federación Femenina.",
+      "views": 17379,
+      "url": "https://es.wikipedia.org/wiki/Club_Esportiu_Europa",
+      "thumbnail": null,
+      "researched_on": "2026-12-16",
+      "summary": "El CE Europa, equipo de Primera Federación, ganó 1-0 al Málaga el 15 de diciembre de 2026 en los dieciseisavos de final de la Copa del Rey y se clasificó para octavos, lo que probablemente explica el aumento de visitas a su artículo ese día. El tanto llegó en el minuto 81 y el partido se disputó en el Nou Sardenya de Barcelona. El interés también se alimenta de la eliminatoria previa, en la que el club dejó fuera al Rayo Vallecano tras un empate 4-4 y una tanda de penaltis en el mismo estadio.",
+      "news": [
+        {
+          "url": "https://www.diariodesantiago.es/deportes/1-0-el-europa-tambien-puede-con-el-malaga-y-se-gana-otra-noche-de-copa/",
+          "title": "1-0. El Europa también puede con el Málaga y se gana otra noche de Copa",
+          "source": "Diario de Santiago",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://www.dazn.com/es-ES/news/futbol/ce-europa-vs-malaga-dieciseisavos-copa-rey-202627-cuando-se-juega-horario-canal-tv-espana/1hihqex0ftxfe13vy4yf3u73uf",
+          "title": "CE Europa vs Málaga de dieciseisavos de Copa del Rey 2026/27: cuándo se juega, horario y canal de TV en España",
+          "source": "DAZN",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/el-rayo-vallecano-de-la-ilusion-a-la-decepcion-en-la-copa-del-rey/",
+          "title": "El Rayo Vallecano, de la ilusión a la decepción en la Copa del Rey",
+          "source": "Infobae",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://tribuna.com/amp/es/news/2026-12-02-el-europa-elimina-al-rayo-vallecano-en-los-penaltis-43-tras-un-44-en-la-segunda-ronda-de/",
+          "title": "El Europa elimina al Rayo Vallecano en los penaltis (4-3) tras un 4-4 en la segunda ronda de la Copa del Rey",
+          "source": "Tribuna.com",
+          "date": "2026-12-02"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Club%20Esportiu%20Europa&hl=es"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Asesinato de JonBenét Ramsey",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asesinato de JonBenét Ramsey</span></span>",
+      "description": "caso de homicidio en Boulder, Colorado, Estados Unidos",
+      "extract": "El asesinato de JonBenét Ramsey fue un caso de homicidio de una modelo y reina de belleza infantil estadounidense de seis años de edad llamada JonBenét Ramsey, que ocurrió dentro de su casa familiar en Boulder, Colorado el 26 de diciembre de 1996. En la casa se encontró una larga nota de rescate escrita a mano. Su padre, John, encontró el cuerpo de la niña en el sótano de su casa unas siete horas después de haber sido denunciada como persona desaparecida. Había sufrido una fractura de cráneo por un golpe en la cabeza y había sido estrangulada; se encontró un garrote atado alrededor de su cuello. El informe de la autopsia declaró que la causa oficial de la muerte de JonBenét fue \"asfixia por estrangulación asociada con trauma craneoencefálico\". Su muerte fue catalogada como homicidio. El caso generó interés público. El crimen aún no se ha resuelto y sigue siendo una investigación abierta con el Departamento de Policía de Boulder. El caso ganó atención pública y de los medios de comunicación a nivel nacional, en parte porque su madre Patsy Ramsey había inscrito a JonBenét en una serie de concursos de belleza infantil, además cuando no se presentaron cargos contra ningún sospechoso.",
+      "views": 16789,
+      "url": "https://es.wikipedia.org/wiki/Asesinato_de_JonBen%C3%A9t_Ramsey",
+      "thumbnail": null,
+      "researched_on": "2026-12-12",
+      "summary": "El caso vuelve a la atención pública por el estreno en Netflix de una serie de seis capítulos sobre el asesinato, lanzada a inicios de diciembre de 2026, casi 30 años después de los hechos. La producción ha reavivado las teorías sobre el crimen, que sigue sin resolverse, y ha llevado a medios de habla hispana a revisar por qué el caso perdura. El interés también se explica por la figura de Patsy Ramsey, quien murió sin conocer una resolución definitiva.",
+      "news": [
+        {
+          "url": "https://infobae.com/espana/cultura/2026/12/11/netflix-recupera-uno-de-los-casos-mas-mediaticos-de-la-historia-de-estados-unidos-el-asesinato-de-la-nina-que-triunfaba-en-los-certamenes-de-reina-de-belleza",
+          "title": "Netflix recupera uno de los casos más mediáticos de la historia de Estados Unidos: el asesinato de la niña que triunfaba en los certámenes de reina de belleza",
+          "source": "Infobae",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.heraldousa.com/es/entretenimiento/2026/12/10/caso-de-jonbenet-ramsey-serie-revive-teorias-sobre-famoso-crimen-106730.html",
+          "title": "Caso de JonBenét Ramsey: Serie revive teorías sobre famoso crimen",
+          "source": "Herald USA",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://viapais.com.ar/streaming/jonbenetramsey-johnramsey-patsyramsey-crimen-caso_0_CRWqmgIF1f.html",
+          "title": "JonBenét Ramsey: qué pasó con sus padres a casi 30 años del crimen que conmocionó a Estados Unidos",
+          "source": "Viapaís",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://kesq.com/kunamundo/noticias-cnn/cnn-spanish/2026/12/08/una-nueva-serie-sobre-jonbenet-ramsey-llega-en-un-momento-clave-por-que-ha-perdurado-el-caso/",
+          "title": "Una nueva serie sobre JonBenét Ramsey llega en un momento clave. ¿Por qué ha perdurado el caso?",
+          "source": "CNN en Español (vía KESQ)",
+          "date": "2026-12-08"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Asesinato%20de%20JonBen%C3%A9t%20Ramsey&hl=es"
+      }
+    },
+    {
+      "rank": 5,
       "title": "Jorge Buxadé",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jorge Buxadé</span></span>",
       "description": "político español",
       "extract": "Jorge Buxadé Villalba es un abogado del Estado, profesor universitario y político español. Es diputado en el Parlamento Europeo por Vox desde 2019 y presidente del Patriotas por Europa entre 2020 y 2024.",
-      "views": 29950,
+      "views": 14406,
       "url": "https://es.wikipedia.org/wiki/Jorge_Buxad%C3%A9",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/MEP_Jorge_Buxad%C3%A9_Villalba.jpg/330px-MEP_Jorge_Buxad%C3%A9_Villalba.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -95,53 +222,188 @@
       }
     },
     {
-      "rank": 3,
-      "title": "Real Ávila Club de Fútbol",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Real Ávila Club de Fútbol</span></span>",
-      "description": "club de fútbol español",
-      "extract": "El Real Ávila Club de Fútbol, S. A. D. es un club de fútbol español con sede en la ciudad de Ávila, provincia de Ávila, comunidad autónoma de Castilla y León. Fue fundado en 1923 y actualmente milita en el Grupo V de Segunda Federación. Juega sus partidos como local en el estadio Municipal Adolfo Suárez, con capacidad para 6000 espectadores.",
-      "views": 28519,
-      "url": "https://es.wikipedia.org/wiki/Real_%C3%81vila_Club_de_F%C3%BAtbol",
-      "thumbnail": null,
-      "researched_on": "2026-12-18",
-      "summary": "El Real Ávila despierta interés porque se enfrenta al Real Madrid en dieciseisavos de final de la Copa del Rey, tras eliminar al Getafe CF el 4 de diciembre de 2026. La victoria por 1-0 en el Estadio Municipal Adolfo Suárez fue la primera vez que el club llega a esta ronda en su historia. Los partidos de dieciseisavos se disputan entre el 15 y el 17 de diciembre, y el club anunció ese mismo día un patrocinio oficial vinculado a este encuentro.",
+      "rank": 6,
+      "title": "Diego Schalper",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Diego Schalper</span></span>",
+      "description": "político chileno",
+      "extract": "Diego Ignacio Schalper Sepúlveda es un abogado, académico y político chileno, militante de Renovación Nacional (RN). Desde el 18 de diciembre de 2026 se desempeña como ministro del Trabajo y Previsión Social en el gobierno del presidente José Antonio Kast.",
+      "views": 10881,
+      "url": "https://es.wikipedia.org/wiki/Diego_Schalper",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Diego_Schalper.jpg/330px-Diego_Schalper.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "summary": "El presidente José Antonio Kast designó a Diego Schalper como ministro del Trabajo y Previsión Social el 18 de diciembre de 2026, lo que probablemente explica el aumento de visitas a su artículo. Schalper reemplaza a Tomás Rau, cuya renuncia se produjo tras diferencias con la conducción económica y presupuestaria del Gobierno. Su llegada se da en medio de una crisis laboral, y deja su cargo de jefe de bancada de Renovación Nacional en la Cámara de Diputados.",
       "news": [
         {
-          "url": "https://www.cope.es/emisoras/castilla-y-leon/avila-provincia/avila/deportes-cope-avila/noticias/real-avila-elimina-getafe-pasa-primera-vez-historia-dieciseisavos-final-copa-rey-20261204_3488137.html",
-          "title": "El Real Ávila elimina al Getafe y pasa por primera vez en su historia a dieciseisavos de final de la Copa del Rey",
-          "source": "COPE",
-          "date": "2026-12-04"
+          "url": "https://www.canal9.cl/episodios/2026/12/18/schalper-en-su-llegada-al-ministerio-del-trabajo-soy-muy-intenso-saquemos-adelante-al-pais",
+          "title": "Schalper asume en Trabajo y llama a impulsar el progreso del país: \"Soy muy intenso\"",
+          "source": "Canal 9",
+          "date": "2026-12-18"
         },
         {
-          "url": "https://www.infobae.com/espana/agencias/2026/12/17/arriaga-asociados-se-une-al-real-avila-cf-como-patrocinador-oficial-ante-su-gran-cita-con-el-real-madrid/",
-          "title": "Arriaga Asociados se une al Real Ávila CF como patrocinador oficial ante su gran cita con el Real Madrid",
-          "source": "Infobae",
-          "date": "2026-12-17"
+          "url": "https://eldesconcierto.cl/actualidad/de-diputado-ministro-del-trabajo-quien-es-diego-schalper-y-como-llego-al-gabinete-kast-n5465033",
+          "title": "De diputado a ministro del Trabajo: quién es Diego Schalper y cómo llegó al gabinete de Kast",
+          "source": "El Desconcierto",
+          "date": "2026-12-18"
         },
         {
-          "url": "https://www.infobae.com/america/agencias/2026/12/17/cronica-del-real-avila-real-madrid-1-3/",
-          "title": "Crónica del Real Ávila - Real Madrid: 1-3",
-          "source": "Infobae",
-          "date": "2026-12-17"
+          "url": "https://www.df.cl/economia-y-politica/politica/kast-reordena-su-equipo-economico-y-suma-a-schalper-y-ramirez-como",
+          "title": "Kast reordena equipo económico y suma a Schalper y Ramírez en cuarto ajuste de gabinete",
+          "source": "Diario Financiero",
+          "date": "2026-12-18"
         },
         {
-          "url": "https://www.espn.com/soccer/report/_/gameId/401938083",
-          "title": "Real Ávila 1-3 Real Madrid (Dec 17, 2026) Game Analysis",
-          "source": "ESPN",
-          "date": "2026-12-17"
+          "url": "https://www.pauta.cl/actualidad/2026/12/18/diego-schalper-asume-como-ministro-del-trabajo-tras-la-renuncia-de-tomas-rau-al-gobierno-de-kast.html",
+          "title": "Diego Schalper asume como ministro del Trabajo tras la renuncia de Tomás Rau al Gobierno de Kast",
+          "source": "Pauta",
+          "date": "2026-12-18"
         }
       ],
+      "researched_on": "2026-12-19",
       "search_links": {
-        "news": "https://news.google.com/search?q=Real%20%C3%81vila%20Club%20de%20F%C3%BAtbol&hl=es"
+        "news": "https://news.google.com/search?q=Diego%20Schalper&hl=es"
       }
     },
     {
-      "rank": 4,
+      "rank": 7,
+      "title": "XXX",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">XXX</span></span>",
+      "description": "página de desambiguación de Wikimedia",
+      "extract": "XXX puede referirse a:Treinta en números romanos;\nXXX, película de acción estadounidense de 2002;\nXXX 2: estado de emergencia, película de acción estadounidense de 2005, continuación de la previa;\nXXX: Return of Xander Cage, película estadounidense de acción y continuación de las dos anteriores;\nXXX (1987), noveno álbum del cantante español Miguel Bosé;\nXXX (1999), álbum de la banda estadounidense ZZ Top;\nXXX (2012), álbum de la banda británica Asia;\nEl síndrome triple X;\nXXXTentacion, cantante estadounidense de rap y trap;\nTerminal Tres Cruces, terminal de ómnibus y centro comercial de Montevideo (Uruguay), en el barrio homónimo;\nXXX, designando pornografía;.\nXXX, del Siglo XXX.",
+      "views": 10666,
+      "url": "https://es.wikipedia.org/wiki/XXX",
+      "thumbnail": null,
+      "researched_on": "2026-12-13",
+      "summary": "El interés parece estar impulsado sobre todo por la actualidad de la película de acción xXx: Return of Xander Cage, cuyo primer tráiler y declaraciones de Vin Diesel tuvieron cobertura a comienzos de diciembre de 2026, aunque no se confirmó un único acontecimiento desencadenante. Como es una página de desambiguación, las visitas se reparten entre varios títulos homónimos. Durante la misma semana también circuló un video del rapero XXXTentacion, publicado horas antes de su asesinato en 2018, que reavivó la atención sobre el cantante. Las fuentes localizadas son limitadas y no permiten fechar con precisión cada noticia.",
+      "news": [
+        {
+          "url": "https://www.elnuevodia.com/entretenimiento/musica/notas/el-estremecedor-video-que-publico-xxxtentacion-antes-de-ser-asesinado/",
+          "title": "El estremecedor vídeo que publicó XXXTentacion antes de ser asesinado",
+          "source": "El Nuevo Día",
+          "date": ""
+        },
+        {
+          "url": "https://screenrant.com/xander-cage-4-development-update-ruby-rose/",
+          "title": "Vin Diesel's Xander Cage 4 Gets Disappointing Update From Franchise Star",
+          "source": "Screen Rant",
+          "date": ""
+        },
+        {
+          "url": "https://time.com/4414351/vin-diesel-xxx-return-of-xander-cage-trailer/",
+          "title": "Vin Diesel Is Back in 'XXX: Return of Xander Cage' Trailer",
+          "source": "Time",
+          "date": ""
+        },
+        {
+          "url": "https://comicbook.com/comicbook/news/vin-diesels-xxx-return-of-xander-cage-trailer-released/",
+          "title": "Vin Diesel's xXx: Return Of Xander Cage Trailer Released",
+          "source": "ComicBook.com",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=XXX&hl=es"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Adela Cortina",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Adela Cortina</span></span>",
+      "description": "filósofa española",
+      "extract": "Adela Cortina Orts es una filósofa española. Es Catedrática Emérita de Ética y Filosofía Política de la Universidad de Valencia y dirige la Fundación Étnor, Ética de los Negocios y las Organizaciones. Entre otros premios y distinciones obtuvo el Premio Internacional de Ensayo Jovellanos y el Premio nacional de ensayo.",
+      "views": 10473,
+      "url": "https://es.wikipedia.org/wiki/Adela_Cortina",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/%28Adela_Cortina%29_La_alcaldesa_-_%E2%80%9CMe_siento_orgullosa_de_la_solidaridad_de_Espa%C3%B1a_con_la_acogida_a_los_migrantes_del_Aquarius%E2%80%9D.jpg/330px-%28Adela_Cortina%29_La_alcaldesa_-_%E2%80%9CMe_siento_orgullosa_de_la_solidaridad_de_Espa%C3%B1a_con_la_acogida_a_los_migrantes_del_Aquarius%E2%80%9D.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 441
+      },
+      "summary": "El interés por Adela Cortina en esta fecha se explica probablemente por su participación en el programa 'Plano General' de RTVE, anunciado para el viernes 18 de diciembre en La 2. Su actividad pública reciente también ha generado cobertura en la prensa española. En las semanas previas inauguró el curso 2026-2027 de la Universitat de València en Ontinyent con una conferencia sobre la ética de la inteligencia artificial, y varios medios han difundido sus declaraciones sobre la compasión, la empatía y el sentido de la vida.",
+      "news": [
+        {
+          "url": "https://www.etnor.org/adela-cortina-este-viernes-en-plano-general-de-rtve/",
+          "title": "Adela Cortina, este viernes en 'Plano General' de RTVE",
+          "source": "Fundación Étnor",
+          "date": "2026-12-17"
+        },
+        {
+          "url": "https://www.elperiodicodeaqui.com/valencia/la-vall-albaida-la-costera-la-canal-de-navarres/adela-cortina-alerta-reptes-intelligencia-artificial-reivindica-educacio-etica-ontinyent_100125327_102.html",
+          "title": "Adela Cortina alerta dels reptes de la intel·ligència artificial i reivindica l'educació i l'ètica a Ontinyent",
+          "source": "El Periódico de Aquí",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://okdiario.com/curiosidades/adela-cortina-filosofa-espanola-79-anos-compasion-capacidad-ponerse-lugar-del-que-sufre-pero-compromiso-ayudarle-superar-sufrimiento-20712304",
+          "title": "Adela Cortina, filósofa española de 79 años: «La compasión es la capacidad de ponerse en el lugar del que sufre, pero con el compromiso de ayudarle a superar el sufrimiento»",
+          "source": "OKDIARIO",
+          "date": ""
+        },
+        {
+          "url": "https://www.elperiodic.com/ontinyent/adela-cortina-abordara-retos-eticos-conferencia-central-universitat-tardor-ontinyent_1104914",
+          "title": "Adela Cortina abordará los retos éticos de la IA en la conferencia central de la XVI Universitat de Tardor de Ontinyent",
+          "source": "El Periódic d'Ontinyent",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-19",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Adela%20Cortina&hl=es"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Avengers: Secret Wars",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Secret Wars</span></span>",
+      "description": "próxima película estadounidense de 2027",
+      "extract": "Avengers: Secret Wars es una próxima película de superhéroes estadounidense basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios, y distribuida por Walt Disney Studios Motion Pictures, pretende ser la secuela directa de Avengers: Doomsday (2026), la sexta película de la hexalogía de Avengers y la película número 40 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo, y escrita por Michael Waldron y Stephen McFeely, la película cuenta con un reparto coral que incluye a Robert Downey Jr., Chris Evans, Pedro Pascal, Anthony Mackie, Florence Pugh Vanessa Kirby, Ebon Moss-Bachrach, Simu Liu, Joseph Quinn, Letitia Wright, Benedict Cumberbatch, Hayley Atwell, Sadie Sink, Paul Bettany, Ryan Gosling, Noah Jupe y Samuel L. Jackson.",
+      "views": 10030,
+      "url": "https://es.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Avengers_Secret_Wars_Logo.svg/langes-330px-Avengers_Secret_Wars_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 129
+      },
+      "summary": "El interés parece impulsado por el estreno de Avengers: Doomsday, la película que precede a Avengers: Secret Wars, que llegó a las salas a mediados de diciembre de 2026 con cifras de taquilla récord. La atención también responde a la confirmación de que Secret Wars se estrenará el 17 de diciembre de 2027. Según los reportes, las previas de Doomsday alcanzaron unos 75 millones de dólares, una cifra récord, y la prensa señala que Secret Wars cerrará la Saga del Multiverso.",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+          "title": "Box Office: 'Doomsday' Bound for $360M-$380M All-Time Opening Record",
+          "source": "Deadline",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-record-previews-1236978222/",
+          "title": "Avengers Doomsday Sets Box Office Record With $75 Million in Previews",
+          "source": "Variety",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://www.televicentro.com/avengers-secret-wars-fecha-de-estreno-y-detalles-final-del-multiverso-2026-12-17",
+          "title": "Avengers: Secret Wars: fecha de estreno y detalles del final del Multiverso",
+          "source": "Televicentro",
+          "date": "2026-12-17"
+        },
+        {
+          "url": "https://www.informador.mx/entretenimiento/avengers-secret-wars-fecha-de-estreno-de-la-nueva-pelicula-que-cierra-la-trilogia-del-ucm-y-salva-la-saga-20261217-0129.html",
+          "title": "\"Avengers secret wars\": fecha de estreno de la nueva película que cierra la trilogía del UCM, ¿y salva la saga?",
+          "source": "El Informador",
+          "date": "2026-12-17"
+        }
+      ],
+      "researched_on": "2026-12-19",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Avengers%3A%20Secret%20Wars&hl=es"
+      }
+    },
+    {
+      "rank": 10,
       "title": "Copa Libertadores 2027",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Libertadores 2027</span></span>",
       "description": "",
       "extract": "La Copa Libertadores 2027, denominada oficialmente Copa Conmebol Libertadores 2027, será la sexagésima octava edición del torneo de clubes más importante de América del Sur, organizado por la Conmebol. Participarán equipos de diez países sudamericanos: Argentina, Bolivia, Brasil, Chile, Colombia, Ecuador, Paraguay, Perú, Uruguay y Venezuela.",
-      "views": 23034,
+      "views": 8797,
       "url": "https://es.wikipedia.org/wiki/Copa_Libertadores_2027",
       "thumbnail": null,
       "researched_on": "2026-12-14",
@@ -174,262 +436,6 @@
       ],
       "search_links": {
         "news": "https://news.google.com/search?q=Copa%20Libertadores%202027&hl=es"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "Asesinato de JonBenét Ramsey",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asesinato de JonBenét Ramsey</span></span>",
-      "description": "caso de homicidio en Boulder, Colorado, Estados Unidos",
-      "extract": "El asesinato de JonBenét Ramsey fue un caso de homicidio de una modelo y reina de belleza infantil estadounidense de seis años de edad llamada JonBenét Ramsey, que ocurrió dentro de su casa familiar en Boulder, Colorado el 26 de diciembre de 1996. En la casa se encontró una larga nota de rescate escrita a mano. Su padre, John, encontró el cuerpo de la niña en el sótano de su casa unas siete horas después de haber sido denunciada como persona desaparecida. Había sufrido una fractura de cráneo por un golpe en la cabeza y había sido estrangulada; se encontró un garrote atado alrededor de su cuello. El informe de la autopsia declaró que la causa oficial de la muerte de JonBenét fue \"asfixia por estrangulación asociada con trauma craneoencefálico\". Su muerte fue catalogada como homicidio. El caso generó interés público. El crimen aún no se ha resuelto y sigue siendo una investigación abierta con el Departamento de Policía de Boulder. El caso ganó atención pública y de los medios de comunicación a nivel nacional, en parte porque su madre Patsy Ramsey había inscrito a JonBenét en una serie de concursos de belleza infantil, además cuando no se presentaron cargos contra ningún sospechoso.",
-      "views": 19794,
-      "url": "https://es.wikipedia.org/wiki/Asesinato_de_JonBen%C3%A9t_Ramsey",
-      "thumbnail": null,
-      "researched_on": "2026-12-12",
-      "summary": "El caso vuelve a la atención pública por el estreno en Netflix de una serie de seis capítulos sobre el asesinato, lanzada a inicios de diciembre de 2026, casi 30 años después de los hechos. La producción ha reavivado las teorías sobre el crimen, que sigue sin resolverse, y ha llevado a medios de habla hispana a revisar por qué el caso perdura. El interés también se explica por la figura de Patsy Ramsey, quien murió sin conocer una resolución definitiva.",
-      "news": [
-        {
-          "url": "https://infobae.com/espana/cultura/2026/12/11/netflix-recupera-uno-de-los-casos-mas-mediaticos-de-la-historia-de-estados-unidos-el-asesinato-de-la-nina-que-triunfaba-en-los-certamenes-de-reina-de-belleza",
-          "title": "Netflix recupera uno de los casos más mediáticos de la historia de Estados Unidos: el asesinato de la niña que triunfaba en los certámenes de reina de belleza",
-          "source": "Infobae",
-          "date": "2026-12-11"
-        },
-        {
-          "url": "https://www.heraldousa.com/es/entretenimiento/2026/12/10/caso-de-jonbenet-ramsey-serie-revive-teorias-sobre-famoso-crimen-106730.html",
-          "title": "Caso de JonBenét Ramsey: Serie revive teorías sobre famoso crimen",
-          "source": "Herald USA",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://viapais.com.ar/streaming/jonbenetramsey-johnramsey-patsyramsey-crimen-caso_0_CRWqmgIF1f.html",
-          "title": "JonBenét Ramsey: qué pasó con sus padres a casi 30 años del crimen que conmocionó a Estados Unidos",
-          "source": "Viapaís",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://kesq.com/kunamundo/noticias-cnn/cnn-spanish/2026/12/08/una-nueva-serie-sobre-jonbenet-ramsey-llega-en-un-momento-clave-por-que-ha-perdurado-el-caso/",
-          "title": "Una nueva serie sobre JonBenét Ramsey llega en un momento clave. ¿Por qué ha perdurado el caso?",
-          "source": "CNN en Español (vía KESQ)",
-          "date": "2026-12-08"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Asesinato%20de%20JonBen%C3%A9t%20Ramsey&hl=es"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Pasqual Maragall",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pasqual Maragall</span></span>",
-      "description": "político catalán",
-      "extract": "Pasqual Maragall i Mira fue un jurista, economista y político español. Fue presidente de la Generalidad de Cataluña entre 2003 y 2006. Ejerció como alcalde de Barcelona durante 15 años, entre 1982 y 1997. Bajo su alcaldía se llevó a cabo la mayor transformación urbanística de la historia de Barcelona con motivo de los Juegos Olímpicos de Barcelona de 1992. Y bajo su presidencia de la Generalitat impulsó un nuevo Estatuto de Autonomía para Cataluña.",
-      "views": 15887,
-      "url": "https://es.wikipedia.org/wiki/Pasqual_Maragall",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Pasqual_Maragall_-_Fotografia_oficial.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 225,
-        "height": 284
-      },
-      "researched_on": "2026-12-13",
-      "summary": "El expresidente de la Generalitat y exalcalde de Barcelona Pasqual Maragall está en el centro de la atención tras conocerse, el 12 de diciembre de 2026, que su familia lo describe en estado grave en su domicilio. El anuncio, difundido por la Fundació Pasqual Maragall, llega en un momento en que el político, de 85 años, lleva casi dos décadas convivendo con el alzhéimer, diagnosticado en 2007. Salvador Illa, presidente de la Generalitat, expresó públicamente su preocupación por su evolución, y la familia ha pedido respeto y privacidad.",
-      "news": [
-        {
-          "url": "https://www.elnacional.cat/es/politica/pasqual-maragall-en-estado-grave_1739391_102.html",
-          "title": "Pasqual Maragall, en estado grave",
-          "source": "El Nacional.cat",
-          "date": "2026-12-12"
-        },
-        {
-          "url": "https://www.hola.com/actualidad/20261212940549/expresidente-generalitat-pasqual-maragall-estado-grave/",
-          "title": "El expresidente de la Generalitat, Pasqual Maragall, se encuentra en estado grave acompañado de su familia",
-          "source": "Hola",
-          "date": "2026-12-12"
-        },
-        {
-          "url": "https://www.moncloa.com/2026/12/12/pasqual-maragall-estado-grave-3485965",
-          "title": "Pasqual Maragall, en estado grave: su familia informa de que está «tranquilo y acompañado»",
-          "source": "Moncloa.com",
-          "date": "2026-12-12"
-        },
-        {
-          "url": "https://www.estrelladigital.es/espana/expresidente-generalitat-pasqual-maragall-encuentra-estado-grave/20261212195459455059.html",
-          "title": "El expresidente de la Generalitat Pasqual Maragall se encuentra en estado grave",
-          "source": "Estrella Digital",
-          "date": "2026-12-12"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Pasqual%20Maragall&hl=es"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Montse Lluis",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Montse Lluis</span></span>",
-      "description": "política y periodista española",
-      "extract": "Montserrat Lluis Serret es una periodista y política española de Vox. Ocupó cargos en Grupo Vocento y la Cadena COPE antes de entrar en política en 2022. Negoció los pactos de Vox con el Partido Popular (PP) en gobiernos autonómicos y fue elegida diputada en el Congreso de los Diputados en las elecciones de 2026.",
-      "views": 13329,
-      "url": "https://es.wikipedia.org/wiki/Montse_Lluis",
-      "thumbnail": null,
-      "researched_on": "2026-12-17",
-      "summary": "Montse Lluis está en el centro de la atención porque Vox la ha designado para representar al partido en la primera reunión sobre el traspaso de poderes entre el Gobierno en funciones y el PP, prevista en La Moncloa para el jueves 17 de diciembre. Lluis, secretaria general adjunta del partido, fue segunda en la lista de Santiago Abascal por Madrid en las elecciones del 29 de noviembre y será diputada en el Congreso. Además, ha dirigido las negociaciones de Vox con el PP para entrar en los gobiernos de Extremadura, Aragón, Castilla y León y Andalucía.",
-      "news": [
-        {
-          "url": "https://www.elespanol.com/espana/politica/20261216/vox-confirma-acudira-jueves-reunion-moncloa-traspaso-poderes-envia-montse-lluis/1003744497388_0.html",
-          "title": "Vox confirma que acudirá este jueves a la reunión de Moncloa para el traspaso de poderes y envía a Montse Lluis",
-          "source": "El Español",
-          "date": "2026-12-16"
-        },
-        {
-          "url": "https://theobjective.com/espana/politica/2026-12-16/montse-lluis-representante-vox-reunion-traspaso-de-poderes/",
-          "title": "Montse Lluis, representante de Vox en la reunión para el traspaso de poderes",
-          "source": "The Objective",
-          "date": "2026-12-16"
-        },
-        {
-          "url": "https://www.elindependiente.com/espana/2026/12/16/abascal-designa-a-montse-lluis-como-interlocutora-en-el-traspaso-de-poder-con-el-gobierno-tras-abrirle-la-puerta-feijoo/",
-          "title": "Abascal designa a Montse Lluis como interlocutora en el traspaso de poder con el Gobierno tras abrirle la puerta Feijóo",
-          "source": "El Independiente",
-          "date": "2026-12-16"
-        },
-        {
-          "url": "https://www.eldebate.com/espana/20261216/montserrat-lluis-mano-derecha-garriga-designada-vox-traspaso-poderes_492457.html",
-          "title": "Montserrat Lluis, número dos de la lista de Abascal, designada por Vox para el traspaso de poderes",
-          "source": "El Debate",
-          "date": "2026-12-16"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Montse%20Lluis&hl=es"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Hugo Rodallega",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hugo Rodallega</span></span>",
-      "description": "futbolista colombiano",
-      "extract": "Hugo Rodallega Martínez es un futbolista colombiano que juega como delantero. Actualmente milita en el Club Independiente Santa Fe de la Categoría Primera A de Colombia. Fue internacional absoluto con la selección de fútbol de Colombia.",
-      "views": 12879,
-      "url": "https://es.wikipedia.org/wiki/Hugo_Rodallega",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Hugo_Rodallega_Santa_Fe_2025.jpg/330px-Hugo_Rodallega_Santa_Fe_2025.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 570
-      },
-      "summary": "El interés parece impulsado por el título de la Liga BetPlay II-2026 que Hugo Rodallega ganó con Independiente Santa Fe. Anotó el gol del 3-3 ante Bucaramanga en la final, y el equipo se impuso luego en la tanda de penaltis. Además, su futuro está en debate, porque su contrato con Santa Fe vence en diciembre y se ha especulado con un posible regreso al Deportes Quindío.",
-      "news": [
-        {
-          "url": "https://www.publimetro.co/deportes/2026/12/17/hugo-rodallega-confeso-en-que-otro-equipo-del-fpc-quiere-jugar-tras-coronarse-campeon-con-santa-fe-se-va/",
-          "title": "Hugo Rodallega confesó en qué otro equipo del FPC quiere jugar tras coronarse campeón con Santa Fe ¿Se va?",
-          "source": "Publimetro",
-          "date": "2026-12-17"
-        },
-        {
-          "url": "https://www.noticiasrcn.com/deportes/hugo-rodallega-hablo-de-su-regreso-al-deportes-quindio-1092873",
-          "title": "¿Hora de volver a Deportes Quindío? Esto respondió Hugo Rodallega tras salir campeón con Santa Fe",
-          "source": "Noticias RCN",
-          "date": "2026-12-16"
-        },
-        {
-          "url": "https://www.elcolombiano.com/deportes/futbol/hugo-rodallega-campeon-santa-fe-que-viene-para-el-final-liga-betplay-familia-penalti-gol-CP44962213",
-          "title": "“Ojalá me permitan seguir jugando”: el deseo de Hugo Rodallega tras ser campeón con Santa Fe",
-          "source": "El Colombiano",
-          "date": "2026-12-16"
-        },
-        {
-          "url": "https://www.semana.com/deportes/articulo/las-palabras-de-hugo-rodallega-tras-la-memorable-estrella-que-gano-santa-fe-en-bucaramanga/202619/",
-          "title": "Las palabras de Hugo Rodallega, tras la memorable estrella que ganó Santa Fe en Bucaramanga",
-          "source": "Semana",
-          "date": "2026-12-16"
-        }
-      ],
-      "researched_on": "2026-12-18",
-      "search_links": {
-        "news": "https://news.google.com/search?q=Hugo%20Rodallega&hl=es"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Copa Sudamericana 2027",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Sudamericana 2027</span></span>",
-      "description": "",
-      "extract": "La Copa Sudamericana 2027, denominada oficialmente Copa Conmebol Sudamericana 2027, será la vigésima sexta edición del torneo, en la que participarán equipos de los diez países afiliados a la confederación: Argentina, Bolivia, Brasil, Chile, Colombia, Ecuador, Paraguay, Perú, Uruguay y Venezuela.",
-      "views": 11877,
-      "url": "https://es.wikipedia.org/wiki/Copa_Sudamericana_2027",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Santa_Cruz_de_la_Sierra_3.jpg/330px-Santa_Cruz_de_la_Sierra_3.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 248
-      },
-      "researched_on": "2026-12-18",
-      "summary": "El artículo figura entre los más leídos porque el 17 de diciembre de 2026 se realizó en Luque (Paraguay) el sorteo de la primera fase de la Copa Sudamericana 2027. La edición reúne a 44 equipos de los diez países de la Conmebol, con los seis clubes de Argentina y Brasil entrando directamente a la fase de grupos. Según las fuentes, la primera fase se disputará a ida y vuelta entre el 3 y el 10 de marzo de 2027, y la final se jugará el 20 de noviembre de 2027 en Santa Cruz de la Sierra (Bolivia).",
-      "news": [
-        {
-          "url": "https://442.perfil.com/noticias/futbol/se-sortea-de-la-fase-preliminar-de-la-copa-sudamericana-2027-cuales-son-los-equipos-argentinos-clasificados.phtml",
-          "title": "Sorteo de la Copa Sudamericana 2027: todos los cruces de la fase previa y los equipos argentinos",
-          "source": "442 (Perfil)",
-          "date": "2026-12-17"
-        },
-        {
-          "url": "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/104134/todos-los-equipos-clasificados-a-la-copa-sudamericana-2027-el-formato-y-el-calendario-completo",
-          "title": "Todos los equipos clasificados a la Copa Sudamericana 2027, el formato y el calendario completo",
-          "source": "El Gráfico",
-          "date": ""
-        },
-        {
-          "url": "https://www.teleamazonas.com/deportes/futbol/sudamericana/sorteo-copa-sudamericana-2027-cruces-ecuatorianos-136178/",
-          "title": "Definidos los cruces de la Copa Sudamericana 2027 con equipos ecuatorianos",
-          "source": "Teleamazonas",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Copa%20Sudamericana%202027&hl=es"
-      }
-    },
-    {
-      "rank": 10,
-      "title": "Óscar Freire",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Óscar Freire</span></span>",
-      "description": "ciclista español",
-      "extract": "Óscar Freire Gómez es un exciclista español que posee el récord de victorias en el Campeonato Mundial de Ciclismo en Ruta (3) junto con Alfredo Binda, Eddy Merckx, Rik Van Steenbergen y Peter Sagan. También poseyó el récord Ruban Jaune (2010). Actualmente es comentarista de ciclismo en la Cadena COPE con Óscar Pereiro, Samuel Sánchez y «Matxin».",
-      "views": 11696,
-      "url": "https://es.wikipedia.org/wiki/%C3%93scar_Freire",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Oscar_Freire_2012.jpg/330px-Oscar_Freire_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 496
-      },
-      "researched_on": "2026-12-18",
-      "summary": "El exciclista Óscar Freire ha sido detenido por una presunta agresión a su exmujer y a un hombre que estaba con ella, lo que ha llevado a muchos lectores a consultar su biografía. El arresto, practicado por la Guardia Civil en Cantabria el 18 de diciembre de 2026, es el segundo en unos ocho meses. En abril ya había sido condenado por un delito leve de injurias tras una denuncia de su mujer. Freire, que tiene 50 años, es triple campeón del mundo de ciclismo en ruta (1999, 2001 y 2004), y ese historial deportivo explica el amplio seguimiento de la noticia.",
-      "news": [
-        {
-          "url": "https://www.elespanol.com/deportes/futbol/20261218/caida-oscar-freire-clasicomano-ciclismo-espanol-campeon-mundial-detenciones-meses/1003744498625_0.html",
-          "title": "La caída de Óscar Freire, el clasicómano del ciclismo español: de campeón mundial a dos detenciones en ocho meses",
-          "source": "El Español",
-          "date": "2026-12-18"
-        },
-        {
-          "url": "https://www.eleconomista.es/informalia/famosos/noticias/14037755/12/26/los-detalles-del-atestado-de-la-agresion-del-exciclista-oscar-freire-a-su-ex-mujer-y-el-novio-de-esta-la-guardia-civil-encontro-un-jarron-de-cristal-roto-en-el-suelo-y-gotas-de-sangre.html",
-          "title": "El atestado de la agresión del exciclista Óscar Freire a su ex mujer y el novio de esta: un jarrón de cristal roto en el suelo y gotas de sangre",
-          "source": "El Economista",
-          "date": "2026-12-18"
-        },
-        {
-          "url": "https://theobjective.com/gente/2026-12-17/oscar-freire-campeon-tres-mundiales-ciclismo-momento-dificil-vida-personal/",
-          "title": "Óscar Freire, el campeón de los tres mundiales de ciclismo que está en el punto de mira tras su detención: tiene tres hijos y creció en Cantabria",
-          "source": "The Objective",
-          "date": "2026-12-17"
-        },
-        {
-          "url": "https://www.sportlife.es/noticias/detenido-oscar-freire-por-una-presunta-agresion-a-un-hombre-en-la-vivienda-de-su-expareja_337969_102.html",
-          "title": "Detenido Óscar Freire por una presunta agresión a un hombre en la vivienda de su expareja",
-          "source": "Sportlife",
-          "date": "2026-12-17"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=%C3%93scar%20Freire&hl=es"
       }
     }
   ]
