@@ -2,14 +2,14 @@
   "lang": "en",
   "date": "2026-12-19",
   "views_date": "2026-12-18",
-  "generated_at": "2026-12-19T04:08:06-08:00",
+  "generated_at": "2026-12-19T13:08:01-08:00",
   "articles": [
     {
       "rank": 1,
       "title": "Avengers: Doomsday",
       "display_title": "<i>Avengers: Doomsday</i>",
       "description": "2026 Marvel Studios film",
-      "extract": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo and written by Stephen McFeely and Michael Waldron, Doomsday features an ensemble cast led by Robert Downey Jr. as Victor von Doom / Doctor Doom. After Doom triggers the collapse of the multiverse, members of the Avengers, Fantastic Four, and X-Men unite in an attempt to save their respective universes.",
+      "extract": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Victor von Doom / Doctor Doom. After Doom triggers the collapse of the multiverse, members of the Avengers, Fantastic Four, and X-Men unite in an attempt to save their three respective universes.",
       "views": 1372452,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
@@ -99,7 +99,7 @@
       "title": "Avengers: Secret Wars",
       "display_title": "<i>Avengers: Secret Wars</i>",
       "description": "Upcoming Marvel Studios film",
-      "extract": "Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is intended to be a direct sequel to Avengers: Doomsday (2026) and the 40th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Michael Waldron, Stephen McFeely, and the team of Chris McKenna and Erik Sommers, the film features an ensemble cast including Robert Downey Jr., Chris Evans, Pedro Pascal, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Simu Liu, Joseph Quinn, Letitia Wright, Benedict Cumberbatch, Hayley Atwell, Sadie Sink, Paul Bettany, Noah Jupe, and Samuel L. Jackson.",
+      "extract": "Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is intended to be the sequel to Avengers: Doomsday (2026) and the 40th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Michael Waldron, Stephen McFeely, and the team of Chris McKenna and Erik Sommers, the film features an ensemble cast including Robert Downey Jr., Chris Evans, Pedro Pascal, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Simu Liu, Joseph Quinn, Letitia Wright, Benedict Cumberbatch, Hayley Atwell, Sadie Sink, Paul Bettany, Ryan Gosling, Noah Jupe, and Samuel L. Jackson.",
       "views": 262411,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
       "thumbnail": {
@@ -324,6 +324,7 @@
         "width": 330,
         "height": 331
       },
+      "researched_on": "2026-12-19",
       "summary": "Luigi Mangione was sentenced on December 18, 2026, to more than 35 years in federal prison for the 2024 killing of UnitedHealthcare CEO Brian Thompson, which drew renewed attention to the case. He had pleaded guilty to federal stalking charges in August 2026 and admitted the shooting, and during the hearing he said he believed the health insurance industry had grown too powerful. The sentence came after prosecutors sought life imprisonment and his lawyers asked for no more than 25 years. He still faces a separate New York state murder trial, scheduled to begin February 9, 2027.",
       "news": [
         {
@@ -351,7 +352,6 @@
           "date": "2026-12-18"
         }
       ],
-      "researched_on": "2026-12-19",
       "search_links": {
         "news": "https://news.google.com/search?q=Luigi%20Mangione&hl=en"
       }
@@ -369,6 +369,7 @@
         "width": 330,
         "height": 248
       },
+      "researched_on": "2026-12-19",
       "summary": "Interest in the list of Marvel Cinematic Universe films is most likely driven by the release of Avengers: Doomsday, which opened in US and Canadian theaters on December 18, 2026, the day of these page views. The film, the 39th MCU feature, brings together Avengers, Fantastic Four and X-Men characters, and readers are likely checking the franchise's full filmography for context. Its opening followed a December 14 Los Angeles premiere and earlier international releases, and coverage of its reviews and box-office reception has been heavy.",
       "news": [
         {
@@ -396,7 +397,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-19",
       "search_links": {
         "news": "https://news.google.com/search?q=List%20of%20Marvel%20Cinematic%20Universe%20films&hl=en"
       }
@@ -406,7 +406,7 @@
       "title": "Anna's Archive",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Anna&#039;s Archive</span></span>",
       "description": "Shadow library search engine",
-      "extract": "Anna's Archive was an open-source search engine for shadow libraries that was launched by the pseudonymous Anna, shortly after law enforcement efforts to shut down Z-Library in 2022. The site aggregated records from Z-Library, Sci-Hub, and Library Genesis (LibGen), among other sources. It called itself \"the largest truly open library in human history\", and has said it aimed to \"catalog all the books in existence\" and \"track humanity's progress toward making all these books easily available in digital form\". It claimed not to be liable for downloads of copyrighted works since it did not directly host any files, instead linking to third-party downloads. Having been targeted nonetheless, facing government blocks and legal action from rightsholders and publishing trade associations for engaging in large-scale copyright infringement, Anna's Archive ceased operation on December 16, 2026.",
+      "extract": "Anna's Archive was an open-source search engine for shadow libraries that was launched by the pseudonymous Anna, shortly after law enforcement efforts to shut down Z-Library in 2022. The site aggregated records from Z-Library, Sci-Hub, and Library Genesis (LibGen), among other sources. It called itself \"the largest truly open library in human history\", and has said it aimed to \"catalog all the books in existence\" and \"track humanity's progress toward making all these books easily available in digital form\". It claimed not to be liable for downloads of copyrighted works since it did not directly host any files, instead linking to third-party downloads. Having been targeted nonetheless, facing government blocks and legal action from rightsholders and publishing trade associations for engaging in large-scale copyright infringement, Anna's Archive ceased operations on December 16, 2026.",
       "views": 106505,
       "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
       "thumbnail": {

@@ -2,7 +2,7 @@
   "lang": "fr",
   "date": "2026-12-19",
   "views_date": "2026-12-18",
-  "generated_at": "2026-12-19T04:08:47-08:00",
+  "generated_at": "2026-12-19T13:08:09-08:00",
   "articles": [
     {
       "rank": 1,
@@ -17,6 +17,7 @@
         "width": 330,
         "height": 341
       },
+      "researched_on": "2026-12-19",
       "summary": "L'auteur-compositeur-interprète William Sheller est mort le 17 décembre 2026 à l'âge de 80 ans, ce qui explique l'afflux de lecteurs sur son article le 18 décembre. Retiré de la scène depuis la fin des années 2010, il vivait dans le Loiret, et la nouvelle de son décès a été relayée dans la presse française dès le lendemain. Son décès a suscité de nombreux hommages, notamment de Pascal Obispo, avec qui il avait enregistré un dernier titre.",
       "news": [
         {
@@ -44,7 +45,6 @@
           "date": "2026-12-18"
         }
       ],
-      "researched_on": "2026-12-19",
       "search_links": {
         "news": "https://news.google.com/search?q=William%20Sheller&hl=fr"
       }
@@ -99,10 +99,14 @@
       "title": "Ginette Kolinka",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ginette Kolinka</span></span>",
       "description": "survivante du camp de concentration d'Auschwitz-Birkenau et passeuse de mémoire de la Shoah",
-      "extract": "Ginette Kolinka est une survivante de la Shoah et autrice française, née Cherkasky le 4 février 1925 dans le 4e arrondissement de Paris (Seine) et morte le 9 décembre 2026 dans le 7e arrondissement de Paris. Rescapée du camp de concentration et d'extermination d'Auschwitz-Birkenau, elle devient, à partir des années 2000, passeuse de mémoire de la Shoah, consacrant son temps à témoigner dans les collèges et lycées de l'enseignement secondaire en France.",
+      "extract": "Ginette Kolinka est une survivante de la Shoah et autrice française, née le 4 février 1925 dans le 4e arrondissement de Paris (Seine) et morte le 9 décembre 2026 dans le 7e arrondissement de Paris. Rescapée du camp de concentration et d'extermination d'Auschwitz-Birkenau, elle devient, à partir des années 2000, passeuse de mémoire de la Shoah, consacrant son temps à témoigner dans les collèges et lycées de l'enseignement secondaire en France.",
       "views": 42393,
       "url": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
-      "thumbnail": null,
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ginette_Kolinka_en_2023.png/330px-Ginette_Kolinka_en_2023.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 487
+      },
       "researched_on": "2026-12-10",
       "summary": "Ginette Kolinka, survivante d'Auschwitz-Birkenau devenue passeuse de mémoire de la Shoah, est morte le 9 décembre 2026 à l'âge de 101 ans, ce qui explique l'afflux de lecteurs sur sa page. La famille a fait connaître le décès auprès de France Télévisions, et Emmanuel Macron a rendu hommage à la défunte sur le réseau X. Déportée en 1944 alors qu'elle avait dix-neuf ans, elle comptait parmi les dernières rescapées du camp d'extermination et avait consacré une grande partie de sa vie à témoigner auprès des élèves en France.",
       "news": [
@@ -234,6 +238,7 @@
         "width": 330,
         "height": 495
       },
+      "researched_on": "2026-12-19",
       "summary": "L'article attire l'attention le 18 décembre 2026 parce que France 5 diffuse le film ce soir-là à 21h05. Il s'agit d'une comédie d'Yves Robert sortie en 1968, avec Philippe Noiret et Marlène Jobert, qui suit un paysan de la Beauce devenu oisif. Plusieurs médias de programmes TV et de critique ont publié des présentations du film dans les jours précédant la diffusion, ce qui semble avoir soutenu la hausse de consultations.",
       "news": [
         {
@@ -261,7 +266,6 @@
           "date": "2026-12-15"
         }
       ],
-      "researched_on": "2026-12-19",
       "search_links": {
         "news": "https://news.google.com/search?q=Alexandre%20le%20Bienheureux&hl=fr"
       }
@@ -363,6 +367,7 @@
         "width": 330,
         "height": 494
       },
+      "researched_on": "2026-12-19",
       "summary": "Mike Horn suscite de l'intérêt parce que le documentaire « Premières traces », tourné avec le youtubeur Inoxtag pendant une expédition en Patagonie, est diffusé en avant-première sur M6 le 18 décembre 2026. Le film retrace une expédition scientifique de dix jours sur un glacier, menée dans le cadre de son programme What's Left sur le changement climatique. Le documentaire doit ensuite être disponible sur YouTube et M6+ à partir du 19 décembre, ce qui prolonge l'attention autour de l'explorateur.",
       "news": [
         {
@@ -390,7 +395,6 @@
           "date": "2026-12-08"
         }
       ],
-      "researched_on": "2026-12-19",
       "search_links": {
         "news": "https://news.google.com/search?q=Mike%20Horn&hl=fr"
       }
