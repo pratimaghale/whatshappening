@@ -2,7 +2,7 @@
   "lang": "en",
   "date": "2026-12-20",
   "views_date": "2026-12-19",
-  "generated_at": "2026-12-20T04:09:31-08:00",
+  "generated_at": "2026-12-20T13:07:55-08:00",
   "articles": [
     {
       "rank": 1,
@@ -103,6 +103,7 @@
       "views": 249437,
       "url": "https://en.wikipedia.org/wiki/Going_postal",
       "thumbnail": null,
+      "researched_on": "2026-12-20",
       "summary": "Interest in the \"Going postal\" article appears driven by recent news of workplace outbursts at US post offices, including a viral video of a Hialeah, Florida postal worker confronting a customer and a federal indictment in a November Des Moines, Iowa post office shooting. No single event has been confirmed as the direct cause of the traffic. The Des Moines case involved a worker accused of wounding two co-workers, and coverage of it has resurfaced as charges advanced this month. Both stories have renewed attention on the phrase and on the history of postal workplace violence that it describes.",
       "news": [
         {
@@ -130,7 +131,6 @@
           "date": "2026-12-02"
         }
       ],
-      "researched_on": "2026-12-20",
       "search_links": {
         "news": "https://news.google.com/search?q=Going%20postal&hl=en"
       }
@@ -230,7 +230,7 @@
       "title": "Luigi Mangione",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Luigi Mangione</span></span>",
       "description": "American killer (born 1998)",
-      "extract": "Luigi Nicholas Mangione is an American man who shot and killed Brian Thompson, the CEO of UnitedHealthcare, in 2024.",
+      "extract": "Luigi Nicholas Mangione is an American criminal who shot and killed Brian Thompson, the CEO of UnitedHealthcare, in December 2024.",
       "views": 146952,
       "url": "https://en.wikipedia.org/wiki/Luigi_Mangione",
       "thumbnail": {
@@ -320,6 +320,7 @@
       "views": 114911,
       "url": "https://en.wikipedia.org/wiki/Tabby_Stoecker",
       "thumbnail": null,
+      "researched_on": "2026-12-20",
       "summary": "Interest is most likely driven by Tabby Stoecker winning Strictly Come Dancing 2026 in the live final on Saturday 19 December, the same day the page views were recorded. Her partner was Mark Karmalita, and the pair beat Delta Goodrem and Kai Widdrington and John Nellis and Katya Jones after a close public vote. Stoecker, 26, had already won Olympic skeleton gold with Team GB in February 2026, which is the basis of the article's existing profile. Her run to the final followed a semi-final appearance a week earlier.",
       "news": [
         {
@@ -347,7 +348,6 @@
           "date": "2026-12-19"
         }
       ],
-      "researched_on": "2026-12-20",
       "search_links": {
         "news": "https://news.google.com/search?q=Tabby%20Stoecker&hl=en"
       }
@@ -365,6 +365,7 @@
         "width": 330,
         "height": 494
       },
+      "researched_on": "2026-12-20",
       "summary": "Delta Goodrem is attracting readers because she was in the grand final of BBC's Strictly Come Dancing on 19 December, the day these page views were recorded. Her run on the show included the first perfect score of the series, and she was described as a favourite to win the Glitterball trophy. Readers may also be following her recent Eurovision 2026 entry and an upcoming Australian tour.",
       "news": [
         {
@@ -392,7 +393,6 @@
           "date": "2026-12-13"
         }
       ],
-      "researched_on": "2026-12-20",
       "search_links": {
         "news": "https://news.google.com/search?q=Delta%20Goodrem&hl=en"
       }
@@ -410,6 +410,7 @@
         "width": 330,
         "height": 417
       },
+      "researched_on": "2026-12-20",
       "summary": "No single breaking news event clearly explains the spike, so interest is most likely driven by ongoing exhibitions and the 2026 commemorations of Adams's work, which are circulating in the weeks before the holidays. Adams's \"Authorized Edition\" wall calendar was marked in 2026 as its 40th-year anniversary edition, and a new Westmoreland Museum show, \"Majestic Lands\" (featuring more than 40 works), opened in September and runs into 2027. Other exhibitions in Florida and Los Angeles, a Cornell show, and an annual photography competition inspired by his work have also drawn coverage through 2026, which keeps his name in front of the public.",
       "news": [
         {
@@ -437,7 +438,6 @@
           "date": "2026-01-14"
         }
       ],
-      "researched_on": "2026-12-20",
       "search_links": {
         "news": "https://news.google.com/search?q=Ansel%20Adams&hl=en"
       }
