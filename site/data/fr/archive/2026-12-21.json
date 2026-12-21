@@ -1,16 +1,57 @@
 {
   "lang": "fr",
   "date": "2026-12-21",
-  "views_date": "2026-12-19",
-  "generated_at": "2026-12-21T04:07:59-08:00",
+  "views_date": "2026-12-20",
+  "generated_at": "2026-12-21T13:10:36-08:00",
   "articles": [
     {
       "rank": 1,
+      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
+      "description": "page de liste de Wikimédia",
+      "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 18 avril 2027 et 2 mai 2027.",
+      "views": 44119,
+      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+      "thumbnail": null,
+      "researched_on": "2026-11-29",
+      "summary": "La page est très consultée parce que de nouveaux sondages sur la présidentielle de 2027 ont été publiés fin novembre 2026, dont un sondage OpinionWay pour CNews qui place Marine Le Pen en tête avec 33 %. Jean-Luc Mélenchon reste second avec 16 % et David Lisnard progresse jusqu'à la troisième place dans ce même sondage. Le retrait de François Ruffin, le 21 novembre, et l'entrée en lice de nouveaux candidats comme Dominique de Villepin ont aussi alimenté l'attention autour de la course. Le scrutin doit se tenir les 18 avril et 2 mai 2027.",
+      "news": [
+        {
+          "url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
+          "title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
+          "source": "CNews",
+          "date": "2026-11-26"
+        },
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-a-50-chez-les-18-24-ans-contre-5-chez-les-plus-de-65-ans-189843",
+          "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
+          "source": "Le JDD",
+          "date": ""
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion",
+          "title": "Sondage : le vainqueur de l'élection présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
+          "source": "Public Sénat",
+          "date": ""
+        },
+        {
+          "url": "https://fr.news.yahoo.com/sport/francois-ruffin-retire-candidature-a-181352223.html",
+          "title": "François Ruffin retire sa candidature à la présidentielle 2027 face à « l'impasse » à gauche",
+          "source": "Yahoo! Actualités",
+          "date": "2026-11-21"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
+      }
+    },
+    {
+      "rank": 2,
       "title": "William Sheller",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">William Sheller</span></span>",
       "description": "compositeur et chanteur français",
       "extract": "William Sheller est un auteur-compositeur-interprète et musicien français, né le 9 juillet 1946 dans le 17e arrondissement de Paris et mort le 17 décembre 2026 à Saint-Hilaire-Saint-Mesmin (Loiret).",
-      "views": 97601,
+      "views": 40615,
       "url": "https://fr.wikipedia.org/wiki/William_Sheller",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Identite-WilliamSheller-1976-Sacem.png/330px-Identite-WilliamSheller-1976-Sacem.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -50,384 +91,341 @@
       }
     },
     {
-      "rank": 2,
-      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
-      "description": "page de liste de Wikimédia",
-      "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 18 avril 2027 et 2 mai 2027.",
-      "views": 36903,
-      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-      "thumbnail": null,
-      "researched_on": "2026-11-29",
-      "summary": "La page est très consultée parce que de nouveaux sondages sur la présidentielle de 2027 ont été publiés fin novembre 2026, dont un sondage OpinionWay pour CNews qui place Marine Le Pen en tête avec 33 %. Jean-Luc Mélenchon reste second avec 16 % et David Lisnard progresse jusqu'à la troisième place dans ce même sondage. Le retrait de François Ruffin, le 21 novembre, et l'entrée en lice de nouveaux candidats comme Dominique de Villepin ont aussi alimenté l'attention autour de la course. Le scrutin doit se tenir les 18 avril et 2 mai 2027.",
-      "news": [
-        {
-          "url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
-          "title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
-          "source": "CNews",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-a-50-chez-les-18-24-ans-contre-5-chez-les-plus-de-65-ans-189843",
-          "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
-          "source": "Le JDD",
-          "date": ""
-        },
-        {
-          "url": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion",
-          "title": "Sondage : le vainqueur de l'élection présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
-          "source": "Public Sénat",
-          "date": ""
-        },
-        {
-          "url": "https://fr.news.yahoo.com/sport/francois-ruffin-retire-candidature-a-181352223.html",
-          "title": "François Ruffin retire sa candidature à la présidentielle 2027 face à « l'impasse » à gauche",
-          "source": "Yahoo! Actualités",
-          "date": "2026-11-21"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
-      }
-    },
-    {
       "rank": 3,
-      "title": "Geneviève Bujold",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Geneviève Bujold</span></span>",
-      "description": "actrice québécoise",
-      "extract": "Geneviève Bujold [ ʒən.vjɛːv by.ʒo] est une actrice québécoise, née le 1er juillet 1942 à Montréal et morte le 18 décembre 2026 à Los Angeles.",
-      "views": 34448,
-      "url": "https://fr.wikipedia.org/wiki/Genevi%C3%A8ve_Bujold",
+      "title": "Marina Vlady",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Marina Vlady</span></span>",
+      "description": "actrice, chanteuse et écrivaine française",
+      "extract": "Marina de Poliakoff-Baïdaroff, dite Marina Vlady, née le 10 mai 1938 à Clichy (Seine) et morte le 24 septembre 2026 à Ivry-sur-Seine (Val-de-Marne), est une actrice, chanteuse et écrivaine française.",
+      "views": 36231,
+      "url": "https://fr.wikipedia.org/wiki/Marina_Vlady",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Genevi%C3%A8ve_Bujold_-_1969.jpg/330px-Genevi%C3%A8ve_Bujold_-_1969.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/MarinaVlady-1955-Harcourt.png/330px-MarinaVlady-1955-Harcourt.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 443
+        "height": 412
       },
-      "researched_on": "2026-12-20",
-      "summary": "L'actrice québécoise Geneviève Bujold est morte le 18 décembre 2026 à Los Angeles, à l'âge de 84 ans, ce qui explique le pic de consultations de sa page le lendemain. Sa famille a annoncé le décès, survenu de causes naturelles selon son fils, sans que la cause précise soit rendue publique. Les médias canadiens et américains ont rappelé sa carrière entre Paris et Hollywood, notamment sa nomination à l'Oscar et son Golden Globe pour le rôle d'Anne Boleyn dans « Anne des mille jours ».",
+      "summary": "L'actrice, chanteuse et écrivaine Marina Vlady est morte le 24 septembre 2026 à l'âge de 88 ans, et cette disparition explique l'intérêt persistant pour sa page. Sa famille a annoncé le décès à l'AFP, et plusieurs médias français et belges ont consacré des hommages à sa carrière, du cinéma de Godard au théâtre. Un programme de télévision diffusé le 20 décembre, qui évoque son parcours face au KGB, a pu aussi ramener l'attention des lecteurs sur son nom.",
       "news": [
         {
-          "url": "https://www.lapresse.ca/cinema/2026-12-18/l-actrice-genevieve-bujold-meurt-a-84-ans.php",
-          "title": "L'actrice Geneviève Bujold meurt à 84 ans",
-          "source": "La Presse",
-          "date": "2026-12-18"
+          "url": "https://www.moustique.be/television/2026/12/20/marina-vlady-face-au-kgb-le-mystere-blake-et-mortimer-et-les-crimes-de-saint-pierre-les-secrets-du-20-decembre-a-la-tele-3DAB42GQGBCXNBZQSYCL5PGEAI/",
+          "title": "Marina Vlady face au KGB, le mystère Blake et Mortimer et les crimes de Saint-Pierre : les secrets du 20 décembre à la télé",
+          "source": "Moustique",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://www.cbc.ca/news/canada/montreal/montreal-actor-genevieve-bujold-dies-9.7467580",
-          "title": "Acclaimed Montreal-born actress Geneviève Bujold dies at 84",
-          "source": "CBC News",
-          "date": "2026-12-18"
+          "url": "https://www.ivry94.fr/actualites/cetait-marina-vlady",
+          "title": "C'était Marina Vlady",
+          "source": "Ivry94 (ville d'Ivry-sur-Seine)",
+          "date": ""
         },
         {
-          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/genevieve-bujold-dead-ringers-actress-dead-obituary-1235679715/",
-          "title": "Geneviève Bujold, Oscar-Nominated 'Dead Ringers' Actress, Dead at 84",
-          "source": "Rolling Stone",
-          "date": "2026-12-18"
+          "url": "https://fr.headtopics.com/news/primee-au-festival-de-cannes-l-actrice-marina-vlady-est-88102923",
+          "title": "Primée au Festival de Cannes, l'actrice Marina Vlady est décédée ce jeudi à 88 ans",
+          "source": "AFP (via headtopics)",
+          "date": "2026-09-24"
         },
         {
-          "url": "https://www.livenowfox.com/news/genevieve-bujold-french-canadian-actress-dies",
-          "title": "Geneviève Bujold, French-Canadian Oscar-nominated actress of 'Anne of a Thousand Days,' dies at 84",
-          "source": "LiveNOW from FOX",
-          "date": "2026-12-18"
+          "url": "https://www.purepeople.com/article/cette-immense-actrice-sest-eteinte-a-88-ans-une-vie-entre-cinema-passions-et-theatre-jai-eu-quatre-maris-beaucoup-damants-et-trois-fils_a554485/1",
+          "title": "Cette immense actrice s'est éteinte à 88 ans, une vie entre cinéma, passions et théâtre",
+          "source": "Purepeople",
+          "date": "2026-09-24"
         }
       ],
+      "researched_on": "2026-12-21",
       "search_links": {
-        "news": "https://news.google.com/search?q=Genevi%C3%A8ve%20Bujold&hl=fr"
+        "news": "https://news.google.com/search?q=Marina%20Vlady&hl=fr"
       }
     },
     {
       "rank": 4,
-      "title": "La Saint-Pierre de Milizac",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">La Saint-Pierre de Milizac</span></span>",
-      "description": "club de football français",
-      "extract": "La Saint-Pierre de Milizac est un club de football français fondé en 1924 à Milizac.",
-      "views": 22506,
-      "url": "https://fr.wikipedia.org/wiki/La_Saint-Pierre_de_Milizac",
+      "title": "Steven Spielberg",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Steven Spielberg</span></span>",
+      "description": "réalisateur, scénariste et producteur de cinéma américain",
+      "extract": "Steven Spielberg, né le 18 décembre 1946 à Cincinnati (Ohio), est un réalisateur, producteur et scénariste américain.",
+      "views": 34805,
+      "url": "https://fr.wikipedia.org/wiki/Steven_Spielberg",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/b/be/Logo_Saint-Pierre_Milizac_Pays_Iroise_-_2021.svg/langfr-330px-Logo_Saint-Pierre_Milizac_Pays_Iroise_-_2021.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/MKr25402_Steven_Spielberg_%28Berlinale_2023%29_%283x4_cropped%29.jpg/330px-MKr25402_Steven_Spielberg_%28Berlinale_2023%29_%283x4_cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 395
+        "height": 441
       },
-      "researched_on": "2026-12-20",
-      "summary": "L'intérêt pour cet article est probablement lié à un match de football récent du club, sans qu'un événement précis ait pu être confirmé. Le club, fondé en 1924 et basé à Milizac-Guipronvel dans le Finistère, peut avoir attiré l'attention lors d'une compétition nationale, en particulier la Coupe de France, dont les tours de décembre suscitent souvent des consultations accrues pour les petits clubs. Aucune couverture de presse récente n'a été identifiée pour confirmer cette hypothèse.",
+      "summary": "Steven Spielberg fête ses 80 ans le 18 décembre 2026, ce qui explique l'afflux de lectures sur sa page deux jours plus tard. Les médias ont consacré de nombreux portraits à cet anniversaire, qui rappelle une carrière comptant plus de trente-cinq longs métrages et trois Oscars. L'intérêt est aussi alimenté par la sortie de son film de science-fiction « Disclosure Day » sur les plateformes et par le projet de son premier western, « The Heart in Winter », avec un scénario de Paul Thomas Anderson, dont le tournage est prévu pour 2027.",
       "news": [
         {
-          "url": "https://www.ouest-france.fr/sport/football/milizac-saint-pierre/",
-          "title": "Milizac - PSG : les joueurs de la Saint-Pierre Milizac, un club amateur, face au match de leur vie",
-          "source": "Ouest-France",
-          "date": "2026-12-19"
+          "url": "https://news.jkn.co.kr/editions/french/post/1165243",
+          "title": "Steven Spielberg s'apprête à fêter ses 80 ans avec de nouveaux projets d'envergure à Hollywood",
+          "source": "JKN Français",
+          "date": "2026-12-14"
         },
         {
-          "url": "https://www.beinsports.com/fr-fr/football/coupe-de-france/articles/coupe-de-france-qui-est-saint-pierre-de-milizac-le-prochain-adversaire-du-psg-2026-12-18",
-          "title": "Coupe de France : Qui est Saint-Pierre de Milizac, le prochain adversaire du PSG ?",
-          "source": "beIN SPORTS",
+          "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/361939-steven-spielberg-at-80-58-years-in-cinema-from-television-to-the-oscars",
+          "title": "Steven Spielberg at 80: 58 years in film, from television to the Oscars",
+          "source": "Sortiraparis.com",
           "date": "2026-12-18"
         },
         {
-          "url": "https://france3-regions.franceinfo.fr/bretagne/finistere/brest/coupe-de-france-maraichers-pompiers-surveillants-a-milizac-ces-joueurs-amateurs-jonglent-entre-leur-metier-et-le-match-de-leur-vie-face-au-psg-3468473.html",
-          "title": "Coupe de France : Face au PSG, les joueurs amateurs de Milizac jonglent entre leur métier et le match de leur vie",
-          "source": "France 3 Bretagne",
+          "url": "https://parade.com/news/steven-spielberg-turns-80-with-the-one-movie-genre-hes-never-made",
+          "title": "Steven Spielberg Turns 80 with the One Movie Genre He's Never Made",
+          "source": "Parade",
           "date": "2026-12-18"
+        },
+        {
+          "url": "https://collider.com/steven-spielberg-war-horse-movie-streaming-peacock-december-2026/",
+          "title": "Spielberg's War Masterpiece Officially Finds a New Streaming Home 15 Years Later",
+          "source": "Collider",
+          "date": "2026-12-06"
         }
       ],
+      "researched_on": "2026-12-21",
       "search_links": {
-        "news": "https://news.google.com/search?q=La%20Saint-Pierre%20de%20Milizac&hl=fr"
+        "news": "https://news.google.com/search?q=Steven%20Spielberg&hl=fr"
       }
     },
     {
       "rank": 5,
-      "title": "General Sherman (arbre)",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">General Sherman (arbre)</span></span>",
-      "description": "arbre remarquable par ses dimensions, États-Unis",
-      "extract": "Le General Sherman est un séquoia géant situé dans la Giant Forest du parc national de Sequoia, en Californie, dans le Sud-Ouest des États-Unis. Il s'agit d'un arbre à un seul tronc, considéré comme l'organisme vivant le plus imposant en raison des 1 487 m3 de son tronc. Son âge est estimé à environ 2 200 ans.",
-      "views": 21285,
-      "url": "https://fr.wikipedia.org/wiki/General_Sherman_(arbre)",
+      "title": "Laura Glauser",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Laura Glauser</span></span>",
+      "description": "handballeuse française",
+      "extract": "Laura Glauser, née le 20 août 1993 à Besançon, est une joueuse internationale française de handball, évoluant au poste de gardienne de but. Avec l'équipe de France, elle est vice-championne olympique en 2016, championne d'Europe en 2018 et en 2026, championne du monde en 2023 et vice-championne olympique 2024. En club, après dix saisons passées au Metz Handball, deux au Győri ETO KC, puis deux dans le club roumain du CSM Bucarest, elle évolue à Budapest au Ferencváros TC depuis 2024 et rejoindra à l'été 2026 le Rapid Bucarest.",
+      "views": 33920,
+      "url": "https://fr.wikipedia.org/wiki/Laura_Glauser",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/General_Sherman_en_californie_a_s%C3%A9quoia_parc.jpg/330px-General_Sherman_en_californie_a_s%C3%A9quoia_parc.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Laura_GLAUSER.jpg/330px-Laura_GLAUSER.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 495
+        "height": 220
       },
-      "researched_on": "2026-12-02",
-      "summary": "Aucun événement récent clairement identifié ne semble expliquer cet intérêt : la hausse de consultation est probablement liée à l'attrait saisonnier du parc national de Sequoia, où le tronc du séquoia est un sujet de visite hivernale. Fin novembre 2026, le parc a fermé plusieurs routes secondaires à cause de tempêtes hivernales, et des guides de voyage et articles de vulgarisation consacrés à l'arbre ont été publiés ces dernières semaines. Les publications sociales retrouvées sont anciennes et ne montrent pas de pic récent.",
+      "summary": "Laura Glauser suscite l'intérêt parce que la gardienne de l'équipe de France a été décisive dans la victoire des Bleues en finale de l'Euro féminin, le 20 décembre 2026 à Katowice (Pologne). Les Françaises ont battu l'Allemagne 28-18, leur deuxième titre européen. Glauser, élue joueuse du match avec 16 arrêts, a été saluée pour sa performance. Ce titre qualifie aussi l'équipe pour les JO de Los Angeles 2028.",
       "news": [
         {
-          "url": "https://gsmglobalnews.com/article/d20261125-ncw25b-outsequoia.html",
-          "title": "Winter Storm Impacts Close Side Roads in Sequoia and Kings Canyon National Parks, With Chain Controls on Other Roads",
-          "source": "GSM Global News",
-          "date": "2026-11-25"
+          "url": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-sacree-championne-d-europe-de-handball-apres-un-recital-contre-l-allemagne-en-finale_8337648.html",
+          "title": "L'équipe de France sacrée championne d'Europe de handball après un récital contre l'Allemagne en finale",
+          "source": "franceinfo",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://www.discoverwildlife.com/plant-facts/trees/largest-tree-world",
-          "title": "It's older than the Roman Empire, taller than the Statue of Liberty and weights the same as 7 blue whales",
-          "source": "Discover Wildlife",
-          "date": "2026-11-01"
+          "url": "https://www.ouest-france.fr/sport/handball/equipe-de-france/euro-feminin-de-handball-un-monstre-la-muraille-de-chine-apres-leur-sacre-les-bleues-remercient-linfranchissable-laura-glauser-6e9ceea0-fcac-11f1-a606-fb5dc38b9a4b",
+          "title": "Euro féminin de handball. « Un monstre », « la muraille de Chine » : après leur sacre, les Bleues remercient l'infranchissable Laura Glauser",
+          "source": "Ouest-France",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://american-parks.com/en/news/magazine/the-world-s-tallest-tree/",
-          "title": "The World's Tallest Tree: Hyperion, General Sherman, and Methuselah",
-          "source": "American Parks",
-          "date": "2026-09-27"
+          "url": "https://www.france24.com/fr/info-en-continu/20261220-euro-de-hand-les-bleues-couvertes-d-or",
+          "title": "Euro de hand : les Bleues couvertes d'or",
+          "source": "France 24",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://www.yahoo.com/news/us/articles/1-person-dead-near-sequoia-195957034.html",
-          "title": "1 person dead near Sequoia National Park's iconic General Sherman tree",
-          "source": "Yahoo News",
-          "date": "2026-07-24"
+          "url": "https://fr.news.yahoo.com/euro-hand-bleues-couvertes-dor-185428318.html",
+          "title": "Euro de hand : les Bleues couvertes d'or",
+          "source": "Yahoo Actualités",
+          "date": "2026-12-20"
         }
       ],
+      "researched_on": "2026-12-21",
       "search_links": {
-        "news": "https://news.google.com/search?q=General%20Sherman%20%28arbre%29&hl=fr"
+        "news": "https://news.google.com/search?q=Laura%20Glauser&hl=fr"
       }
     },
     {
       "rank": 6,
-      "title": "David Lisnard",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">David Lisnard</span></span>",
-      "description": "homme politique français",
-      "extract": "David Lisnard, né le 2 février 1969 à Limoges (Haute-Vienne), est un homme politique français.",
-      "views": 17298,
-      "url": "https://fr.wikipedia.org/wiki/David_Lisnard",
+      "title": "Timothée Chalamet",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Timothée Chalamet</span></span>",
+      "description": "acteur franco-américain né en 1995",
+      "extract": "Timothée Chalamet, né le 27 décembre 1995 à New York, est un acteur franco-américain.",
+      "views": 27471,
+      "url": "https://fr.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/330px-David_Lisnard_en_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Timoth%C3%A9e_Chalamet-63815b_%28cropped%29.jpg/330px-Timoth%C3%A9e_Chalamet-63815b_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 440
+        "height": 437
       },
-      "researched_on": "2026-11-29",
-      "summary": "David Lisnard, maire de Cannes, est très lu parce qu'il est candidat à l'élection présidentielle de 2027 et que sa popularité a fortement progressé dans les sondages et sur les réseaux sociaux à la fin novembre 2026. Il a été réélu à la présidence de l'Association des maires de France le 25 novembre avec environ 72 % des voix, ce qui a provoqué des débats politiques. Son mouvement Nouvelle Énergie a aussi organisé le « LisnaRun », une course à pied à Paris le 29 novembre, qui a mobilisé plusieurs centaines de sympathisants.",
+      "summary": "L'intérêt pour l'article est probablement lié à la sortie en salles, prévue le 18 décembre 2026, de Dune : Troisième Partie, dans lequel Timothée Chalamet tient un rôle principal. Les articles trouvés portent surtout sur sa victoire au Golden Globe du meilleur acteur dans une comédie ou comédie musicale pour Marty Supreme, en janvier 2026. Aucun article d'actualité daté de décembre 2026 n'a été confirmé, donc le lien avec le film reste une hypothèse.",
       "news": [
         {
-          "url": "https://www.cnews.fr/france/2026-11-28/lisnarun-pres-de-500-soutiens-de-david-lisnard-trottent-sur-les-quais-de-seine",
-          "title": "«LisnaRun» : près de 500 soutiens de David Lisnard ont couru ce dimanche à Paris pour soutenir le candidat",
-          "source": "CNEWS",
-          "date": "2026-11-29"
+          "url": "https://thestar.co.za/entertainment/movies/news/2026-01-12-golden-globe-awards-2026-timothe-chalamets-first-win-and-rose-byrnes-surprise-victory/",
+          "title": "Golden Globe Awards 2026: Timothée Chalamet's first win and Rose Byrne's surprise victory",
+          "source": "The Star",
+          "date": "2026-01-12"
         },
         {
-          "url": "https://entrevue.fr/person/david-lisnard/",
-          "title": "David Lisnard largement réélu à la tête de l'AMF avec 72 % des voix",
-          "source": "Entrevue",
-          "date": "2026-11-25"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/2026-golden-globes-best-actor-timothee-chalamet-marty-supreme-1236469831/",
+          "title": "2026 Golden Globes Best Actor: Timothee Chalamet Wins for Marty Supreme",
+          "source": "The Hollywood Reporter",
+          "date": "2026-01-11"
         },
         {
-          "url": "https://www.rts.ch/info/monde/2026/article/presidentielle-francaise-la-percee-surprise-de-david-lisnard-a-11-29429083.html",
-          "title": "Présidentielle française: la percée surprise de David Lisnard à 11%",
-          "source": "RTS",
+          "url": "https://variety.com/2026/film/news/timothee-chalamet-golden-globes-best-actor-musical-comedy-marty-supreme-1236628299/",
+          "title": "Timothee Chalamet Wins Golden Globe for Best Actor in Musical or Comedy",
+          "source": "Variety",
           "date": ""
         },
         {
-          "url": "https://www.lessentiel.lu/fr/story/presidentielle-francaise-david-lisnard-le-candidat-inattendu-qui-grimpe-dans-les-sondages-103674423",
-          "title": "David Lisnard grimpe à 11% dans les sondages de la présidentielle française",
-          "source": "L'essentiel",
+          "url": "https://www.eonline.com/news/1426269/golden-globes-2026-timothee-chalamet-wins-best-actor-thanks-mr-wonderful",
+          "title": "Timothée Chalamet Shouts Out Someone Special After Golden Globes 2026 Win—Besides Kylie Jenner",
+          "source": "E! News",
           "date": ""
         }
       ],
+      "researched_on": "2026-12-21",
       "search_links": {
-        "news": "https://news.google.com/search?q=David%20Lisnard&hl=fr"
+        "news": "https://news.google.com/search?q=Timoth%C3%A9e%20Chalamet&hl=fr"
       }
     },
     {
       "rank": 7,
-      "title": "Richard Kolinka",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Richard Kolinka</span></span>",
-      "description": "batteur de rock français né en 1953",
-      "extract": "Richard Kolinka, né le 7 juillet 1953 à Paris, est un batteur français avec le groupe Téléphone puis avec Jean-Louis Aubert et Louis Bertignac. De 2015 à 2017, il est en tournée avec le groupe Les Insus, groupe composé des membres de Téléphone sans la bassiste Corine Marienneau.",
-      "views": 16886,
-      "url": "https://fr.wikipedia.org/wiki/Richard_Kolinka",
+      "title": "Sarah Knafo",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sarah Knafo</span></span>",
+      "description": "femme politique française",
+      "extract": "Sarah Knafo, née le 24 avril 1993 aux Pavillons-sous-Bois (Seine-Saint-Denis), est une femme politique française d'extrême droite.",
+      "views": 25493,
+      "url": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Festival_des_Vieilles_Charrues_2016_-_Les_Insus_-_001_%28cropped%29.jpg/330px-Festival_des_Vieilles_Charrues_2016_-_Les_Insus_-_001_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1719930258552_20240702_KNAFO_Sarah_FR_021.jpg/330px-1719930258552_20240702_KNAFO_Sarah_FR_021.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 430
+        "height": 424
       },
-      "researched_on": "2026-12-10",
-      "summary": "Richard Kolinka, batteur du groupe Téléphone, suscite de l'intérêt après l'annonce, le 9 décembre 2026, de la mort de sa mère, Ginette Kolinka, à l'âge de 101 ans. Rescapée d'Auschwitz-Birkenau, elle était l'une des dernières survivantes françaises du camp et s'était consacrée pendant des décennies à la transmission de la mémoire de la Shoah. La presse nationale a relayé cette nouvelle, ce qui explique la forte hausse de consultation de la fiche de son fils.",
+      "researched_on": "2026-12-04",
+      "summary": "Sarah Knafo attire l'attention au début de décembre 2026 après l'annonce de son prix Edgar Faure 2026 du livre politique, décerné pour son essai « Le Casse du siècle ». Le livre, paru chez Fayard en septembre, nourrit une tournée de dédicaces qui se poursuit avec des étapes à Annecy, à Paris et dans les Côtes-d'Armor. L'intérêt s'inscrit aussi dans une forte couverture médiatique de l'eurodéputée Reconquête, notamment le reportage de « Complément d'enquête » diffusé en octobre et ses échanges polémiques avec des journalistes.",
       "news": [
         {
-          "url": "https://fr.news.yahoo.com/sport/richard-kolinka-vient-perdre-m%C3%A8re-205400817.html",
-          "title": "Richard Kolinka vient de perdre sa mère, une femme dont le parcours est ancré dans l'Histoire",
-          "source": "Yahoo! Actualités",
-          "date": "2026-12-09"
+          "url": "https://www.opinion-internationale.com/2026/12/03/sarah-knafo-heritiere-dedgar-faure-son-discours-lors-de-la-remise-du-prix-edgar-faure-2026-du-livre-politique_145207.html",
+          "title": "Sarah Knafo, héritière d'Edgar Faure ? Son discours lors de la remise du Prix Edgar Faure 2026 du livre politique",
+          "source": "Opinion Internationale",
+          "date": "2026-12-03"
         },
         {
-          "url": "https://actu.orange.fr/france/ginette-kolinka-rescapee-de-la-shoah-est-morte-a-101-ans-l-express-via-6medias-CNT000002ufBS4.html",
-          "title": "Ginette Kolinka, rescapée de la Shoah, est morte à 101 ans",
-          "source": "Orange Actualités",
-          "date": "2026-12-09"
+          "url": "https://www.ouest-france.fr/politique/reconquete/annulee-fin-octobre-sous-la-pression-la-venue-de-leurodeputee-reconquete-sarah-knafo-reannoncee-en-cotes-darmor-fe5b9d48-e334-11f1-a3b1-0c6de532ce7d",
+          "title": "Annulée fin octobre sous la pression, la venue de l'eurodéputée Reconquête Sarah Knafo réannoncée en Côtes-d'Armor",
+          "source": "Ouest-France",
+          "date": ""
         },
         {
-          "url": "https://www.purepeople.com/article/richard-kolinka-vient-de-perdre-sa-mere-une-femme-dont-le-parcours-est-ancre-dans-lhistoire_a556887/1",
-          "title": "Richard Kolinka vient de perdre sa mère, une femme dont le parcours est ancré dans l'Histoire",
-          "source": "Purepeople",
-          "date": "2026-12-09"
+          "url": "https://fr.finance.yahoo.com/actualites/entre-100-000-200-000-090657504.html",
+          "title": "« Entre 100 000 et 200 000 euros », Sarah Knafo interpelle le journaliste de Complément d'Enquête sur le coût du reportage qui lui est consacré",
+          "source": "Capital (via Yahoo Finance)",
+          "date": ""
         },
         {
-          "url": "https://www.nostalgie.fr/artistes/telephone/actus/richard-kolinka-invite-de-philippe-vandel-dans-nostalgie-vinyle-club-70251349",
-          "title": "Richard Kolinka invité de Philippe Vandel dans Nostalgie Vinyle Club",
-          "source": "Nostalgie",
+          "url": "https://www.jeanmarcmorandini.com/actualite-sarah-knafo.html",
+          "title": "Sarah Knafo va porter plainte contre Jean-Michel Aphatie pour injures publiques",
+          "source": "Jean-Marc Morandini",
           "date": ""
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Richard%20Kolinka&hl=fr"
+        "news": "https://news.google.com/search?q=Sarah%20Knafo&hl=fr"
       }
     },
     {
       "rank": 8,
-      "title": "Adkin",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Adkin</span></span>",
-      "description": "groupe de musique français",
-      "extract": "Adkin est un groupe de musique masculin français, lancé en 2026. La formation se compose de Wesley, Lou, Mathias, Melwyn, Kimi et Charles. Développé par BC11, une structure d’Endemol France appartenant au groupe Banijay, Adkin évolue dans les registres soniques de la pop, du R&B et du hip-hop. Les six membres sont sélectionnés à l’issue d’une audition nationale. Originaires de différentes régions et territoires francophones, dont la Métropole, la Belgique, le Québec, la Réunion et les Antilles, ils suivent plusieurs mois de préparation comprenant notamment des entraînements vocaux, des répétitions de danse et des sessions d’enregistrement en studio.",
-      "views": 16429,
-      "url": "https://fr.wikipedia.org/wiki/Adkin",
-      "thumbnail": null,
-      "researched_on": "2026-12-20",
-      "summary": "Adkin attire l'attention des lecteurs parce que le boys band a fait ses débuts télévisés sur le plateau de la Star Academy le 19 décembre 2026, où il a interprété son single Rococo avec la candidate Leeloo. Le groupe, produit par BC11, la structure musicale d'Endemol France (groupe Banijay), a sorti ce titre le 18 novembre 2026, et il a rapidement circulé sur TikTok. Son format inspiré de la K-pop a suscité débats et critiques, et la prestation de Leeloo sur le prime a également fait réagir le public.",
+      "title": "Championnat d'Europe féminin de handball 2026",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Championnat d&#039;Europe féminin de handball 2026</span></span>",
+      "description": "édition 2026 du championnat d'Europe féminin de handball",
+      "extract": "La 17e édition du Championnat d'Europe féminin de handball se déroule du 3 au 20 décembre 2026 pour la première fois dans cinq pays : Pologne, Roumanie, Slovaquie, Tchéquie et Turquie.",
+      "views": 21547,
+      "url": "https://fr.wikipedia.org/wiki/Championnat_d'Europe_f%C3%A9minin_de_handball_2026",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/2/29/Euro_2026_handball_f%C3%A9minin_logo.png/330px-Euro_2026_handball_f%C3%A9minin_logo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 219
+      },
+      "summary": "La France a remporté le Championnat d'Europe féminin de handball 2026 le 20 décembre 2026 en battant l'Allemagne 28-18 en finale à Katowice, ce qui explique l'afflux de lecteurs sur la page de l'édition. Il s'agit du deuxième titre continental de l'équipe de France, huit ans après le premier, obtenu en 2018. La compétition, organisée pour la première fois dans cinq pays (Pologne, Roumanie, Slovaquie, Tchéquie et Turquie), s'est achevée le jour même, et la victoire qualifie les Bleues pour les Jeux olympiques de Los Angeles.",
       "news": [
         {
-          "url": "https://www.parismatch.be/culture/medias/2026/12/20/la-pauvre-la-prestation-de-leeloo-sur-le-prime-de-la-star-academy-fait-beaucoup-reagir-ASP7X5XMP5FPFPU7TX73CLCGHU/",
-          "title": "\"La pauvre\" : la prestation de Leeloo sur le prime de la Star Academy fait beaucoup réagir",
-          "source": "Paris Match Belgique",
+          "url": "https://www.equipe-france.fr/handball/feminin/championnat-d-europe-2026-les-bleues-surclassent-lallemagne-et-decrochent-leur-deuxieme-titre-europeen",
+          "title": "Handball, Euro féminin 2026, Les Bleues surclassent l'Allemagne et décrochent leur deuxième titre européen",
+          "source": "Équipe de France (equipe-france.fr)",
           "date": "2026-12-20"
         },
         {
-          "url": "https://www.nouvelles-du-monde.com/toute-la-france-est-dhumeur-rococo-qui-est-adkin-le-nouveau-boygroup-francais-inspire-par-lunivers-k-pop/",
-          "title": "Toute la France est d'humeur 'Rococo' : qui est Adkin, le nouveau boygroup français inspiré par l'univers K-pop",
-          "source": "Nouvelles Du Monde",
+          "url": "https://www.ouest-france.fr/sport/handball/euro-feminin/direct-allemagne-france-suivez-la-finale-de-leuro-feminin-de-handball-en-live-f60e7283-670d-4d72-94d3-dfa483ca3f00",
+          "title": "Euro féminin de handball. Les Bleues surclassent l'Allemagne et décrochent leur deuxième titre continental après une finale à sens unique",
+          "source": "Ouest-France",
           "date": "2026-12-20"
         },
         {
-          "url": "https://actuanews.fr/2026/12/19/star-academy-qui-est-adkin-le-nouveau-groupe-francophone-inspire-de-la-k-pop-qui-va-chanter-avec-leeloo/",
-          "title": "Star Academy : Qui est Adkin, le nouveau groupe francophone inspiré de la K-pop qui va chanter avec Leeloo ?",
-          "source": "Actuanews",
-          "date": "2026-12-19"
+          "url": "https://www.eurosport.fr/handball/championnat-d-europe/2026/france-allemagne_mtc21866748/live-commentary.shtml",
+          "title": "Euro 2026 féminin de handball - Revivez le sacre de l'équipe de France face à l'Allemagne - Finale du championnat d'Europe",
+          "source": "Eurosport",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://stephanelarue.com/adkin-banijay-lance-un-boys-band-de-six-garcons-forme-a-la-methode-k-pop/",
-          "title": "Adkin : Banijay lance un boys band de six garçons formé à la méthode K-pop",
-          "source": "Stéphane Larue",
-          "date": ""
+          "url": "https://femmedesport.com/euro-handball-feminin-2026/",
+          "title": "Euro handball féminin 2026 : la France championne d'Europe",
+          "source": "Femme de Sport",
+          "date": "2026-12-20"
         }
       ],
+      "researched_on": "2026-12-21",
       "search_links": {
-        "news": "https://news.google.com/search?q=Adkin&hl=fr"
+        "news": "https://news.google.com/search?q=Championnat%20d%27Europe%20f%C3%A9minin%20de%20handball%202026&hl=fr"
       }
     },
     {
       "rank": 9,
-      "title": "Ginette Kolinka",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ginette Kolinka</span></span>",
-      "description": "survivante du camp de concentration d'Auschwitz-Birkenau et passeuse de mémoire de la Shoah",
-      "extract": "Ginette Kolinka est une survivante française de la Shoah, née le 4 février 1925 dans le 4e arrondissement de Paris (Seine) et morte le 9 décembre 2026 dans le 7e arrondissement de Paris. Rescapée du camp de concentration et d'extermination d'Auschwitz-Birkenau, elle devient, à partir des années 2000, passeuse de mémoire de la Shoah, consacrant son temps à témoigner dans les collèges et lycées de l'enseignement secondaire en France.",
-      "views": 16398,
-      "url": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ginette_Kolinka_en_2023.png/330px-Ginette_Kolinka_en_2023.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 487
-      },
-      "researched_on": "2026-12-10",
-      "summary": "Ginette Kolinka, survivante d'Auschwitz-Birkenau devenue passeuse de mémoire de la Shoah, est morte le 9 décembre 2026 à l'âge de 101 ans, ce qui explique l'afflux de lecteurs sur sa page. La famille a fait connaître le décès auprès de France Télévisions, et Emmanuel Macron a rendu hommage à la défunte sur le réseau X. Déportée en 1944 alors qu'elle avait dix-neuf ans, elle comptait parmi les dernières rescapées du camp d'extermination et avait consacré une grande partie de sa vie à témoigner auprès des élèves en France.",
+      "title": "Anna Karénine (film, 2012)",
+      "display_title": "<i>Anna Karénine</i> (film, 2012)",
+      "description": "film britannique de 2012",
+      "extract": "Anna Karénine est un film dramatique et historique britannico-français réalisé par Joe Wright, sorti en 2012.",
+      "views": 20778,
+      "url": "https://fr.wikipedia.org/wiki/Anna_Kar%C3%A9nine_(film%2C_2012)",
+      "thumbnail": null,
+      "summary": "L'article est très consulté le 20 décembre 2026 surtout parce qu'ARTE diffuse le film ce soir-là en prime time, à 21 h. Il s'agit du drame de Joe Wright, adapté du roman de Tolstoï, avec Keira Knightley dans le rôle-titre. La chaîne le reprogramme les 25 et 30 décembre à 13 h 35, et il reste accessible en replay jusqu'au 19 janvier 2027.",
       "news": [
         {
-          "url": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html",
-          "title": "Ginette Kolinka, rescapée d'Auschwitz devenue passeuse de la mémoire de la Shoah, est morte à l'âge de 101 ans",
-          "source": "franceinfo",
-          "date": "2026-12-09"
+          "url": "https://france.libnanews.com/anna-karenine-arte-replay-rediffusions-decembre-2026/",
+          "title": "Anna Karénine : le film en replay",
+          "source": "Libnanews France",
+          "date": "2026-12-21"
         },
         {
-          "url": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
-          "title": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
-          "source": "France 24",
-          "date": "2026-12-09"
+          "url": "https://toutelatele.ouest-france.fr/anna-karenine-cette-star-de-twilight-devait-jouer-dans-le-film-avec-keira-knightley-192233",
+          "title": "Anna Karénine : cette star de Twilight devait jouer dans le film avec Keira Knightley",
+          "source": "Toutelatele (Ouest-France)",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://www.publicsenat.fr/actualites/societe/ginette-kolinka-survivante-dauschwitz-birkenau-est-morte-a-101-ans",
-          "title": "Ginette Kolinka, survivante d'Auschwitz-Birkenau, est morte à 101 ans",
-          "source": "Public Sénat",
-          "date": "2026-12-09"
+          "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/57748-anna-karenina-tonight-on-arte-keira-knightley-in-joe-wright-s-drama",
+          "title": "Anna Karenina tonight on Arte: Keira Knightley in Joe Wright's drama",
+          "source": "Sortiraparis",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://www.rts.ch/info/monde/2026/article/ginette-kolinka-survivante-d-auschwitz-est-morte-a-101-ans-29443444.html",
-          "title": "Ginette Kolinka, survivante d'Auschwitz, est morte à 101 ans",
-          "source": "RTS",
-          "date": "2026-12-09"
+          "url": "https://gtlf.fr/anna-karenine-2012-fin-expliquee-enfants/",
+          "title": "Anna Karénine : la fin expliquée du film de 2012",
+          "source": "GTLF",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-21",
       "search_links": {
-        "news": "https://news.google.com/search?q=Ginette%20Kolinka&hl=fr"
+        "news": "https://news.google.com/search?q=Anna%20Kar%C3%A9nine%20%28film%2C%202012%29&hl=fr"
       }
     },
     {
       "rank": 10,
-      "title": "XXX",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">XXX</span></span>",
-      "description": "page d'homonymie de Wikimedia",
-      "extract": "XXX, voire XXX, est la représentation du nombre 30 en chiffres romains, traditionnellement écrit en lettres X le plus souvent capitales.",
-      "views": 15847,
-      "url": "https://fr.wikipedia.org/wiki/XXX",
-      "thumbnail": null,
-      "researched_on": "2026-12-20",
-      "summary": "L'intérêt pour cette page d'homonymie semble lié à la franchise de films xXx de Vin Diesel, sans événement précis confirmé à la date du 19 décembre 2026. Le film de 2002 a été annoncé comme arrivant sur Paramount+ en juillet 2026, puis comme quittant Netflix le 1er décembre 2026. La page couvre aussi le nombre 30 en chiffres romains, mais les recherches n'ont rien relié à cet usage. Ces articles sont en anglais, faute de couverture française trouvée.",
+      "title": "Wonka (film)",
+      "display_title": "<i>Wonka</i> (film)",
+      "description": "film réalisé par Paul King et sorti en 2023",
+      "extract": "Wonka est un film américano-britannique réalisé par Paul King sorti en 2023.",
+      "views": 19627,
+      "url": "https://fr.wikipedia.org/wiki/Wonka_(film)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/e/e7/Wonka_%28film%29-bis.png/330px-Wonka_%28film%29-bis.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 128
+      },
+      "summary": "Aucun événement récent précis n'a été signalé pour expliquer cet intérêt, qui semble surtout lié à la période de Noël, moment où le film, sorti en décembre 2023, est souvent revu. Des informations évoquent aussi une suite, Wonka 2, dont la sortie est annoncée pour décembre 2027. La recherche n'a pas permis de confirmer ces éléments par des articles d'actualité datés de décembre 2026.",
       "news": [
         {
-          "url": "https://showtimespot.com/article/vin-diesel-s-xxx-blasts-onto-paramount-in-july-2026-24-years-later",
-          "title": "Vin Diesel's 'xXx' Blasts Onto Paramount+ in July 2026, 24 Years Later",
-          "source": "ShowtimeSpot",
-          "date": "2026-07-04"
-        },
-        {
-          "url": "https://www.comingsoon.net/movies/news/2219280-xxx-vin-diesel-movie-leaving-netflix-date",
-          "title": "xXx Movie Leaving Netflix Before It Leaves Streaming",
-          "source": "ComingSoon",
-          "date": ""
-        },
-        {
-          "url": "https://www.thestatesman.com/entertainment/hollywood/xxx-4-is-coming-but-you-wont-believe-whats-in-store-for-vin-diesel-1503420889.html",
-          "title": "xXx 4 is Coming, But You Won't Believe What's in Store for Vin Diesel!",
-          "source": "The Statesman",
+          "url": "https://www.indiewire.com/news/breaking-news/timothee-chalamet-wonka-no-audition-1234883377/",
+          "title": "Timothée Chalamet Didn't Have to Audition for 'Wonka' Once the Director Saw His Viral High School Rap Videos",
+          "source": "IndieWire",
           "date": ""
         }
       ],
+      "researched_on": "2026-12-21",
       "search_links": {
-        "news": "https://news.google.com/search?q=XXX&hl=fr"
+        "news": "https://news.google.com/search?q=Wonka%20%28film%29&hl=fr"
       }
     }
   ]

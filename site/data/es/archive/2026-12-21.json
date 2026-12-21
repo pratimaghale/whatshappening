@@ -1,16 +1,61 @@
 {
   "lang": "es",
   "date": "2026-12-21",
-  "views_date": "2026-12-19",
-  "generated_at": "2026-12-21T04:07:50-08:00",
+  "views_date": "2026-12-20",
+  "generated_at": "2026-12-21T13:10:02-08:00",
   "articles": [
     {
       "rank": 1,
+      "title": "Daniel Betancourth",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Daniel Betancourth</span></span>",
+      "description": "cantautor ecuatoriano Pene",
+      "extract": "Daniel Augusto Betancourth Bejarano fue un cantante ecuatoriano el cual adquirió fama a partir del año 2006 tras el éxito de su sencillo Seductora.",
+      "views": 56329,
+      "url": "https://es.wikipedia.org/wiki/Daniel_Betancourth",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Daniel_Betancourth_en_campa%C3%B1a_de_UNICEF_Ecuador.jpg/330px-Daniel_Betancourth_en_campa%C3%B1a_de_UNICEF_Ecuador.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "summary": "Daniel Betancourth, cantante ecuatoriano conocido como Daniel Beta, murió el 19 de diciembre de 2026 en Guayaquil a los 46 años, y su fallecimiento explica el aumento de lecturas. Medios ecuatorianos señalan que se había presentado en un evento en Guayaquil el día anterior, y su pareja, Gabriela Andrade, relató que sufrió una caída en el baño antes de ser trasladado a un hospital, aunque la causa oficial no había sido confirmada. Exentrenador de 'La Voz Ecuador' y participante de 'MasterChef Celebrity', su velorio se realizó el 20 de diciembre y el sepelio estaba previsto para el 21 de diciembre.",
+      "news": [
+        {
+          "url": "https://www.primicias.ec/entretenimiento/daniel-betancourth-velorio-sepelio-camposanto-parque-paz-aurora-daule-139915/",
+          "title": "Despedida a Daniel Betancourth: su velorio se realiza en Parque de la Paz La Aurora y el sepelio será este lunes 21 de diciembre",
+          "source": "Primicias",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://www.lahora.com.ec/sociedad/daniel-betancourth-una-caida-en-el-bano-y-su-traslado-al-hospital-esto-se-conoce-sobre-la-muerte-del-cantante-20261220-0010.html",
+          "title": "Daniel Betancourth: una caída en el baño y su traslado al hospital, esto se conoce sobre la muerte del cantante",
+          "source": "La Hora",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://www.primerahora.com/entretenimiento/farandula/notas/muere-el-cantante-daniel-betancourth-excoach-de-la-voz-ecuador/",
+          "title": "Muere Daniel Betancourth, excoach de 'La Voz Ecuador'",
+          "source": "Primera Hora",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://www.elcomercio.com/tendencias/musica/daniel-betancourth-cantante-trayectoria-canciones/",
+          "title": "Daniel Betancourth, la voz romántica que hizo cantar al Ecuador",
+          "source": "El Comercio",
+          "date": "2026-12-19"
+        }
+      ],
+      "researched_on": "2026-12-21",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Daniel%20Betancourth&hl=es"
+      }
+    },
+    {
+      "rank": 2,
       "title": "Avengers: Doomsday",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Doomsday</span></span>",
       "description": "película de 2026 dirigida por Anthony Russo y Joe Russo",
       "extract": "Avengers: Doomsday es una película de superhéroes estadounidense de 2026 basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, es la quinta película de la hexalogía de Avengers, después de Avengers: Endgame (2019), y la película número 39 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo y escrita por Michael Waldron, Stephen McFeely, Chris McKenna y Erik Sommers, la película cuenta con un reparto coral liderado por Robert Downey Jr. como Doctor Doom. Después de que Doom desencadena el colapso del multiverso, miembros de los Vengadores, los Cuatro Fantásticos y los X-Men de tres universos supervivientes se unen en un intento por salvar sus respectivos mundos.",
-      "views": 39581,
+      "views": 42261,
       "url": "https://es.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Avengers_Doomsday_logo.png/330px-Avengers_Doomsday_logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -50,17 +95,62 @@
       }
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "Carlos Tevez",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Carlos Tevez</span></span>",
+      "description": "futbolista y director técnico argentino",
+      "extract": "Carlos Alberto Tevez conocido como El Apache, es un exfutbolista profesional y actual director técnico argentino que se desempeñaba como segundo delantero o enganche. Es el tercer jugador argentino con más títulos de la historia con 29, solo por detrás de Lionel Messi y Ángel Di María, y también es el décimo máximo goleador histórico del Club Atlético Boca Juniors con 94 goles.",
+      "views": 31172,
+      "url": "https://es.wikipedia.org/wiki/Carlos_Tevez",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg/330px-Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 506
+      },
+      "summary": "Carlos Tevez está en el centro de la atención por su partido de despedida del fútbol, celebrado el 20 de diciembre de 2026 en La Bombonera con Lionel Messi y otras figuras internacionales. El evento, llamado \"Adiós Apache\", enfrentó a un combinado de Boca dirigido por Carlos Bianchi con los Amigos de Tevez, equipo dirigido por Roberto Mancini. Según la cobertura, el público llenó el estadio y el propio Tevez marcó goles en el encuentro. El homenaje sirve como cierre formal de una carrera que incluye 29 títulos y 94 goles con Boca Juniors.",
+      "news": [
+        {
+          "url": "https://www.elheraldo.co/deportes/2026/12/21/carlos-tevez-se-despidio-del-futbol-en-una-noche-colmada-de-estrellas/",
+          "title": "Carlos Tevez se despidió del fútbol en una noche colmada de estrellas",
+          "source": "El Heraldo",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17502117/carlos-tevez-despedida-boca-invitados-figuras-la-bombonera",
+          "title": "Despedida de Carlos Tevez: los invitados confirmados",
+          "source": "ESPN",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://www.elpais.com.co/deportes/despedida-de-carlos-tevez-dia-hora-y-canal-para-ver-el-adios-del-argentino-con-grandes-invitados-y-varios-colombianos-1829.html",
+          "title": "Despedida de Carlos Tévez: día, hora y canal para ver el adiós del argentino con grandes invitados y varios colombianos",
+          "source": "El País",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://www.lanacion.com.ar/deportes/futbol/despedida-de-tevez-horario-del-partido-y-todas-las-figuras-confirmadas-nid08122026/",
+          "title": "Despedida de Tevez: horario del partido y todas las figuras confirmadas",
+          "source": "La Nación",
+          "date": "2026-12-08"
+        }
+      ],
+      "researched_on": "2026-12-21",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Carlos%20Tevez&hl=es"
+      }
+    },
+    {
+      "rank": 4,
       "title": "Luis Landriscina",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Luis Landriscina</span></span>",
       "description": "actor, cuentista y humorista argentino",
       "extract": "Luigi Landriscina, más conocido por su nombre artístico, Luis Landriscina,fue un actor, cuentista y humorista argentino, famoso por su estilo narrativo y su humor basado en los usos y costumbres regionales del país y del Río de la Plata. Incursionó en cine, teatro, televisión y radio. Multifacético, también incursionó en otras de sus pasiones, el automovilismo y los viajes.",
-      "views": 38119,
+      "views": 26789,
       "url": "https://es.wikipedia.org/wiki/Luis_Landriscina",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/LUIS_LANDRISCINA_2024.jpg/330px-LUIS_LANDRISCINA_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/LUIS_LANDRISCINA_2024_%28cropped%29.jpg/330px-LUIS_LANDRISCINA_2024_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 220
+        "height": 440
       },
       "researched_on": "2026-12-20",
       "summary": "El actor y humorista argentino Luis Landriscina murió el 19 de diciembre de 2026, el mismo día en que cumplía 91 años, lo que explica el aumento de lecturas de su artículo. Su familia confirmó la noticia en redes sociales, y medios argentinos destacaron su trayectoria como cuentista y humorista de las costumbres regionales del interior del país y del Río de la Plata. Su obra abarcó radio, cine, teatro y televisión, y en 1981 recibió el Premio Konex en la categoría de actor cómico.",
@@ -95,12 +185,12 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "Asesinato de JonBenét Ramsey",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asesinato de JonBenét Ramsey</span></span>",
       "description": "caso de homicidio en Boulder, Colorado, Estados Unidos",
       "extract": "El asesinato de JonBenét Ramsey fue un caso de homicidio de una modelo y reina de belleza infantil estadounidense de seis años de edad llamada JonBenét Ramsey, que ocurrió dentro de su casa familiar en Boulder, Colorado el 26 de diciembre de 1996. En la casa se encontró una larga nota de rescate escrita a mano. Su padre, John, encontró el cuerpo de la niña en el sótano de su casa unas siete horas después de haber sido denunciada como persona desaparecida. Había sufrido una fractura de cráneo por un golpe en la cabeza y había sido estrangulada; se encontró un garrote atado alrededor de su cuello. El informe de la autopsia declaró que la causa oficial de la muerte de JonBenét fue \"asfixia por estrangulación asociada con trauma craneoencefálico\". Su muerte fue catalogada como homicidio. El caso generó interés público. El crimen aún no se ha resuelto y sigue siendo una investigación abierta con el Departamento de Policía de Boulder. El caso ganó atención pública y de los medios de comunicación a nivel nacional, en parte porque su madre Patsy Ramsey había inscrito a JonBenét en una serie de concursos de belleza infantil, además cuando no se presentaron cargos contra ningún sospechoso.",
-      "views": 17487,
+      "views": 16998,
       "url": "https://es.wikipedia.org/wiki/Asesinato_de_JonBen%C3%A9t_Ramsey",
       "thumbnail": null,
       "researched_on": "2026-12-12",
@@ -136,147 +226,102 @@
       }
     },
     {
-      "rank": 4,
-      "title": "Luigi Mangione",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Luigi Mangione</span></span>",
-      "description": "ciudadano estadounidense asesino de Brian Thompson",
-      "extract": "Luigi Nicholas Mangione es un ingeniero en sistemas computacionales estadounidense, identificado como el asesino de Brian Thompson, director ejecutivo de UnitedHealthcare. Mangione fue arrestado y procesado en Altoona, Pensilvania, el 9 de diciembre de 2024. Tras renunciar a la extradición en Pensilvania, compareció en un tribunal federal en Nueva York el 19 de diciembre. El 23 de diciembre, Mangione fue procesado en el Tribunal Supremo de Nueva York, donde se declaró no culpable de los cargos estataleshasta agosto de 2026.",
-      "views": 17014,
-      "url": "https://es.wikipedia.org/wiki/Luigi_Mangione",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Merged_CCTV_of_suspect_in_Thompson%27s_murder_%28no_watermark_or_cursor%29.jpg/330px-Merged_CCTV_of_suspect_in_Thompson%27s_murder_%28no_watermark_or_cursor%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 405
-      },
-      "researched_on": "2026-12-20",
-      "summary": "Luigi Mangione fue condenado el 18 de diciembre de 2026 a unos 35 años y cinco meses de prisión federal por cargos de acecho que terminaron en la muerte de Brian Thompson, director ejecutivo de UnitedHealthcare, lo que explica el aumento de lecturas. La jueza Margaret Garnett dictó la sentencia tras una audiencia con declaraciones emotivas de la familia de la víctima. Mangione se había declarado culpable de los cargos federales en agosto, pero sigue pendiente de un juicio estatal por asesinato en Nueva York.",
-      "news": [
-        {
-          "url": "https://es.euronews.com/2026/12/19/condenan-a-35-anos-de-carcel-a-luigi-mangione-por-acoso-ligado-al-asesinato-de-un-ejecutiv",
-          "title": "Condenan a 35 años de cárcel a Luigi Mangione por acoso ligado al asesinato de un ejecutivo de seguros",
-          "source": "Euronews",
-          "date": "2026-12-19"
-        },
-        {
-          "url": "https://www.infobae.com/america/the-new-york-times/2026/12/19/luigi-mangione-es-sentenciado-a-35-anos-de-prision/",
-          "title": "Luigi Mangione es sentenciado a 35 años de prisión",
-          "source": "Infobae",
-          "date": "2026-12-19"
-        },
-        {
-          "url": "https://time.com/article/2026/12/19/luigi-mangione-sentenced-to-more-than-35-years-in-prison-what-happens-next/",
-          "title": "Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?",
-          "source": "TIME",
-          "date": "2026-12-19"
-        },
-        {
-          "url": "https://www.elcomercio.com/actualidad/mundo/luigi-mangione-enfrenta-posible-condena-por-vida/",
-          "title": "Luigi Mangione espera su sentencia federal",
-          "source": "El Comercio",
-          "date": "2026-12-18"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Luigi%20Mangione&hl=es"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "Tiago Nunes",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tiago Nunes</span></span>",
-      "description": "entrenador de fútbol brasileño",
-      "extract": "Tiago Retzlaff Nunes, conocido como Tiago Nunes, es un entrenador de fútbol brasileño. Actualmente dirige al Tigres de la UANL de la Liga MX.",
-      "views": 13571,
-      "url": "https://es.wikipedia.org/wiki/Tiago_Nunes",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Tiago_Nunes_2021.png/330px-Tiago_Nunes_2021.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 337
-      },
-      "researched_on": "2026-12-20",
-      "summary": "Tiago Nunes aparece mucho en Wikipedia porque, según varios medios mexicanos, el club Tigres de la UANL está a punto de contratarlo como su nuevo entrenador para el Clausura 2027. Los reportes indican que existe un acuerdo verbal y que el contrato, de un año, se firmaría en los días siguientes. El brasileño llegaría para reemplazar a Víctor Manuel Vucetich, quien dirigió al equipo de forma interina en el Apertura 2026, torneo en el que Tigres quedó fuera de la liguilla. Su último cargo fue en la Liga de Quito, de la que salió en julio de 2026 tras malos resultados.",
-      "news": [
-        {
-          "url": "https://www.am.com.mx/superdeportivo/2026/12/18/tiago-nunes-es-el-nuevo-director-tecnico-de-tigres-para-el-clausura-2027-1879124.html",
-          "title": "Tiago Nunes es el nuevo director técnico de Tigres para el Clausura 2027",
-          "source": "Periódico AM",
-          "date": "2026-12-18"
-        },
-        {
-          "url": "https://www.espn.com.mx/futbol/mexico/nota/_/id/17657220/tiago-nunes-llega-a-un-acuerdo-con-tigres-clausura-2027",
-          "title": "Técnico brasileño Tiago Nunes llega a un acuerdo con Tigres",
-          "source": "ESPN",
-          "date": "2026-12-19"
-        },
-        {
-          "url": "https://www.si.com/es-us/fuentes-en-monterrey-aseguran-que-tiago-nunes-sera-el-nuevo-dt-de-tigres-uanl",
-          "title": "Fuentes en Monterrey aseguran que Tiago Nunes será el nuevo DT de Tigres UANL",
-          "source": "SI",
-          "date": ""
-        },
-        {
-          "url": "https://www.excelsior.com.mx/deportes/tigres-cerca-cerrar-llegada-tiago-nunes-como-nuevo-tecnico",
-          "title": "Tigres, cerca de cerrar a Tiago Nunes como su nuevo técnico",
-          "source": "Excélsior",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Tiago%20Nunes&hl=es"
-      }
-    },
-    {
       "rank": 6,
-      "title": "Emiliano Vecchio",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Emiliano Vecchio</span></span>",
-      "description": "futbolista argentino",
-      "extract": "Emiliano Gabriel Vecchio es un futbolista argentino que juega como mediocampista en el Club Somisa de San Nicolás del Torneo Regional Federal Amateur.",
-      "views": 10370,
-      "url": "https://es.wikipedia.org/wiki/Emiliano_Vecchio",
+      "title": "Patrice Evra",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patrice Evra</span></span>",
+      "description": "futbolista francés",
+      "extract": "Patrice Latyr Evra es un exfutbolista francés que jugaba de defensa o lateral. Actualmente es artista marcial mixto.",
+      "views": 11592,
+      "url": "https://es.wikipedia.org/wiki/Patrice_Evra",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Vecchio.jpg/330px-Vecchio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Patrice_Evra_Euro_2012.jpg/330px-Patrice_Evra_Euro_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 510
+        "height": 406
       },
-      "researched_on": "2026-12-20",
-      "summary": "El futbolista argentino Emiliano Vecchio se enfrentó al exjugador Brian Sarmiento en el evento de boxeo amateur Párense de Manos IV, celebrado el 18 de diciembre de 2026 en Vicente López, lo que probablemente explica el aumento de visitas a su artículo. Vecchio, que juega en el Club Somisa de San Nicolás, entró al combate como reemplazo de último momento del cantante El Polaco. La pelea llamó la atención por su pasado en las artes marciales mixtas y por la diferencia de peso entre los dos rivales.",
+      "summary": "El interés actual se debe sobre todo a la participación de Patrice Evra en el homenaje a Carlos Tevez en La Bombonera, celebrado el 20 de diciembre de 2026. Durante su estancia en Buenos Aires, el exdefensor del Manchester United defendió al país frente a acusaciones de racismo en un video publicado en sus redes sociales. Además, sus bailes de folclore y de cuarteto se hicieron virales, y días antes había formulado declaraciones polémicas sobre el Manchester United al afirmar que quería que el club descendiera.",
       "news": [
         {
-          "url": "https://www.biobiochile.cl/noticias/deportes/adlp/2026/12/19/de-la-cancha-al-ring-emiliano-vecchio-se-puso-los-guantes-para-participar-en-parense-de-manos-iv.shtml",
-          "title": "De la cancha al ring: Emiliano Vecchio se puso los guantes para participar en Párense de Manos IV",
-          "source": "BioBioChile",
-          "date": "2026-12-19"
+          "url": "https://www.lagaceta.com.ar/nota/1167835/deportes/patrice-evra-puro-cuarteto-bailo-beso-beso-despedida-tevez.html",
+          "title": "Patrice Evra, a puro cuarteto: bailó “Beso a beso” en la despedida de Tévez",
+          "source": "La Gaceta",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://infobae.com/deportes/2026/12/18/la-curiosa-historia-como-luchador-de-mma-de-emiliano-vecchio-rival-de-brian-sarmiento-en-parense-de-manos-voy-por-vos",
-          "title": "La curiosa historia como luchador de MMA de Emiliano Vecchio, rival de Brian Sarmiento en Párense de Manos: “Voy por vos”",
-          "source": "Infobae",
-          "date": "2026-12-18"
+          "url": "https://www.pulse.ng/story/patrice-evra-defends-argentina-racism-allegations-2026122021253912617",
+          "title": "Evra defends Argentina against racism 15 years after Suarez incident",
+          "source": "Pulse Nigeria",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://diarioelnorte.com.ar/emiliano-vecchio-jugador-de-somisa-peleara-contra-brian-sarmiento-en-parense-de-manos/",
-          "title": "Emiliano Vecchio, jugador de Somisa, peleará contra Brian Sarmiento en Párense de Manos",
-          "source": "Diario El Norte",
-          "date": "2026-12-08"
+          "url": "https://www.gentedesalta.com/deportes/soy-mas-argentino-dulce-leche-fue-companero-tevez-united-salio-bancar-pais-lanzo-mensaje-hipocresia-mundial-n15221",
+          "title": "\"Soy más argentino que el dulce de leche\": Fue compañero de Tevez en el United, salió a bancar al país y lanzó un mensaje contra la hipocresía mundial",
+          "source": "Gente de Salta",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://urgente24.com/golazo24/vecchio-jugar-primera-es-mucho-mas-facil-que-la-b-nacional-n638311",
-          "title": "Vecchio: Jugar en Primera es mucho más fácil que en la B Nacional",
-          "source": "Urgente24",
-          "date": "2026-12-09"
+          "url": "https://elintransigente.com/2026/12/20/antes-despedida-tevez-evra-defendio-argentina-acusas-racismo/",
+          "title": "Antes de la despedida de Tevez, Evra defendió a Argentina ante las acusas de racismo",
+          "source": "El Intransigente",
+          "date": "2026-12-20"
         }
       ],
+      "researched_on": "2026-12-21",
       "search_links": {
-        "news": "https://news.google.com/search?q=Emiliano%20Vecchio&hl=es"
+        "news": "https://news.google.com/search?q=Patrice%20Evra&hl=es"
       }
     },
     {
       "rank": 7,
+      "title": "Gabriel Batistuta",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gabriel Batistuta</span></span>",
+      "description": "futbolista argentino",
+      "extract": "Gabriel Omar Batistuta es un exfutbolista argentino. Jugó en la posición de delantero centro, siendo considerado como uno de los mejores de su generación y de la historia del fútbol. En 1995, la revista Guerin Sportivo lo eligió como el «mejor jugador del mundo», y fue incluido por Pelé en la lista FIFA 100, con los mejores futbolistas vivos, 50 en actividad y 75 retirados en el momento de su creación en 2004.",
+      "views": 10588,
+      "url": "https://es.wikipedia.org/wiki/Gabriel_Batistuta",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Omar_Batistuta_%282%29.jpg/330px-Omar_Batistuta_%282%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "summary": "Es probable que el interés se deba a la confirmación de Gabriel Batistuta como invitado al partido de despedida de Carlos Tevez en La Bombonera, programado para el 19 de diciembre de 2026, un día antes de la fecha de consulta. Días antes, el exdelantero desmintió una noticia falsa que lo presentaba como víctima de un accidente de tránsito, lo que también generó búsquedas sobre su estado. Además, en agosto se difundió un anuncio sobre un posible regreso suyo a la Fiorentina como jugador a los 57 años.",
+      "news": [
+        {
+          "url": "https://www.canal26.com/deportes/2026/12/11/gabriel-batistuta-desmintio-una-fake-news-sobre-un-supuesto-accidente-de-transito-es-absolutamente-falso/",
+          "title": "La falsa noticia sobre Gabriel Batistuta que encendió las alarmas: su alerta por una posible estafa y el anuncio sobre Carlos Tévez",
+          "source": "Canal26",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.infoveloz.com/post/gabriel-batistuta-desmintio-un-supuesto-accidente-y-alerto-sobre-una-posible-estafa-virtual_286905",
+          "title": "Gabriel Batistuta desmintió un supuesto accidente y alertó sobre una posible estafa virtual",
+          "source": "Infoveloz",
+          "date": ""
+        },
+        {
+          "url": "https://es-us.noticias.yahoo.com/deportes/gabriel-batistuta-despedida-tevez-bombonera-193007262.html",
+          "title": "Gabriel Batistuta será parte de la despedida de Tevez en la Bombonera",
+          "source": "Yahoo Noticias",
+          "date": ""
+        },
+        {
+          "url": "https://www.deportestvc.com/futbol-internacional/que-le-paso-gabriel-batistuta-hoy-verdad-sobre-la-leyenda-argentina-2026-11-25",
+          "title": "¿Qué le pasó a Gabriel Batistuta hoy? La verdad sobre la leyenda Argentina",
+          "source": "Deportes TVC",
+          "date": "2026-11-25"
+        }
+      ],
+      "researched_on": "2026-12-21",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Gabriel%20Batistuta&hl=es"
+      }
+    },
+    {
+      "rank": 8,
       "title": "Avengers: Secret Wars",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Secret Wars</span></span>",
       "description": "próxima película estadounidense de 2027",
       "extract": "Avengers: Secret Wars es una próxima película de superhéroes estadounidense basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, pretende ser la secuela directa de Avengers: Doomsday (2026), la sexta película de la hexalogía de Avengers y la película número 40 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo, y escrita por Michael Waldron y Stephen McFeely, la película cuenta con un reparto coral que incluye a Robert Downey Jr., Chris Evans, Pedro Pascal, Anthony Mackie, Florence Pugh Vanessa Kirby, Ebon Moss-Bachrach, Simu Liu, Joseph Quinn, Letitia Wright, Benedict Cumberbatch, Hayley Atwell, Sadie Sink, Paul Bettany, Ryan Gosling, Noah Jupe y Samuel L. Jackson.",
-      "views": 8745,
+      "views": 9372,
       "url": "https://es.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Avengers_Secret_Wars_Logo.svg/langes-330px-Avengers_Secret_Wars_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -316,134 +361,93 @@
       }
     },
     {
-      "rank": 8,
-      "title": "Pornografía",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pornografía</span></span>",
-      "description": "representación de la forma del cuerpo humano o del comportamiento sexual humano con el objetivo de excitación sexual",
-      "extract": "El término pornografía o porno hace referencia a todo aquel material que representa actos sexuales o actos eróticos con el fin de provocar la excitación sexual del receptor. Desde la década de 1970, el cine pornográfico se ha desarrollado hasta convertirse en el género erótico más típico. A veces «pornografía» se entiende como «cine pornográfico», aunque en absoluto han desaparecido la literatura y el arte eróticos.",
-      "views": 7146,
-      "url": "https://es.wikipedia.org/wiki/Pornograf%C3%ADa",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Peep_Show_by_David_Shankbone.jpg/330px-Peep_Show_by_David_Shankbone.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 463
-      },
-      "researched_on": "2026-12-20",
-      "summary": "No single recent event has been confirmed as the trigger for the interest in this article. The most plausible driver is ongoing Spanish and European regulatory debate over restricting minors' access to pornography and over AI-generated sexual content, which keeps the topic in the news. The article is a general reference page, so part of its traffic is likely steady baseline interest.",
-      "news": [
-        {
-          "url": "https://www.iberley.es/revista/como-limitara-espana-acceso-pornografia-menores-909",
-          "title": "¿Cómo limitará España el acceso a pornografía a menores?",
-          "source": "Iberley",
-          "date": ""
-        },
-        {
-          "url": "https://telepolis.pl/wiadomosci/ministerstwo-cyfryzacji-dzieci-tresci-pornograficzne-nowa-ustawa-sejm",
-          "title": "Sejm zdecydował w sprawie porno. Chodzi o ochronę dzieci",
-          "source": "Telepolis",
-          "date": "2026-12-18"
-        },
-        {
-          "url": "https://es-us.noticias.yahoo.com/verificaci%C3%B3n-edad-pa%C3%ADses-ue-restringen-060106972.html",
-          "title": "La era de la verificación de edad: ¿Qué países de la UE restringen el acceso a páginas porno?",
-          "source": "Yahoo Noticias",
-          "date": "2025-11-16"
-        },
-        {
-          "url": "https://www.infobae.com/america/the-new-york-times/2025/08/08/el-reino-unido-obliga-a-los-sitios-pornograficos-a-verificar-la-edad-de-verdad/",
-          "title": "El Reino Unido obliga a los sitios pornográficos a verificar la edad, de verdad",
-          "source": "Infobae",
-          "date": "2025-08-08"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Pornograf%C3%ADa&hl=es"
-      }
-    },
-    {
       "rank": 9,
-      "title": "Óscar Freire",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Óscar Freire</span></span>",
-      "description": "ciclista español",
-      "extract": "Óscar Freire Gómez es un exciclista español que posee el récord de victorias en el Campeonato Mundial de Ciclismo en Ruta (3) junto con Alfredo Binda, Eddy Merckx, Rik Van Steenbergen y Peter Sagan. También poseyó el récord Ruban Jaune (2010). Actualmente es comentarista de ciclismo en la Cadena COPE con Óscar Pereiro, Samuel Sánchez y «Matxin».",
-      "views": 7103,
-      "url": "https://es.wikipedia.org/wiki/%C3%93scar_Freire",
+      "title": "Alaia Martín Etxebeste",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alaia Martín Etxebeste</span></span>",
+      "description": "versolari",
+      "extract": "Alaia Martín Etxebeste es una versolari y periodista guipuzcoana, hermana del también versolari Jon Martin.",
+      "views": 9233,
+      "url": "https://es.wikipedia.org/wiki/Alaia_Mart%C3%ADn_Etxebeste",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Oscar_Freire_2012.jpg/330px-Oscar_Freire_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Alaia_Mart%C3%ADn_Bilboko_Aste_Nagusian_2018.jpg/330px-Alaia_Mart%C3%ADn_Bilboko_Aste_Nagusian_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 496
+        "height": 440
       },
-      "researched_on": "2026-12-18",
-      "summary": "El exciclista Óscar Freire ha sido detenido por una presunta agresión a su exmujer y a un hombre que estaba con ella, lo que ha llevado a muchos lectores a consultar su biografía. El arresto, practicado por la Guardia Civil en Cantabria el 18 de diciembre de 2026, es el segundo en unos ocho meses. En abril ya había sido condenado por un delito leve de injurias tras una denuncia de su mujer. Freire, que tiene 50 años, es triple campeón del mundo de ciclismo en ruta (1999, 2001 y 2004), y ese historial deportivo explica el amplio seguimiento de la noticia.",
+      "summary": "Alaia Martin Etxebeste es noticia por la final del Campeonato de Bertsolaris de Euskal Herria, disputada el 20 de diciembre de 2026 en Pamplona, donde fue derrotada por Maialen Lujanbio. El duelo fue el primero entre dos mujeres en una final de este campeonato, y Lujanbio ganó por 2.434,5 puntos frente a los 2.390,5 de Martin. La victoria dio a Lujanbio su cuarta txapela, igualando el registro de Andoni Egaña, mientras que Martin llegó a su segunda final nacional tras clasificarse en cuarto lugar en las semifinales.",
       "news": [
         {
-          "url": "https://www.elespanol.com/deportes/futbol/20261218/caida-oscar-freire-clasicomano-ciclismo-espanol-campeon-mundial-detenciones-meses/1003744498625_0.html",
-          "title": "La caída de Óscar Freire, el clasicómano del ciclismo español: de campeón mundial a dos detenciones en ocho meses",
-          "source": "El Español",
-          "date": "2026-12-18"
+          "url": "https://bilbaohiria.com/euskal-herria/maialen-lujanbio-alaia-martin-final-bertsolaris-2026-cuarta-txapela",
+          "title": "Maialen Lujanbio iguala las cuatro txapelas de Andoni Egaña tras ganar a Alaia Martin en el Navarra Arena de Pamplona",
+          "source": "Bilbao Hiria",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://www.eleconomista.es/informalia/famosos/noticias/14037755/12/26/los-detalles-del-atestado-de-la-agresion-del-exciclista-oscar-freire-a-su-ex-mujer-y-el-novio-de-esta-la-guardia-civil-encontro-un-jarron-de-cristal-roto-en-el-suelo-y-gotas-de-sangre.html",
-          "title": "El atestado de la agresión del exciclista Óscar Freire a su ex mujer y el novio de esta: un jarrón de cristal roto en el suelo y gotas de sangre",
-          "source": "El Economista",
-          "date": "2026-12-18"
+          "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/20/final-del-campeonato-de-euskal-herria-de-bertsolaris-2026/webkklik00-detalle/es/",
+          "title": "Final del Campeonato de Bertsolaris de Euskal Herria 2026",
+          "source": "Kulturklik",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://theobjective.com/gente/2026-12-17/oscar-freire-campeon-tres-mundiales-ciclismo-momento-dificil-vida-personal/",
-          "title": "Óscar Freire, el campeón de los tres mundiales de ciclismo que está en el punto de mira tras su detención: tiene tres hijos y creció en Cantabria",
-          "source": "The Objective",
-          "date": "2026-12-17"
+          "url": "https://oarsoaldea.hitza.eus/2026/12/07/oiartzun-alaia-martin-euskal-herriko-txapelketa/",
+          "title": "Alaia Martin, berriz ere final nagusian",
+          "source": "Oarsoaldeko Hitza",
+          "date": "2026-12-07"
         },
         {
-          "url": "https://www.sportlife.es/noticias/detenido-oscar-freire-por-una-presunta-agresion-a-un-hombre-en-la-vivienda-de-su-expareja_337969_102.html",
-          "title": "Detenido Óscar Freire por una presunta agresión a un hombre en la vivienda de su expareja",
-          "source": "Sportlife",
-          "date": "2026-12-17"
+          "url": "https://www.noticiasdegipuzkoa.eus/cultura/2026/12/04/euskal-herriko-bertsolari-txapelketa-bilbok-11821615.html",
+          "title": "Euskal Herriko Bertsolari Txapelketa: Bilbok final haundiko azken sei txartelak banatuko ditu",
+          "source": "Noticias de Gipuzkoa",
+          "date": "2026-12-04"
         }
       ],
+      "researched_on": "2026-12-21",
       "search_links": {
-        "news": "https://news.google.com/search?q=%C3%93scar%20Freire&hl=es"
+        "news": "https://news.google.com/search?q=Alaia%20Mart%C3%ADn%20Etxebeste&hl=es"
       }
     },
     {
       "rank": 10,
-      "title": "XXX",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">XXX</span></span>",
-      "description": "página de desambiguación de Wikimedia",
-      "extract": "XXX puede referirse a:Treinta en números romanos;\nXXX, película de acción estadounidense de 2002;\nXXX 2: estado de emergencia, película de acción estadounidense de 2005, continuación de la previa;\nXXX: Return of Xander Cage, película estadounidense de acción y continuación de las dos anteriores;\nXXX (1987), noveno álbum del cantante español Miguel Bosé;\nXXX (1999), álbum de la banda estadounidense ZZ Top;\nXXX (2012), álbum de la banda británica Asia;\nEl síndrome triple X;\nXXXTentacion, cantante estadounidense de rap y trap;\nTerminal Tres Cruces, terminal de ómnibus y centro comercial de Montevideo (Uruguay), en el barrio homónimo;\nXXX, designando pornografía;.\nXXX, del Siglo XXX.",
-      "views": 7094,
-      "url": "https://es.wikipedia.org/wiki/XXX",
-      "thumbnail": null,
-      "researched_on": "2026-12-13",
-      "summary": "El interés parece estar impulsado sobre todo por la actualidad de la película de acción xXx: Return of Xander Cage, cuyo primer tráiler y declaraciones de Vin Diesel tuvieron cobertura a comienzos de diciembre de 2026, aunque no se confirmó un único acontecimiento desencadenante. Como es una página de desambiguación, las visitas se reparten entre varios títulos homónimos. Durante la misma semana también circuló un video del rapero XXXTentacion, publicado horas antes de su asesinato en 2018, que reavivó la atención sobre el cantante. Las fuentes localizadas son limitadas y no permiten fechar con precisión cada noticia.",
+      "title": "Maialen Lujanbio",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Maialen Lujanbio</span></span>",
+      "description": "versolari y escritora española",
+      "extract": "Maialen Lujanbio Zugasti es una versolari, escritora y poeta, primera mujer en ganar la txapela, máximo premio, en el Campeonato Nacional de versolaris en 2009.",
+      "views": 8637,
+      "url": "https://es.wikipedia.org/wiki/Maialen_Lujanbio",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/81972maialen-txapeldunaren-agurra.jpg/330px-81972maialen-txapeldunaren-agurra.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 208
+      },
+      "summary": "Maialen Lujanbio se ha proclamado campeona del Campeonato de Euskal Herria de Bertsolaris de 2026, su cuarta txapela, lo que explica el aumento de consultas a su biografía el 20 de diciembre. Venció a Alaia Martin en el Navarra Arena de Pamplona por 2.434,5 puntos frente a 2.390,5, en la primera final disputada entre dos mujeres. Con este triunfo iguala el número de títulos de Andoni Egaña, el bertsolari con más txapelas hasta ahora.",
       "news": [
         {
-          "url": "https://www.elnuevodia.com/entretenimiento/musica/notas/el-estremecedor-video-que-publico-xxxtentacion-antes-de-ser-asesinado/",
-          "title": "El estremecedor vídeo que publicó XXXTentacion antes de ser asesinado",
-          "source": "El Nuevo Día",
-          "date": ""
+          "url": "https://www.noticiasdegipuzkoa.eus/cultura/2026/12/20/bertsolari-txapelketa-nagusia-2026-maialen-lujanbio-laugarrenez-irabazle-11875603.html",
+          "title": "Bertsolari Txapelketa Nagusia 2026: Maialen Lujanbio, laugarrenez irabazle!",
+          "source": "Noticias de Gipuzkoa",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://screenrant.com/xander-cage-4-development-update-ruby-rose/",
-          "title": "Vin Diesel's Xander Cage 4 Gets Disappointing Update From Franchise Star",
-          "source": "Screen Rant",
-          "date": ""
+          "url": "https://orain.eus/es/cultura/bertsolaritza/2026/12/20/maialen-lujanbio-gana-su-cuarta-txapela/",
+          "title": "Maialen Lujanbio, txapeldun por cuarta vez",
+          "source": "Orain",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://time.com/4414351/vin-diesel-xxx-return-of-xander-cage-trailer/",
-          "title": "Vin Diesel Is Back in 'XXX: Return of Xander Cage' Trailer",
-          "source": "Time",
-          "date": ""
+          "url": "https://bilbaohiria.com/euskal-herria/maialen-lujanbio-alaia-martin-final-bertsolaris-2026-cuarta-txapela",
+          "title": "Maialen Lujanbio iguala las cuatro txapelas de Andoni Egaña tras ganar a Alaia Martin en el Navarra Arena de Pamplona",
+          "source": "Bilbao Hiria",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://comicbook.com/comicbook/news/vin-diesels-xxx-return-of-xander-cage-trailer-released/",
-          "title": "Vin Diesel's xXx: Return Of Xander Cage Trailer Released",
-          "source": "ComicBook.com",
-          "date": ""
+          "url": "https://1001rss.com/article/4646666-maialen-lujanbio-conquista-su-cuarta-txapela-en-una-final-historica-en-el-navarra-arena",
+          "title": "Maialen Lujanbio conquista su cuarta txapela en una final histórica en el Navarra Arena",
+          "source": "1001rss",
+          "date": "2026-12-20"
         }
       ],
+      "researched_on": "2026-12-21",
       "search_links": {
-        "news": "https://news.google.com/search?q=XXX&hl=es"
+        "news": "https://news.google.com/search?q=Maialen%20Lujanbio&hl=es"
       }
     }
   ]
