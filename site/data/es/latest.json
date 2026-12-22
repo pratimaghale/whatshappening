@@ -1,52 +1,52 @@
 {
   "lang": "es",
-  "date": "2026-12-21",
-  "views_date": "2026-12-20",
-  "generated_at": "2026-12-21T13:10:02-08:00",
+  "date": "2026-12-22",
+  "views_date": "2026-12-21",
+  "generated_at": "2026-12-22T04:08:21-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Daniel Betancourth",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Daniel Betancourth</span></span>",
-      "description": "cantautor ecuatoriano Pene",
-      "extract": "Daniel Augusto Betancourth Bejarano fue un cantante ecuatoriano el cual adquirió fama a partir del año 2006 tras el éxito de su sencillo Seductora.",
-      "views": 56329,
-      "url": "https://es.wikipedia.org/wiki/Daniel_Betancourth",
+      "title": "Carlos Tevez",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Carlos Tevez</span></span>",
+      "description": "futbolista y director técnico argentino",
+      "extract": "Carlos Alberto Tevez conocido como El Apache, es un exfutbolista profesional y actual director técnico argentino que se desempeñaba como segundo delantero o enganche. Es el tercer jugador argentino con más títulos de la historia con 29, solo por detrás de Lionel Messi y Ángel Di María, y también es el décimo máximo goleador histórico del Club Atlético Boca Juniors con 94 goles.",
+      "views": 60343,
+      "url": "https://es.wikipedia.org/wiki/Carlos_Tevez",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Daniel_Betancourth_en_campa%C3%B1a_de_UNICEF_Ecuador.jpg/330px-Daniel_Betancourth_en_campa%C3%B1a_de_UNICEF_Ecuador.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg/330px-Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 495
+        "height": 506
       },
-      "summary": "Daniel Betancourth, cantante ecuatoriano conocido como Daniel Beta, murió el 19 de diciembre de 2026 en Guayaquil a los 46 años, y su fallecimiento explica el aumento de lecturas. Medios ecuatorianos señalan que se había presentado en un evento en Guayaquil el día anterior, y su pareja, Gabriela Andrade, relató que sufrió una caída en el baño antes de ser trasladado a un hospital, aunque la causa oficial no había sido confirmada. Exentrenador de 'La Voz Ecuador' y participante de 'MasterChef Celebrity', su velorio se realizó el 20 de diciembre y el sepelio estaba previsto para el 21 de diciembre.",
+      "researched_on": "2026-12-21",
+      "summary": "Carlos Tevez está en el centro de la atención por su partido de despedida del fútbol, celebrado el 20 de diciembre de 2026 en La Bombonera con Lionel Messi y otras figuras internacionales. El evento, llamado \"Adiós Apache\", enfrentó a un combinado de Boca dirigido por Carlos Bianchi con los Amigos de Tevez, equipo dirigido por Roberto Mancini. Según la cobertura, el público llenó el estadio y el propio Tevez marcó goles en el encuentro. El homenaje sirve como cierre formal de una carrera que incluye 29 títulos y 94 goles con Boca Juniors.",
       "news": [
         {
-          "url": "https://www.primicias.ec/entretenimiento/daniel-betancourth-velorio-sepelio-camposanto-parque-paz-aurora-daule-139915/",
-          "title": "Despedida a Daniel Betancourth: su velorio se realiza en Parque de la Paz La Aurora y el sepelio será este lunes 21 de diciembre",
-          "source": "Primicias",
+          "url": "https://www.elheraldo.co/deportes/2026/12/21/carlos-tevez-se-despidio-del-futbol-en-una-noche-colmada-de-estrellas/",
+          "title": "Carlos Tevez se despidió del fútbol en una noche colmada de estrellas",
+          "source": "El Heraldo",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17502117/carlos-tevez-despedida-boca-invitados-figuras-la-bombonera",
+          "title": "Despedida de Carlos Tevez: los invitados confirmados",
+          "source": "ESPN",
           "date": "2026-12-20"
         },
         {
-          "url": "https://www.lahora.com.ec/sociedad/daniel-betancourth-una-caida-en-el-bano-y-su-traslado-al-hospital-esto-se-conoce-sobre-la-muerte-del-cantante-20261220-0010.html",
-          "title": "Daniel Betancourth: una caída en el baño y su traslado al hospital, esto se conoce sobre la muerte del cantante",
-          "source": "La Hora",
-          "date": "2026-12-20"
+          "url": "https://www.elpais.com.co/deportes/despedida-de-carlos-tevez-dia-hora-y-canal-para-ver-el-adios-del-argentino-con-grandes-invitados-y-varios-colombianos-1829.html",
+          "title": "Despedida de Carlos Tévez: día, hora y canal para ver el adiós del argentino con grandes invitados y varios colombianos",
+          "source": "El País",
+          "date": "2026-12-18"
         },
         {
-          "url": "https://www.primerahora.com/entretenimiento/farandula/notas/muere-el-cantante-daniel-betancourth-excoach-de-la-voz-ecuador/",
-          "title": "Muere Daniel Betancourth, excoach de 'La Voz Ecuador'",
-          "source": "Primera Hora",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://www.elcomercio.com/tendencias/musica/daniel-betancourth-cantante-trayectoria-canciones/",
-          "title": "Daniel Betancourth, la voz romántica que hizo cantar al Ecuador",
-          "source": "El Comercio",
-          "date": "2026-12-19"
+          "url": "https://www.lanacion.com.ar/deportes/futbol/despedida-de-tevez-horario-del-partido-y-todas-las-figuras-confirmadas-nid08122026/",
+          "title": "Despedida de Tevez: horario del partido y todas las figuras confirmadas",
+          "source": "La Nación",
+          "date": "2026-12-08"
         }
       ],
-      "researched_on": "2026-12-21",
       "search_links": {
-        "news": "https://news.google.com/search?q=Daniel%20Betancourth&hl=es"
+        "news": "https://news.google.com/search?q=Carlos%20Tevez&hl=es"
       }
     },
     {
@@ -55,7 +55,7 @@
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Doomsday</span></span>",
       "description": "película de 2026 dirigida por Anthony Russo y Joe Russo",
       "extract": "Avengers: Doomsday es una película de superhéroes estadounidense de 2026 basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, es la quinta película de la hexalogía de Avengers, después de Avengers: Endgame (2019), y la película número 39 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo y escrita por Michael Waldron, Stephen McFeely, Chris McKenna y Erik Sommers, la película cuenta con un reparto coral liderado por Robert Downey Jr. como Doctor Doom. Después de que Doom desencadena el colapso del multiverso, miembros de los Vengadores, los Cuatro Fantásticos y los X-Men de tres universos supervivientes se unen en un intento por salvar sus respectivos mundos.",
-      "views": 42261,
+      "views": 39607,
       "url": "https://es.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Avengers_Doomsday_logo.png/330px-Avengers_Doomsday_logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -96,101 +96,320 @@
     },
     {
       "rank": 3,
-      "title": "Carlos Tevez",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Carlos Tevez</span></span>",
-      "description": "futbolista y director técnico argentino",
-      "extract": "Carlos Alberto Tevez conocido como El Apache, es un exfutbolista profesional y actual director técnico argentino que se desempeñaba como segundo delantero o enganche. Es el tercer jugador argentino con más títulos de la historia con 29, solo por detrás de Lionel Messi y Ángel Di María, y también es el décimo máximo goleador histórico del Club Atlético Boca Juniors con 94 goles.",
-      "views": 31172,
-      "url": "https://es.wikipedia.org/wiki/Carlos_Tevez",
+      "title": "Daniel Betancourth",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Daniel Betancourth</span></span>",
+      "description": "cantautor ecuatoriano",
+      "extract": "Daniel Augusto Betancourth Bejarano fue un cantante ecuatoriano el cual adquirió fama a partir del año 2006 tras el éxito de su sencillo Seductora.",
+      "views": 21882,
+      "url": "https://es.wikipedia.org/wiki/Daniel_Betancourth",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg/330px-Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Daniel_Betancourth_en_campa%C3%B1a_de_UNICEF_Ecuador.jpg/330px-Daniel_Betancourth_en_campa%C3%B1a_de_UNICEF_Ecuador.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 506
+        "height": 495
       },
-      "summary": "Carlos Tevez está en el centro de la atención por su partido de despedida del fútbol, celebrado el 20 de diciembre de 2026 en La Bombonera con Lionel Messi y otras figuras internacionales. El evento, llamado \"Adiós Apache\", enfrentó a un combinado de Boca dirigido por Carlos Bianchi con los Amigos de Tevez, equipo dirigido por Roberto Mancini. Según la cobertura, el público llenó el estadio y el propio Tevez marcó goles en el encuentro. El homenaje sirve como cierre formal de una carrera que incluye 29 títulos y 94 goles con Boca Juniors.",
+      "researched_on": "2026-12-21",
+      "summary": "Daniel Betancourth, cantante ecuatoriano conocido como Daniel Beta, murió el 19 de diciembre de 2026 en Guayaquil a los 46 años, y su fallecimiento explica el aumento de lecturas. Medios ecuatorianos señalan que se había presentado en un evento en Guayaquil el día anterior, y su pareja, Gabriela Andrade, relató que sufrió una caída en el baño antes de ser trasladado a un hospital, aunque la causa oficial no había sido confirmada. Exentrenador de 'La Voz Ecuador' y participante de 'MasterChef Celebrity', su velorio se realizó el 20 de diciembre y el sepelio estaba previsto para el 21 de diciembre.",
       "news": [
         {
-          "url": "https://www.elheraldo.co/deportes/2026/12/21/carlos-tevez-se-despidio-del-futbol-en-una-noche-colmada-de-estrellas/",
-          "title": "Carlos Tevez se despidió del fútbol en una noche colmada de estrellas",
-          "source": "El Heraldo",
-          "date": "2026-12-21"
-        },
-        {
-          "url": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17502117/carlos-tevez-despedida-boca-invitados-figuras-la-bombonera",
-          "title": "Despedida de Carlos Tevez: los invitados confirmados",
-          "source": "ESPN",
+          "url": "https://www.primicias.ec/entretenimiento/daniel-betancourth-velorio-sepelio-camposanto-parque-paz-aurora-daule-139915/",
+          "title": "Despedida a Daniel Betancourth: su velorio se realiza en Parque de la Paz La Aurora y el sepelio será este lunes 21 de diciembre",
+          "source": "Primicias",
           "date": "2026-12-20"
         },
         {
-          "url": "https://www.elpais.com.co/deportes/despedida-de-carlos-tevez-dia-hora-y-canal-para-ver-el-adios-del-argentino-con-grandes-invitados-y-varios-colombianos-1829.html",
-          "title": "Despedida de Carlos Tévez: día, hora y canal para ver el adiós del argentino con grandes invitados y varios colombianos",
-          "source": "El País",
-          "date": "2026-12-18"
+          "url": "https://www.lahora.com.ec/sociedad/daniel-betancourth-una-caida-en-el-bano-y-su-traslado-al-hospital-esto-se-conoce-sobre-la-muerte-del-cantante-20261220-0010.html",
+          "title": "Daniel Betancourth: una caída en el baño y su traslado al hospital, esto se conoce sobre la muerte del cantante",
+          "source": "La Hora",
+          "date": "2026-12-20"
         },
         {
-          "url": "https://www.lanacion.com.ar/deportes/futbol/despedida-de-tevez-horario-del-partido-y-todas-las-figuras-confirmadas-nid08122026/",
-          "title": "Despedida de Tevez: horario del partido y todas las figuras confirmadas",
-          "source": "La Nación",
-          "date": "2026-12-08"
+          "url": "https://www.primerahora.com/entretenimiento/farandula/notas/muere-el-cantante-daniel-betancourth-excoach-de-la-voz-ecuador/",
+          "title": "Muere Daniel Betancourth, excoach de 'La Voz Ecuador'",
+          "source": "Primera Hora",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://www.elcomercio.com/tendencias/musica/daniel-betancourth-cantante-trayectoria-canciones/",
+          "title": "Daniel Betancourth, la voz romántica que hizo cantar al Ecuador",
+          "source": "El Comercio",
+          "date": "2026-12-19"
         }
       ],
-      "researched_on": "2026-12-21",
       "search_links": {
-        "news": "https://news.google.com/search?q=Carlos%20Tevez&hl=es"
+        "news": "https://news.google.com/search?q=Daniel%20Betancourth&hl=es"
       }
     },
     {
       "rank": 4,
-      "title": "Luis Landriscina",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Luis Landriscina</span></span>",
-      "description": "actor, cuentista y humorista argentino",
-      "extract": "Luigi Landriscina, más conocido por su nombre artístico, Luis Landriscina,fue un actor, cuentista y humorista argentino, famoso por su estilo narrativo y su humor basado en los usos y costumbres regionales del país y del Río de la Plata. Incursionó en cine, teatro, televisión y radio. Multifacético, también incursionó en otras de sus pasiones, el automovilismo y los viajes.",
-      "views": 26789,
-      "url": "https://es.wikipedia.org/wiki/Luis_Landriscina",
+      "title": "Lance Henriksen",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lance Henriksen</span></span>",
+      "description": "actor estadounidense (1940–2026)",
+      "extract": "Lance Henriksen fue un actor estadounidense famoso por sus actuaciones en la saga Alien, en la serie Millennium y en películas como Powder o The Terminator. Henriksen fue un experimentado actor de películas de acción, ciencia ficción y terror de serie B, y cuenta en su extensa filmografía con casi 200 películas.",
+      "views": 19416,
+      "url": "https://es.wikipedia.org/wiki/Lance_Henriksen",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/LUIS_LANDRISCINA_2024_%28cropped%29.jpg/330px-LUIS_LANDRISCINA_2024_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Comiccon_Brussels_2023_-_Lance_Henriksen.jpg/330px-Comiccon_Brussels_2023_-_Lance_Henriksen.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 440
+        "height": 482
       },
-      "researched_on": "2026-12-20",
-      "summary": "El actor y humorista argentino Luis Landriscina murió el 19 de diciembre de 2026, el mismo día en que cumplía 91 años, lo que explica el aumento de lecturas de su artículo. Su familia confirmó la noticia en redes sociales, y medios argentinos destacaron su trayectoria como cuentista y humorista de las costumbres regionales del interior del país y del Río de la Plata. Su obra abarcó radio, cine, teatro y televisión, y en 1981 recibió el Premio Konex en la categoría de actor cómico.",
+      "summary": "Interés impulsado por la muerte del actor Lance Henriksen, ocurrida el 17 de diciembre de 2026 a los 86 años, según informaron sus familiares y medios internacionales el 21 de diciembre. Henriksen es conocido por su papel de Bishop en Aliens, por su trabajo en Terminator y por la serie Millennium, lo que explica el aumento de lectores sobre su biografía. Sus allegados confirmaron la noticia en un comunicado, y su pareja, Jane Henriksen, indicó a la agencia AP que murió en el estado de Washington.",
       "news": [
         {
-          "url": "https://www.eltribuno.com/espectaculos/2026-12-19-14-47-0-murio-luis-landriscina-maestro-del-humor-argentino-el-dia-que-cumplia-91-anos",
-          "title": "Murió Luis Landriscina a los 91 años: adiós a una leyenda del humor argentino",
-          "source": "El Tribuno",
-          "date": "2026-12-19"
+          "url": "https://www.infobae.com/espana/cultura/2026/12/21/muere-lance-henriksen-a-los-86-anos-el-actor-de-culto-que-trabajo-en-la-saga-alien-terminator-y-la-serie-millennium/",
+          "title": "Muere Lance Henriksen a los 86 años: el actor de culto que trabajó en la saga 'Alien', 'Terminator' y la serie 'Millennium'",
+          "source": "Infobae",
+          "date": "2026-12-21"
         },
         {
-          "url": "https://www.perfil.com/arte-cultura/luis-landriscina-murio-a-los-91-anos-adios-a-una-voz-de-la-tradicion-popular-argentina-aemtF5S1H78W",
-          "title": "Luis Landriscina murió a los 91 años: adiós a una voz de la tradición popular argentina",
-          "source": "Perfil",
-          "date": "2026-12-19"
+          "url": "https://hola.com/actualidad/20261221942190/muere-actor-lance-henriksen-86-anos-terminator-alien",
+          "title": "Muere a los 86 años Lance Henriksen, mítico actor de 'Alien' o 'Terminator'",
+          "source": "Hola",
+          "date": "2026-12-21"
         },
         {
-          "url": "https://www.a24.com/primiciasya/murio-luis-landriscina-el-gran-cuentista-y-legendario-humorista-argentino-n1627596",
-          "title": "Murió Luis Landriscina, el gran cuentista y legendario humorista argentino",
-          "source": "A24",
-          "date": "2026-12-19"
+          "url": "https://abcnews.com/Entertainment/wireStory/actor-lance-henriksen-star-millennium-aliens-dies-86-139085236",
+          "title": "Actor Lance Henriksen, star of 'Millennium' and 'Aliens,' dies at 86",
+          "source": "ABC News",
+          "date": "2026-12-21"
         },
         {
-          "url": "https://el1.com.ar/cultura/dolor-en-el-mundo-del-espectaculo-fallecio-el-humorista-luis-landriscina/",
-          "title": "Dolor en el mundo del espectáculo: falleció el humorista Luis Landriscina",
-          "source": "El1",
-          "date": "2026-12-19"
+          "url": "https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86",
+          "title": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86",
+          "source": "Space.com",
+          "date": "2026-12-21"
         }
       ],
+      "researched_on": "2026-12-22",
       "search_links": {
-        "news": "https://news.google.com/search?q=Luis%20Landriscina&hl=es"
+        "news": "https://news.google.com/search?q=Lance%20Henriksen&hl=es"
       }
     },
     {
       "rank": 5,
+      "title": "Frankie Valli",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Frankie Valli</span></span>",
+      "description": "cantante y actor estadounidense",
+      "extract": "Francesco Stephen Castelluccio, más conocido como Frankie Valli, fue un cantante y actor estadounidense, vocalista del grupo The Four Seasons, uno de los más destacados grupos musicales de la década de 1960. Es conocido por su poderosa voz inusual de tenor, que también incursionó por la música disco de los años 70. Fue operado de una lesión en sus oídos, lo cual casi le originó sordera.",
+      "views": 19375,
+      "url": "https://es.wikipedia.org/wiki/Frankie_Valli",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Frankie_Valli_Liverpool_03.jpg/330px-Frankie_Valli_Liverpool_03.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 514
+      },
+      "summary": "La muerte del cantante estadounidense Frankie Valli, a los 92 años, anunciada por su familia y por The Four Seasons Organization a finales de diciembre de 2026, explica el aumento repentino de lecturas de su artículo. Según la prensa, murió en su casa de Los Ángeles tras pasar unos días hospitalizado, incluido un periodo en cuidados intensivos. Su legado incluye éxitos como «Can't Take My Eyes Off You» y el tema de la película «Grease» (Vaselina), además de su trabajo con The Four Seasons.",
+      "news": [
+        {
+          "url": "https://www.jornada.com.mx/2026/12/22/espectaculos/a07n1esp?partner=rss",
+          "title": "Adiós a Frankie Valli, la voz inconfundible que convirtió el falsete en una leyenda",
+          "source": "La Jornada",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://www.yucatan.com.mx/espectaculos/2026/12/21/muere-frankie-valli-cantante-del-tema-principal-de-vaselina-y-el-clasico-cant-take-my-eyes-off-you.html",
+          "title": "Muere Frankie Valli, cantante del tema principal de \"Vaselina\" y, el clásico \"Can't Take My Eyes Off You\"",
+          "source": "Diario de Yucatán",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://www.infobae.com/espana/cultura/2026/12/21/muere-frankie-valli-a-los-92-anos-el-lider-de-the-four-seasons-responsable-del-exito-cant-take-my-eyes-off-you/",
+          "title": "Muere Frankie Valli a los 92 años: el histórico cantante y líder de The Four Seasons, responsable del éxito 'Can't Take My Eyes Off You'",
+          "source": "Infobae",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://laopinion.com/2026/12/21/murio-frankie-valli-la-voz-que-convirtio-a-the-four-seasons-en-leyenda/",
+          "title": "Murió Frankie Valli, la voz que convirtió a The Four Seasons en leyenda",
+          "source": "La Opinión",
+          "date": "2026-12-21"
+        }
+      ],
+      "researched_on": "2026-12-22",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Frankie%20Valli&hl=es"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Martín Palermo",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Martín Palermo</span></span>",
+      "description": "futbolista y entrenador argentino",
+      "extract": "Martín Palermo es un exfutbolista y entrenador argentino. Actualmente está sin club.",
+      "views": 17910,
+      "url": "https://es.wikipedia.org/wiki/Mart%C3%ADn_Palermo",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Everton_-_Uni%C3%B3n_Espa%C3%B1ola%2C_2018-04-28_-_Mart%C3%ADn_Palermo_-_01.jpg/330px-Everton_-_Uni%C3%B3n_Espa%C3%B1ola%2C_2018-04-28_-_Mart%C3%ADn_Palermo_-_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 312
+      },
+      "summary": "Martín Palermo vuelve a aparecer en los artículos más leídos porque recibió una larga ovación en La Bombonera el 20 de diciembre de 2026, durante la despedida de Carlos Tevez, pocos días después de dejar la dirección técnica de Platense. La salida del club se produjo de común acuerdo tras la derrota 3-0 ante Boca en la final de la Copa Argentina, y Palermo figura ahora sin club. Su paso por Platense, con contrato vigente hasta 2028 según el club, y los rumores sobre un posible nuevo destino también mantienen el interés por su figura.",
+      "news": [
+        {
+          "url": "https://www.infobae.com/deportes/2026/12/21/la-emocionante-ovacion-de-mas-de-3-minutos-que-recibio-martin-palermo-en-la-bombonera-durante-la-despedida-de-tevez-el-carino-es-incondicional/",
+          "title": "La emocionante ovación de más de 3 minutos que recibió Martín Palermo en La Bombonera durante la despedida de Tevez",
+          "source": "Infobae",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://primeraedicion.com.ar/nota/101166959/martin-palermo-dejo-platense-final-copa-argentina-boca/",
+          "title": "Martín Palermo dejó de ser el DT de Platense tras la final de la Copa Argentina ante Boca",
+          "source": "Primera Edición",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.diariohuarpe.com/nota/martin-palermo-analiza-su-continuidad-en-platense-y-podria-irse-en-2027-202612311320",
+          "title": "Martín Palermo analiza su continuidad en Platense y podría irse en 2027",
+          "source": "Diario Huarpe",
+          "date": "2026-12-03"
+        }
+      ],
+      "researched_on": "2026-12-22",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Mart%C3%ADn%20Palermo&hl=es"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Emiliano García-Page",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Emiliano García-Page</span></span>",
+      "description": "político español",
+      "extract": "Emiliano García-Page Sánchez es un político español, presidente de la Junta de Comunidades de Castilla-La Mancha desde 2015. Accedió al cargo el 4 de julio de 2015 tras quedar en segundo lugar en las elecciones gracias a un pacto con Podemos que le permitió llegar al Gobierno de la comunidad. Tras vencer en las elecciones de 2019, fue investido para un segundo mandato consecutivo. El 6 de julio de 2023 fue investido en las Cortes de Castilla-La Mancha para un tercer mandato consecutivo tras ganar las elecciones de 2023 con mayoría absoluta. Es también secretario general del Partido Socialista de Castilla-La Mancha desde 2012. Fue alcalde de Toledo entre 2007 y 2015.",
+      "views": 15324,
+      "url": "https://es.wikipedia.org/wiki/Emiliano_Garc%C3%ADa-Page",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Emiliano_Garc%C3%ADa-Page_2023_%28cropped%29.jpg/330px-Emiliano_Garc%C3%ADa-Page_2023_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "summary": "El interés por Emiliano García-Page parece impulsado por el debate sobre la sucesión en el PSOE tras la dimisión de Pedro Sánchez, en el que el presidente de Castilla-La Mancha ha tenido un papel público destacado. Presentó en Madrid, el 2 de diciembre de 2026, su primer libro, *Luces de emergencia*, y en esa ocasión habló de primarias y de un posible liderazgo femenino futuro en el partido. En los días siguientes ha evitado aclarar si aspirará a dirigir el PSOE y ha comentado su relación con Sánchez, lo que ha mantenido el foco mediático sobre su figura.",
+      "news": [
+        {
+          "url": "https://www.lanzadigital.com/castilla-la-mancha/garcia-page-evita-aclarar-si-optara-a-liderar-el-psoe/",
+          "title": "García-Page evita aclarar si optará a liderar el PSOE",
+          "source": "Lanza Digital",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://www.lacerca.com/noticias/castilla_la_mancha/page-hablado-sanchez-le-encuentre-sosiego-familia-cargo-842063-1.html",
+          "title": "García-Page reconoce que no ha hablado con Sánchez pero le desea que encuentre \"sosiego\" en la familia tras dejar el cargo",
+          "source": "La Cerca",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/garcia-page-aventura-que-quien-termine-liderando-el-psoe-no-esta-hoy-en-ningun-candelero/",
+          "title": "García-Page aventura que quien termine liderando el PSOE \"no está hoy en ningún candelero\"",
+          "source": "Infobae",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.elindependiente.com/espana/2026/12/02/page-presentacion-libro-primarias-psoe-mujer-costalero-capataz/",
+          "title": "Page defiende primarias tras las elecciones de mayo y ve más a una mujer de futura líder: \"Yo soy más costalero que capataz\"",
+          "source": "El Independiente",
+          "date": "2026-12-02"
+        }
+      ],
+      "researched_on": "2026-12-22",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Emiliano%20Garc%C3%ADa-Page&hl=es"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Patrice Evra",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patrice Evra</span></span>",
+      "description": "futbolista francés",
+      "extract": "Patrice Latyr Evra es un exfutbolista francés que jugaba de defensa o lateral. Actualmente es artista marcial mixto.",
+      "views": 14278,
+      "url": "https://es.wikipedia.org/wiki/Patrice_Evra",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Patrice_Evra_Euro_2012.jpg/330px-Patrice_Evra_Euro_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 406
+      },
+      "researched_on": "2026-12-21",
+      "summary": "El interés actual se debe sobre todo a la participación de Patrice Evra en el homenaje a Carlos Tevez en La Bombonera, celebrado el 20 de diciembre de 2026. Durante su estancia en Buenos Aires, el exdefensor del Manchester United defendió al país frente a acusaciones de racismo en un video publicado en sus redes sociales. Además, sus bailes de folclore y de cuarteto se hicieron virales, y días antes había formulado declaraciones polémicas sobre el Manchester United al afirmar que quería que el club descendiera.",
+      "news": [
+        {
+          "url": "https://www.lagaceta.com.ar/nota/1167835/deportes/patrice-evra-puro-cuarteto-bailo-beso-beso-despedida-tevez.html",
+          "title": "Patrice Evra, a puro cuarteto: bailó “Beso a beso” en la despedida de Tévez",
+          "source": "La Gaceta",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://www.pulse.ng/story/patrice-evra-defends-argentina-racism-allegations-2026122021253912617",
+          "title": "Evra defends Argentina against racism 15 years after Suarez incident",
+          "source": "Pulse Nigeria",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gentedesalta.com/deportes/soy-mas-argentino-dulce-leche-fue-companero-tevez-united-salio-bancar-pais-lanzo-mensaje-hipocresia-mundial-n15221",
+          "title": "\"Soy más argentino que el dulce de leche\": Fue compañero de Tevez en el United, salió a bancar al país y lanzó un mensaje contra la hipocresía mundial",
+          "source": "Gente de Salta",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://elintransigente.com/2026/12/20/antes-despedida-tevez-evra-defendio-argentina-acusas-racismo/",
+          "title": "Antes de la despedida de Tevez, Evra defendió a Argentina ante las acusas de racismo",
+          "source": "El Intransigente",
+          "date": "2026-12-20"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Patrice%20Evra&hl=es"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Mario Conde",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mario Conde</span></span>",
+      "description": "banquero, político y empresario español",
+      "extract": "Mario Antonio Conde Conde es un abogado del Estado, empresario y político español. Fue uno de los presidentes de banca más jóvenes de la España del siglo XX. Condenado a veinte años de cárcel por delitos de estafa y apropiación indebida en el caso Banesto.",
+      "views": 13738,
+      "url": "https://es.wikipedia.org/wiki/Mario_Conde",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Mario_Conde%2C_presidente_de_Banesto%2C_recibido_por_Felipe_Gonz%C3%A1lez_en_el_palacio_de_la_Moncloa.jpg/330px-Mario_Conde%2C_presidente_de_Banesto%2C_recibido_por_Felipe_Gonz%C3%A1lez_en_el_palacio_de_la_Moncloa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 441
+      },
+      "summary": "Mario Conde, de 78 años, aparece en las noticias por su ingreso en un hospital de Sevilla desde un sábado reciente, según un titular de El Economista. Es probable que ese hecho explique el aumento de visitas a su artículo, aunque no pude confirmar detalles adicionales del ingreso. El artículo también recoge su condena a veinte años de cárcel por el caso Banesto, un asunto que suele atraer lectores.",
+      "news": [
+        {
+          "url": "https://www.divinity.es/actualidad/20261209/mario-conde-ingreso-urgencia-sevilla-hospital-provocaron-coma-inducido_18_020925813.html",
+          "title": "Mario Conde explica su ingreso de urgencia en un hospital de Sevilla: \"Me provocaron un coma inducido\"",
+          "source": "Divinity",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.esdiario.com/nacional/261209/205158/tension-elecciones-lleva-mario-conde-uci-ictus-3-anos-e-coma-jugabamos.html",
+          "title": "La tensión de las elecciones lleva a Mario Conde a la UCI por un ictus de hace 3 años e incluso a estar en coma",
+          "source": "ESdiario",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.eleconomista.es/informalia/famosos/noticias/14034915/12/26/mario-conde-de-78-anos-ingresado-en-un-hospital-de-sevilla-desde-el-pasado-sabado.html",
+          "title": "Mario Conde, de 78 años, ingresado en un hospital de Sevilla desde el pasado sábado",
+          "source": "El Economista",
+          "date": ""
+        },
+        {
+          "url": "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a74653838/mario-conde-ingresado-de-urgencia-me-indujeron-el-coma-y-ahora-sonsoles/",
+          "title": "Última hora de la salud de Mario Conde, de 78 años, tras ser ingresado de urgencia: \"Me indujeron el coma\"",
+          "source": "Diez Minutos",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-22",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Mario%20Conde&hl=es"
+      }
+    },
+    {
+      "rank": 10,
       "title": "Asesinato de JonBenét Ramsey",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asesinato de JonBenét Ramsey</span></span>",
       "description": "caso de homicidio en Boulder, Colorado, Estados Unidos",
       "extract": "El asesinato de JonBenét Ramsey fue un caso de homicidio de una modelo y reina de belleza infantil estadounidense de seis años de edad llamada JonBenét Ramsey, que ocurrió dentro de su casa familiar en Boulder, Colorado el 26 de diciembre de 1996. En la casa se encontró una larga nota de rescate escrita a mano. Su padre, John, encontró el cuerpo de la niña en el sótano de su casa unas siete horas después de haber sido denunciada como persona desaparecida. Había sufrido una fractura de cráneo por un golpe en la cabeza y había sido estrangulada; se encontró un garrote atado alrededor de su cuello. El informe de la autopsia declaró que la causa oficial de la muerte de JonBenét fue \"asfixia por estrangulación asociada con trauma craneoencefálico\". Su muerte fue catalogada como homicidio. El caso generó interés público. El crimen aún no se ha resuelto y sigue siendo una investigación abierta con el Departamento de Policía de Boulder. El caso ganó atención pública y de los medios de comunicación a nivel nacional, en parte porque su madre Patsy Ramsey había inscrito a JonBenét en una serie de concursos de belleza infantil, además cuando no se presentaron cargos contra ningún sospechoso.",
-      "views": 16998,
+      "views": 11984,
       "url": "https://es.wikipedia.org/wiki/Asesinato_de_JonBen%C3%A9t_Ramsey",
       "thumbnail": null,
       "researched_on": "2026-12-12",
@@ -223,231 +442,6 @@
       ],
       "search_links": {
         "news": "https://news.google.com/search?q=Asesinato%20de%20JonBen%C3%A9t%20Ramsey&hl=es"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Patrice Evra",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patrice Evra</span></span>",
-      "description": "futbolista francés",
-      "extract": "Patrice Latyr Evra es un exfutbolista francés que jugaba de defensa o lateral. Actualmente es artista marcial mixto.",
-      "views": 11592,
-      "url": "https://es.wikipedia.org/wiki/Patrice_Evra",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Patrice_Evra_Euro_2012.jpg/330px-Patrice_Evra_Euro_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 406
-      },
-      "summary": "El interés actual se debe sobre todo a la participación de Patrice Evra en el homenaje a Carlos Tevez en La Bombonera, celebrado el 20 de diciembre de 2026. Durante su estancia en Buenos Aires, el exdefensor del Manchester United defendió al país frente a acusaciones de racismo en un video publicado en sus redes sociales. Además, sus bailes de folclore y de cuarteto se hicieron virales, y días antes había formulado declaraciones polémicas sobre el Manchester United al afirmar que quería que el club descendiera.",
-      "news": [
-        {
-          "url": "https://www.lagaceta.com.ar/nota/1167835/deportes/patrice-evra-puro-cuarteto-bailo-beso-beso-despedida-tevez.html",
-          "title": "Patrice Evra, a puro cuarteto: bailó “Beso a beso” en la despedida de Tévez",
-          "source": "La Gaceta",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://www.pulse.ng/story/patrice-evra-defends-argentina-racism-allegations-2026122021253912617",
-          "title": "Evra defends Argentina against racism 15 years after Suarez incident",
-          "source": "Pulse Nigeria",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://www.gentedesalta.com/deportes/soy-mas-argentino-dulce-leche-fue-companero-tevez-united-salio-bancar-pais-lanzo-mensaje-hipocresia-mundial-n15221",
-          "title": "\"Soy más argentino que el dulce de leche\": Fue compañero de Tevez en el United, salió a bancar al país y lanzó un mensaje contra la hipocresía mundial",
-          "source": "Gente de Salta",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://elintransigente.com/2026/12/20/antes-despedida-tevez-evra-defendio-argentina-acusas-racismo/",
-          "title": "Antes de la despedida de Tevez, Evra defendió a Argentina ante las acusas de racismo",
-          "source": "El Intransigente",
-          "date": "2026-12-20"
-        }
-      ],
-      "researched_on": "2026-12-21",
-      "search_links": {
-        "news": "https://news.google.com/search?q=Patrice%20Evra&hl=es"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Gabriel Batistuta",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gabriel Batistuta</span></span>",
-      "description": "futbolista argentino",
-      "extract": "Gabriel Omar Batistuta es un exfutbolista argentino. Jugó en la posición de delantero centro, siendo considerado como uno de los mejores de su generación y de la historia del fútbol. En 1995, la revista Guerin Sportivo lo eligió como el «mejor jugador del mundo», y fue incluido por Pelé en la lista FIFA 100, con los mejores futbolistas vivos, 50 en actividad y 75 retirados en el momento de su creación en 2004.",
-      "views": 10588,
-      "url": "https://es.wikipedia.org/wiki/Gabriel_Batistuta",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Omar_Batistuta_%282%29.jpg/330px-Omar_Batistuta_%282%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 495
-      },
-      "summary": "Es probable que el interés se deba a la confirmación de Gabriel Batistuta como invitado al partido de despedida de Carlos Tevez en La Bombonera, programado para el 19 de diciembre de 2026, un día antes de la fecha de consulta. Días antes, el exdelantero desmintió una noticia falsa que lo presentaba como víctima de un accidente de tránsito, lo que también generó búsquedas sobre su estado. Además, en agosto se difundió un anuncio sobre un posible regreso suyo a la Fiorentina como jugador a los 57 años.",
-      "news": [
-        {
-          "url": "https://www.canal26.com/deportes/2026/12/11/gabriel-batistuta-desmintio-una-fake-news-sobre-un-supuesto-accidente-de-transito-es-absolutamente-falso/",
-          "title": "La falsa noticia sobre Gabriel Batistuta que encendió las alarmas: su alerta por una posible estafa y el anuncio sobre Carlos Tévez",
-          "source": "Canal26",
-          "date": "2026-12-11"
-        },
-        {
-          "url": "https://www.infoveloz.com/post/gabriel-batistuta-desmintio-un-supuesto-accidente-y-alerto-sobre-una-posible-estafa-virtual_286905",
-          "title": "Gabriel Batistuta desmintió un supuesto accidente y alertó sobre una posible estafa virtual",
-          "source": "Infoveloz",
-          "date": ""
-        },
-        {
-          "url": "https://es-us.noticias.yahoo.com/deportes/gabriel-batistuta-despedida-tevez-bombonera-193007262.html",
-          "title": "Gabriel Batistuta será parte de la despedida de Tevez en la Bombonera",
-          "source": "Yahoo Noticias",
-          "date": ""
-        },
-        {
-          "url": "https://www.deportestvc.com/futbol-internacional/que-le-paso-gabriel-batistuta-hoy-verdad-sobre-la-leyenda-argentina-2026-11-25",
-          "title": "¿Qué le pasó a Gabriel Batistuta hoy? La verdad sobre la leyenda Argentina",
-          "source": "Deportes TVC",
-          "date": "2026-11-25"
-        }
-      ],
-      "researched_on": "2026-12-21",
-      "search_links": {
-        "news": "https://news.google.com/search?q=Gabriel%20Batistuta&hl=es"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Avengers: Secret Wars",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Secret Wars</span></span>",
-      "description": "próxima película estadounidense de 2027",
-      "extract": "Avengers: Secret Wars es una próxima película de superhéroes estadounidense basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, pretende ser la secuela directa de Avengers: Doomsday (2026), la sexta película de la hexalogía de Avengers y la película número 40 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo, y escrita por Michael Waldron y Stephen McFeely, la película cuenta con un reparto coral que incluye a Robert Downey Jr., Chris Evans, Pedro Pascal, Anthony Mackie, Florence Pugh Vanessa Kirby, Ebon Moss-Bachrach, Simu Liu, Joseph Quinn, Letitia Wright, Benedict Cumberbatch, Hayley Atwell, Sadie Sink, Paul Bettany, Ryan Gosling, Noah Jupe y Samuel L. Jackson.",
-      "views": 9372,
-      "url": "https://es.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Avengers_Secret_Wars_Logo.svg/langes-330px-Avengers_Secret_Wars_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 129
-      },
-      "researched_on": "2026-12-19",
-      "summary": "El interés parece impulsado por el estreno de Avengers: Doomsday, la película que precede a Avengers: Secret Wars, que llegó a las salas a mediados de diciembre de 2026 con cifras de taquilla récord. La atención también responde a la confirmación de que Secret Wars se estrenará el 17 de diciembre de 2027. Según los reportes, las previas de Doomsday alcanzaron unos 75 millones de dólares, una cifra récord, y la prensa señala que Secret Wars cerrará la Saga del Multiverso.",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
-          "title": "Box Office: 'Doomsday' Bound for $360M-$380M All-Time Opening Record",
-          "source": "Deadline",
-          "date": "2026-12-18"
-        },
-        {
-          "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-record-previews-1236978222/",
-          "title": "Avengers Doomsday Sets Box Office Record With $75 Million in Previews",
-          "source": "Variety",
-          "date": "2026-12-18"
-        },
-        {
-          "url": "https://www.televicentro.com/avengers-secret-wars-fecha-de-estreno-y-detalles-final-del-multiverso-2026-12-17",
-          "title": "Avengers: Secret Wars: fecha de estreno y detalles del final del Multiverso",
-          "source": "Televicentro",
-          "date": "2026-12-17"
-        },
-        {
-          "url": "https://www.informador.mx/entretenimiento/avengers-secret-wars-fecha-de-estreno-de-la-nueva-pelicula-que-cierra-la-trilogia-del-ucm-y-salva-la-saga-20261217-0129.html",
-          "title": "\"Avengers secret wars\": fecha de estreno de la nueva película que cierra la trilogía del UCM, ¿y salva la saga?",
-          "source": "El Informador",
-          "date": "2026-12-17"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Avengers%3A%20Secret%20Wars&hl=es"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Alaia Martín Etxebeste",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alaia Martín Etxebeste</span></span>",
-      "description": "versolari",
-      "extract": "Alaia Martín Etxebeste es una versolari y periodista guipuzcoana, hermana del también versolari Jon Martin.",
-      "views": 9233,
-      "url": "https://es.wikipedia.org/wiki/Alaia_Mart%C3%ADn_Etxebeste",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Alaia_Mart%C3%ADn_Bilboko_Aste_Nagusian_2018.jpg/330px-Alaia_Mart%C3%ADn_Bilboko_Aste_Nagusian_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "summary": "Alaia Martin Etxebeste es noticia por la final del Campeonato de Bertsolaris de Euskal Herria, disputada el 20 de diciembre de 2026 en Pamplona, donde fue derrotada por Maialen Lujanbio. El duelo fue el primero entre dos mujeres en una final de este campeonato, y Lujanbio ganó por 2.434,5 puntos frente a los 2.390,5 de Martin. La victoria dio a Lujanbio su cuarta txapela, igualando el registro de Andoni Egaña, mientras que Martin llegó a su segunda final nacional tras clasificarse en cuarto lugar en las semifinales.",
-      "news": [
-        {
-          "url": "https://bilbaohiria.com/euskal-herria/maialen-lujanbio-alaia-martin-final-bertsolaris-2026-cuarta-txapela",
-          "title": "Maialen Lujanbio iguala las cuatro txapelas de Andoni Egaña tras ganar a Alaia Martin en el Navarra Arena de Pamplona",
-          "source": "Bilbao Hiria",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/20/final-del-campeonato-de-euskal-herria-de-bertsolaris-2026/webkklik00-detalle/es/",
-          "title": "Final del Campeonato de Bertsolaris de Euskal Herria 2026",
-          "source": "Kulturklik",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://oarsoaldea.hitza.eus/2026/12/07/oiartzun-alaia-martin-euskal-herriko-txapelketa/",
-          "title": "Alaia Martin, berriz ere final nagusian",
-          "source": "Oarsoaldeko Hitza",
-          "date": "2026-12-07"
-        },
-        {
-          "url": "https://www.noticiasdegipuzkoa.eus/cultura/2026/12/04/euskal-herriko-bertsolari-txapelketa-bilbok-11821615.html",
-          "title": "Euskal Herriko Bertsolari Txapelketa: Bilbok final haundiko azken sei txartelak banatuko ditu",
-          "source": "Noticias de Gipuzkoa",
-          "date": "2026-12-04"
-        }
-      ],
-      "researched_on": "2026-12-21",
-      "search_links": {
-        "news": "https://news.google.com/search?q=Alaia%20Mart%C3%ADn%20Etxebeste&hl=es"
-      }
-    },
-    {
-      "rank": 10,
-      "title": "Maialen Lujanbio",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Maialen Lujanbio</span></span>",
-      "description": "versolari y escritora española",
-      "extract": "Maialen Lujanbio Zugasti es una versolari, escritora y poeta, primera mujer en ganar la txapela, máximo premio, en el Campeonato Nacional de versolaris en 2009.",
-      "views": 8637,
-      "url": "https://es.wikipedia.org/wiki/Maialen_Lujanbio",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/81972maialen-txapeldunaren-agurra.jpg/330px-81972maialen-txapeldunaren-agurra.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 208
-      },
-      "summary": "Maialen Lujanbio se ha proclamado campeona del Campeonato de Euskal Herria de Bertsolaris de 2026, su cuarta txapela, lo que explica el aumento de consultas a su biografía el 20 de diciembre. Venció a Alaia Martin en el Navarra Arena de Pamplona por 2.434,5 puntos frente a 2.390,5, en la primera final disputada entre dos mujeres. Con este triunfo iguala el número de títulos de Andoni Egaña, el bertsolari con más txapelas hasta ahora.",
-      "news": [
-        {
-          "url": "https://www.noticiasdegipuzkoa.eus/cultura/2026/12/20/bertsolari-txapelketa-nagusia-2026-maialen-lujanbio-laugarrenez-irabazle-11875603.html",
-          "title": "Bertsolari Txapelketa Nagusia 2026: Maialen Lujanbio, laugarrenez irabazle!",
-          "source": "Noticias de Gipuzkoa",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://orain.eus/es/cultura/bertsolaritza/2026/12/20/maialen-lujanbio-gana-su-cuarta-txapela/",
-          "title": "Maialen Lujanbio, txapeldun por cuarta vez",
-          "source": "Orain",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://bilbaohiria.com/euskal-herria/maialen-lujanbio-alaia-martin-final-bertsolaris-2026-cuarta-txapela",
-          "title": "Maialen Lujanbio iguala las cuatro txapelas de Andoni Egaña tras ganar a Alaia Martin en el Navarra Arena de Pamplona",
-          "source": "Bilbao Hiria",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://1001rss.com/article/4646666-maialen-lujanbio-conquista-su-cuarta-txapela-en-una-final-historica-en-el-navarra-arena",
-          "title": "Maialen Lujanbio conquista su cuarta txapela en una final histórica en el Navarra Arena",
-          "source": "1001rss",
-          "date": "2026-12-20"
-        }
-      ],
-      "researched_on": "2026-12-21",
-      "search_links": {
-        "news": "https://news.google.com/search?q=Maialen%20Lujanbio&hl=es"
       }
     }
   ]
