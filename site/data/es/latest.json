@@ -2,7 +2,7 @@
   "lang": "es",
   "date": "2026-12-22",
   "views_date": "2026-12-21",
-  "generated_at": "2026-12-22T04:08:21-08:00",
+  "generated_at": "2026-12-22T13:07:59-08:00",
   "articles": [
     {
       "rank": 1,
@@ -99,7 +99,7 @@
       "title": "Daniel Betancourth",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Daniel Betancourth</span></span>",
       "description": "cantautor ecuatoriano",
-      "extract": "Daniel Augusto Betancourth Bejarano fue un cantante ecuatoriano el cual adquirió fama a partir del año 2006 tras el éxito de su sencillo Seductora.",
+      "extract": "Daniel Augusto Betancourth Bejarano fue un cantante ecuatoriano que adquirió fama a partir del año 2006, tras el éxito de su sencillo Seductora.",
       "views": 21882,
       "url": "https://es.wikipedia.org/wiki/Daniel_Betancourth",
       "thumbnail": {
@@ -143,7 +143,7 @@
       "rank": 4,
       "title": "Lance Henriksen",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lance Henriksen</span></span>",
-      "description": "actor estadounidense (1940–2026)",
+      "description": "actor estadounidense",
       "extract": "Lance Henriksen fue un actor estadounidense famoso por sus actuaciones en la saga Alien, en la serie Millennium y en películas como Powder o The Terminator. Henriksen fue un experimentado actor de películas de acción, ciencia ficción y terror de serie B, y cuenta en su extensa filmografía con casi 200 películas.",
       "views": 19416,
       "url": "https://es.wikipedia.org/wiki/Lance_Henriksen",
@@ -152,6 +152,7 @@
         "width": 330,
         "height": 482
       },
+      "researched_on": "2026-12-22",
       "summary": "Interés impulsado por la muerte del actor Lance Henriksen, ocurrida el 17 de diciembre de 2026 a los 86 años, según informaron sus familiares y medios internacionales el 21 de diciembre. Henriksen es conocido por su papel de Bishop en Aliens, por su trabajo en Terminator y por la serie Millennium, lo que explica el aumento de lectores sobre su biografía. Sus allegados confirmaron la noticia en un comunicado, y su pareja, Jane Henriksen, indicó a la agencia AP que murió en el estado de Washington.",
       "news": [
         {
@@ -179,7 +180,6 @@
           "date": "2026-12-21"
         }
       ],
-      "researched_on": "2026-12-22",
       "search_links": {
         "news": "https://news.google.com/search?q=Lance%20Henriksen&hl=es"
       }
@@ -197,6 +197,7 @@
         "width": 330,
         "height": 514
       },
+      "researched_on": "2026-12-22",
       "summary": "La muerte del cantante estadounidense Frankie Valli, a los 92 años, anunciada por su familia y por The Four Seasons Organization a finales de diciembre de 2026, explica el aumento repentino de lecturas de su artículo. Según la prensa, murió en su casa de Los Ángeles tras pasar unos días hospitalizado, incluido un periodo en cuidados intensivos. Su legado incluye éxitos como «Can't Take My Eyes Off You» y el tema de la película «Grease» (Vaselina), además de su trabajo con The Four Seasons.",
       "news": [
         {
@@ -224,7 +225,6 @@
           "date": "2026-12-21"
         }
       ],
-      "researched_on": "2026-12-22",
       "search_links": {
         "news": "https://news.google.com/search?q=Frankie%20Valli&hl=es"
       }
@@ -242,6 +242,7 @@
         "width": 330,
         "height": 312
       },
+      "researched_on": "2026-12-22",
       "summary": "Martín Palermo vuelve a aparecer en los artículos más leídos porque recibió una larga ovación en La Bombonera el 20 de diciembre de 2026, durante la despedida de Carlos Tevez, pocos días después de dejar la dirección técnica de Platense. La salida del club se produjo de común acuerdo tras la derrota 3-0 ante Boca en la final de la Copa Argentina, y Palermo figura ahora sin club. Su paso por Platense, con contrato vigente hasta 2028 según el club, y los rumores sobre un posible nuevo destino también mantienen el interés por su figura.",
       "news": [
         {
@@ -263,7 +264,6 @@
           "date": "2026-12-03"
         }
       ],
-      "researched_on": "2026-12-22",
       "search_links": {
         "news": "https://news.google.com/search?q=Mart%C3%ADn%20Palermo&hl=es"
       }
@@ -281,6 +281,7 @@
         "width": 330,
         "height": 495
       },
+      "researched_on": "2026-12-22",
       "summary": "El interés por Emiliano García-Page parece impulsado por el debate sobre la sucesión en el PSOE tras la dimisión de Pedro Sánchez, en el que el presidente de Castilla-La Mancha ha tenido un papel público destacado. Presentó en Madrid, el 2 de diciembre de 2026, su primer libro, *Luces de emergencia*, y en esa ocasión habló de primarias y de un posible liderazgo femenino futuro en el partido. En los días siguientes ha evitado aclarar si aspirará a dirigir el PSOE y ha comentado su relación con Sánchez, lo que ha mantenido el foco mediático sobre su figura.",
       "news": [
         {
@@ -308,7 +309,6 @@
           "date": "2026-12-02"
         }
       ],
-      "researched_on": "2026-12-22",
       "search_links": {
         "news": "https://news.google.com/search?q=Emiliano%20Garc%C3%ADa-Page&hl=es"
       }
@@ -318,7 +318,7 @@
       "title": "Patrice Evra",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patrice Evra</span></span>",
       "description": "futbolista francés",
-      "extract": "Patrice Latyr Evra es un exfutbolista francés que jugaba de defensa o lateral. Actualmente es artista marcial mixto.",
+      "extract": "Patrice Latyr Evra es un exfutbolista francés que jugaba de defensa o lateral.",
       "views": 14278,
       "url": "https://es.wikipedia.org/wiki/Patrice_Evra",
       "thumbnail": {
@@ -371,6 +371,7 @@
         "width": 330,
         "height": 441
       },
+      "researched_on": "2026-12-22",
       "summary": "Mario Conde, de 78 años, aparece en las noticias por su ingreso en un hospital de Sevilla desde un sábado reciente, según un titular de El Economista. Es probable que ese hecho explique el aumento de visitas a su artículo, aunque no pude confirmar detalles adicionales del ingreso. El artículo también recoge su condena a veinte años de cárcel por el caso Banesto, un asunto que suele atraer lectores.",
       "news": [
         {
@@ -398,7 +399,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-22",
       "search_links": {
         "news": "https://news.google.com/search?q=Mario%20Conde&hl=es"
       }
