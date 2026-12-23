@@ -2,7 +2,7 @@
   "lang": "en",
   "date": "2026-12-23",
   "views_date": "2026-12-22",
-  "generated_at": "2026-12-23T04:07:51-08:00",
+  "generated_at": "2026-12-23T13:07:51-08:00",
   "articles": [
     {
       "rank": 1,
@@ -62,6 +62,7 @@
         "width": 330,
         "height": 452
       },
+      "researched_on": "2026-12-23",
       "summary": "Tommy DeVito is drawing readers because he led the Patriots to a 23-20 road win over the Kansas City Chiefs on Monday night, December 21, 2026, throwing a game-winning touchdown in the final seconds. The Patriots starter Drake Maye is out with a fractured fibula, so DeVito has become the team's interim starting quarterback. The win put New England (8-6) in control of its AFC playoff hopes with three games left, and his performance drew wide coverage on the day after.",
       "news": [
         {
@@ -89,7 +90,6 @@
           "date": "2026-12-21"
         }
       ],
-      "researched_on": "2026-12-23",
       "search_links": {
         "news": "https://news.google.com/search?q=Tommy%20DeVito%20%28American%20football%29&hl=en"
       }
@@ -98,8 +98,8 @@
       "rank": 3,
       "title": "Dune: Part Three",
       "display_title": "<i>Dune: Part Three</i>",
-      "description": "2026 American epic science fiction film",
-      "extract": "Dune: Part Three is a 2026 epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Legendary Pictures. Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary's Mary Parent and Cale Boyter. Timothée Chalamet leads an ensemble cast as Paul Atreides, the despotic Emperor of the Known Universe forced to contend with the fallout of his ascent to the throne, including threats of an insurgency and visions of widespread pandemonium. Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Ida Brooke, Nakoa-Wolf Momoa, Isaach de Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, and Javier Bardem appear in supporting roles.",
+      "description": "American epic science fiction film",
+      "extract": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Villeneuve and Legendary Pictures. Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary's Mary Parent and Cale Boyter. Timothée Chalamet leads an ensemble cast as Paul Atreides, the despotic Emperor of the Known Universe forced to contend with the fallout of his ascent to the throne, including threats of an insurgency and visions of widespread pandemonium. Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Ida Brooke, Nakoa-Wolf Momoa, Isaach de Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, and Javier Bardem appear in supporting roles.",
       "views": 230553,
       "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
       "thumbnail": {
@@ -188,7 +188,7 @@
       "rank": 5,
       "title": "The Legend of Zelda (film)",
       "display_title": "<i>The Legend of Zelda</i> (film)",
-      "description": "Upcoming film writen by Wes Ball",
+      "description": "Upcoming film by Wes Ball",
       "extract": "The Legend of Zelda is an upcoming fantasy adventure film based on the video game series by Nintendo. It is directed by Wes Ball and written by T. S. Nowlin from a story by Derek Connolly. The film stars Bo Bragason, Benjamin Evan Ainsworth, Uli Latukefu, Dichen Lachman, Simon Helberg, and Sam Neill in one of his final film appearances.",
       "views": 183252,
       "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
@@ -197,6 +197,7 @@
         "width": 258,
         "height": 387
       },
+      "researched_on": "2026-12-23",
       "summary": "Interest is most likely driven by the release of the first official trailer for the live-action film during a Nintendo Direct presentation on December 22, 2026. The trailer also revealed several cast members, including Uli Latukefu as Ganondorf, Dichen Lachman as Impa, Simon Helberg as Beedle and the late Sam Neill as King Rhoam. The film is scheduled for theatres on April 30, 2027, and Miyamoto's tribute to Neill during the broadcast has drawn further coverage.",
       "news": [
         {
@@ -224,7 +225,6 @@
           "date": "2026-12-22"
         }
       ],
-      "researched_on": "2026-12-23",
       "search_links": {
         "news": "https://news.google.com/search?q=The%20Legend%20of%20Zelda%20%28film%29&hl=en"
       }
@@ -237,7 +237,12 @@
       "extract": "Richard Portnow was an American actor known for such films and television series as Good Morning, Vietnam, Barton Fink, Kindergarten Cop, Sister Act, Bogus, Law Abiding Citizen, Private Parts, The Sopranos, Trumbo, Find Me Guilty, and Boston Legal.",
       "views": 158334,
       "url": "https://en.wikipedia.org/wiki/Richard_Portnow",
-      "thumbnail": null,
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/d/d6/Richard_Portnow_in_Suits_%28TV_Series%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 240,
+        "height": 309
+      },
+      "researched_on": "2026-12-23",
       "summary": "Richard Portnow, a character actor best known as the lawyer Harold Melvoin on The Sopranos, died at age 79 on December 20, 2026, and news of his death drove readers to his article on December 21 and 22. Reports said he died at his West Hollywood home, and the medical examiner's findings were widely covered. Tributes also focused on his film work in Good Morning, Vietnam and Barton Fink and his guest roles on shows such as Seinfeld.",
       "news": [
         {
@@ -265,7 +270,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-23",
       "search_links": {
         "news": "https://news.google.com/search?q=Richard%20Portnow&hl=en"
       }
@@ -324,6 +328,7 @@
         "width": 330,
         "height": 496
       },
+      "researched_on": "2026-12-23",
       "summary": "Rav Wilding is appearing as the celebrity house-hunter in the BBC One episode of Celebrity Escape to the Country broadcast on 22 December 2026, which is likely driving the spike in readers. The episode sees him search for a home in the Kent countryside, where he was born, with Briony May Williams guiding the search. He is best known as a former police detective who became a Crimewatch presenter, so the episode is drawing renewed attention to his career.",
       "news": [
         {
@@ -351,7 +356,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-23",
       "search_links": {
         "news": "https://news.google.com/search?q=Rav%20Wilding&hl=en"
       }
@@ -361,7 +365,7 @@
       "title": "Avengers: Secret Wars",
       "display_title": "<i>Avengers: Secret Wars</i>",
       "description": "Upcoming Marvel Studios film",
-      "extract": "Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is intended to be the sequel to Avengers: Doomsday (2026) and the 40th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Michael Waldron, Stephen McFeely, and the team of Chris McKenna and Erik Sommers, the film features an ensemble cast including Robert Downey Jr., Chris Evans, Pedro Pascal, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Simu Liu, Joseph Quinn, Letitia Wright, Benedict Cumberbatch, Hayley Atwell, Sadie Sink, Paul Bettany, Ryan Gosling, Noah Jupe, and Samuel L. Jackson.",
+      "extract": "Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is intended to be the sequel to Avengers: Doomsday (2026) and the 40th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Michael Waldron, Stephen McFeely, and the team of Chris McKenna and Erik Sommers, the film features an ensemble cast including Robert Downey Jr., Chris Evans, Pedro Pascal, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Simu Liu, Joseph Quinn, Letitia Wright, Benedict Cumberbatch, Hayley Atwell, Sadie Sink, Paul Bettany, Ryan Gosling, Noah Jupe, Samuel L. Jackson, and Tom Holland.",
       "views": 121020,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
       "thumbnail": {
