@@ -1,52 +1,52 @@
 {
   "lang": "es",
-  "date": "2026-12-22",
-  "views_date": "2026-12-21",
-  "generated_at": "2026-12-22T13:07:59-08:00",
+  "date": "2026-12-23",
+  "views_date": "2026-12-22",
+  "generated_at": "2026-12-23T04:08:23-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Carlos Tevez",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Carlos Tevez</span></span>",
-      "description": "futbolista y director técnico argentino",
-      "extract": "Carlos Alberto Tevez conocido como El Apache, es un exfutbolista profesional y actual director técnico argentino que se desempeñaba como segundo delantero o enganche. Es el tercer jugador argentino con más títulos de la historia con 29, solo por detrás de Lionel Messi y Ángel Di María, y también es el décimo máximo goleador histórico del Club Atlético Boca Juniors con 94 goles.",
-      "views": 60343,
-      "url": "https://es.wikipedia.org/wiki/Carlos_Tevez",
+      "title": "Cayetana Álvarez de Toledo",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cayetana Álvarez de Toledo</span></span>",
+      "description": "política, periodista y aristócrata española",
+      "extract": "Cayetana Álvarez de Toledo y Peralta-Ramos, xv marquesa de Casa Fuerte, actual presidenta del Congreso de los Diputados desde 2026. Es doctora en Historia y política española. También posee nacionalidad argentina y francesa. Militante del Partido Popular, diputada en el Congreso por Madrid en las ix y x legislaturas de las Cortes Generales, por Barcelona en la xiv legislatura y desde 2023 es diputada por Madrid en la xv legislatura. Es directora del Área Internacional de la FAES y fue portavoz en el Congreso de los Diputados del Grupo Parlamentario Popular hasta su cese en agosto de 2020. Fue vicepresidenta segunda de la Comisión de Hacienda durante la xiv legislatura.",
+      "views": 140449,
+      "url": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg/330px-Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%28Cayetana_%C3%81lvarez_de_Toledo%29_Presentaci%C3%B3n_de_los_n%C3%BAmero_1_al_congreso_por_cada_provincia._%2846489997335%29_%28cropped%29.jpg/330px-%28Cayetana_%C3%81lvarez_de_Toledo%29_Presentaci%C3%B3n_de_los_n%C3%BAmero_1_al_congreso_por_cada_provincia._%2846489997335%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 506
+        "height": 440
       },
-      "researched_on": "2026-12-21",
-      "summary": "Carlos Tevez está en el centro de la atención por su partido de despedida del fútbol, celebrado el 20 de diciembre de 2026 en La Bombonera con Lionel Messi y otras figuras internacionales. El evento, llamado \"Adiós Apache\", enfrentó a un combinado de Boca dirigido por Carlos Bianchi con los Amigos de Tevez, equipo dirigido por Roberto Mancini. Según la cobertura, el público llenó el estadio y el propio Tevez marcó goles en el encuentro. El homenaje sirve como cierre formal de una carrera que incluye 29 títulos y 94 goles con Boca Juniors.",
+      "summary": "El interés por Cayetana Álvarez de Toledo se explica probablemente por su candidatura a la presidencia del Congreso de los Diputados en la sesión constitutiva de la XVI legislatura. La diputada del PP fue elegida el 23 de diciembre de 2026 con 186 de los 350 votos, según la agencia EFE, mientras que la presidenta saliente, Francina Armengol (PSOE), no logró la reelección. Los diputados de izquierdas criticaron su nombramiento por su cercanía con Vox, y la elección recibió el respaldo de PP, Vox y UPN. Los artículos encontrados están fechados el 23 de diciembre, un día después de la fecha de las visitas registradas, por lo que el pico de lectura parece anticipar esa votación.",
       "news": [
         {
-          "url": "https://www.elheraldo.co/deportes/2026/12/21/carlos-tevez-se-despidio-del-futbol-en-una-noche-colmada-de-estrellas/",
-          "title": "Carlos Tevez se despidió del fútbol en una noche colmada de estrellas",
-          "source": "El Heraldo",
-          "date": "2026-12-21"
+          "url": "https://www.infobae.com/espana/agencias/2026/12/23/cayetana-alvarez-de-toledo-elegida-nueva-presidenta-del-congreso-con-los-votos-de-pp-vox-y-upn/",
+          "title": "Cayetana Álvarez de Toledo, elegida nueva presidenta del Congreso con los votos de PP, Vox y UPN",
+          "source": "Infobae (EFE)",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17502117/carlos-tevez-despedida-boca-invitados-figuras-la-bombonera",
-          "title": "Despedida de Carlos Tevez: los invitados confirmados",
-          "source": "ESPN",
-          "date": "2026-12-20"
+          "url": "https://www.elindependiente.com/espana/2026/12/23/constitucion-congreso-xvi-legislatura-cayetana-alvarez-toledo-presidenta-nueva-mesa/",
+          "title": "Los nuevos diputados renuevan la Mesa del Congreso con mayoría de PP y Vox y encumbran a Álvarez de Toledo a la Presidencia",
+          "source": "El Independiente",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.elpais.com.co/deportes/despedida-de-carlos-tevez-dia-hora-y-canal-para-ver-el-adios-del-argentino-con-grandes-invitados-y-varios-colombianos-1829.html",
-          "title": "Despedida de Carlos Tévez: día, hora y canal para ver el adiós del argentino con grandes invitados y varios colombianos",
-          "source": "El País",
-          "date": "2026-12-18"
+          "url": "https://www.eldiario.es/politica/cayetana-alvarez-toledo-aristocrata-presidir-congreso_1_13753616.html",
+          "title": "Cayetana Álvarez de Toledo, una aristócrata para presidir el Congreso",
+          "source": "eldiario.es",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.lanacion.com.ar/deportes/futbol/despedida-de-tevez-horario-del-partido-y-todas-las-figuras-confirmadas-nid08122026/",
-          "title": "Despedida de Tevez: horario del partido y todas las figuras confirmadas",
-          "source": "La Nación",
-          "date": "2026-12-08"
+          "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/12/23/2775713/cayetana-alvarez-toledo-elegida-presidenta-del-congreso.html",
+          "title": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso",
+          "source": "Última Hora",
+          "date": "2026-12-23"
         }
       ],
+      "researched_on": "2026-12-23",
       "search_links": {
-        "news": "https://news.google.com/search?q=Carlos%20Tevez&hl=es"
+        "news": "https://news.google.com/search?q=Cayetana%20%C3%81lvarez%20de%20Toledo&hl=es"
       }
     },
     {
@@ -55,7 +55,7 @@
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Doomsday</span></span>",
       "description": "película de 2026 dirigida por Anthony Russo y Joe Russo",
       "extract": "Avengers: Doomsday es una película de superhéroes estadounidense de 2026 basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, es la quinta película de la hexalogía de Avengers, después de Avengers: Endgame (2019), y la película número 39 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo y escrita por Michael Waldron, Stephen McFeely, Chris McKenna y Erik Sommers, la película cuenta con un reparto coral liderado por Robert Downey Jr. como Doctor Doom. Después de que Doom desencadena el colapso del multiverso, miembros de los Vengadores, los Cuatro Fantásticos y los X-Men de tres universos supervivientes se unen en un intento por salvar sus respectivos mundos.",
-      "views": 39607,
+      "views": 30817,
       "url": "https://es.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Avengers_Doomsday_logo.png/330px-Avengers_Doomsday_logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -96,352 +96,337 @@
     },
     {
       "rank": 3,
-      "title": "Daniel Betancourth",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Daniel Betancourth</span></span>",
-      "description": "cantautor ecuatoriano",
-      "extract": "Daniel Augusto Betancourth Bejarano fue un cantante ecuatoriano que adquirió fama a partir del año 2006, tras el éxito de su sencillo Seductora.",
-      "views": 21882,
-      "url": "https://es.wikipedia.org/wiki/Daniel_Betancourth",
+      "title": "Deva Cassel",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deva Cassel</span></span>",
+      "description": "modelo y actriz italofrancesa",
+      "extract": "Deva Cassel es una modelo y actriz italofrancesa.",
+      "views": 18453,
+      "url": "https://es.wikipedia.org/wiki/Deva_Cassel",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Daniel_Betancourth_en_campa%C3%B1a_de_UNICEF_Ecuador.jpg/330px-Daniel_Betancourth_en_campa%C3%B1a_de_UNICEF_Ecuador.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Deva_Cassel_attends_the_%22Stasera_C%27%C3%A8_Cattelan%22_TV_Show_on_March_04%2C_2025_in_Milan%2C_Italy.jpg/330px-Deva_Cassel_attends_the_%22Stasera_C%27%C3%A8_Cattelan%22_TV_Show_on_March_04%2C_2025_in_Milan%2C_Italy.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 495
+        "height": 478
       },
-      "researched_on": "2026-12-21",
-      "summary": "Daniel Betancourth, cantante ecuatoriano conocido como Daniel Beta, murió el 19 de diciembre de 2026 en Guayaquil a los 46 años, y su fallecimiento explica el aumento de lecturas. Medios ecuatorianos señalan que se había presentado en un evento en Guayaquil el día anterior, y su pareja, Gabriela Andrade, relató que sufrió una caída en el baño antes de ser trasladado a un hospital, aunque la causa oficial no había sido confirmada. Exentrenador de 'La Voz Ecuador' y participante de 'MasterChef Celebrity', su velorio se realizó el 20 de diciembre y el sepelio estaba previsto para el 21 de diciembre.",
-      "news": [
-        {
-          "url": "https://www.primicias.ec/entretenimiento/daniel-betancourth-velorio-sepelio-camposanto-parque-paz-aurora-daule-139915/",
-          "title": "Despedida a Daniel Betancourth: su velorio se realiza en Parque de la Paz La Aurora y el sepelio será este lunes 21 de diciembre",
-          "source": "Primicias",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://www.lahora.com.ec/sociedad/daniel-betancourth-una-caida-en-el-bano-y-su-traslado-al-hospital-esto-se-conoce-sobre-la-muerte-del-cantante-20261220-0010.html",
-          "title": "Daniel Betancourth: una caída en el baño y su traslado al hospital, esto se conoce sobre la muerte del cantante",
-          "source": "La Hora",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://www.primerahora.com/entretenimiento/farandula/notas/muere-el-cantante-daniel-betancourth-excoach-de-la-voz-ecuador/",
-          "title": "Muere Daniel Betancourth, excoach de 'La Voz Ecuador'",
-          "source": "Primera Hora",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://www.elcomercio.com/tendencias/musica/daniel-betancourth-cantante-trayectoria-canciones/",
-          "title": "Daniel Betancourth, la voz romántica que hizo cantar al Ecuador",
-          "source": "El Comercio",
-          "date": "2026-12-19"
-        }
-      ],
+      "summary": "No se ha identificado un acontecimiento reciente concreto que explique el interés por este artículo. Lo más probable es que el interés se deba a su perfil público como modelo y actriz italofrancesa, con campañas de moda y desfiles, y a su parentesco con Monica Bellucci y Vincent Cassel. Las búsquedas no encontraron cobertura periodística reciente y verificada sobre ella, por lo que la explicación sigue siendo una inferencia.",
+      "news": [],
+      "researched_on": "2026-12-23",
       "search_links": {
-        "news": "https://news.google.com/search?q=Daniel%20Betancourth&hl=es"
+        "news": "https://news.google.com/search?q=Deva%20Cassel&hl=es"
       }
     },
     {
       "rank": 4,
-      "title": "Lance Henriksen",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lance Henriksen</span></span>",
-      "description": "actor estadounidense",
-      "extract": "Lance Henriksen fue un actor estadounidense famoso por sus actuaciones en la saga Alien, en la serie Millennium y en películas como Powder o The Terminator. Henriksen fue un experimentado actor de películas de acción, ciencia ficción y terror de serie B, y cuenta en su extensa filmografía con casi 200 películas.",
-      "views": 19416,
-      "url": "https://es.wikipedia.org/wiki/Lance_Henriksen",
+      "title": "Sorteo Extraordinario de Navidad",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sorteo Extraordinario de Navidad</span></span>",
+      "description": "sorteo extraordinario de la lotería nacional de España",
+      "extract": "El Sorteo Extraordinario de Navidad, conocido como Lotería de Navidad, es uno de los sorteos de lotería más importantes y populares que se celebra en España cada 22 de diciembre, y que tenía lugar tradicionalmente en el salón de sorteos de Loterías y Apuestas del Estado, en Madrid. Desde 2010, debido al numeroso público que acude a ver el sorteo, se ha trasladado a otros sitios de Madrid con más aforo, como el Palacio de Congresos o el Teatro Real. El segundo sorteo más importante después de este es el Sorteo Extraordinario del Niño, que tiene lugar cada 6 de enero, festividad de la Epifanía.",
+      "views": 17241,
+      "url": "https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Comiccon_Brussels_2023_-_Lance_Henriksen.jpg/330px-Comiccon_Brussels_2023_-_Lance_Henriksen.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/La_Natividad_%28tabla_central_del_tr%C3%ADptico%29%2C_Medias_Figuras_%28Museo_del_Prado%29.jpg/330px-La_Natividad_%28tabla_central_del_tr%C3%ADptico%29%2C_Medias_Figuras_%28Museo_del_Prado%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 482
+        "height": 391
       },
-      "researched_on": "2026-12-22",
-      "summary": "Interés impulsado por la muerte del actor Lance Henriksen, ocurrida el 17 de diciembre de 2026 a los 86 años, según informaron sus familiares y medios internacionales el 21 de diciembre. Henriksen es conocido por su papel de Bishop en Aliens, por su trabajo en Terminator y por la serie Millennium, lo que explica el aumento de lectores sobre su biografía. Sus allegados confirmaron la noticia en un comunicado, y su pareja, Jane Henriksen, indicó a la agencia AP que murió en el estado de Washington.",
+      "summary": "El interés por el artículo coincide con la celebración del Sorteo Extraordinario de Navidad el 22 de diciembre de 2026, el sorteo más popular de la lotería española que se celebra cada año en esa fecha. El número 11076 fue el que obtuvo El Gordo, el primer premio, según la cobertura en directo de los medios. El segundo premio, el 41078, dejó 78,75 millones de euros en Tejina, en el municipio tinerfeño de La Laguna.",
       "news": [
         {
-          "url": "https://www.infobae.com/espana/cultura/2026/12/21/muere-lance-henriksen-a-los-86-anos-el-actor-de-culto-que-trabajo-en-la-saga-alien-terminator-y-la-serie-millennium/",
-          "title": "Muere Lance Henriksen a los 86 años: el actor de culto que trabajó en la saga 'Alien', 'Terminator' y la serie 'Millennium'",
-          "source": "Infobae",
-          "date": "2026-12-21"
+          "url": "https://www.eleconomista.es/actualidad/noticias/d8438/12/26/Como-va-el-Sorteo-de-la-loteria-de-Navidad-2026-en-Espana-hoy-en-directo-pedrea-El-Gordo-segundo-tercero-cuartos-y-quintos-premios-del-22-de-diciembre.html",
+          "title": "Cómo va el Sorteo Extraordinario de la lotería de Navidad de hoy, martes 22 de diciembre 2026, en directo: 11076, premiado con El Gordo",
+          "source": "El Economista",
+          "date": "2026-12-22"
         },
         {
-          "url": "https://hola.com/actualidad/20261221942190/muere-actor-lance-henriksen-86-anos-terminator-alien",
-          "title": "Muere a los 86 años Lance Henriksen, mítico actor de 'Alien' o 'Terminator'",
-          "source": "Hola",
-          "date": "2026-12-21"
+          "url": "https://rtvc.es/loteria-navidad-2026-sorteo-en-directo-minuto-a-minuto/",
+          "title": "Lotería Navidad 2026 en directo: última hora y minuto a minuto del sorteo",
+          "source": "RTVC",
+          "date": "2026-12-22"
         },
         {
-          "url": "https://abcnews.com/Entertainment/wireStory/actor-lance-henriksen-star-millennium-aliens-dies-86-139085236",
-          "title": "Actor Lance Henriksen, star of 'Millennium' and 'Aliens,' dies at 86",
-          "source": "ABC News",
-          "date": "2026-12-21"
+          "url": "https://www.telecinco.es/noticias/loterias/loteria-de-navidad/20261222/directo-sorteo-ultima-hora-premios_19_020932357.html",
+          "title": "El Sorteo de la Lotería de Navidad, en directo: 11076, 'El Gordo'",
+          "source": "Telecinco",
+          "date": "2026-12-22"
         },
         {
-          "url": "https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86",
-          "title": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86",
-          "source": "Space.com",
+          "url": "https://www.vozpopuli.com/loterias/loteria-navidad/loteria-de-navidad-2026-en-directo-comprobar-decimos-numeros-premiados-el-gordo-pedrea-terminaciones-y-lista-de-premios.html",
+          "title": "Lotería de Navidad 2026, en directo: comprobar décimos, números premiados, el Gordo, pedrea, terminaciones y lista de premios",
+          "source": "Vozpópuli",
           "date": "2026-12-21"
         }
       ],
+      "researched_on": "2026-12-23",
       "search_links": {
-        "news": "https://news.google.com/search?q=Lance%20Henriksen&hl=es"
+        "news": "https://news.google.com/search?q=Sorteo%20Extraordinario%20de%20Navidad&hl=es"
       }
     },
     {
       "rank": 5,
-      "title": "Frankie Valli",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Frankie Valli</span></span>",
-      "description": "cantante y actor estadounidense",
-      "extract": "Francesco Stephen Castelluccio, más conocido como Frankie Valli, fue un cantante y actor estadounidense, vocalista del grupo The Four Seasons, uno de los más destacados grupos musicales de la década de 1960. Es conocido por su poderosa voz inusual de tenor, que también incursionó por la música disco de los años 70. Fue operado de una lesión en sus oídos, lo cual casi le originó sordera.",
-      "views": 19375,
-      "url": "https://es.wikipedia.org/wiki/Frankie_Valli",
+      "title": "Marquesado de Casa Fuerte",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Marquesado de Casa Fuerte</span></span>",
+      "description": "título nobiliario español",
+      "extract": "El marquesado de Casa Fuerte es un título de la nobleza española otorgado a Juan Vázquez de Acuña y Bejarano, capitán general de los Reales Ejércitos, virrey de Aragón, Mallorca y Nueva España, caballero de la Orden de Santiago, por el rey Felipe V de España, mediante real decreto del 12 de julio de 1708, real despacho del 27 de febrero de 1709, con el vizcondado previo de Hinestrosa.",
+      "views": 15419,
+      "url": "https://es.wikipedia.org/wiki/Marquesado_de_Casa_Fuerte",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Frankie_Valli_Liverpool_03.jpg/330px-Frankie_Valli_Liverpool_03.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Coat_of_Arms_of_the_Marquisate_of_Casa_Fuerte.svg/langes-330px-Coat_of_Arms_of_the_Marquisate_of_Casa_Fuerte.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 514
+        "height": 498
       },
-      "researched_on": "2026-12-22",
-      "summary": "La muerte del cantante estadounidense Frankie Valli, a los 92 años, anunciada por su familia y por The Four Seasons Organization a finales de diciembre de 2026, explica el aumento repentino de lecturas de su artículo. Según la prensa, murió en su casa de Los Ángeles tras pasar unos días hospitalizado, incluido un periodo en cuidados intensivos. Su legado incluye éxitos como «Can't Take My Eyes Off You» y el tema de la película «Grease» (Vaselina), además de su trabajo con The Four Seasons.",
+      "summary": "El marquesado de Casa Fuerte acapara atención porque su titular actual, Cayetana Álvarez de Toledo, está a punto de ser elegida presidenta del Congreso de los Diputados, con votación prevista para el 23 de diciembre de 2026. La diputada del PP es la XV marquesa y heredó el título a la muerte de su padre, que era el XIV titular. El marquesado fue concedido por Felipe V en 1708 a Juan Vázquez de Acuña y Bejarano, virrey de Nueva España, por lo que las búsquedas del título se disparan junto con el interés por su titular.",
       "news": [
         {
-          "url": "https://www.jornada.com.mx/2026/12/22/espectaculos/a07n1esp?partner=rss",
-          "title": "Adiós a Frankie Valli, la voz inconfundible que convirtió el falsete en una leyenda",
-          "source": "La Jornada",
+          "url": "https://www.elespanol.com/castilla-y-leon/region/leon/20261223/castillo-bierzo-presidencia-congreso-fascinante-historia-familiar-cayetana-alvarez-toledo/1003744504203_0.html",
+          "title": "De un castillo del Bierzo a la Presidencia del Congreso: la fascinante historia familiar de Cayetana Álvarez de Toledo",
+          "source": "El Español",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.telecinco.es/famosos/20261223/cayetana-alvarez-toledo-lado-personal-familia-divorciada-dos-hijas-titulo-nobiliario_18_021038793.html",
+          "title": "El lado personal de Cayetana Álvarez de Toledo: familia \"poco convencional\", divorciada del padre de sus dos hijas y con título nobiliario",
+          "source": "Telecinco",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.mundiario.com/politica/cayetana-alvarez-toledo-intelectual-liberal-verbo-afilado-presidir-congreso/20261222225225460015.html",
+          "title": "Cayetana Álvarez de Toledo, la intelectual liberal de verbo afilado para presidir el Congreso",
+          "source": "Mundiario",
           "date": "2026-12-22"
         },
         {
-          "url": "https://www.yucatan.com.mx/espectaculos/2026/12/21/muere-frankie-valli-cantante-del-tema-principal-de-vaselina-y-el-clasico-cant-take-my-eyes-off-you.html",
-          "title": "Muere Frankie Valli, cantante del tema principal de \"Vaselina\" y, el clásico \"Can't Take My Eyes Off You\"",
-          "source": "Diario de Yucatán",
-          "date": "2026-12-21"
-        },
-        {
-          "url": "https://www.infobae.com/espana/cultura/2026/12/21/muere-frankie-valli-a-los-92-anos-el-lider-de-the-four-seasons-responsable-del-exito-cant-take-my-eyes-off-you/",
-          "title": "Muere Frankie Valli a los 92 años: el histórico cantante y líder de The Four Seasons, responsable del éxito 'Can't Take My Eyes Off You'",
-          "source": "Infobae",
-          "date": "2026-12-21"
-        },
-        {
-          "url": "https://laopinion.com/2026/12/21/murio-frankie-valli-la-voz-que-convirtio-a-the-four-seasons-en-leyenda/",
-          "title": "Murió Frankie Valli, la voz que convirtió a The Four Seasons en leyenda",
-          "source": "La Opinión",
-          "date": "2026-12-21"
+          "url": "https://www.elmira.es/articulo/nacional/cayetana-alvarez-toledo-proxima-presidenta-congreso-naci-madrid-fui-apatrida-18-anos/20261222143346636845.html",
+          "title": "Cayetana Álvarez de Toledo, próxima presidenta del Congreso: «Nací en Madrid y fui apátrida hasta los 18 años»",
+          "source": "El Mira",
+          "date": "2026-12-22"
         }
       ],
+      "researched_on": "2026-12-23",
       "search_links": {
-        "news": "https://news.google.com/search?q=Frankie%20Valli&hl=es"
+        "news": "https://news.google.com/search?q=Marquesado%20de%20Casa%20Fuerte&hl=es"
       }
     },
     {
       "rank": 6,
-      "title": "Martín Palermo",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Martín Palermo</span></span>",
-      "description": "futbolista y entrenador argentino",
-      "extract": "Martín Palermo es un exfutbolista y entrenador argentino. Actualmente está sin club.",
-      "views": 17910,
-      "url": "https://es.wikipedia.org/wiki/Mart%C3%ADn_Palermo",
+      "title": "Colegio de San Ildefonso (Madrid)",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Colegio de San Ildefonso (Madrid)</span></span>",
+      "description": "institución educativa",
+      "extract": "El Colegio de San Ildefonso, con más de 400 años de existencia, es la institución más antigua de Madrid dedicada a la infancia. Durante años atendió a huérfanos de funcionarios públicos, en régimen de internado. En el decenio de los años 60 del siglo XX el colegio empezó a admitir a alumnos externos (varones), y en 1981 se admitieron las primeras niñas.",
+      "views": 13552,
+      "url": "https://es.wikipedia.org/wiki/Colegio_de_San_Ildefonso_(Madrid)",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Everton_-_Uni%C3%B3n_Espa%C3%B1ola%2C_2018-04-28_-_Mart%C3%ADn_Palermo_-_01.jpg/330px-Everton_-_Uni%C3%B3n_Espa%C3%B1ola%2C_2018-04-28_-_Mart%C3%ADn_Palermo_-_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Colegio_San_Ildefonso_Madrid.jpg/330px-Colegio_San_Ildefonso_Madrid.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 312
+        "height": 290
       },
-      "researched_on": "2026-12-22",
-      "summary": "Martín Palermo vuelve a aparecer en los artículos más leídos porque recibió una larga ovación en La Bombonera el 20 de diciembre de 2026, durante la despedida de Carlos Tevez, pocos días después de dejar la dirección técnica de Platense. La salida del club se produjo de común acuerdo tras la derrota 3-0 ante Boca en la final de la Copa Argentina, y Palermo figura ahora sin club. Su paso por Platense, con contrato vigente hasta 2028 según el club, y los rumores sobre un posible nuevo destino también mantienen el interés por su figura.",
+      "summary": "El público busca el artículo porque el Colegio de San Ildefonso protagonizó el Sorteo Extraordinario de Navidad del 22 de diciembre de 2026, cuando sus alumnos cantaron el Gordo, el número 11076. Desde hace más de dos siglos, alumnos de este centro madrileño cantan los números y premios de la lotería, y este año lo hicieron niñas de la residencia internado que el Ayuntamiento de Madrid gestiona. La cita anual suele disparar las consultas sobre la historia del colegio y sobre quiénes son estos niños.",
       "news": [
         {
-          "url": "https://www.infobae.com/deportes/2026/12/21/la-emocionante-ovacion-de-mas-de-3-minutos-que-recibio-martin-palermo-en-la-bombonera-durante-la-despedida-de-tevez-el-carino-es-incondicional/",
-          "title": "La emocionante ovación de más de 3 minutos que recibió Martín Palermo en La Bombonera durante la despedida de Tevez",
+          "url": "https://www.infobae.com/espana/2026/12/22/aurora-y-abigail-las-ninas-de-san-ildefonso-que-han-cantado-el-gordo-de-la-loteria-de-navidad-2026/",
+          "title": "Aurora y Abigail, las niñas de San Ildefonso que han cantado El Gordo de la Lotería de Navidad 2026",
           "source": "Infobae",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://okdiario.com/loteria-navidad/loteria-navidad-directo-ultima-hora-sobre-numeros-premios-que-reparten-ninos-san-ildefonso-teatro-real-21414136",
+          "title": "Comprobar la Lotería de Navidad 2026 en directo: 11076 el Gordo, dónde se ha vendido, número del tercer premio",
+          "source": "OKDIARIO",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://www.noticiasdegipuzkoa.eus/loteria-de-navidad/2026/12/21/miedo-equivocarse-numeros-o-controlar-11878128.html",
+          "title": "Miedo a equivocarse con los números o a no controlar los nervios: Inquietudes de los niños de San Ildefonso",
+          "source": "Noticias de Gipuzkoa",
           "date": "2026-12-21"
         },
         {
-          "url": "https://primeraedicion.com.ar/nota/101166959/martin-palermo-dejo-platense-final-copa-argentina-boca/",
-          "title": "Martín Palermo dejó de ser el DT de Platense tras la final de la Copa Argentina ante Boca",
-          "source": "Primera Edición",
-          "date": "2026-12-06"
-        },
-        {
-          "url": "https://www.diariohuarpe.com/nota/martin-palermo-analiza-su-continuidad-en-platense-y-podria-irse-en-2027-202612311320",
-          "title": "Martín Palermo analiza su continuidad en Platense y podría irse en 2027",
-          "source": "Diario Huarpe",
-          "date": "2026-12-03"
+          "url": "https://www.madridactual.es/ocio-y-cultura/cultura/navidad/fernandez-navidad-ninos-san-ildefonso-20261217-8134306.html",
+          "title": "Fernández celebra la Navidad con los niños de San Ildefonso",
+          "source": "Madridactual",
+          "date": "2026-12-17"
         }
       ],
+      "researched_on": "2026-12-23",
       "search_links": {
-        "news": "https://news.google.com/search?q=Mart%C3%ADn%20Palermo&hl=es"
+        "news": "https://news.google.com/search?q=Colegio%20de%20San%20Ildefonso%20%28Madrid%29&hl=es"
       }
     },
     {
       "rank": 7,
-      "title": "Emiliano García-Page",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Emiliano García-Page</span></span>",
-      "description": "político español",
-      "extract": "Emiliano García-Page Sánchez es un político español, presidente de la Junta de Comunidades de Castilla-La Mancha desde 2015. Accedió al cargo el 4 de julio de 2015 tras quedar en segundo lugar en las elecciones gracias a un pacto con Podemos que le permitió llegar al Gobierno de la comunidad. Tras vencer en las elecciones de 2019, fue investido para un segundo mandato consecutivo. El 6 de julio de 2023 fue investido en las Cortes de Castilla-La Mancha para un tercer mandato consecutivo tras ganar las elecciones de 2023 con mayoría absoluta. Es también secretario general del Partido Socialista de Castilla-La Mancha desde 2012. Fue alcalde de Toledo entre 2007 y 2015.",
-      "views": 15324,
-      "url": "https://es.wikipedia.org/wiki/Emiliano_Garc%C3%ADa-Page",
+      "title": "Carlos Tevez",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Carlos Tevez</span></span>",
+      "description": "futbolista y director técnico argentino",
+      "extract": "Carlos Alberto Tevez conocido como El Apache, es un exfutbolista profesional y actual director técnico argentino que se desempeñaba como segundo delantero o enganche. Es el tercer jugador argentino con más títulos de la historia con 29, solo por detrás de Lionel Messi y Ángel Di María, y también es el décimo máximo goleador histórico del Club Atlético Boca Juniors con 94 goles.",
+      "views": 13514,
+      "url": "https://es.wikipedia.org/wiki/Carlos_Tevez",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Emiliano_Garc%C3%ADa-Page_2023_%28cropped%29.jpg/330px-Emiliano_Garc%C3%ADa-Page_2023_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg/330px-Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 495
+        "height": 506
       },
-      "researched_on": "2026-12-22",
-      "summary": "El interés por Emiliano García-Page parece impulsado por el debate sobre la sucesión en el PSOE tras la dimisión de Pedro Sánchez, en el que el presidente de Castilla-La Mancha ha tenido un papel público destacado. Presentó en Madrid, el 2 de diciembre de 2026, su primer libro, *Luces de emergencia*, y en esa ocasión habló de primarias y de un posible liderazgo femenino futuro en el partido. En los días siguientes ha evitado aclarar si aspirará a dirigir el PSOE y ha comentado su relación con Sánchez, lo que ha mantenido el foco mediático sobre su figura.",
+      "researched_on": "2026-12-21",
+      "summary": "Carlos Tevez está en el centro de la atención por su partido de despedida del fútbol, celebrado el 20 de diciembre de 2026 en La Bombonera con Lionel Messi y otras figuras internacionales. El evento, llamado \"Adiós Apache\", enfrentó a un combinado de Boca dirigido por Carlos Bianchi con los Amigos de Tevez, equipo dirigido por Roberto Mancini. Según la cobertura, el público llenó el estadio y el propio Tevez marcó goles en el encuentro. El homenaje sirve como cierre formal de una carrera que incluye 29 títulos y 94 goles con Boca Juniors.",
       "news": [
         {
-          "url": "https://www.lanzadigital.com/castilla-la-mancha/garcia-page-evita-aclarar-si-optara-a-liderar-el-psoe/",
-          "title": "García-Page evita aclarar si optará a liderar el PSOE",
-          "source": "Lanza Digital",
+          "url": "https://www.elheraldo.co/deportes/2026/12/21/carlos-tevez-se-despidio-del-futbol-en-una-noche-colmada-de-estrellas/",
+          "title": "Carlos Tevez se despidió del fútbol en una noche colmada de estrellas",
+          "source": "El Heraldo",
           "date": "2026-12-21"
         },
         {
-          "url": "https://www.lacerca.com/noticias/castilla_la_mancha/page-hablado-sanchez-le-encuentre-sosiego-familia-cargo-842063-1.html",
-          "title": "García-Page reconoce que no ha hablado con Sánchez pero le desea que encuentre \"sosiego\" en la familia tras dejar el cargo",
-          "source": "La Cerca",
+          "url": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17502117/carlos-tevez-despedida-boca-invitados-figuras-la-bombonera",
+          "title": "Despedida de Carlos Tevez: los invitados confirmados",
+          "source": "ESPN",
           "date": "2026-12-20"
         },
         {
-          "url": "https://www.infobae.com/espana/agencias/2026/12/02/garcia-page-aventura-que-quien-termine-liderando-el-psoe-no-esta-hoy-en-ningun-candelero/",
-          "title": "García-Page aventura que quien termine liderando el PSOE \"no está hoy en ningún candelero\"",
-          "source": "Infobae",
-          "date": "2026-12-02"
+          "url": "https://www.elpais.com.co/deportes/despedida-de-carlos-tevez-dia-hora-y-canal-para-ver-el-adios-del-argentino-con-grandes-invitados-y-varios-colombianos-1829.html",
+          "title": "Despedida de Carlos Tévez: día, hora y canal para ver el adiós del argentino con grandes invitados y varios colombianos",
+          "source": "El País",
+          "date": "2026-12-18"
         },
         {
-          "url": "https://www.elindependiente.com/espana/2026/12/02/page-presentacion-libro-primarias-psoe-mujer-costalero-capataz/",
-          "title": "Page defiende primarias tras las elecciones de mayo y ve más a una mujer de futura líder: \"Yo soy más costalero que capataz\"",
-          "source": "El Independiente",
-          "date": "2026-12-02"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Emiliano%20Garc%C3%ADa-Page&hl=es"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Patrice Evra",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patrice Evra</span></span>",
-      "description": "futbolista francés",
-      "extract": "Patrice Latyr Evra es un exfutbolista francés que jugaba de defensa o lateral.",
-      "views": 14278,
-      "url": "https://es.wikipedia.org/wiki/Patrice_Evra",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Patrice_Evra_Euro_2012.jpg/330px-Patrice_Evra_Euro_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 406
-      },
-      "researched_on": "2026-12-21",
-      "summary": "El interés actual se debe sobre todo a la participación de Patrice Evra en el homenaje a Carlos Tevez en La Bombonera, celebrado el 20 de diciembre de 2026. Durante su estancia en Buenos Aires, el exdefensor del Manchester United defendió al país frente a acusaciones de racismo en un video publicado en sus redes sociales. Además, sus bailes de folclore y de cuarteto se hicieron virales, y días antes había formulado declaraciones polémicas sobre el Manchester United al afirmar que quería que el club descendiera.",
-      "news": [
-        {
-          "url": "https://www.lagaceta.com.ar/nota/1167835/deportes/patrice-evra-puro-cuarteto-bailo-beso-beso-despedida-tevez.html",
-          "title": "Patrice Evra, a puro cuarteto: bailó “Beso a beso” en la despedida de Tévez",
-          "source": "La Gaceta",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://www.pulse.ng/story/patrice-evra-defends-argentina-racism-allegations-2026122021253912617",
-          "title": "Evra defends Argentina against racism 15 years after Suarez incident",
-          "source": "Pulse Nigeria",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://www.gentedesalta.com/deportes/soy-mas-argentino-dulce-leche-fue-companero-tevez-united-salio-bancar-pais-lanzo-mensaje-hipocresia-mundial-n15221",
-          "title": "\"Soy más argentino que el dulce de leche\": Fue compañero de Tevez en el United, salió a bancar al país y lanzó un mensaje contra la hipocresía mundial",
-          "source": "Gente de Salta",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://elintransigente.com/2026/12/20/antes-despedida-tevez-evra-defendio-argentina-acusas-racismo/",
-          "title": "Antes de la despedida de Tevez, Evra defendió a Argentina ante las acusas de racismo",
-          "source": "El Intransigente",
-          "date": "2026-12-20"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Patrice%20Evra&hl=es"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Mario Conde",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mario Conde</span></span>",
-      "description": "banquero, político y empresario español",
-      "extract": "Mario Antonio Conde Conde es un abogado del Estado, empresario y político español. Fue uno de los presidentes de banca más jóvenes de la España del siglo XX. Condenado a veinte años de cárcel por delitos de estafa y apropiación indebida en el caso Banesto.",
-      "views": 13738,
-      "url": "https://es.wikipedia.org/wiki/Mario_Conde",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Mario_Conde%2C_presidente_de_Banesto%2C_recibido_por_Felipe_Gonz%C3%A1lez_en_el_palacio_de_la_Moncloa.jpg/330px-Mario_Conde%2C_presidente_de_Banesto%2C_recibido_por_Felipe_Gonz%C3%A1lez_en_el_palacio_de_la_Moncloa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 441
-      },
-      "researched_on": "2026-12-22",
-      "summary": "Mario Conde, de 78 años, aparece en las noticias por su ingreso en un hospital de Sevilla desde un sábado reciente, según un titular de El Economista. Es probable que ese hecho explique el aumento de visitas a su artículo, aunque no pude confirmar detalles adicionales del ingreso. El artículo también recoge su condena a veinte años de cárcel por el caso Banesto, un asunto que suele atraer lectores.",
-      "news": [
-        {
-          "url": "https://www.divinity.es/actualidad/20261209/mario-conde-ingreso-urgencia-sevilla-hospital-provocaron-coma-inducido_18_020925813.html",
-          "title": "Mario Conde explica su ingreso de urgencia en un hospital de Sevilla: \"Me provocaron un coma inducido\"",
-          "source": "Divinity",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://www.esdiario.com/nacional/261209/205158/tension-elecciones-lleva-mario-conde-uci-ictus-3-anos-e-coma-jugabamos.html",
-          "title": "La tensión de las elecciones lleva a Mario Conde a la UCI por un ictus de hace 3 años e incluso a estar en coma",
-          "source": "ESdiario",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://www.eleconomista.es/informalia/famosos/noticias/14034915/12/26/mario-conde-de-78-anos-ingresado-en-un-hospital-de-sevilla-desde-el-pasado-sabado.html",
-          "title": "Mario Conde, de 78 años, ingresado en un hospital de Sevilla desde el pasado sábado",
-          "source": "El Economista",
-          "date": ""
-        },
-        {
-          "url": "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a74653838/mario-conde-ingresado-de-urgencia-me-indujeron-el-coma-y-ahora-sonsoles/",
-          "title": "Última hora de la salud de Mario Conde, de 78 años, tras ser ingresado de urgencia: \"Me indujeron el coma\"",
-          "source": "Diez Minutos",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Mario%20Conde&hl=es"
-      }
-    },
-    {
-      "rank": 10,
-      "title": "Asesinato de JonBenét Ramsey",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asesinato de JonBenét Ramsey</span></span>",
-      "description": "caso de homicidio en Boulder, Colorado, Estados Unidos",
-      "extract": "El asesinato de JonBenét Ramsey fue un caso de homicidio de una modelo y reina de belleza infantil estadounidense de seis años de edad llamada JonBenét Ramsey, que ocurrió dentro de su casa familiar en Boulder, Colorado el 26 de diciembre de 1996. En la casa se encontró una larga nota de rescate escrita a mano. Su padre, John, encontró el cuerpo de la niña en el sótano de su casa unas siete horas después de haber sido denunciada como persona desaparecida. Había sufrido una fractura de cráneo por un golpe en la cabeza y había sido estrangulada; se encontró un garrote atado alrededor de su cuello. El informe de la autopsia declaró que la causa oficial de la muerte de JonBenét fue \"asfixia por estrangulación asociada con trauma craneoencefálico\". Su muerte fue catalogada como homicidio. El caso generó interés público. El crimen aún no se ha resuelto y sigue siendo una investigación abierta con el Departamento de Policía de Boulder. El caso ganó atención pública y de los medios de comunicación a nivel nacional, en parte porque su madre Patsy Ramsey había inscrito a JonBenét en una serie de concursos de belleza infantil, además cuando no se presentaron cargos contra ningún sospechoso.",
-      "views": 11984,
-      "url": "https://es.wikipedia.org/wiki/Asesinato_de_JonBen%C3%A9t_Ramsey",
-      "thumbnail": null,
-      "researched_on": "2026-12-12",
-      "summary": "El caso vuelve a la atención pública por el estreno en Netflix de una serie de seis capítulos sobre el asesinato, lanzada a inicios de diciembre de 2026, casi 30 años después de los hechos. La producción ha reavivado las teorías sobre el crimen, que sigue sin resolverse, y ha llevado a medios de habla hispana a revisar por qué el caso perdura. El interés también se explica por la figura de Patsy Ramsey, quien murió sin conocer una resolución definitiva.",
-      "news": [
-        {
-          "url": "https://infobae.com/espana/cultura/2026/12/11/netflix-recupera-uno-de-los-casos-mas-mediaticos-de-la-historia-de-estados-unidos-el-asesinato-de-la-nina-que-triunfaba-en-los-certamenes-de-reina-de-belleza",
-          "title": "Netflix recupera uno de los casos más mediáticos de la historia de Estados Unidos: el asesinato de la niña que triunfaba en los certámenes de reina de belleza",
-          "source": "Infobae",
-          "date": "2026-12-11"
-        },
-        {
-          "url": "https://www.heraldousa.com/es/entretenimiento/2026/12/10/caso-de-jonbenet-ramsey-serie-revive-teorias-sobre-famoso-crimen-106730.html",
-          "title": "Caso de JonBenét Ramsey: Serie revive teorías sobre famoso crimen",
-          "source": "Herald USA",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://viapais.com.ar/streaming/jonbenetramsey-johnramsey-patsyramsey-crimen-caso_0_CRWqmgIF1f.html",
-          "title": "JonBenét Ramsey: qué pasó con sus padres a casi 30 años del crimen que conmocionó a Estados Unidos",
-          "source": "Viapaís",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://kesq.com/kunamundo/noticias-cnn/cnn-spanish/2026/12/08/una-nueva-serie-sobre-jonbenet-ramsey-llega-en-un-momento-clave-por-que-ha-perdurado-el-caso/",
-          "title": "Una nueva serie sobre JonBenét Ramsey llega en un momento clave. ¿Por qué ha perdurado el caso?",
-          "source": "CNN en Español (vía KESQ)",
+          "url": "https://www.lanacion.com.ar/deportes/futbol/despedida-de-tevez-horario-del-partido-y-todas-las-figuras-confirmadas-nid08122026/",
+          "title": "Despedida de Tevez: horario del partido y todas las figuras confirmadas",
+          "source": "La Nación",
           "date": "2026-12-08"
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Asesinato%20de%20JonBen%C3%A9t%20Ramsey&hl=es"
+        "news": "https://news.google.com/search?q=Carlos%20Tevez&hl=es"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Francisca Toledo Echegaray",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Francisca Toledo Echegaray</span></span>",
+      "description": "ingeniera civil industrial y política chilena",
+      "extract": "Francisca Ignacia Toledo Echegaray es una ingeniera civil industrial y política chilena. Desde el 11 de marzo de 2026 se desempeña como ministra del Medio Ambiente de su país, bajo el gobierno del presidente José Antonio Kast.",
+      "views": 12959,
+      "url": "https://es.wikipedia.org/wiki/Francisca_Toledo_Echegaray",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Francisca_Toledo_Echegaray.jpg/330px-Francisca_Toledo_Echegaray.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 330
+      },
+      "summary": "La ministra del Medio Ambiente de Chile, Francisca Toledo, está en el centro de la atención por la contingencia ambiental causada por las descargas de la minera Los Bronces, de Anglo American, en el río Mapocho. La Cámara de Diputados aprobó una petición del Partido Socialista que pide su renuncia, mientras ella atribuye la responsabilidad del episodio a la empresa. El artículo se consulta más en este contexto de crisis y de cuestionamientos a la gestión de su cartera.",
+      "news": [
+        {
+          "url": "https://www.t13.cl/noticia/politica/camara-aprueba-peticion-del-ps-pide-renuncia-ministra-del-medio-ambiente-23-12-2026",
+          "title": "Cámara aprueba petición del PS que pide renuncia de Ministra del Medio Ambiente",
+          "source": "T13",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.elmostrador.cl/noticias/pais/2026/12/22/ministra-toledo-recibio-a-anglo-american-tras-segundo-derrame-acta-no-menciona-emergencia/",
+          "title": "Ministra Toledo recibió a Anglo American tras segundo derrame: acta no menciona emergencia",
+          "source": "El Mostrador",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://www.eldinamo.cl/politica/2026/12/22/toledo-blinda-su-gestion-en-medio-de-crisis-de-los-bronces/",
+          "title": "Toledo blinda su gestión en medio de crisis de Los Bronces: \"Al Gobierno no le ha temblado la mano\"",
+          "source": "El Dínamo",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://www.df.cl/empresas/medio-ambiente/ministra-toledo-califica-como-negligente-e-irresponsable-la-respuesta-de",
+          "title": "Ministra Toledo califica como \"negligente e irresponsable\" la respuesta de Anglo American frente a contingencia ambiental",
+          "source": "Diario Financiero",
+          "date": "2026-12-20"
+        }
+      ],
+      "researched_on": "2026-12-23",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Francisca%20Toledo%20Echegaray&hl=es"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Mane de la Parra",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mane de la Parra</span></span>",
+      "description": "actor y cantante mexicano",
+      "extract": "Manelick de la Parra es un cantautor y actor mexicano, nieto de la escritora mexicana Yolanda Vargas Dulché y hermano de la directora de orquesta mexicana Alondra de la Parra.",
+      "views": 11632,
+      "url": "https://es.wikipedia.org/wiki/Mane_de_la_Parra",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mane_de_la_Parra.jpg/330px-Mane_de_la_Parra.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 366
+      },
+      "summary": "El interés por este artículo parece estar ligado a las denuncias por presunto abuso sexual infantil contra Manelick de la Parra, padre del cantante Mane de la Parra, difundidas a finales de diciembre de 2026 tras una investigación periodística de El País. Tres mujeres relataron experiencias que atribuyen al escritor, y la Secretaría de las Mujeres pidió investigar los hechos. Mane y su hermana, la directora de orquesta Alondra de la Parra, respaldaron públicamente a las denunciantes, lo que ha llevado a muchos lectores a buscar información sobre la familia.",
+      "news": [
+        {
+          "url": "https://www.infobae.com/mexico/2026/12/23/victimas-de-manelick-de-la-parra-agradecen-el-respaldo-de-sus-hijos-alondra-mane-y-camila-de-la-parra/",
+          "title": "Víctimas de Manelick de la Parra agradecen el respaldo de sus hijos Alondra, Mane y Camila de la Parra",
+          "source": "Infobae",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://vanguardia.com.mx/noticias/mexico/lo-que-sabemos-de-las-acusaciones-de-abuso-sexual-infantil-contra-el-escritor-manelick-de-la-parra-BG25673507",
+          "title": "Lo que sabemos de las acusaciones de abuso sexual infantil contra el escritor Manelick de la Parra",
+          "source": "Vanguardia",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://www.elfinanciero.com.mx/espectaculos/2026/12/22/secretaria-de-las-mujeres-pide-investigar-acusaciones-de-abuso-sexual-de-manelick-de-la-parra/",
+          "title": "Caso Manelick de la Parra: Secretaría de las Mujeres pide investigar acusaciones de abuso sexual infantil",
+          "source": "El Financiero",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://www.jornada.com.mx/2026/12/22/cultura/a05n1cul",
+          "title": "La Jornada: Acusan al escritor Manelick de la Parra de abuso sexual",
+          "source": "La Jornada",
+          "date": "2026-12-22"
+        }
+      ],
+      "researched_on": "2026-12-23",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Mane%20de%20la%20Parra&hl=es"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Monica Bellucci",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Monica Bellucci</span></span>",
+      "description": "actriz y modelo italiana",
+      "extract": "Monica Anna Maria Bellucci, conocida como Monica Bellucci, es una modelo y actriz italiana. Empezó trabajando como modelo de moda para Dolce & Gabbana y Dior, antes de adentrarse en la interpretación como actriz de cine en Italia, Estados Unidos y Francia.",
+      "views": 10288,
+      "url": "https://es.wikipedia.org/wiki/Monica_Bellucci",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Monica_Bellucci_at_%22Kettic%C3%A8%22_photocall_during_the_79th_Locarno_Film_Festival_2_%28cropped%29.jpg/330px-Monica_Bellucci_at_%22Kettic%C3%A8%22_photocall_during_the_79th_Locarno_Film_Festival_2_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 394
+      },
+      "summary": "El interés parece deberse sobre todo a la visita de Deva Cassel, hija de Monica Bellucci, al programa El Hormiguero el 22 de diciembre de 2026, donde presentó la película bíblica Año Cero: el nacimiento de Cristo, que llega a los cines el 25 de diciembre. Ese mismo día, la actriz generó atención en la prensa especializada tras ser fotografiada en la pasarela con una cuenta de moda, y la actualidad familiar de la familia Cassel-Bellucci se ha mantenido en el foco. Bellucci también ha recibido atención reciente por su papel en la película Ketticè, con el que ganó el premio a la mejor interpretación en el Festival de Locarno.",
+      "news": [
+        {
+          "url": "https://www.infobae.com/espana/2026/12/22/quien-es-deva-cassel-la-hija-de-monica-bellucci-que-se-abre-paso-en-el-mundo-del-cine-y-visita-esta-noche-el-hormiguero/",
+          "title": "Quién es Deva Cassel, la hija de Monica Bellucci que se abre paso en el mundo del cine y visita esta noche 'El Hormiguero'",
+          "source": "Infobae",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://www.hola.com/actualidad/20261222942464/vida-de-pelicula-de-deva-cassel-la-hija-de-monica-bellucci/",
+          "title": "Así es la vida de película de Deva Cassel, la hija de Monica Bellucci: de la genética privilegiada al talento propio",
+          "source": "Hola",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://okdiario.com/cool/television/deva-cassel-hija-monica-bellucci-frena-pablo-motos-pregunta-no-te-lo-puedo-contar-21456564",
+          "title": "Deva Cassel, hija de Monica Bellucci, frena a Pablo Motos tras una pregunta: \"No te lo puedo contar\"",
+          "source": "OKDiario",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://www.arabnews.com/entertainment/7-dogs-took-me-out-of-this-world-monica-belluci-tells-asharq-al-awsat-3016987",
+          "title": "\"7 Dogs\" took me out of this world, Monica Belluci tells Asharq Al-Awsat",
+          "source": "Arab News",
+          "date": "2026-12-18"
+        }
+      ],
+      "researched_on": "2026-12-23",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Monica%20Bellucci&hl=es"
       }
     }
   ]
