@@ -1,16 +1,106 @@
 {
   "lang": "en",
-  "date": "2026-12-23",
-  "views_date": "2026-12-22",
-  "generated_at": "2026-12-23T13:07:51-08:00",
+  "date": "2026-12-24",
+  "views_date": "2026-12-23",
+  "generated_at": "2026-12-24T04:07:54-08:00",
   "articles": [
     {
       "rank": 1,
+      "title": "Clint Eastwood",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
+      "description": "American actor and filmmaker (1930–2026)",
+      "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s: A Fistful of Dollars (1964), For a Few Dollars More (1965), and The Good, the Bad and the Ugly (1966); and as antihero cop Harry Callahan in the five Dirty Harry films throughout the 1970s and 1980s: Dirty Harry (1971), Magnum Force (1973), The Enforcer (1976), Sudden Impact (1983), and The Dead Pool (1988). These roles, among others, made Eastwood an enduring cultural icon of masculinity. Elected in 1986, Eastwood also served for two years as the mayor of Carmel-by-the-Sea, California.",
+      "views": 4144898,
+      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "summary": "Clint Eastwood died on December 22, 2026, at the age of 96 at his ranch in Carmel, California, which is driving the surge in readership. His family said he died of natural causes, and tributes followed from figures such as Steven Spielberg and Arnold Schwarzenegger. Readers are also revisiting his career, from the Dollars Trilogy and the Dirty Harry films to his Oscar wins for Unforgiven and Million Dollar Baby.",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
+          "title": "Clint Eastwood's Cause Of Death Confirmed",
+          "source": "Deadline",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96",
+          "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+          "source": "Al Jazeera",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
+          "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
+          "source": "ABC News",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+          "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at age 96",
+          "source": "CBS News",
+          "date": "2026-12-22"
+        }
+      ],
+      "researched_on": "2026-12-24",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Clint%20Eastwood&hl=en"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Clint Eastwood filmography",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood filmography</span></span>",
+      "description": "",
+      "extract": "Clint Eastwood (1930–2026) was an American actor, director, producer, singer, composer, and lyricist. He appeared in over 60 films over a 72-year career that began with small, uncredited film roles and television appearances, including the eight-season series Rawhide (1959–1965). His breakout film role was as the Man with No Name in the Sergio Leone–directed Dollars Trilogy: A Fistful of Dollars (1964), For a Few Dollars More (1965), and The Good, the Bad and the Ugly (1966). In 1971, Eastwood made his directorial debut with Play Misty for Me. Also that year, he starred as San Francisco police inspector Harry Callahan in Dirty Harry. The film received critical acclaim, and spawned four more films: Magnum Force (1973), The Enforcer (1976), Sudden Impact (1983), and The Dead Pool (1988).",
+      "views": 643320,
+      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Clint_Eastwood_1976_%28cropped%29.jpg/330px-Clint_Eastwood_1976_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "summary": "Clint Eastwood, the actor and director behind the Dirty Harry and Dollars Trilogy films, died on December 22, 2026, at age 96, which is driving readers to his filmography. His family said he died of natural causes at his ranch in Carmel, California, and the cause was later confirmed by the Monterey County Coroner's office. Tributes followed from figures including Steven Spielberg and Arnold Schwarzenegger, and readers are looking up the full list of his film roles.",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
+          "title": "Clint Eastwood's Cause Of Death Confirmed",
+          "source": "Deadline",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96",
+          "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+          "source": "Al Jazeera",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+          "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at age 96",
+          "source": "CBS News",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
+          "title": "Clint Eastwood, 'Dirty Harry' Star and Oscar-Winning Director, Dies at 96",
+          "source": "Variety",
+          "date": "2026-12-22"
+        }
+      ],
+      "researched_on": "2026-12-24",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Clint%20Eastwood%20filmography&hl=en"
+      }
+    },
+    {
+      "rank": 3,
       "title": "Avengers: Doomsday",
       "display_title": "<i>Avengers: Doomsday</i>",
       "description": "2026 Marvel Studios film",
       "extract": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Victor von Doom / Doctor Doom. In the film, after Doom triggers the collapse of the multiverse, members of the Avengers, Fantastic Four, and X-Men unite in an attempt to save their three respective universes.",
-      "views": 723906,
+      "views": 597796,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -50,57 +140,278 @@
       }
     },
     {
-      "rank": 2,
-      "title": "Tommy DeVito (American football)",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tommy DeVito (American football)</span></span>",
-      "description": "American football player (born 1998)",
-      "extract": "Thomas Nicholas DeVito Jr. is an American professional football quarterback for the New England Patriots of the National Football League (NFL). He played his first five seasons of college football with the Syracuse Orange and his last with the Illinois Fighting Illini. DeVito signed with the New York Giants as an undrafted free agent in 2023. He joined the Patriots in 2025. He is known for embracing his Italian heritage and for his nicknames \"Tommy Cutlets\" and \"Tommy Two Chains\".",
-      "views": 241253,
-      "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+      "rank": 4,
+      "title": "Scott Eastwood",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Scott Eastwood</span></span>",
+      "description": "American actor and producer (born 1986)",
+      "extract": "Scott Eastwood is an American actor. The son of the Hollywood actor Clint Eastwood, he has starred in several of his father's films, including Flags of Our Fathers (2006), Gran Torino (2008), Invictus (2009), and Trouble with the Curve (2012). He also starred in Fury (2014), The Longest Ride (2015), Suicide Squad (2016), Snowden (2016), The Fate of the Furious (2017), Pacific Rim Uprising (2018), The Outpost (2020), Wrath of Man (2021), Fast X (2023), 1992 (2024), and Lucky Strike (2026).",
+      "views": 350912,
+      "url": "https://en.wikipedia.org/wiki/Scott_Eastwood",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tommy_DeVito_Jun_2024.png/330px-Tommy_DeVito_Jun_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scott_Eastwood_2025.jpg/330px-Scott_Eastwood_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 452
+        "height": 320
       },
-      "researched_on": "2026-12-23",
-      "summary": "Tommy DeVito is drawing readers because he led the Patriots to a 23-20 road win over the Kansas City Chiefs on Monday night, December 21, 2026, throwing a game-winning touchdown in the final seconds. The Patriots starter Drake Maye is out with a fractured fibula, so DeVito has become the team's interim starting quarterback. The win put New England (8-6) in control of its AFC playoff hopes with three games left, and his performance drew wide coverage on the day after.",
+      "summary": "Scott Eastwood's article is drawing readers because his father, the actor and director Clint Eastwood, died on December 22, 2026, at age 96. Coverage of the death has revived attention to Scott's earlier comments about him, including a fear of losing his father that he voiced months before the death and his joking remarks about auditioning for his father's films. His most recent release, the World War II thriller Lucky Strike, came out in June 2026, which may also add to interest.",
       "news": [
         {
-          "url": "https://www.washingtonpost.com/sports/nfl/2026/12/22/patriots-tommy-devito/6e7fc7a2-fe47-11f1-80de-af242cb53285_story.html",
-          "title": "Patriots eyeing playoffs, taking renewed confidence out of last-second win over the Chiefs",
-          "source": "The Washington Post",
-          "date": "2026-12-22"
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/scott-eastwood-revealed-biggest-fear-173209571.html",
+          "title": "Scott Eastwood Revealed His Biggest Fear Months Before His Dad Clint's Death: 'That Does Scare Me'",
+          "source": "Yahoo",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/22/tommy-devito-patrick-mahomes-drake-maye/",
-          "title": "'That's why he's here': Tommy DeVito has Patriots believing after beating Patrick Mahomes and Josh Allen",
-          "source": "The Boston Globe (Boston.com)",
-          "date": "2026-12-22"
+          "url": "https://stylecaster.com/entertainment/celebrity-news/1234977604/scott-eastwood-clint-death/",
+          "title": "Scott Eastwood Revealed His Biggest Fear Months Before His Dad Clint's Death: 'That Does Scare Me'",
+          "source": "StyleCaster",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs",
-          "title": "Patriots control playoff hopes after Tommy DeVito wins 'street fight' on MNF",
-          "source": "ESPN",
-          "date": "2026-12-21"
+          "url": "https://parade.com/news/scott-eastwood-once-revealed-why-his-father-clint-made-him-audition-for-his-movies",
+          "title": "Scott Eastwood Once Revealed Why His Father Clint Made Him Audition for His Movies",
+          "source": "Parade",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.nfl.com/news/patriots-qb-tommy-devito-active-monday-night-chiefs",
-          "title": "Patriots QB Tommy DeVito (chest) active for Monday night vs. Chiefs",
-          "source": "NFL.com",
-          "date": "2026-12-21"
+          "url": "https://nacionale.com/en/articles/who-is-scott-eastwood-clint-eastwood-son-actor-movies-mother-jacelyn-reeves",
+          "title": "Who is Scott Eastwood? Clint Eastwood's actor son, from Fury and Fast X to Lucky Strike",
+          "source": "Nacionale",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-24",
       "search_links": {
-        "news": "https://news.google.com/search?q=Tommy%20DeVito%20%28American%20football%29&hl=en"
+        "news": "https://news.google.com/search?q=Scott%20Eastwood&hl=en"
       }
     },
     {
-      "rank": 3,
+      "rank": 5,
+      "title": "Sondra Locke",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sondra Locke</span></span>",
+      "description": "American actress (1944–2018)",
+      "extract": "Sandra Louise Anderson, professionally known as Sondra Locke, was an American actress and director.",
+      "views": 349810,
+      "url": "https://en.wikipedia.org/wiki/Sondra_Locke",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Sondra_Locke_1969.jpg/330px-Sondra_Locke_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 411
+      },
+      "summary": "Sondra Locke is drawing renewed attention because her former partner, Clint Eastwood, died at 96 on December 22, 2026, and readers are revisiting their 14-year relationship. Interest centers on the bitter split that followed, which led to a palimony suit in 1989 and a later fraud suit against Eastwood. Locke, who died in 2018, is also being remembered as an Oscar-nominated actress and director in her own right.",
+      "news": [
+        {
+          "url": "https://www.nacionale.com/en/articles/who-was-sondra-locke-clint-eastwood-partner-lawsuit-movies-together",
+          "title": "Who was Sondra Locke? Clint Eastwood's partner for 14 years and co-star in six films",
+          "source": "Nacionale",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://hollywoodlife.com/feature/who-was-sondra-locke-clint-eastwood-former-partner-5592162/",
+          "title": "Who Was Sondra Locke? About Clint Eastwood's Former Partner",
+          "source": "HollywoodLife",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.aol.com/articles/happened-between-sondra-locke-clint-095654000.html",
+          "title": "What happened between Sondra Locke and Clint Eastwood? Fan recalls feud as actor passes away",
+          "source": "AOL",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.primetimer.com/news/what-happened-to-sondra-locke-fans-recall-clint-eastwoods-troubled-relationship-with-actress",
+          "title": "What happened to Sondra Locke? Fans recall Clint Eastwood's troubled relationship with actress",
+          "source": "PRIMETIMER",
+          "date": "2026-12-23"
+        }
+      ],
+      "researched_on": "2026-12-24",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Sondra%20Locke&hl=en"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Personal life of Clint Eastwood",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Personal life of Clint Eastwood</span></span>",
+      "description": "Personal life of Clint Eastwood",
+      "extract": "Clint Eastwood had numerous casual and serious relationships of varying length and intensity over his life, many of which overlapped. He had eight known children by six women, only half of whom were contemporaneously acknowledged. Eastwood refused to confirm his exact number of offspring, and there have been wide discrepancies in the media regarding the number. His biographer, Patrick McGilligan, has stated on camera that Eastwood's total number of children is indeterminate and that \"one was when he was still in high school.\"",
+      "views": 286401,
+      "url": "https://en.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood",
+      "thumbnail": null,
+      "summary": "Clint Eastwood died on December 22, 2026, at age 96, at his ranch in Carmel, California, and readers are likely turning to his personal life after the news. Coverage of his death has widely discussed his family, including his eight children from several relationships, which is the subject of this article. Tributes from colleagues such as Steven Spielberg and Arnold Schwarzenegger have also drawn attention to his career and legacy.",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
+          "title": "Clint Eastwood's Cause Of Death Confirmed",
+          "source": "Deadline",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
+          "title": "Clint Eastwood Remembered by Spielberg, Schwarzenegger, Viola Davis",
+          "source": "Variety",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
+          "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
+          "source": "ABC News",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+          "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at age 96",
+          "source": "CBS News",
+          "date": "2026-12-22"
+        }
+      ],
+      "researched_on": "2026-12-24",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Personal%20life%20of%20Clint%20Eastwood&hl=en"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Francesca Eastwood",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Francesca Eastwood</span></span>",
+      "description": "American television personality",
+      "extract": "Francesca Ruth Fisher-Eastwood is an American actress, socialite, and television personality. The daughter of Clint Eastwood and Frances Fisher, she garnered attention starring with her family on the E! reality series Mrs. Eastwood & Company (2012). She is best known for her roles in films such as Jersey Boys (2014), Final Girl (2015), Outlaws and Angels (2016), M.F.A., The Vault, and Old (2021). Eastwood also made several guest appearances on television shows such as Heroes Reborn (2015), Fargo, and Twin Peaks: The Return.",
+      "views": 228492,
+      "url": "https://en.wikipedia.org/wiki/Francesca_Eastwood",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8.jpg/330px-Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 403
+      },
+      "summary": "Interest in Francesca Eastwood is most likely driven by the death of her father, Clint Eastwood, who died on December 22, 2026, at age 96. Media coverage of his death has included tributes and statements from his children, and she is one of his eight children. Her profile also draws readers because she is the daughter of Clint Eastwood and Frances Fisher and has appeared in films such as Jersey Boys and Old.",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
+          "title": "Clint Eastwood's Cause Of Death Confirmed",
+          "source": "Deadline",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.foxnews.com/entertainment/clint-eastwoods-daughter-says-shell-always-remember-her-father-his-tender-heart",
+          "title": "Clint Eastwood's daughter Alison speaks out after his death at 96",
+          "source": "Fox News",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-8-children-024245873.html",
+          "title": "All About Clint Eastwood's 8 Children",
+          "source": "Yahoo",
+          "date": ""
+        },
+        {
+          "url": "https://www.aol.com/articles/clint-eastwood-8-children-tributes-173719000.html",
+          "title": "All About Clint Eastwood's 8 Children and Their Tributes Following His Passing",
+          "source": "AOL",
+          "date": "2026-12-23"
+        }
+      ],
+      "researched_on": "2026-12-24",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Francesca%20Eastwood&hl=en"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Frances Fisher",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Frances Fisher</span></span>",
+      "description": "American actress (born 1952)",
+      "extract": "Frances Louise Fisher is an American actress. She began her career in theater and later starred as Detective Deborah Saxon in the ABC daytime soap opera The Edge of Night (1976–1981). In film, she is known for her roles in Unforgiven (1992), Titanic (1997), True Crime (1999), House of Sand and Fog (2003), Laws of Attraction (2004), The Kingdom (2007), In the Valley of Elah (2007), Jolene (2008), The Lincoln Lawyer (2011), and The Host (2013). From 2014 to 2015, Fisher starred in the ABC drama series Resurrection. In 2019, she appeared in the HBO television series Watchmen, a sequel to the graphic novel of the same title.",
+      "views": 225857,
+      "url": "https://en.wikipedia.org/wiki/Frances_Fisher",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/FrancesFisher-byPhilipRomano.jpg/330px-FrancesFisher-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 496
+      },
+      "summary": "Interest in Frances Fisher is most likely driven by the death of her former partner, Clint Eastwood, who died on December 22, 2026, at age 96. Fisher marked his passing with an Instagram carousel of old family photos, which drew coverage from several entertainment outlets. Readers are also likely looking up her long-running ties to Eastwood, with whom she had their daughter, Francesca Eastwood, in 1993.",
+      "news": [
+        {
+          "url": "https://www.aninews.in/news/entertainment/hollywood/clint-eastwood8217s-ex-frances-fisher-shares-rare-family-photos-pays-tribute-after-actor8217s-death20261224131449/",
+          "title": "Clint Eastwood's ex Frances Fisher shares rare family photos, pays tribute after actor's death",
+          "source": "ANI",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://www.hellomagazine.com/us/942795/clint-eastwood-ex-frances-fisher-moving-tribute-incredibly-personal-picture/",
+          "title": "Clint Eastwood's ex Frances Fisher reveals pair's close relationship in final months",
+          "source": "Hello!",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/live/clint-eastwood-tributes-hollywood-remembers-legendary-actor-and-director--follow-latest-074756654.html",
+          "title": "Clint Eastwood dies at 96: Spielberg, Schwarzenegger and Swank lead tributes to Oscar-winning director and actor",
+          "source": "Yahoo Entertainment",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.aol.com/articles/clint-eastwoods-ex-lover-frances-211309000.html",
+          "title": "Clint Eastwood's Ex-Lover Frances Fisher Shares Heartbreaking Photos of Hollywood Legend Cradling Their Newborn Daughter After His Death at 96",
+          "source": "AOL (RadarOnline)",
+          "date": "2026-12-23"
+        }
+      ],
+      "researched_on": "2026-12-24",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Frances%20Fisher&hl=en"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Kyle Eastwood",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kyle Eastwood</span></span>",
+      "description": "American jazz bassist and composer (born 1968)",
+      "extract": "Kyle Eastwood is an American jazz bassist, film composer and actor. He studied film at the University of Southern California for two years before embarking on a music career. After becoming a session player in the early 1990s and leading his own quartet, he released his first solo album, From There to Here, in 1998. His album The View from Here was released in 2013 by Jazz Village. In addition to his solo albums, Eastwood composed music for nine of his father Clint Eastwood's films. Eastwood plays fretted and fretless electric bass guitar and double bass.",
+      "views": 203809,
+      "url": "https://en.wikipedia.org/wiki/Kyle_Eastwood",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Kyle_Eastwood_%28cropped%29.jpg/330px-Kyle_Eastwood_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 325
+      },
+      "summary": "Kyle Eastwood's article is being read heavily because his father, actor and director Clint Eastwood, died at 96 on December 22, 2026, at his ranch in Carmel, California. Readers are likely looking up Kyle as a family member, since the Clint Eastwood coverage has drawn attention to his son's career and tributes. Kyle has publicly shared memories of his father, and the family has confirmed that Clint died of natural causes.",
+      "news": [
+        {
+          "url": "https://tribune.com.pk/story/2647062/clint-eastwoods-son-kyle-shared-update-on-his-final-days-weeks-before-death",
+          "title": "Clint Eastwood's bassist son Kyle shared update on his final days weeks before death",
+          "source": "The Express Tribune",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
+          "title": "Clint Eastwood's Cause Of Death Confirmed",
+          "source": "Deadline",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/kyle-eastwood-honors-father-clint-051229189.html",
+          "title": "Kyle Eastwood Honors Late Father Clint Eastwood, Shares Fond Memories After His Passing",
+          "source": "Yahoo Entertainment",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
+          "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
+          "source": "ABC News",
+          "date": "2026-12-22"
+        }
+      ],
+      "researched_on": "2026-12-24",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Kyle%20Eastwood&hl=en"
+      }
+    },
+    {
+      "rank": 10,
       "title": "Dune: Part Three",
       "display_title": "<i>Dune: Part Three</i>",
-      "description": "American epic science fiction film",
-      "extract": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Villeneuve and Legendary Pictures. Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary's Mary Parent and Cale Boyter. Timothée Chalamet leads an ensemble cast as Paul Atreides, the despotic Emperor of the Known Universe forced to contend with the fallout of his ascent to the throne, including threats of an insurgency and visions of widespread pandemonium. Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Ida Brooke, Nakoa-Wolf Momoa, Isaach de Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, and Javier Bardem appear in supporting roles.",
-      "views": 230553,
+      "description": "2026 film by Denis Villeneuve",
+      "extract": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Villeneuve and Legendary Pictures. Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary's Mary Parent and Cale Boyter. Timothée Chalamet leads an ensemble cast as Paul Atreides, the despotic Emperor of the Known Universe forced to contend with the fallout of his ascent to the throne, including threats of an insurgency and visions of widespread pandemonium. Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach de Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, and Javier Bardem appear in supporting roles.",
+      "views": 201305,
       "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -137,317 +448,6 @@
       ],
       "search_links": {
         "news": "https://news.google.com/search?q=Dune%3A%20Part%20Three&hl=en"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "Frankie Valli",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Frankie Valli</span></span>",
-      "description": "American singer (1934–2026)",
-      "extract": "Francesco Stephen Castelluccio, better known by his stage name Frankie Valli, was an American singer who was the lead vocalist of the Four Seasons as well as a successful solo artist. He was known for his countertenor voice.",
-      "views": 186284,
-      "url": "https://en.wikipedia.org/wiki/Frankie_Valli",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29_%28fxd%29.jpg/330px-Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29_%28fxd%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 424
-      },
-      "researched_on": "2026-12-22",
-      "summary": "Frankie Valli, the lead singer of the Four Seasons and a successful solo artist, died on December 20, 2026, at age 92, which is driving the surge in readers. His family and the Four Seasons organization announced the death, and his representative later said he died of pneumonia due to respiratory failure. He had been treated in the intensive care unit at Cedars-Sinai in Los Angeles earlier that month. Interest also reflects his role as the falsetto voice behind hits such as the group's chart-topping recordings and as the inspiration for the Broadway musical Jersey Boys.",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/frankie-valli-cause-of-death-1237255942/",
-          "title": "Frankie Valli's Cause Of Death Revealed",
-          "source": "Deadline",
-          "date": "2026-12-21"
-        },
-        {
-          "url": "https://www.npr.org/2026/12/21/847583087/frankie-valli-the-four-seasons-obituary",
-          "title": "Frankie Valli, the Four Seasons frontman and inspiration behind Jersey Boys musical, dies at 92",
-          "source": "NPR",
-          "date": "2026-12-21"
-        },
-        {
-          "url": "https://www.kcra.com/article/frankie-valli-iconic-four-seasons-frontman-dead-at-92/74754978",
-          "title": "Frankie Valli, iconic Four Seasons' frontman, dead at 92",
-          "source": "KCRA",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://www.billboard.com/music/pop/frankie-valli-death-four-seasons-leader-1236406870/",
-          "title": "Frankie Valli Death, Four Seasons Singer Dies at 92",
-          "source": "Billboard",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Frankie%20Valli&hl=en"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "The Legend of Zelda (film)",
-      "display_title": "<i>The Legend of Zelda</i> (film)",
-      "description": "Upcoming film by Wes Ball",
-      "extract": "The Legend of Zelda is an upcoming fantasy adventure film based on the video game series by Nintendo. It is directed by Wes Ball and written by T. S. Nowlin from a story by Derek Connolly. The film stars Bo Bragason, Benjamin Evan Ainsworth, Uli Latukefu, Dichen Lachman, Simon Helberg, and Sam Neill in one of his final film appearances.",
-      "views": 183252,
-      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/d/d5/The_Legend_of_Zelda_film_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 258,
-        "height": 387
-      },
-      "researched_on": "2026-12-23",
-      "summary": "Interest is most likely driven by the release of the first official trailer for the live-action film during a Nintendo Direct presentation on December 22, 2026. The trailer also revealed several cast members, including Uli Latukefu as Ganondorf, Dichen Lachman as Impa, Simon Helberg as Beedle and the late Sam Neill as King Rhoam. The film is scheduled for theatres on April 30, 2027, and Miyamoto's tribute to Neill during the broadcast has drawn further coverage.",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/news/legend-of-zelda-movie-trailer-link-nintendo-game-live-action-1236582690/",
-          "title": "‘Legend of Zelda’ Trailer: Link and Zelda Team Up to Defeat Ganondorf in Epic First Look at Live-Action Video Game Movie",
-          "source": "Variety",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://deadline.com/2026/12/the-legend-of-zelda-nintendo-trailer-sam-neill-1237256509/",
-          "title": "‘The Legend Of Zelda’ Trailer: Nintendo Confirms Additional Cast Including Sam Neill & Simon Helberg",
-          "source": "Deadline",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://www.forbes.com/sites/brianmazique/2026/12/22/nintendo-just-dropped-the-first-live-action-legend-of-zelda-trailer-and-miyamoto-ended-the-broadcast-with-a-heartbreaking-tribute-to-one-of-its-stars/",
-          "title": "Nintendo Just Dropped The First Live-Action Legend Of Zelda Trailer, And Miyamoto Ended The Broadcast With A Heartbreaking Tribute To One Of Its Stars",
-          "source": "Forbes",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://gizmodo.com/everything-we-noticed-in-the-legend-of-zelda-trailer-2000855441",
-          "title": "Everything We Noticed in the ‘Legend of Zelda’ Movie Trailer",
-          "source": "Gizmodo",
-          "date": "2026-12-22"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=The%20Legend%20of%20Zelda%20%28film%29&hl=en"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Richard Portnow",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Richard Portnow</span></span>",
-      "description": "American actor (1947–2026)",
-      "extract": "Richard Portnow was an American actor known for such films and television series as Good Morning, Vietnam, Barton Fink, Kindergarten Cop, Sister Act, Bogus, Law Abiding Citizen, Private Parts, The Sopranos, Trumbo, Find Me Guilty, and Boston Legal.",
-      "views": 158334,
-      "url": "https://en.wikipedia.org/wiki/Richard_Portnow",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/d/d6/Richard_Portnow_in_Suits_%28TV_Series%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 240,
-        "height": 309
-      },
-      "researched_on": "2026-12-23",
-      "summary": "Richard Portnow, a character actor best known as the lawyer Harold Melvoin on The Sopranos, died at age 79 on December 20, 2026, and news of his death drove readers to his article on December 21 and 22. Reports said he died at his West Hollywood home, and the medical examiner's findings were widely covered. Tributes also focused on his film work in Good Morning, Vietnam and Barton Fink and his guest roles on shows such as Seinfeld.",
-      "news": [
-        {
-          "url": "https://www.upi.com/Entertainment_News/TV/2026/12/22/actor-richard-portnow-dies/8481797942821/",
-          "title": "'Sopranos,' 'Seinfeld' alum Richard Portnow dies at 79",
-          "source": "UPI",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://abcnews.com/GMA/Culture/sopranos-actor-richard-portnow-dies-suicide-79/story?id=139108634",
-          "title": "'Sopranos' actor Richard Portnow dies at 79 - ABC News",
-          "source": "ABC News",
-          "date": ""
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/sopranos-actor-richard-portnow-dies-223815850.html",
-          "title": "‘Sopranos’ actor Richard Portnow dies by suicide at 79: report",
-          "source": "Yahoo Entertainment",
-          "date": "2026-12-21"
-        },
-        {
-          "url": "https://www.eonline.com/news/1439004/the-sopranos-actor-richard-portnow-dead-at-79",
-          "title": "The Sopranos' Richard Portnow Dies by Suicide at 79",
-          "source": "E! News",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Richard%20Portnow&hl=en"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Deaths in 2026",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
-      "description": "",
-      "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
-      "views": 146975,
-      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-      "thumbnail": null,
-      "researched_on": "2026-12-01",
-      "summary": "Interest is most likely driven by a cluster of high-profile deaths reported in late November 2026, most prominently former NFL defensive tackle Haloti Ngata, whose death was announced on November 30. Beach Boys co-founder Mike Love also died on November 28 at age 85, and his death drew wide tributes. Other recent deaths listed on the page include Duran Duran guitarist Andy Taylor, WWE wrestler Bronson Reed, and Nigerian actor Pete Edochie. No source ties the page's traffic directly to these events, so this is an inference from the timing.",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/sports/nfl/haloti-ngata-super-bowl-champion-dies-age-42-baltimore-ravens-rcna612120",
-          "title": "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion, dies at age 42",
-          "source": "NBC News",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.deseret.com/entertainment/2026/11/30/tributes-for-mike-love-who-died-at-85/",
-          "title": "Tributes pour in for Mike Love, The Beach Boys co-founder",
-          "source": "Deseret News",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25539836-haloti-ngata-dies-age-42-nfl-legend-won-super-bowl-47-ravens",
-          "title": "Haloti Ngata Dies at Age 42, NFL Legend Won Super Bowl 47 With Ravens",
-          "source": "Bleacher Report",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://deadline.com/2026/11/mike-love-tributes-john-stamos-beach-boys-founding-member-1237234865/",
-          "title": "Mike Love Tributes: John Stamos Remembers Beach Boys Founding Member",
-          "source": "Deadline",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Deaths%20in%202026&hl=en"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Rav Wilding",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rav Wilding</span></span>",
-      "description": "British television personality and former police officer (born 1977)",
-      "extract": "Ravin Mika Wilding is a British television presenter and former police officer who served with the British Transport Police and Metropolitan Police Service.",
-      "views": 121790,
-      "url": "https://en.wikipedia.org/wiki/Rav_Wilding",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Rav_Wilding_TV_Presenter.jpg/330px-Rav_Wilding_TV_Presenter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 496
-      },
-      "researched_on": "2026-12-23",
-      "summary": "Rav Wilding is appearing as the celebrity house-hunter in the BBC One episode of Celebrity Escape to the Country broadcast on 22 December 2026, which is likely driving the spike in readers. The episode sees him search for a home in the Kent countryside, where he was born, with Briony May Williams guiding the search. He is best known as a former police detective who became a Crimewatch presenter, so the episode is drawing renewed attention to his career.",
-      "news": [
-        {
-          "url": "https://www.nacionale.com/en/articles/who-is-rav-wilding-celebrity-escape-to-the-country-kent",
-          "title": "Who is Rav Wilding? The ex-Crimewatch detective house-hunting in Kent on Celebrity Escape to the Country",
-          "source": "Nacionale",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://www.memorabletv.com/news/celebrity-escape-country-rav-wilding/",
-          "title": "Celebrity Escape to the Country: Rav Wilding (BBC One, Tuesday, December 22, 2026)",
-          "source": "MemorableTV",
-          "date": "2026-12-16"
-        },
-        {
-          "url": "https://www.cotswoldjournal.co.uk/news/26752425.escape-country-star-kelly-holmes-denise-van-outen/",
-          "title": "Escape to the Country to star Kelly Holmes, Denise Van Outen",
-          "source": "Cotswold Journal",
-          "date": ""
-        },
-        {
-          "url": "https://tvradar.uk/celebrity-escape-to-the-country",
-          "title": "Celebrity Escape to the Country 2026: Times, Cast and Episode Guide",
-          "source": "TV Radar",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Rav%20Wilding&hl=en"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Avengers: Secret Wars",
-      "display_title": "<i>Avengers: Secret Wars</i>",
-      "description": "Upcoming Marvel Studios film",
-      "extract": "Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is intended to be the sequel to Avengers: Doomsday (2026) and the 40th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Michael Waldron, Stephen McFeely, and the team of Chris McKenna and Erik Sommers, the film features an ensemble cast including Robert Downey Jr., Chris Evans, Pedro Pascal, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Simu Liu, Joseph Quinn, Letitia Wright, Benedict Cumberbatch, Hayley Atwell, Sadie Sink, Paul Bettany, Ryan Gosling, Noah Jupe, Samuel L. Jackson, and Tom Holland.",
-      "views": 121020,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Avengers_Secret_Wars_logo.jpg/330px-Avengers_Secret_Wars_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 139
-      },
-      "researched_on": "2026-12-17",
-      "summary": "Interest is most likely driven by the imminent theatrical release of Avengers: Doomsday, the film directly before Secret Wars, which opens on December 18, 2026, two days after this page's view spike. Its world premiere took place in Los Angeles on December 14, and the wider marketing push has kept the franchise in the news. Reports from December 15 also said Marvel president Kevin Feige confirmed that some Secret Wars footage was shot during Doomsday production, which renewed attention on the sequel's timeline.",
-      "news": [
-        {
-          "url": "https://wdwnt.com/2026/12/some-of-avengers-secret-wars-was-filmed-during-avengers-doomsday/",
-          "title": "Some of 'Avengers: Secret Wars' Was Filmed During 'Avengers: Doomsday'",
-          "source": "WDW News Today",
-          "date": "2026-12-15"
-        },
-        {
-          "url": "https://abcnews.com/GMA/Culture/avengers-doomsday-film-what-to-know/story?id=138856236",
-          "title": "'Avengers: Doomsday' is almost here: Everything to know about the film",
-          "source": "ABC News",
-          "date": ""
-        },
-        {
-          "url": "https://www.marvel.com/doomsdaypremiere",
-          "title": "Avengers: Doomsday World Premiere",
-          "source": "Marvel.com",
-          "date": ""
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-almost-everything-know-220740536.html",
-          "title": "'Avengers: Doomsday' is almost here: Everything to know about the film",
-          "source": "Yahoo Entertainment",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Avengers%3A%20Secret%20Wars&hl=en"
-      }
-    },
-    {
-      "rank": 10,
-      "title": "Killing of JonBenét Ramsey",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Killing of JonBenét Ramsey</span></span>",
-      "description": "1996 unsolved murder in Boulder, Colorado, US",
-      "extract": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported missing early on December 26, and her body was found about seven hours later in the basement of the house. Her skull had an 8.5 in (220 mm) fracture on the right side of her head, and a garrote was tied around her neck. The autopsy determined that the cause of death was asphyxia by strangulation associated with craniocerebral trauma, and the case was ruled a homicide.",
-      "views": 108367,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 301,
-        "height": 331
-      },
-      "researched_on": "2026-12-11",
-      "summary": "Interest is mainly driven by Netflix's new scripted miniseries \"The Murder of JonBenét Ramsey,\" which premiered on December 10, 2026, dramatizing the 1996 killing as its 30th anniversary approaches. The renewed attention has also brought new interviews with the family, including her father John Ramsey and her brother Burke, who again denied any involvement. Boulder police and the district attorney's office still treat the case as active, and on December 8 they said a 2023 cold case review had produced new leads. No one has been charged.",
-      "news": [
-        {
-          "url": "https://time.com/article/2026/12/10/the-murder-of-jonbenet-ramsey-netflix-true-story",
-          "title": "The Devastating True Story Behind 'The Murder of JonBenét Ramsey'",
-          "source": "Time",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://www.oxygen.com/crime-news/jonbenet-ramsey-case-john-ramsey-says-suspicion-destroyed-family",
-          "title": "John Ramsey Says JonBenét Ramsey Murder Investigation Financially, Emotionally \"Destroyed\" Family",
-          "source": "Oxygen",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://11alive.com/article/news/crime/true-crime/jonbent-ramsey-atlanta-ties-from-her-birth-in-atlanta-to-her-final-resting-place-in-marietta/85-5b3d0ad2-77b2-4923-be42-923767864dd4",
-          "title": "JonBenét Ramsey's Atlanta ties: From her birth in Atlanta to her final resting place in Marietta",
-          "source": "11Alive",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://keyt.com/lifestyle/entertainment/cnn-entertainment/2026/12/08/a-new-jonbenet-ramsey-series-arrives-at-a-major-milestone-why-has-the-case-endured/",
-          "title": "A new JonBenét Ramsey series arrives at a major milestone. Why has the case endured?",
-          "source": "CNN",
-          "date": "2026-12-08"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Killing%20of%20JonBen%C3%A9t%20Ramsey&hl=en"
       }
     }
   ]

@@ -1,16 +1,184 @@
 {
   "lang": "fr",
-  "date": "2026-12-23",
-  "views_date": "2026-12-22",
-  "generated_at": "2026-12-23T13:08:15-08:00",
+  "date": "2026-12-24",
+  "views_date": "2026-12-23",
+  "generated_at": "2026-12-24T04:09:07-08:00",
   "articles": [
     {
       "rank": 1,
+      "title": "Clint Eastwood",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
+      "description": "acteur, réalisateur et compositeur américain (1930 – 2026)",
+      "extract": "Clint Eastwood [klɪnt iːstwʊd], né le 31 mai 1930 à San Francisco (Californie) et mort le 22 décembre 2026 à Carmel (Californie), est un acteur, réalisateur, compositeur et producteur de cinéma américain. Autodidacte, il entre grâce à des amis au studio Universal où il interprète d’abord de petits rôles dans des séries B, puis l’un des rôles phares de la série Rawhide.",
+      "views": 642815,
+      "url": "https://fr.wikipedia.org/wiki/Clint_Eastwood",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Clint_Eastwood_1976_%28cropped%29.jpg/330px-Clint_Eastwood_1976_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "summary": "L'acteur et réalisateur américain Clint Eastwood est mort le 22 décembre 2026 à son domicile de Carmel, en Californie, à l'âge de 96 ans, ce qui explique l'afflux de lecteurs sur sa page. Sa famille a indiqué qu'il était décédé de causes naturelles. Figure majeure d'Hollywood, il a été acteur dans des westerns et des films policiers, puis réalisateur, avec quatre Oscars obtenus pour ses films. Les hommages venant de nombreuses personnalités du cinéma ont suivi l'annonce.",
+      "news": [
+        {
+          "url": "https://www.rts.ch/info/culture/cinema/2026/article/clint-eastwood-mort-a-96-ans-d-une-figure-complexe-d-hollywood-29457497.html",
+          "title": "Clint Eastwood: mort à 96 ans d'une figure complexe d'Hollywood",
+          "source": "RTS",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.boursorama.com/actualite-economique/actualites/clint-eastwood-geant-de-hollywood-est-mort-a-96-ans-797feb4b6485a77709cb7fca195f46de",
+          "title": "Clint Eastwood, géant de Hollywood, est mort à 96 ans",
+          "source": "Boursorama",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.wral.com/news/ap/clint-eastwood-hollywood-legend-dies-96-dec-2026/",
+          "title": "Clint Eastwood, grizzled cowboy star turned acclaimed director, dead at 96",
+          "source": "WRAL.com",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-dead-96-020013635.html",
+          "title": "Clint Eastwood, Hollywood Icon and Oscar Winner, Dead at 96",
+          "source": "Yahoo Entertainment",
+          "date": "2026-12-23"
+        }
+      ],
+      "researched_on": "2026-12-24",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Clint%20Eastwood&hl=fr"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Filmographie de Clint Eastwood",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Filmographie de Clint Eastwood</span></span>",
+      "description": "filmographie",
+      "extract": "Voici la filmographie complète de Clint Eastwood avec la mention du box-office, si elle est disponible.",
+      "views": 190616,
+      "url": "https://fr.wikipedia.org/wiki/Filmographie_de_Clint_Eastwood",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/ClintEastwoodCannesMay08.jpg/330px-ClintEastwoodCannesMay08.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "summary": "La popularité de cette page s'explique par la mort de Clint Eastwood, survenue dans la nuit du 22 au 23 décembre 2026 à l'âge de 96 ans, qui a suscité une forte curiosité pour sa carrière. Les médias rappellent qu'il a marqué Hollywood pendant plus d'un demi-siècle, comme acteur et comme réalisateur, avec des Oscars obtenus dans les deux catégories. Sa famille a indiqué qu'il est mort de causes naturelles, à son domicile de Carmel, en Californie. La filmographie complète, avec les données de box-office, permet donc aux lecteurs de retrouver rapidement l'ensemble de ses films.",
+      "news": [
+        {
+          "url": "https://www.rts.ch/info/culture/cinema/2026/article/clint-eastwood-mort-a-96-ans-d-une-figure-complexe-d-hollywood-29457497.html",
+          "title": "Clint Eastwood: mort à 96 ans d'une figure complexe d'Hollywood",
+          "source": "RTS",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.boursorama.com/actualite-economique/actualites/clint-eastwood-geant-de-hollywood-est-mort-a-96-ans-797feb4b6485a77709cb7fca195f46de",
+          "title": "Clint Eastwood, géant de Hollywood, est mort à 96 ans",
+          "source": "Boursorama",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.france24.com/fr/culture/20261223-cinema-hollywood-clint-eastwood-mort-deces-96-ans",
+          "title": "Le géant du cinéma américain Clint Eastwood est mort à l'âge de 96 ans",
+          "source": "France 24",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/on-vous-revele-96-anecdotes-que-vous-ignorez-sans-doute-sur-clint-eastwood-geant-d-hollywood-mort-a-96-ans_8341205.html",
+          "title": "On vous raconte 96 anecdotes que vous ignorez sans doute sur Clint Eastwood, géant du cinéma mort à 96 ans",
+          "source": "franceinfo",
+          "date": "2026-12-23"
+        }
+      ],
+      "researched_on": "2026-12-24",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Filmographie%20de%20Clint%20Eastwood&hl=fr"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Sondra Locke",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sondra Locke</span></span>",
+      "description": "actrice américaine",
+      "extract": "Sondra Locke est une actrice, réalisatrice et productrice américaine, née le 28 mai 1944 à Shelbyville (Tennessee) et morte le 3 novembre 2018 à Los Angeles (Californie).",
+      "views": 57133,
+      "url": "https://fr.wikipedia.org/wiki/Sondra_Locke",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sondra_Locke_1976.jpg/330px-Sondra_Locke_1976.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 444
+      },
+      "summary": "L'article de Sondra Locke connaît un regain d'intérêt après la mort de Clint Eastwood, son ancien compagnon, survenue le 22 décembre 2026 selon les médias. Les lecteurs cherchent à en savoir plus sur leur relation, longue d'une dizaine d'années, ponctuée de tensions et de procès. Plusieurs médias rappellent aussi qu'ils ont tourné ensemble plusieurs films.",
+      "news": [
+        {
+          "url": "https://kohenavocats.com/sondra-locke-clint-eastwood-rupture-deux-proces-droits-compagne-jamais-mariee/",
+          "title": "Sondra Locke et Clint Eastwood, treize ans de vie commune, une rupture et deux procès : quels droits en France pour la compagne jamais mariée ?",
+          "source": "Kohen Avocats",
+          "date": ""
+        },
+        {
+          "url": "https://fr.style.yahoo.com/mort-clint-eastwood-deux-%C3%A9pouses-145800159.html",
+          "title": "Mort de Clint Eastwood : ses deux épouses, ses compagnes… Retour sur sa vie amoureuse",
+          "source": "Yahoo Style France",
+          "date": ""
+        },
+        {
+          "url": "https://www.primetimer.com/news/what-happened-to-sondra-locke-fans-recall-clint-eastwoods-troubled-relationship-with-actress",
+          "title": "What happened to Sondra Locke? Fans recall Clint Eastwood's troubled relationship with actress",
+          "source": "PRIMETIMER",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.soapcentral.com/entertainment/what-happened-sondra-locke-clint-eastwood-fan-recalls-feud-actor-passes-away",
+          "title": "What happened between Sondra Locke and Clint Eastwood? A look back at their tumultuous relationship and legal battle",
+          "source": "Soap Central",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-24",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Sondra%20Locke&hl=fr"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Josey Wales hors-la-loi",
+      "display_title": "<i>Josey Wales hors-la-loi</i>",
+      "description": "film sorti en 1976",
+      "extract": "Josey Wales hors-la-loi est un film américain réalisé par Clint Eastwood et sorti en 1976. Il s'agit d'une adaptation du roman The Rebel Outlaw: Josey Wales de Forrest Carter.",
+      "views": 56454,
+      "url": "https://fr.wikipedia.org/wiki/Josey_Wales_hors-la-loi",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Clint_Eastwood_filming_The_Outlaw_Josey_Wales_%281976_publicity_photo%29.jpg/330px-Clint_Eastwood_filming_The_Outlaw_Josey_Wales_%281976_publicity_photo%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 279
+      },
+      "summary": "Aucun événement récent précis n'a pu être confirmé comme cause de cet intérêt ; l'intérêt est probablement lié au 50e anniversaire de la sortie du film en 1976. Le film, réalisé et interprété par Clint Eastwood, adapte le roman The Rebel Outlaw: Josey Wales de Forrest Carter. Le pic de 56 454 consultations un 23 décembre suggère aussi une consultation saisonnière, par exemple à l'occasion de diffusions télévisées ou de rétrospectives de fin d'année, sans que cela soit vérifié.",
+      "news": [
+        {
+          "url": "https://www.rts.ch/info/culture/cinema/2026/article/clint-eastwood-mort-a-96-ans-d-une-figure-complexe-d-hollywood-29457497.html",
+          "title": "Clint Eastwood: mort à 96 ans d'une figure complexe d'Hollywood",
+          "source": "RTS",
+          "date": ""
+        },
+        {
+          "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
+          "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
+          "source": "ABC News",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-24",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Josey%20Wales%20hors-la-loi&hl=fr"
+      }
+    },
+    {
+      "rank": 5,
       "title": "Liste de sondages sur l'élection présidentielle française de 2027",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
       "description": "page de liste de Wikimédia",
       "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 11 avril 2027 et 25 avril 2027.",
-      "views": 41696,
+      "views": 40432,
       "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
       "thumbnail": null,
       "researched_on": "2026-11-29",
@@ -46,382 +214,228 @@
       }
     },
     {
-      "rank": 2,
-      "title": "Michael Jackson",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Michael Jackson</span></span>",
-      "description": "chanteur, auteur-compositeur, producteur de musique et danseur américain (1958–2009)",
-      "extract": "Michael Jackson, né le 29 août 1958 à Gary (Indiana) et mort le 25 juin 2009 à Los Angeles (Californie), est un auteur-compositeur-interprète, danseur-chorégraphe et acteur américain. Célébrité planétaire, artiste le plus récompensé de l'histoire de la musique, il est une figure principale de l'histoire de l'industrie du spectacle et l'une des icônes culturelles internationales majeures du XXe siècle.",
-      "views": 21115,
-      "url": "https://fr.wikipedia.org/wiki/Michael_Jackson",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Michael_Jackson_with_Grammy_Awards_in_1984.jpg/330px-Michael_Jackson_with_Grammy_Awards_in_1984.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 457
-      },
-      "researched_on": "2026-12-23",
-      "summary": "L'article est très consulté le 22 décembre 2026 surtout parce que le documentaire « Michael Jackson's This is it » est rediffusé ce soir-là sur Arte, à 20h55. Le succès du biopic « Michael », sorti en 2026, continue de relancer les ventes et les écoutes de l'artiste, et Thriller figure désormais parmi les albums les plus vendus aux États-Unis cette année. D'autres sujets récents, comme le documentaire consacré au show de Michael Jackson au Super Bowl de 1993, entretiennent aussi l'intérêt du public.",
-      "news": [
-        {
-          "url": "https://www.noise11.com/news/michael-jackson-thriller-sales-2026-20261222",
-          "title": "Michael Jackson Thriller Sales Soar In 2026",
-          "source": "Noise11",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://www.coulisses-tv.fr/index.php/documentaires/item/58168-le-documentaire-michael-jackson-s-this-is-it-%C3%A0-revoir-sur-arte-mardi-22-d%C3%A9cembre-2026",
-          "title": "Le documentaire \"Michael Jackson's This is it\" à revoir sur Arte mardi 22 décembre 2026",
-          "source": "Coulisses TV",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://deadline.com/2026/12/spectacle-michael-jackson-at-the-super-bowl-documentary-air-dates-1237251849/",
-          "title": "Disney Sets Streaming, Broadcast Debuts For 'Spectacle: Michael Jackson at the Super Bowl'",
-          "source": "Deadline",
-          "date": "2026-12-16"
-        },
-        {
-          "url": "https://rezonodwes.com/2026/11/michael-jackson-sacre-roi-du-rb-en-2026-par-billboard-17-ans-apres-sa-mort/",
-          "title": "Michael Jackson sacré roi du R&B en 2026 par Billboard, 17 ans après sa mort",
-          "source": "Rezo Nòdwès",
-          "date": "2026-11-30"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Michael%20Jackson&hl=fr"
-      }
-    },
-    {
-      "rank": 3,
-      "title": "Amine Kessaci",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Amine Kessaci</span></span>",
-      "description": "militant politique français né en 2003",
-      "extract": "Amine Kessaci, né le 10 octobre 2003 à Marseille 13e, est un homme politique et militant associatif français engagé dans la lutte contre le narcotrafic des quartiers Nord de Marseille.",
-      "views": 17468,
-      "url": "https://fr.wikipedia.org/wiki/Amine_Kessaci",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Amine_Kessaci_2024-rev1.jpg/330px-Amine_Kessaci_2024-rev1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 495
-      },
-      "researched_on": "2026-12-23",
-      "summary": "Amine Kessaci suscite l'intérêt après avoir quitté Les Écologistes le 22 décembre 2026 et annoncé son soutien à Raphaël Glucksmann pour la présidentielle de 2027. Ces annonces font suite à sa démission, la veille, de son poste de porte-parole national du parti, en raison de l'accord conclu entre Les Écologistes et La France insoumise. La forte fréquentation de la page correspond donc à cette actualité politique, qui a placé le militant anti-narcotrafic marseillais au centre de l'attention nationale.",
-      "news": [
-        {
-          "url": "https://www.boursorama.com/actualite-economique/actualites/amine-kessaci-ex-les-ecologistes-annonce-son-soutien-a-raphael-glucksmann-dc6241afdbc4b28cd1da2cb59186c822",
-          "title": "Amine Kessaci (ex-Les Écologistes) annonce son soutien à Raphaël Glucksmann",
-          "source": "Boursorama (AFP)",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://regardsprotestants.com/actualites/societe/a-la-suite-de-laccord-avec-la-france-insoumise-amine-kessaci-quitte-les-ecologistes/",
-          "title": "À la suite de l'accord avec La France insoumise, Amine Kessaci quitte les Écologistes",
-          "source": "Regards Protestants",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://world-today-journal.com/anti-drug-activist-amine-kessaci-joins-glucksmann-campaign-quits-ecologists/",
-          "title": "Anti-Drug Activist Amine Kessaci Joins Glucksmann Campaign, Quits Ecologists",
-          "source": "World Today Journal",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-amine-kessaci-annonce-quitter-ses-fonctions-de-porte-parole-des-ecologistes-apres-laccord-du-parti-avec-lfi-8655054a-fd5c-11f1-ac39-07ca3283b1bc",
-          "title": "Présidentielle 2027 : Amine Kessaci annonce quitter ses fonctions de porte-parole des Écologistes après l'accord du parti avec LFI",
-          "source": "Ouest-France",
-          "date": "2026-12-21"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Amine%20Kessaci&hl=fr"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "George Michael",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">George Michael</span></span>",
-      "description": "chanteur anglais",
-      "extract": "George Michael, né le 25 juin 1963 à East Finchley et mort le 25 décembre 2016 à Goring-on-Thames (Oxfordshire), est un auteur-compositeur-interprète et producteur britannique.",
-      "views": 17145,
-      "url": "https://fr.wikipedia.org/wiki/George_Michael",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/George_Michael.jpeg/330px-George_Michael.jpeg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 468
-      },
-      "researched_on": "2026-12-23",
-      "summary": "L'intérêt pour cet article semble lié au dixième anniversaire de la mort de George Michael, survenue le 25 décembre 2016, soit trois jours après la date de consultation. Les fêtes de fin d'année ravivent aussi l'écoute de ses chansons, notamment « Last Christmas » qu'il a enregistrée avec Wham!. Aucun événement d'actualité récent n'a été relevé dans les sources consultées, de sorte que cette explication reste une hypothèse.",
-      "news": [
-        {
-          "url": "https://www.mywhere.it/117474/george-michael-icona-eterna-oggi-avrebbe-compiuto-63-anni.html",
-          "title": "George Michael, icona eterna: oggi avrebbe compiuto 63 anni",
-          "source": "MyWhere",
-          "date": "2026-06-25"
-        },
-        {
-          "url": "https://www.yogworld.com/blog/2026/06/25/george-michael-birthday-2026/",
-          "title": "Remembering George Michael on his 63rd Birthday",
-          "source": "YogWorld",
-          "date": "2026-06-25"
-        },
-        {
-          "url": "https://www.george-michael-my-friend.com/2026/06/george-michael-le-bouquet-de-roses-pour-george-a-ete-depose-ce-26-juin.html",
-          "title": "GEORGE MICHAEL - LE BOUQUET DE ROSES POUR GEORGE A ETE DEPOSE CE 26 JUIN !!",
-          "source": "George Michael My Friend",
-          "date": "2026-06-26"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=George%20Michael&hl=fr"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "La Femme de paille",
-      "display_title": "<i>La Femme de paille</i>",
-      "description": "film britannique",
-      "extract": "La Femme de paille est un film britannique réalisé par Basil Dearden en 1964.",
-      "views": 16345,
-      "url": "https://fr.wikipedia.org/wiki/La_Femme_de_paille",
-      "thumbnail": null,
-      "researched_on": "2026-12-23",
-      "summary": "L'intérêt pour ce film s'explique probablement par son arrivée sur Amazon Prime Video annoncée pour le 16 décembre 2026, quelques jours avant la hausse de consultations du 22 décembre. Il s'agit d'un thriller britannique de 1964 réalisé par Basil Dearden, avec Sean Connery et Gina Lollobrigida. Son intrigue suit un riche homme d'affaires paralysé, qui règne sur sa famille, et le neveu qui accepte de l'aider.",
-      "news": [
-        {
-          "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=33423.html",
-          "title": "La Femme de paille de Basil Dearden (fiche film)",
-          "source": "AlloCiné",
-          "date": ""
-        },
-        {
-          "url": "https://m.imdb.com/title/tt0058754/news/",
-          "title": "Woman of Straw (1964) - News",
-          "source": "IMDb",
-          "date": ""
-        },
-        {
-          "url": "https://www.replay.fr/la-femme-de-paille-6810322",
-          "title": "La femme de paille - Replay Arte",
-          "source": "Replay.fr",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://www.programme-tv.com/television/8d5rCCx5hUahE184Ud1Jnw/la-femme-de-paille.html",
-          "title": "La femme de paille - Programme TV",
-          "source": "Programme TV",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=La%20Femme%20de%20paille&hl=fr"
-      }
-    },
-    {
       "rank": 6,
-      "title": "Louis de Funès",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Louis de Funès</span></span>",
-      "description": "acteur français (1914–1983)",
-      "extract": "Louis de Funès, né le 31 juillet 1914 à Courbevoie (Seine) et mort le 27 janvier 1983 à Nantes (Loire-Atlantique), est un acteur français.",
-      "views": 15221,
-      "url": "https://fr.wikipedia.org/wiki/Louis_de_Fun%C3%A8s",
+      "title": "Scott Eastwood",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Scott Eastwood</span></span>",
+      "description": "acteur américain",
+      "extract": "Scott Eastwood, de son vrai nom Scott Reeves, né le 21 mars 1986 à Carmel-by-the-Sea, en Californie (États-Unis), est un acteur américain.",
+      "views": 38402,
+      "url": "https://fr.wikipedia.org/wiki/Scott_Eastwood",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Louis_de_Fun%C3%A8s_%E2%80%94_L%27Homme_orchestre_%281970%29_%28recadr%C3%A9%29.jpg/330px-Louis_de_Fun%C3%A8s_%E2%80%94_L%27Homme_orchestre_%281970%29_%28recadr%C3%A9%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Scott_Eastwood_by_Gage_Skidmore_2.jpg/330px-Scott_Eastwood_by_Gage_Skidmore_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 321
+        "height": 423
       },
-      "researched_on": "2026-12-23",
-      "summary": "L'intérêt pour Louis de Funès est probablement lié à la rediffusion de documentaires et de ses films à la télévision et sur les plateformes à la fin de décembre 2026. France 4 diffuse le mardi 22 décembre un documentaire intitulé « La Folle Aventure de Louis de Funès ». Un ciné-concert consacré à vingt-cinq de ses films était programmé à la Salle Pleyel le 19 décembre, et son film « L'Aile ou la Cuisse » fête ses 50 ans sur Netflix.",
+      "summary": "Scott Eastwood est recherché depuis l'annonce de la mort de son père, Clint Eastwood, décédé le 22 décembre 2026 à son domicile de Carmel-by-the-Sea (Californie), à l'âge de 96 ans. Le fils de l'acteur et réalisateur est donc naturellement consulté par les lecteurs qui veulent en savoir plus sur sa famille et sa carrière. Le 23 décembre, plusieurs médias ont republié des propos anciens de Scott sur sa crainte de perdre son père et sur les auditions qu'il a dû passer pour décrocher des rôles dans les films de Clint.",
       "news": [
         {
-          "url": "https://www.leblogtvnews.com/2026/12/la-folle-aventure-de-louis-de-funes-ce-mardi-soir-sur-france-4.html",
-          "title": "La folle aventure de Louis de Funès ce mardi soir sur France 4",
-          "source": "LeBlogTVNews",
-          "date": "2026-12-22"
+          "url": "https://stylecaster.com/entertainment/celebrity-news/1234977604/scott-eastwood-clint-death/",
+          "title": "Scott Eastwood Revealed His Biggest Fear Months Before His Dad Clint's Death: 'That Does Scare Me'",
+          "source": "StyleCaster",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000237160.html",
-          "title": "Ce soir sur Netflix : cette comédie culte avec Louis de Funès et Coluche fête ses 50 ans et elle est toujours aussi drôle",
-          "source": "AlloCiné",
-          "date": "2026-12-20"
+          "url": "https://www.promiflash.de/news/2026/12/23/scott-eastwood-fuerchtete-beim-abschied-von-clint-zu-fehlen.html",
+          "title": "Scott Eastwood fürchtete, beim Abschied von Clint zu fehlen",
+          "source": "Promiflash",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.arts-in-the-city.com/278821-louis-de-funes-cine-concert-salle-pleyel-19-decembre-2026",
-          "title": "Louis de Funès en ciné-concert à la Salle Pleyel, 19 décembre",
-          "source": "Arts in the City",
-          "date": "2026-12-13"
+          "url": "https://uk.news.yahoo.com/scott-eastwood-reveals-auditioned-clint-045557085.html",
+          "title": "Scott Eastwood Reveals He Auditioned for Clint Eastwood's Films Despite Being His Son",
+          "source": "Yahoo News UK",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.ecranlarge.com/films/news/louis-de-funes-biopic-casting-acteur-genial-lottin",
-          "title": "Louis de Funès : un biopic avec un acteur génial dans le rôle du roi de la comédie va arriver",
-          "source": "Écran Large",
-          "date": "2026-07-08"
+          "url": "https://fr.mediamass.net/people/clint-eastwood",
+          "title": "Clint Eastwood : Info, actualité, potins - Médiamass",
+          "source": "Médiamass",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-24",
       "search_links": {
-        "news": "https://news.google.com/search?q=Louis%20de%20Fun%C3%A8s&hl=fr"
+        "news": "https://news.google.com/search?q=Scott%20Eastwood&hl=fr"
       }
     },
     {
       "rank": 7,
-      "title": "David Lisnard",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">David Lisnard</span></span>",
-      "description": "homme politique français",
-      "extract": "David Lisnard, né le 2 février 1969 à Limoges (Haute-Vienne), est un homme politique français.",
-      "views": 15184,
-      "url": "https://fr.wikipedia.org/wiki/David_Lisnard",
+      "title": "William Sheller",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">William Sheller</span></span>",
+      "description": "compositeur et chanteur français (1946-2026)",
+      "extract": "William Sheller est un auteur-compositeur-interprète et musicien français, né le 9 juillet 1946 dans le 17e arrondissement de Paris et mort le 17 décembre 2026 à Saint-Hilaire-Saint-Mesmin (Loiret).",
+      "views": 26255,
+      "url": "https://fr.wikipedia.org/wiki/William_Sheller",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/330px-David_Lisnard_en_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Identite-WilliamSheller-1976-Sacem.png/330px-Identite-WilliamSheller-1976-Sacem.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 440
+        "height": 341
       },
-      "researched_on": "2026-11-29",
-      "summary": "David Lisnard, maire de Cannes, est très lu parce qu'il est candidat à l'élection présidentielle de 2027 et que sa popularité a fortement progressé dans les sondages et sur les réseaux sociaux à la fin novembre 2026. Il a été réélu à la présidence de l'Association des maires de France le 25 novembre avec environ 72 % des voix, ce qui a provoqué des débats politiques. Son mouvement Nouvelle Énergie a aussi organisé le « LisnaRun », une course à pied à Paris le 29 novembre, qui a mobilisé plusieurs centaines de sympathisants.",
+      "researched_on": "2026-12-19",
+      "summary": "L'auteur-compositeur-interprète William Sheller est mort le 17 décembre 2026 à l'âge de 80 ans, ce qui explique l'afflux de lecteurs sur son article le 18 décembre. Retiré de la scène depuis la fin des années 2010, il vivait dans le Loiret, et la nouvelle de son décès a été relayée dans la presse française dès le lendemain. Son décès a suscité de nombreux hommages, notamment de Pascal Obispo, avec qui il avait enregistré un dernier titre.",
       "news": [
         {
-          "url": "https://www.cnews.fr/france/2026-11-28/lisnarun-pres-de-500-soutiens-de-david-lisnard-trottent-sur-les-quais-de-seine",
-          "title": "«LisnaRun» : près de 500 soutiens de David Lisnard ont couru ce dimanche à Paris pour soutenir le candidat",
-          "source": "CNEWS",
-          "date": "2026-11-29"
+          "url": "https://www.franceinfo.fr/culture/le-chanteur-william-sheller-est-mort-a-l-age-de-80-ans_8335353.html",
+          "title": "Le chanteur William Sheller est mort à l'âge de 80 ans",
+          "source": "franceinfo",
+          "date": "2026-12-18"
         },
         {
-          "url": "https://entrevue.fr/person/david-lisnard/",
-          "title": "David Lisnard largement réélu à la tête de l'AMF avec 72 % des voix",
-          "source": "Entrevue",
-          "date": "2026-11-25"
+          "url": "https://www.deltafm.fr/mort-de-william-sheller-le-pianiste-s-est-eteint-a-80-ans",
+          "title": "Mort de William Sheller : le pianiste s'est éteint à 80 ans",
+          "source": "Delta FM",
+          "date": "2026-12-18"
         },
         {
-          "url": "https://www.rts.ch/info/monde/2026/article/presidentielle-francaise-la-percee-surprise-de-david-lisnard-a-11-29429083.html",
-          "title": "Présidentielle française: la percée surprise de David Lisnard à 11%",
-          "source": "RTS",
-          "date": ""
+          "url": "https://www.parismatch.be/actualites/people/2026/12/18/jai-quinze-ans-devant-moi-quelles-sont-les-causes-de-la-mort-de-william-sheller-LW7PBBVEPBFZ3GAFIA5N6JZXZU/",
+          "title": "\"J'ai quinze ans devant moi\" : quelles sont les causes de la mort de William Sheller ?",
+          "source": "Paris Match Belgique",
+          "date": "2026-12-18"
         },
         {
-          "url": "https://www.lessentiel.lu/fr/story/presidentielle-francaise-david-lisnard-le-candidat-inattendu-qui-grimpe-dans-les-sondages-103674423",
-          "title": "David Lisnard grimpe à 11% dans les sondages de la présidentielle française",
-          "source": "L'essentiel",
-          "date": ""
+          "url": "https://www.cnews.fr/culture/2026-12-18/mort-de-william-sheller-emmanuel-macron-pascal-obispo-didier-barbelivien-les",
+          "title": "Mort de William Sheller : Emmanuel Macron, Pascal Obispo, Didier Barbelivien... Les hommages se multiplient après la disparition du chanteur",
+          "source": "CNews",
+          "date": "2026-12-18"
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=David%20Lisnard&hl=fr"
+        "news": "https://news.google.com/search?q=William%20Sheller&hl=fr"
       }
     },
     {
       "rank": 8,
-      "title": "XXX",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">XXX</span></span>",
-      "description": "page d'homonymie de Wikimedia",
-      "extract": "XXX, voire XXX, est la représentation du nombre 30 en chiffres romains, traditionnellement écrit en lettres X le plus souvent capitales.",
-      "views": 14784,
-      "url": "https://fr.wikipedia.org/wiki/XXX",
-      "thumbnail": null,
-      "researched_on": "2026-12-20",
-      "summary": "L'intérêt pour cette page d'homonymie semble lié à la franchise de films xXx de Vin Diesel, sans événement précis confirmé à la date du 19 décembre 2026. Le film de 2002 a été annoncé comme arrivant sur Paramount+ en juillet 2026, puis comme quittant Netflix le 1er décembre 2026. La page couvre aussi le nombre 30 en chiffres romains, mais les recherches n'ont rien relié à cet usage. Ces articles sont en anglais, faute de couverture française trouvée.",
+      "title": "Kyle Eastwood",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kyle Eastwood</span></span>",
+      "description": "compositeur de film, acteur et bassiste de jazz américain",
+      "extract": "Kyle Eastwood, né le 19 mai 1968 à Los Angeles (États-Unis), est un musicien et acteur américain.",
+      "views": 23952,
+      "url": "https://fr.wikipedia.org/wiki/Kyle_Eastwood",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Kyle_Eastwood.jpg/330px-Kyle_Eastwood.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 221
+      },
+      "summary": "Kyle Eastwood fait l'objet d'un regain d'intérêt après la mort de son père, le cinéaste Clint Eastwood, décédé le 22 décembre 2026 à l'âge de 96 ans. Les médias ont largement repris les déclarations récentes du musicien, qui évoquait peu avant ce décès la fin de vie paisible de son père. Kyle Eastwood, contrebassiste de jazz et compositeur, a par ailleurs signé la musique de plusieurs films de son père.",
       "news": [
         {
-          "url": "https://showtimespot.com/article/vin-diesel-s-xxx-blasts-onto-paramount-in-july-2026-24-years-later",
-          "title": "Vin Diesel's 'xXx' Blasts Onto Paramount+ in July 2026, 24 Years Later",
-          "source": "ShowtimeSpot",
-          "date": "2026-07-04"
+          "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238645.html",
+          "title": "\"Il était heureux, détendu\" : voici comment Clint Eastwood a passé ses derniers jours selon ses enfants Kyle et Alison",
+          "source": "AlloCiné",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.comingsoon.net/movies/news/2219280-xxx-vin-diesel-movie-leaving-netflix-date",
-          "title": "xXx Movie Leaving Netflix Before It Leaves Streaming",
-          "source": "ComingSoon",
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/kyle-eastwood-honors-father-clint-051229189.html",
+          "title": "Kyle Eastwood Honors Late Father Clint Eastwood, Shares Fond Memories After His Passing",
+          "source": "Yahoo Entertainment",
           "date": ""
         },
         {
-          "url": "https://www.thestatesman.com/entertainment/hollywood/xxx-4-is-coming-but-you-wont-believe-whats-in-store-for-vin-diesel-1503420889.html",
-          "title": "xXx 4 is Coming, But You Won't Believe What's in Store for Vin Diesel!",
-          "source": "The Statesman",
+          "url": "https://www.news24.com.au/lifestyle/celebrity-life/clint-eastwoods-son-kyle-revealed-how-hollywood-legend-spent-his-final-days-in-interview-weeks-before-death/news-story/e1c274d98fdcd1a8d06e04edd8a3dfd2?nk=3bf65a5b4d26edd58a2a800cbd60a445-1798108168",
+          "title": "Clint Eastwood's son Kyle revealed how Hollywood legend spent his final days in interview just weeks before death",
+          "source": "News24",
+          "date": ""
+        },
+        {
+          "url": "https://www.nacionale.com/en/articles/who-is-kyle-eastwood-clint-eastwood-son-jazz-bassist-film-scores",
+          "title": "Who is Kyle Eastwood? Clint Eastwood's son is a jazz bassist who scored his father's films",
+          "source": "Nacionale",
           "date": ""
         }
       ],
+      "researched_on": "2026-12-24",
       "search_links": {
-        "news": "https://news.google.com/search?q=XXX&hl=fr"
+        "news": "https://news.google.com/search?q=Kyle%20Eastwood&hl=fr"
       }
     },
     {
       "rank": 9,
-      "title": "Avengers: Doomsday",
-      "display_title": "<i><span lang=\"en\">Avengers: Doomsday</span></i>",
-      "description": "film sorti en 2026",
-      "extract": "Avengers: Doomsday ou Avengers : Docteur Doom au Québec est un film américain réalisé par Anthony et Joe Russo et sorti en 2026.",
-      "views": 14655,
-      "url": "https://fr.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "title": "Francesca Eastwood",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Francesca Eastwood</span></span>",
+      "description": "actrice américaine",
+      "extract": "Francesca Eastwood, née le 7 août 1993 à Redding, en Californie (États-Unis) est une actrice américaine.",
+      "views": 23891,
+      "url": "https://fr.wikipedia.org/wiki/Francesca_Eastwood",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Avengers-_Doomsday_Logoart.webp/330px-Avengers-_Doomsday_Logoart.webp?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8_%28cropped%29.jpg/330px-Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 131
+        "height": 412
       },
-      "researched_on": "2026-12-17",
-      "summary": "L'intérêt pour cet article s'explique par la sortie imminente du film en salles, prévue le 18 décembre 2026. La première mondiale s'est tenue à Los Angeles le 14 décembre, et un aperçu spécial est proposé sur Disney+ avant la sortie. Le film sort le même jour au Japon, où les billets pour les premières séances étaient en vente depuis le 6 décembre ; il s'agit du premier film Avengers depuis Endgame, sorti il y a sept ans, avec Robert Downey Jr. dans le rôle de Docteur Doom.",
+      "summary": "L'article attire l'attention parce que l'acteur et réalisateur Clint Eastwood, père de Francesca Eastwood, est mort à l'âge de 96 ans le 22 décembre 2026 dans son ranch de Californie. Sa famille a confirmé le décès, et la presse internationale a rappelé que l'actrice fait partie de ses huit enfants. Des photos de famille publiées par sa mère, l'actrice Frances Fisher, et les hommages des proches ont suscité un regain de curiosité pour la vie de la comédienne.",
       "news": [
         {
-          "url": "https://abc.com/news/9e7bd791-cf36-4092-b086-81f944c36b32/category/2743918",
-          "title": "See 'Avengers: Doomsday' in Theaters December 18. Watch the Marvel Cinematic Universe Anytime on Disney+.",
-          "source": "ABC",
-          "date": "2026-12-14"
+          "url": "https://www.lessentiel.lu/fr/story/de-clint-eastwood-clint-eastwood-laisse-dans-la-peine-8-enfants-nes-de-6-compagnes-103690912",
+          "title": "Clint Eastwood meurt à 96 ans: comment il vivait ses derniers mois",
+          "source": "L'Essentiel",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://metropolisjapan.com/events/avengers-doomsday-opens-in-japan-december-18/",
-          "title": "Avengers: Doomsday opens in Japan on December 18, 2026",
-          "source": "Metropolis",
-          "date": ""
+          "url": "https://fr.news.yahoo.com/sport/tr%C3%A8s-grande-famille-clint-eastwood-132406331.html",
+          "title": "La (très) grande famille de Clint Eastwood avait eu droit à sa téléréalité façon Kardashian",
+          "source": "Yahoo Actualités",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.marvel.com/movies/avengers-doomsday",
-          "title": "Avengers: Doomsday (2026)",
-          "source": "Marvel.com",
-          "date": ""
+          "url": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541",
+          "title": "Clint Eastwood's Cause Of Death Confirmed",
+          "source": "Deadline",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.20min.ch/fr/story/deces-de-clint-eastwood-comment-se-portait-la-legende-du-cinema-avant-sa-mort-103690737",
+          "title": "Mort de Clint Eastwood: ses derniers moments paisibles en famille",
+          "source": "20 minutes",
+          "date": "2026-12-22"
         }
       ],
+      "researched_on": "2026-12-24",
       "search_links": {
-        "news": "https://news.google.com/search?q=Avengers%3A%20Doomsday&hl=fr"
+        "news": "https://news.google.com/search?q=Francesca%20Eastwood&hl=fr"
       }
     },
     {
       "rank": 10,
-      "title": "Sarah Knafo",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sarah Knafo</span></span>",
-      "description": "femme politique française",
-      "extract": "Sarah Knafo, née le 24 avril 1993 aux Pavillons-sous-Bois (Seine-Saint-Denis), est une femme politique française d'extrême droite.",
-      "views": 13903,
-      "url": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
+      "title": "Sur la route de Madison",
+      "display_title": "<i>Sur la route de Madison</i>",
+      "description": "film de Clint Eastwood sorti en 1995",
+      "extract": "Sur la route de Madison est un film américain réalisé par Clint Eastwood et sorti en 1995. Il s'agit d'une adaptation du roman du même nom de Robert James Waller, best-seller paru en 1992.",
+      "views": 22890,
+      "url": "https://fr.wikipedia.org/wiki/Sur_la_route_de_Madison",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1719930258552_20240702_KNAFO_Sarah_FR_021.jpg/330px-1719930258552_20240702_KNAFO_Sarah_FR_021.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Roseman_Bridge.jpg/330px-Roseman_Bridge.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 424
+        "height": 248
       },
-      "researched_on": "2026-12-04",
-      "summary": "Sarah Knafo attire l'attention au début de décembre 2026 après l'annonce de son prix Edgar Faure 2026 du livre politique, décerné pour son essai « Le Casse du siècle ». Le livre, paru chez Fayard en septembre, nourrit une tournée de dédicaces qui se poursuit avec des étapes à Annecy, à Paris et dans les Côtes-d'Armor. L'intérêt s'inscrit aussi dans une forte couverture médiatique de l'eurodéputée Reconquête, notamment le reportage de « Complément d'enquête » diffusé en octobre et ses échanges polémiques avec des journalistes.",
+      "summary": "Le réalisateur et acteur américain Clint Eastwood est mort le 22 décembre 2026 à l'âge de 96 ans, ce qui explique l'afflux de lecteurs vers ce film qu'il a réalisé en 1995. La famille a annoncé un décès de causes naturelles survenu à son domicile de Carmel, en Californie. Le film, adapté du roman de Robert James Waller, réunit Clint Eastwood et Meryl Streep et figure parmi les titres les plus connus de sa filmographie.",
       "news": [
         {
-          "url": "https://www.opinion-internationale.com/2026/12/03/sarah-knafo-heritiere-dedgar-faure-son-discours-lors-de-la-remise-du-prix-edgar-faure-2026-du-livre-politique_145207.html",
-          "title": "Sarah Knafo, héritière d'Edgar Faure ? Son discours lors de la remise du Prix Edgar Faure 2026 du livre politique",
-          "source": "Opinion Internationale",
-          "date": "2026-12-03"
+          "url": "https://www.france24.com/fr/culture/20261223-cinema-hollywood-clint-eastwood-mort-deces-96-ans",
+          "title": "Le géant du cinéma américain Clint Eastwood est mort à l'âge de 96 ans",
+          "source": "France 24",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.ouest-france.fr/politique/reconquete/annulee-fin-octobre-sous-la-pression-la-venue-de-leurodeputee-reconquete-sarah-knafo-reannoncee-en-cotes-darmor-fe5b9d48-e334-11f1-a3b1-0c6de532ce7d",
-          "title": "Annulée fin octobre sous la pression, la venue de l'eurodéputée Reconquête Sarah Knafo réannoncée en Côtes-d'Armor",
-          "source": "Ouest-France",
-          "date": ""
+          "url": "https://www.boursorama.com/actualite-economique/actualites/clint-eastwood-geant-de-hollywood-est-mort-a-96-ans-797feb4b6485a77709cb7fca195f46de",
+          "title": "Clint Eastwood, géant de Hollywood, est mort à 96 ans",
+          "source": "Boursorama",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://fr.finance.yahoo.com/actualites/entre-100-000-200-000-090657504.html",
-          "title": "« Entre 100 000 et 200 000 euros », Sarah Knafo interpelle le journaliste de Complément d'Enquête sur le coût du reportage qui lui est consacré",
-          "source": "Capital (via Yahoo Finance)",
-          "date": ""
+          "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=12994.html",
+          "title": "Mort de Clint Eastwood : L'Inspecteur Harry, Impitoyable, Gran Torino...",
+          "source": "AlloCiné",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.jeanmarcmorandini.com/actualite-sarah-knafo.html",
-          "title": "Sarah Knafo va porter plainte contre Jean-Michel Aphatie pour injures publiques",
-          "source": "Jean-Marc Morandini",
-          "date": ""
+          "url": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
+          "title": "Clint Eastwood, 'Dirty Harry' Star and Oscar-Winning Director, Dies at 96",
+          "source": "Variety",
+          "date": "2026-12-22"
         }
       ],
+      "researched_on": "2026-12-24",
       "search_links": {
-        "news": "https://news.google.com/search?q=Sarah%20Knafo&hl=fr"
+        "news": "https://news.google.com/search?q=Sur%20la%20route%20de%20Madison&hl=fr"
       }
     }
   ]

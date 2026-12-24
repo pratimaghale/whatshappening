@@ -1,21 +1,66 @@
 {
   "lang": "es",
-  "date": "2026-12-23",
-  "views_date": "2026-12-22",
-  "generated_at": "2026-12-23T13:08:13-08:00",
+  "date": "2026-12-24",
+  "views_date": "2026-12-23",
+  "generated_at": "2026-12-24T04:08:31-08:00",
   "articles": [
     {
       "rank": 1,
+      "title": "Clint Eastwood",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
+      "description": "actor y director de cine estadounidense (1930–2026)",
+      "extract": "Clinton Eastwood Jr. fue un actor, director, guionista y productor de cine estadounidense. Su primer papel relevante fue como secundario en el reparto de la serie de televisión Rawhide (1959-1965). Alcanzó la fama interpretando al Hombre sin nombre en los spaghetti western conocidos como Trilogía del dólar, que dirigió Sergio Leone en la década de 1960 —Por un puñado de dólares, La muerte tenía un precio y El bueno, el feo y el malo—, y a Harry Callahan en la serie de películas de Harry el Sucio entre los años 1971 y 1988. Estos papeles, entre otros, lo convirtieron en un icono cultural de masculinidad.",
+      "views": 427391,
+      "url": "https://es.wikipedia.org/wiki/Clint_Eastwood",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg/330px-Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 367
+      },
+      "summary": "Clint Eastwood murió el 22 de diciembre de 2026 a los 96 años en su rancho de Carmel, California, y el anuncio de su fallecimiento explica el fuerte aumento de visitas a su biografía. La familia atribuyó la muerte a causas naturales, según confirmó después el forense del condado de Monterey. La noticia generó una cobertura internacional y homenajes a una carrera de más de siete décadas como actor y director, con títulos como Harry el Sucio y Million Dollar Baby.",
+      "news": [
+        {
+          "url": "https://www.elespanol.com/sociedad/20261223/muere-clint-eastwood-anos-ultima-hora-directo-hollywood-da-ultimo-adios-harry-sucio/1003744504851_10.html",
+          "title": "Muere Clint Eastwood a los 96 años: causa del fallecimiento, última hora y reacciones en directo",
+          "source": "El Español",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.eltiempo.com/cultura/cine-y-tv/revelan-la-causa-de-muerte-de-clint-eastwood-actor-y-director-ganador-de-cuatro-premios-oscar-quien-fallecio-a-los-96-anos-en-carmel-california-3611670",
+          "title": "Revelan la causa de muerte de Clint Eastwood, actor y director ganador de cuatro premios Óscar, quien falleció a los 96 años en Carmel, California",
+          "source": "El Tiempo",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.milenio.com/espectaculos/famosos/de-que-murio-clint-eastwood-esto-sabemos",
+          "title": "De qué murió Clint Eastwood; esto sabemos de su muerte",
+          "source": "Grupo Milenio",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://www.lanacion.com.ar/espectaculos/murio-el-emblematico-actor-clint-eastwood-a-los-96-anos-nid22122026/",
+          "title": "Murió el emblemático actor y director Clint Eastwood, a los 96 años",
+          "source": "LA NACION",
+          "date": "2026-12-22"
+        }
+      ],
+      "researched_on": "2026-12-24",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Clint%20Eastwood&hl=es"
+      }
+    },
+    {
+      "rank": 2,
       "title": "Cayetana Álvarez de Toledo",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cayetana Álvarez de Toledo</span></span>",
-      "description": "presidente del Congreso de los Diputados de España",
+      "description": "política, periodista y aristócrata española",
       "extract": "Cayetana Álvarez de Toledo Peralta-Ramos, xv marquesa de Casa Fuerte, es una doctora en Historia y política española. También posee nacionalidad argentina y francesa. Desde el 23 de diciembre de 2026 es presidenta del Congreso de los Diputados.",
-      "views": 140449,
+      "views": 370772,
       "url": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/WTTC_-_Global_Leaders%27_Dialogue_-_28_September_2025_GS_Rome_%2854817862858%29_%28cropped%29.jpg/330px-WTTC_-_Global_Leaders%27_Dialogue_-_28_September_2025_GS_Rome_%2854817862858%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg/330px-Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 521
+        "height": 464
       },
       "researched_on": "2026-12-23",
       "summary": "El interés por Cayetana Álvarez de Toledo se explica probablemente por su candidatura a la presidencia del Congreso de los Diputados en la sesión constitutiva de la XVI legislatura. La diputada del PP fue elegida el 23 de diciembre de 2026 con 186 de los 350 votos, según la agencia EFE, mientras que la presidenta saliente, Francina Armengol (PSOE), no logró la reelección. Los diputados de izquierdas criticaron su nombramiento por su cercanía con Vox, y la elección recibió el respaldo de PP, Vox y UPN. Los artículos encontrados están fechados el 23 de diciembre, un día después de la fecha de las visitas registradas, por lo que el pico de lectura parece anticipar esa votación.",
@@ -50,122 +95,12 @@
       }
     },
     {
-      "rank": 2,
-      "title": "Avengers: Doomsday",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Doomsday</span></span>",
-      "description": "película de 2026 dirigida por Anthony Russo y Joe Russo",
-      "extract": "Avengers: Doomsday es una película de superhéroes estadounidense de 2026 basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, es la quinta película de la hexalogía de Avengers, después de Avengers: Endgame (2019), y la película número 39 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo y escrita por Michael Waldron, Stephen McFeely, Chris McKenna y Erik Sommers, la película cuenta con un reparto coral liderado por Robert Downey Jr. como Doctor Doom. Después de que Doom desencadena el colapso del multiverso, miembros de los Vengadores, los Cuatro Fantásticos y los X-Men de tres universos supervivientes se unen en un intento por salvar sus respectivos mundos.",
-      "views": 30817,
-      "url": "https://es.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Avengers_Doomsday_logo.png/330px-Avengers_Doomsday_logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 131
-      },
-      "researched_on": "2026-12-16",
-      "summary": "El interés parece deberse al estreno de Avengers: Doomsday en cines, previsto para el 18 de diciembre de 2026, apenas tres días después de la fecha de consulta. Algunos medios latinoamericanos citan el 17 de diciembre, pero Marvel y Disney indican el 18 en Estados Unidos. La promoción reciente, con un nuevo tráiler y la venta de entradas ya abierta, suma atención al título. Las coberturas destacan el reparto coral encabezado por Robert Downey Jr. como Doctor Doom y la reunión de personajes de distintos universos.",
-      "news": [
-        {
-          "url": "https://www.eluniversal.com.co/farandula/2026/12/15/vengadores-doomsday-fecha-de-estreno-reparto-y-detalles-de-la-pelicula-de-marvel/",
-          "title": "‘Vengadores: Doomsday’: fecha de estreno, reparto y detalles de la película de Marvel",
-          "source": "El Universal",
-          "date": "2026-12-15"
-        },
-        {
-          "url": "https://www.infobae.com/entretenimiento/2026/11/26/tres-franquicias-un-solo-universo-todo-lo-que-se-sabe-sobre-el-estreno-de-avengers-doomsday/",
-          "title": "Tres franquicias, un solo universo: todo lo que se sabe sobre el estreno de “Avengers: Doomsday”",
-          "source": "Infobae",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://www.sensacine.com.mx/noticias/noticia-1000235509/",
-          "title": "De los Vengadores a los X-Men: todo lo que sabemos de 'Avengers: Doomsday'",
-          "source": "SensaCine México",
-          "date": ""
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/articles/cu-ndo-se-estrena-avengers-200221387.html",
-          "title": "¿Cuándo se estrena Avengers: Doomsday? Esto es lo que sabemos",
-          "source": "Yahoo Entretenimiento",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Avengers%3A%20Doomsday&hl=es"
-      }
-    },
-    {
       "rank": 3,
-      "title": "Deva Cassel",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deva Cassel</span></span>",
-      "description": "modelo y actriz italofrancesa",
-      "extract": "Deva Cassel es una modelo y actriz italofrancesa.",
-      "views": 18453,
-      "url": "https://es.wikipedia.org/wiki/Deva_Cassel",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Deva_Cassel_attends_the_%22Stasera_C%27%C3%A8_Cattelan%22_TV_Show_on_March_04%2C_2025_in_Milan%2C_Italy.jpg/330px-Deva_Cassel_attends_the_%22Stasera_C%27%C3%A8_Cattelan%22_TV_Show_on_March_04%2C_2025_in_Milan%2C_Italy.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 478
-      },
-      "researched_on": "2026-12-23",
-      "summary": "No se ha identificado un acontecimiento reciente concreto que explique el interés por este artículo. Lo más probable es que el interés se deba a su perfil público como modelo y actriz italofrancesa, con campañas de moda y desfiles, y a su parentesco con Monica Bellucci y Vincent Cassel. Las búsquedas no encontraron cobertura periodística reciente y verificada sobre ella, por lo que la explicación sigue siendo una inferencia.",
-      "news": [],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Deva%20Cassel&hl=es"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "Sorteo Extraordinario de Navidad",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sorteo Extraordinario de Navidad</span></span>",
-      "description": "sorteo extraordinario de la lotería nacional de España",
-      "extract": "El Sorteo Extraordinario de Navidad, conocido como Lotería de Navidad, es uno de los sorteos de lotería más importantes y populares que se celebra en España cada 22 de diciembre, y que tenía lugar tradicionalmente en el salón de sorteos de Loterías y Apuestas del Estado, en Madrid. Desde 2010, debido al numeroso público que acude a ver el sorteo, se ha trasladado a otros sitios de Madrid con más aforo, como el Palacio de Congresos o el Teatro Real. El segundo sorteo más importante después de este es el Sorteo Extraordinario del Niño, que tiene lugar cada 6 de enero, festividad de la Epifanía.",
-      "views": 17241,
-      "url": "https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/La_Natividad_%28tabla_central_del_tr%C3%ADptico%29%2C_Medias_Figuras_%28Museo_del_Prado%29.jpg/330px-La_Natividad_%28tabla_central_del_tr%C3%ADptico%29%2C_Medias_Figuras_%28Museo_del_Prado%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 391
-      },
-      "researched_on": "2026-12-23",
-      "summary": "El interés por el artículo coincide con la celebración del Sorteo Extraordinario de Navidad el 22 de diciembre de 2026, el sorteo más popular de la lotería española que se celebra cada año en esa fecha. El número 11076 fue el que obtuvo El Gordo, el primer premio, según la cobertura en directo de los medios. El segundo premio, el 41078, dejó 78,75 millones de euros en Tejina, en el municipio tinerfeño de La Laguna.",
-      "news": [
-        {
-          "url": "https://www.eleconomista.es/actualidad/noticias/d8438/12/26/Como-va-el-Sorteo-de-la-loteria-de-Navidad-2026-en-Espana-hoy-en-directo-pedrea-El-Gordo-segundo-tercero-cuartos-y-quintos-premios-del-22-de-diciembre.html",
-          "title": "Cómo va el Sorteo Extraordinario de la lotería de Navidad de hoy, martes 22 de diciembre 2026, en directo: 11076, premiado con El Gordo",
-          "source": "El Economista",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://rtvc.es/loteria-navidad-2026-sorteo-en-directo-minuto-a-minuto/",
-          "title": "Lotería Navidad 2026 en directo: última hora y minuto a minuto del sorteo",
-          "source": "RTVC",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://www.telecinco.es/noticias/loterias/loteria-de-navidad/20261222/directo-sorteo-ultima-hora-premios_19_020932357.html",
-          "title": "El Sorteo de la Lotería de Navidad, en directo: 11076, 'El Gordo'",
-          "source": "Telecinco",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://www.vozpopuli.com/loterias/loteria-navidad/loteria-de-navidad-2026-en-directo-comprobar-decimos-numeros-premiados-el-gordo-pedrea-terminaciones-y-lista-de-premios.html",
-          "title": "Lotería de Navidad 2026, en directo: comprobar décimos, números premiados, el Gordo, pedrea, terminaciones y lista de premios",
-          "source": "Vozpópuli",
-          "date": "2026-12-21"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Sorteo%20Extraordinario%20de%20Navidad&hl=es"
-      }
-    },
-    {
-      "rank": 5,
       "title": "Marquesado de Casa Fuerte",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Marquesado de Casa Fuerte</span></span>",
       "description": "título nobiliario español",
       "extract": "El marquesado de Casa Fuerte es un título de la nobleza española otorgado a Juan Vázquez de Acuña y Bejarano, capitán general de los Reales Ejércitos, virrey de Aragón, Mallorca y Nueva España, caballero de la Orden de Santiago, por el rey Felipe V de España, mediante real decreto del 12 de julio de 1708, real despacho del 27 de febrero de 1709, con el vizcondado previo de Hinestrosa.",
-      "views": 15419,
+      "views": 41058,
       "url": "https://es.wikipedia.org/wiki/Marquesado_de_Casa_Fuerte",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Coat_of_Arms_of_the_Marquisate_of_Casa_Fuerte.svg/langes-330px-Coat_of_Arms_of_the_Marquisate_of_Casa_Fuerte.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -205,216 +140,310 @@
       }
     },
     {
-      "rank": 6,
-      "title": "Colegio de San Ildefonso (Madrid)",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Colegio de San Ildefonso (Madrid)</span></span>",
-      "description": "institución educativa",
-      "extract": "El Colegio de San Ildefonso, con más de 400 años de existencia, es la institución más antigua de Madrid dedicada a la infancia. Durante años atendió a huérfanos de funcionarios públicos, en régimen de internado. En el decenio de los años 60 del siglo XX el colegio empezó a admitir a alumnos externos (varones), y en 1981 se admitieron las primeras niñas.",
-      "views": 13552,
-      "url": "https://es.wikipedia.org/wiki/Colegio_de_San_Ildefonso_(Madrid)",
+      "rank": 4,
+      "title": "Scott Eastwood",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Scott Eastwood</span></span>",
+      "description": "actor y modelo estadounidense",
+      "extract": "Scott Clinton Reeves-Eastwood, más conocido como Scott Eastwood o como Scott Reeves, es un actor, modelo y productor cinematográfico estadounidense.",
+      "views": 40794,
+      "url": "https://es.wikipedia.org/wiki/Scott_Eastwood",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Colegio_San_Ildefonso_Madrid.jpg/330px-Colegio_San_Ildefonso_Madrid.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scott_Eastwood_2025.jpg/330px-Scott_Eastwood_2025.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 290
+        "height": 320
       },
-      "researched_on": "2026-12-23",
-      "summary": "El público busca el artículo porque el Colegio de San Ildefonso protagonizó el Sorteo Extraordinario de Navidad del 22 de diciembre de 2026, cuando sus alumnos cantaron el Gordo, el número 11076. Desde hace más de dos siglos, alumnos de este centro madrileño cantan los números y premios de la lotería, y este año lo hicieron niñas de la residencia internado que el Ayuntamiento de Madrid gestiona. La cita anual suele disparar las consultas sobre la historia del colegio y sobre quiénes son estos niños.",
+      "summary": "El interés por Scott Eastwood parece estar impulsado por la muerte de su padre, Clint Eastwood, a los 96 años, que ha generado cobertura sobre el legado familiar del actor. Medios en español han recogido su vínculo con Ibiza y su relato de haber intentado audicionar para películas de su padre. No se han podido confirmar con precisión la fecha del fallecimiento ni los artículos concretos que coinciden con el pico de visitas del 23 de diciembre de 2026.",
       "news": [
         {
-          "url": "https://www.infobae.com/espana/2026/12/22/aurora-y-abigail-las-ninas-de-san-ildefonso-que-han-cantado-el-gordo-de-la-loteria-de-navidad-2026/",
-          "title": "Aurora y Abigail, las niñas de San Ildefonso que han cantado El Gordo de la Lotería de Navidad 2026",
-          "source": "Infobae",
+          "url": "https://www.lanacion.com.ar/espectaculos/murio-el-emblematico-actor-clint-eastwood-a-los-96-anos-nid22122026/",
+          "title": "Murió el emblemático actor y director Clint Eastwood, a los 96 años",
+          "source": "LA NACION",
           "date": "2026-12-22"
         },
         {
-          "url": "https://okdiario.com/loteria-navidad/loteria-navidad-directo-ultima-hora-sobre-numeros-premios-que-reparten-ninos-san-ildefonso-teatro-real-21414136",
-          "title": "Comprobar la Lotería de Navidad 2026 en directo: 11076 el Gordo, dónde se ha vendido, número del tercer premio",
-          "source": "OKDIARIO",
-          "date": "2026-12-22"
+          "url": "https://www.hola.com/actualidad/20261223942640/muere-clint-eastwood-96-anyos/",
+          "title": "Muere Clint Eastwood a los 96 años en su rancho de Carmel: el hombre que esquió hasta los 90 y que tuvo 8 hijos con 6 mujeres diferentes",
+          "source": "Hola",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.noticiasdegipuzkoa.eus/loteria-de-navidad/2026/12/21/miedo-equivocarse-numeros-o-controlar-11878128.html",
-          "title": "Miedo a equivocarse con los números o a no controlar los nervios: Inquietudes de los niños de San Ildefonso",
-          "source": "Noticias de Gipuzkoa",
-          "date": "2026-12-21"
+          "url": "https://www.ambito.com/espectaculos/de-que-murio-clint-eastwood-n6358932",
+          "title": "De qué murió Clint Eastwood",
+          "source": "Ámbito",
+          "date": ""
         },
         {
-          "url": "https://www.madridactual.es/ocio-y-cultura/cultura/navidad/fernandez-navidad-ninos-san-ildefonso-20261217-8134306.html",
-          "title": "Fernández celebra la Navidad con los niños de San Ildefonso",
-          "source": "Madridactual",
-          "date": "2026-12-17"
+          "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/el-legado-que-recoge-scott-eastwood-enamorado-de-ibiza-tras-la-muerte-de-su-padre-clint-eastwood-a-los-96-anos/",
+          "title": "El legado que recoge Scott Eastwood, enamorado de Ibiza, tras la muerte de su padre Clint Eastwood a los 96 años",
+          "source": "Noudiari",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-24",
       "search_links": {
-        "news": "https://news.google.com/search?q=Colegio%20de%20San%20Ildefonso%20%28Madrid%29&hl=es"
+        "news": "https://news.google.com/search?q=Scott%20Eastwood&hl=es"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Morgan Eastwood",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Morgan Eastwood</span></span>",
+      "description": "actriz estadounidense",
+      "extract": "Morgan Eastwood es una actriz estadounidense, conocida principalmente por sus apariciones esporádicas en producciones dirigidas por su padre, el cineasta Clint Eastwood.",
+      "views": 32342,
+      "url": "https://es.wikipedia.org/wiki/Morgan_Eastwood",
+      "thumbnail": null,
+      "summary": "El interés por Morgan Eastwood parece estar ligado a la muerte de su padre, el cineasta y actor Clint Eastwood, cuyo fallecimiento motivó homenajes de Hollywood en las fechas previas al 23 de diciembre de 2026. Las publicaciones de esos días repasan la vida familiar del director, y Morgan aparece como su única hija con Dina Ruiz y la menor de sus ocho hijos conocidos. El artículo de la wiki recoge además sus breves apariciones infantiles en películas de su padre, como Million Dollar Baby y El sustituto.",
+      "news": [
+        {
+          "url": "https://www.ambito.com/espectaculos/hollywood-despidio-clint-eastwood-los-emotivos-mensajes-arnold-schwarzenegger-morgan-freeman-y-otras-estrellas-n6359027",
+          "title": "Hollywood despidió a Clint Eastwood: los emotivos mensajes de Arnold Schwarzenegger, Morgan Freeman y otras estrellas",
+          "source": "Ámbito",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.milenio.com/espectaculos/famosos/hijos-de-clint-eastwood-quienes-son-a-que-se-dedican",
+          "title": "¿Quiénes son los HIJOS de Clint Eastwood y a qué se dedican?",
+          "source": "Grupo Milenio",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.hola.com/us-es/celebrities/20261223942806/clint-eastwood-esposas-romances-ocho-hijos/",
+          "title": "Clint Eastwood: quiénes fueron los grandes amores de su vida y cuántos hijos tuvo",
+          "source": "Hola",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.lanacion.com.ar/espectaculos/quienes-son-los-8-hijos-de-clint-eastwood-y-a-que-se-dedican-nid23122026/",
+          "title": "Quiénes son los ocho hijos de Clint Eastwood y a qué se dedican",
+          "source": "La Nación",
+          "date": "2026-12-23"
+        }
+      ],
+      "researched_on": "2026-12-24",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Morgan%20Eastwood&hl=es"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Dina Ruiz",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dina Ruiz</span></span>",
+      "description": "Presentadora de noticias, filántropa",
+      "extract": "Dina Marie Ruiz es una reportera y presentadora de televisión en Estados Unidos.",
+      "views": 31377,
+      "url": "https://es.wikipedia.org/wiki/Dina_Ruiz",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/DinaEastwood.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 275,
+        "height": 559
+      },
+      "summary": "El interés por el artículo de Dina Ruiz parece estar motivado por la muerte de su exesposo, el actor y director Clint Eastwood, ocurrida el 22 de diciembre de 2026 a los 96 años. Ruiz, periodista y presentadora de televisión, se casó con Eastwood en 1996 y se divorciaron en 2014, y juntos tuvieron a su hija Morgan. La cobertura de la muerte de Eastwood incluyó también repasos de su vida sentimental, lo que probablemente ha llevado a más lectores a consultar la biografía de Ruiz.",
+      "news": [
+        {
+          "url": "https://univision.com/noticias/estados-unidos/muere-clint-eastwood-leyenda-del-cine-en-ho-a-los-96-anos",
+          "title": "Muere Clint Eastwood, leyenda del cine en Ho, a los 96 años",
+          "source": "Univision",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.infobae.com/america/agencias/2026/12/23/muere-clint-eastwood-una-de-las-grandes-leyendas-de-hollywood-a-los-96-anos/",
+          "title": "Muere Clint Eastwood, una de las grandes leyendas de Hollywood, a los 96 años",
+          "source": "Infobae",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.hola.com/actualidad/20261223942640/muere-clint-eastwood-96-anyos/",
+          "title": "Muere Clint Eastwood a los 96 años en su rancho de Carmel: el hombre que esquió hasta los 90 y que tuvo 8 hijos con 6 mujeres diferentes",
+          "source": "Hola",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://okdiario.com/cool/famosos/intensa-vida-sentimental-clint-eastwood-dos-matrimonios-ocho-hijos-ultimo-amor-que-perdio-2024-21457784",
+          "title": "La intensa vida sentimental de Clint Eastwood: dos matrimonios, ocho hijos y un último amor que perdió en 2024",
+          "source": "OKDiario",
+          "date": "2026-12-23"
+        }
+      ],
+      "researched_on": "2026-12-24",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Dina%20Ruiz&hl=es"
       }
     },
     {
       "rank": 7,
-      "title": "Carlos Tevez",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Carlos Tevez</span></span>",
-      "description": "futbolista y director técnico argentino",
-      "extract": "Carlos Alberto Tevez conocido como El Apache, es un exfutbolista profesional y actual director técnico argentino que se desempeñaba como segundo delantero o enganche. Es el tercer jugador argentino con más títulos de la historia con 29, solo por detrás de Lionel Messi y Ángel Di María, y también es el décimo máximo goleador histórico del Club Atlético Boca Juniors con 94 goles.",
-      "views": 13514,
-      "url": "https://es.wikipedia.org/wiki/Carlos_Tevez",
+      "title": "Pepa Millán",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pepa Millán</span></span>",
+      "description": "abogada, columnista y política española",
+      "extract": "María José Rodríguez de Millán Parro, más conocida como Pepa Millán, es una jurista, columnista y política española del partido Vox, es la vicepresidenta primera del Congreso de los Diputados desde 2026.",
+      "views": 30764,
+      "url": "https://es.wikipedia.org/wiki/Pepa_Mill%C3%A1n",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg/330px-Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/20250911_Visita_Pepa_Feria_Albacete-37_%2854780954632%29_%28cropped%29.jpg/330px-20250911_Visita_Pepa_Feria_Albacete-37_%2854780954632%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 506
+        "height": 440
       },
-      "researched_on": "2026-12-21",
-      "summary": "Carlos Tevez está en el centro de la atención por su partido de despedida del fútbol, celebrado el 20 de diciembre de 2026 en La Bombonera con Lionel Messi y otras figuras internacionales. El evento, llamado \"Adiós Apache\", enfrentó a un combinado de Boca dirigido por Carlos Bianchi con los Amigos de Tevez, equipo dirigido por Roberto Mancini. Según la cobertura, el público llenó el estadio y el propio Tevez marcó goles en el encuentro. El homenaje sirve como cierre formal de una carrera que incluye 29 títulos y 94 goles con Boca Juniors.",
+      "summary": "Pepa Millán fue elegida el 23 de diciembre de 2026 vicepresidenta primera del Congreso de los Diputados con 128 votos de PP y Vox, lo que explica el pico de visitas a su biografía. La votación tuvo lugar en la sesión constitutiva de la XVI Legislatura, en la que la Mesa de la Cámara quedó presidida por Cayetana Álvarez de Toledo. Su elección también marca el regreso de Vox a la Mesa del Congreso tras quedarse sin representación en la legislatura anterior, y deja abierta la sustitución de Millán como portavoz del grupo, un puesto que pasa a Carlos Hernández Quero.",
       "news": [
         {
-          "url": "https://www.elheraldo.co/deportes/2026/12/21/carlos-tevez-se-despidio-del-futbol-en-una-noche-colmada-de-estrellas/",
-          "title": "Carlos Tevez se despidió del fútbol en una noche colmada de estrellas",
-          "source": "El Heraldo",
-          "date": "2026-12-21"
+          "url": "https://www.infobae.com/espana/agencias/2026/12/23/pepa-millan-vox-elegida-vicepresidenta-primera-del-congreso-y-armengol-psoe-la-segunda/",
+          "title": "Pepa Millán (Vox) elegida vicepresidenta primera del Congreso y Armengol (PSOE) la segunda",
+          "source": "Infobae (EFE)",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17502117/carlos-tevez-despedida-boca-invitados-figuras-la-bombonera",
-          "title": "Despedida de Carlos Tevez: los invitados confirmados",
-          "source": "ESPN",
-          "date": "2026-12-20"
+          "url": "https://www.eldebate.com/espana/20261223/momento-pepa-millan-sido-elegida-vicepresidenta-congreso-votos-pp-vox_494791.html",
+          "title": "El momento en el que Pepa Millán ha sido elegida vicepresidenta del Congreso con los votos de PP y Vox",
+          "source": "El Debate",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.elpais.com.co/deportes/despedida-de-carlos-tevez-dia-hora-y-canal-para-ver-el-adios-del-argentino-con-grandes-invitados-y-varios-colombianos-1829.html",
-          "title": "Despedida de Carlos Tévez: día, hora y canal para ver el adiós del argentino con grandes invitados y varios colombianos",
-          "source": "El País",
-          "date": "2026-12-18"
+          "url": "https://www.libertaddigital.com/espana/politica/2026-12-23/la-diputada-de-vox-pepa-millan-nueva-vicepresidenta-del-congreso-7509074/",
+          "title": "La diputada de Vox Pepa Millán, vicepresidenta primera del Congreso",
+          "source": "Libertad Digital",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.lanacion.com.ar/deportes/futbol/despedida-de-tevez-horario-del-partido-y-todas-las-figuras-confirmadas-nid08122026/",
-          "title": "Despedida de Tevez: horario del partido y todas las figuras confirmadas",
-          "source": "La Nación",
-          "date": "2026-12-08"
+          "url": "https://www.elindependiente.com/espana/2026/12/23/pepa-millan-deja-portavoz-vox-congreso-escudera-cayetana-alvarez-toledo/",
+          "title": "Pepa Millán deja la portavocía de Vox y pasa a ser vicepresidenta del Congreso",
+          "source": "El Independiente",
+          "date": "2026-12-23"
         }
       ],
+      "researched_on": "2026-12-24",
       "search_links": {
-        "news": "https://news.google.com/search?q=Carlos%20Tevez&hl=es"
+        "news": "https://news.google.com/search?q=Pepa%20Mill%C3%A1n&hl=es"
       }
     },
     {
       "rank": 8,
-      "title": "Francisca Toledo",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Francisca Toledo</span></span>",
-      "description": "",
-      "extract": "Francisca Ignacia Toledo Echegaray es una ingeniera civil industrial y política chilena. Desde el 11 de marzo de 2026 se desempeña como ministra del Medio Ambiente de su país, bajo el gobierno del presidente José Antonio Kast.",
-      "views": 12959,
-      "url": "https://es.wikipedia.org/wiki/Francisca_Toledo",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Francisca_Toledo_Echegaray.jpg/330px-Francisca_Toledo_Echegaray.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 330
-      },
-      "summary": "El interés por Francisca Toledo parece estar impulsado por la presión política sobre la ministra del Medio Ambiente de Chile tras la emergencia ambiental causada por derrames en la faena Los Bronces, de Anglo American, que afectó al río Mapocho. Legisladores pidieron su salida del cargo, y la propia Toledo no aclaró si continuará en el gabinete. La cartera, que ella ocupa desde marzo de 2026 bajo el gobierno de José Antonio Kast, es considerada clave para destrabar proyectos de inversión.",
+      "title": "Kimber Lynn Eastwood",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kimber Lynn Eastwood</span></span>",
+      "description": "actriz estadounidense",
+      "extract": "Kimber Lynn Eastwood Los Ángeles, California, Estados Unidos, 17 de junio de 1964) también conocida como Kimber Tunnis, es una productora de cine estadounidense.",
+      "views": 27543,
+      "url": "https://es.wikipedia.org/wiki/Kimber_Lynn_Eastwood",
+      "thumbnail": null,
+      "summary": "Es probable que el interés esté relacionado con la muerte de su padre, Clint Eastwood, ya que una cobertura reciente sobre la hija del actor incluye una sección titulada «Latest: Death of Clint Eastwood». No se ha podido confirmar la fecha exacta de ese suceso ni encontrar cobertura en español. Kimber Eastwood, hija del actor con la bailarina y especialista de cine Roxanne Tunis, es maquilladora profesional y ha trabajado en programas como Wheel of Fortune.",
       "news": [
         {
-          "url": "https://www.canal9.cl/episodios/2026/12/23/ministra-toledo-responsabiliza-exclusivamente-a-anglo-american-por-derrames-y-defiende-al-sma",
-          "title": "Ministra Toledo guarda silencio sobre su futuro tras pedidos de renuncia por derrames en el Mapocho",
-          "source": "Canal 9",
-          "date": "2026-12-23"
+          "url": "https://www.nacionale.com/en/articles/who-is-kimber-eastwood-clint-eastwood-daughter-roxanne-tunis-wheel-of-fortune",
+          "title": "Who is Kimber Eastwood? Clint Eastwood's daughter with Roxanne Tunis, who did makeup on Wheel of Fortune",
+          "source": "Nacionale",
+          "date": ""
         },
         {
-          "url": "https://www.latercera.com/pulso/noticia/francisca-toledo-ministra-de-medio-ambiente-ex-lyd-que-participo-en-los-dos-gobiernos-de-pinera/",
-          "title": "Francisca Toledo, ministra de Medio Ambiente: ex LyD que participó en los dos gobiernos de Piñera",
-          "source": "La Tercera",
-          "date": "2026-01-21"
+          "url": "https://www.foxnews.com/entertainment/clint-eastwood-daughter-turned-family-tradition-wheel-fortune-career",
+          "title": "Clint Eastwood's daughter turned family tradition into 'Wheel of Fortune' career",
+          "source": "Fox News",
+          "date": ""
+        },
+        {
+          "url": "https://eldiario.es/cultura/clint-eastwood-leyenda-cine-fallece-96-anos-edad_1_13754983.html",
+          "title": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
+          "source": "eldiario.es",
+          "date": ""
+        },
+        {
+          "url": "https://fox56.com/news/local/clint-eastwood-dies-at-96-daughter-recalls-familys-scranton-roots",
+          "title": "Clint Eastwood dies at 96; daughter recalls family's Scranton roots",
+          "source": "Fox 56",
+          "date": ""
         }
       ],
-      "researched_on": "2026-12-23",
+      "researched_on": "2026-12-24",
       "search_links": {
-        "news": "https://news.google.com/search?q=Francisca%20Toledo&hl=es"
+        "news": "https://news.google.com/search?q=Kimber%20Lynn%20Eastwood&hl=es"
       }
     },
     {
       "rank": 9,
-      "title": "Mane de la Parra",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mane de la Parra</span></span>",
-      "description": "actor y cantante mexicano",
-      "extract": "Manelick de la Parra es un cantautor y actor mexicano, nieto de la escritora mexicana Yolanda Vargas Dulché y hermano de la directora de orquesta mexicana Alondra de la Parra.",
-      "views": 11632,
-      "url": "https://es.wikipedia.org/wiki/Mane_de_la_Parra",
+      "title": "Sondra Locke",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sondra Locke</span></span>",
+      "description": "actriz estadounidense",
+      "extract": "Sandra Louise Smith, más conocida por su nombre artístico Sondra Locke, fue una actriz, cantante y directora de cine estadounidense, conocida por aparecer en varias películas del actor y director Clint Eastwood, del que fue compañera sentimental entre 1975 y 1989.",
+      "views": 26104,
+      "url": "https://es.wikipedia.org/wiki/Sondra_Locke",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mane_de_la_Parra.jpg/330px-Mane_de_la_Parra.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sondra_Locke_1976.jpg/330px-Sondra_Locke_1976.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 366
+        "height": 444
       },
-      "researched_on": "2026-12-23",
-      "summary": "El interés por este artículo parece estar ligado a las denuncias por presunto abuso sexual infantil contra Manelick de la Parra, padre del cantante Mane de la Parra, difundidas a finales de diciembre de 2026 tras una investigación periodística de El País. Tres mujeres relataron experiencias que atribuyen al escritor, y la Secretaría de las Mujeres pidió investigar los hechos. Mane y su hermana, la directora de orquesta Alondra de la Parra, respaldaron públicamente a las denunciantes, lo que ha llevado a muchos lectores a buscar información sobre la familia.",
+      "summary": "El interés parece estar impulsado por la muerte reciente de Clint Eastwood, con quien Sondra Locke fue pareja entre 1975 y 1989, según informan medios estadounidenses en inglés. La cobertura recuerda la relación de la pareja, marcada por una batalla legal, y las seis películas que hicieron juntos. Locke murió en 2018, y no se han encontrado noticias recientes en español que confirmen el motivo.",
       "news": [
         {
-          "url": "https://www.infobae.com/mexico/2026/12/23/victimas-de-manelick-de-la-parra-agradecen-el-respaldo-de-sus-hijos-alondra-mane-y-camila-de-la-parra/",
-          "title": "Víctimas de Manelick de la Parra agradecen el respaldo de sus hijos Alondra, Mane y Camila de la Parra",
-          "source": "Infobae",
-          "date": "2026-12-23"
+          "url": "https://www.primetimer.com/news/what-happened-to-sondra-locke-fans-recall-clint-eastwoods-troubled-relationship-with-actress",
+          "title": "What happened to Sondra Locke? Fans recall Clint Eastwood's troubled relationship with actress",
+          "source": "PRIMETIMER",
+          "date": ""
         },
         {
-          "url": "https://vanguardia.com.mx/noticias/mexico/lo-que-sabemos-de-las-acusaciones-de-abuso-sexual-infantil-contra-el-escritor-manelick-de-la-parra-BG25673507",
-          "title": "Lo que sabemos de las acusaciones de abuso sexual infantil contra el escritor Manelick de la Parra",
-          "source": "Vanguardia",
-          "date": "2026-12-22"
+          "url": "https://hollywoodlife.com/feature/who-was-sondra-locke-clint-eastwood-former-partner-5592162/",
+          "title": "Who Was Sondra Locke? About Clint Eastwood's Former Partner",
+          "source": "HollywoodLife",
+          "date": ""
         },
         {
-          "url": "https://www.elfinanciero.com.mx/espectaculos/2026/12/22/secretaria-de-las-mujeres-pide-investigar-acusaciones-de-abuso-sexual-de-manelick-de-la-parra/",
-          "title": "Caso Manelick de la Parra: Secretaría de las Mujeres pide investigar acusaciones de abuso sexual infantil",
-          "source": "El Financiero",
-          "date": "2026-12-22"
+          "url": "https://www.soapcentral.com/entertainment/what-happened-sondra-locke-clint-eastwood-fan-recalls-feud-actor-passes-away",
+          "title": "What happened between Sondra Locke and Clint Eastwood? A look back at their tumultuous relationship and legal battle",
+          "source": "Soap Central",
+          "date": ""
         },
         {
-          "url": "https://www.jornada.com.mx/2026/12/22/cultura/a05n1cul",
-          "title": "La Jornada: Acusan al escritor Manelick de la Parra de abuso sexual",
-          "source": "La Jornada",
+          "url": "https://www.justjared.com/2026/12/22/who-were-clint-eastwoods-wives-partners-his-most-recent-girlfriend-passed-away-two-years-before-his-death/",
+          "title": "Who Were Clint Eastwood's Wives & Partners? His Most Recent Girlfriend Passed Away Two Years Before His Death",
+          "source": "Just Jared",
           "date": "2026-12-22"
         }
       ],
+      "researched_on": "2026-12-24",
       "search_links": {
-        "news": "https://news.google.com/search?q=Mane%20de%20la%20Parra&hl=es"
+        "news": "https://news.google.com/search?q=Sondra%20Locke&hl=es"
       }
     },
     {
       "rank": 10,
-      "title": "Monica Bellucci",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Monica Bellucci</span></span>",
-      "description": "actriz y modelo italiana",
-      "extract": "Monica Anna Maria Bellucci, conocida como Monica Bellucci, es una modelo y actriz italiana. Empezó trabajando como modelo de moda para Dolce & Gabbana y Dior, antes de adentrarse en la interpretación como actriz de cine en Italia, Estados Unidos y Francia.",
-      "views": 10288,
-      "url": "https://es.wikipedia.org/wiki/Monica_Bellucci",
+      "title": "Alberto Asarta",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Asarta</span></span>",
+      "description": "militar y político español",
+      "extract": "Alberto Asarta Cuevas es un político y militar retirado español. Ascendido a general de división en septiembre de 2009, ha participado en misiones internacionales de paz en El Salvador, Bosnia-Herzegovina y Líbano, y en la Fuerza multinacional desplegada en la guerra de Irak.",
+      "views": 25940,
+      "url": "https://es.wikipedia.org/wiki/Alberto_Asarta",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Monica_Bellucci_at_%22Kettic%C3%A8%22_photocall_during_the_79th_Locarno_Film_Festival_2_%28cropped%29.jpg/330px-Monica_Bellucci_at_%22Kettic%C3%A8%22_photocall_during_the_79th_Locarno_Film_Festival_2_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Comisi%C3%B3n_mixta_de_Seguridad_Nacional_%28cropped%29.jpg/330px-Comisi%C3%B3n_mixta_de_Seguridad_Nacional_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 394
+        "height": 470
       },
-      "researched_on": "2026-12-23",
-      "summary": "El interés parece deberse sobre todo a la visita de Deva Cassel, hija de Monica Bellucci, al programa El Hormiguero el 22 de diciembre de 2026, donde presentó la película bíblica Año Cero: el nacimiento de Cristo, que llega a los cines el 25 de diciembre. Ese mismo día, la actriz generó atención en la prensa especializada tras ser fotografiada en la pasarela con una cuenta de moda, y la actualidad familiar de la familia Cassel-Bellucci se ha mantenido en el foco. Bellucci también ha recibido atención reciente por su papel en la película Ketticè, con el que ganó el premio a la mejor interpretación en el Festival de Locarno.",
+      "summary": "El interés por el artículo se debe a que Alberto Asarta, diputado de Vox, presidió la Mesa de Edad en la sesión constitutiva de la XVI Legislatura del Congreso de los Diputados, celebrada el 23 de diciembre de 2026. Por ser el miembro de mayor edad, con 75 años, le correspondió dirigir la apertura, y al terminar su intervención con una felicitación navideña y un «viva España» generó reacciones políticas y en redes sociales. Su trayectoria militar, que incluye el ascenso a general de división en 2009 y misiones de paz en El Salvador, Bosnia, Líbano e Irak, también despierta curiosidad entre los lectores.",
       "news": [
         {
-          "url": "https://www.infobae.com/espana/2026/12/22/quien-es-deva-cassel-la-hija-de-monica-bellucci-que-se-abre-paso-en-el-mundo-del-cine-y-visita-esta-noche-el-hormiguero/",
-          "title": "Quién es Deva Cassel, la hija de Monica Bellucci que se abre paso en el mundo del cine y visita esta noche 'El Hormiguero'",
-          "source": "Infobae",
-          "date": "2026-12-22"
+          "url": "https://www.elindependiente.com/espana/2026/12/23/general-asarte-termina-discurso-congreso-navidad-espana/",
+          "title": "El general Asarta termina su discurso en el Congreso con un \"¡Feliz Navidad a todos y viva España!\"",
+          "source": "El Independiente",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.hola.com/actualidad/20261222942464/vida-de-pelicula-de-deva-cassel-la-hija-de-monica-bellucci/",
-          "title": "Así es la vida de película de Deva Cassel, la hija de Monica Bellucci: de la genética privilegiada al talento propio",
-          "source": "Hola",
-          "date": "2026-12-22"
+          "url": "https://www.diariocritico.com/nacional/discurso-alberto-asarta-viva-espana-congreso",
+          "title": "El discurso del militar de Vox que estremeció a izquierda y nacionalistas en el Congreso: \"Viva España\"",
+          "source": "Diario Crítico",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://okdiario.com/cool/television/deva-cassel-hija-monica-bellucci-frena-pablo-motos-pregunta-no-te-lo-puedo-contar-21456564",
-          "title": "Deva Cassel, hija de Monica Bellucci, frena a Pablo Motos tras una pregunta: \"No te lo puedo contar\"",
-          "source": "OKDiario",
-          "date": "2026-12-22"
+          "url": "https://www.elespanol.com/espana/politica/20261223/asarta-diputado-mayor-edad-discrepancia-legitima-necesaria-mision-debe-comun-servir-espana/1003744505072_0.html",
+          "title": "Asarta, diputado de mayor edad: \"La discrepancia es legítima y necesaria, pero la misión debe ser común, servir a España\"",
+          "source": "El Español",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.arabnews.com/entertainment/7-dogs-took-me-out-of-this-world-monica-belluci-tells-asharq-al-awsat-3016987",
-          "title": "\"7 Dogs\" took me out of this world, Monica Belluci tells Asharq Al-Awsat",
-          "source": "Arab News",
-          "date": "2026-12-18"
+          "url": "https://diariodeespana.es/politica/quien-es-alberto-asarta-el-general-de-vox-que-presidira-la-mesa-de-edad-del-congreso",
+          "title": "Quién es Alberto Asarta, el general de Vox que presidirá la Mesa de Edad del Congreso",
+          "source": "Diario de España",
+          "date": "2026-12-23"
         }
       ],
+      "researched_on": "2026-12-24",
       "search_links": {
-        "news": "https://news.google.com/search?q=Monica%20Bellucci&hl=es"
+        "news": "https://news.google.com/search?q=Alberto%20Asarta&hl=es"
       }
     }
   ]
