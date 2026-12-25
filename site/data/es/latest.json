@@ -1,61 +1,16 @@
 {
   "lang": "es",
-  "date": "2026-12-24",
-  "views_date": "2026-12-23",
-  "generated_at": "2026-12-24T13:07:58-08:00",
+  "date": "2026-12-25",
+  "views_date": "2026-12-24",
+  "generated_at": "2026-12-25T04:08:06-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Clint Eastwood",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
-      "description": "actor y director de cine estadounidense (1930-2026)",
-      "extract": "Clinton Eastwood Jr. fue un actor, cineasta y guionista estadounidense. Su primer papel relevante fue como secundario en el reparto de la serie de televisión Rawhide (1959-1965). Alcanzó la fama interpretando al Hombre sin nombre en los spaghetti western conocidos como Trilogía del dólar, que dirigió Sergio Leone en la década de 1960 —Por un puñado de dólares, La muerte tenía un precio y El bueno, el feo y el malo—, y a Harry Callahan en la serie de películas de Harry el Sucio entre los años 1971 y 1988. Estos papeles, entre otros, lo convirtieron en un icono cultural de masculinidad.",
-      "views": 427391,
-      "url": "https://es.wikipedia.org/wiki/Clint_Eastwood",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 495
-      },
-      "researched_on": "2026-12-24",
-      "summary": "Clint Eastwood murió el 22 de diciembre de 2026 a los 96 años en su rancho de Carmel, California, y el anuncio de su fallecimiento explica el fuerte aumento de visitas a su biografía. La familia atribuyó la muerte a causas naturales, según confirmó después el forense del condado de Monterey. La noticia generó una cobertura internacional y homenajes a una carrera de más de siete décadas como actor y director, con títulos como Harry el Sucio y Million Dollar Baby.",
-      "news": [
-        {
-          "url": "https://www.elespanol.com/sociedad/20261223/muere-clint-eastwood-anos-ultima-hora-directo-hollywood-da-ultimo-adios-harry-sucio/1003744504851_10.html",
-          "title": "Muere Clint Eastwood a los 96 años: causa del fallecimiento, última hora y reacciones en directo",
-          "source": "El Español",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.eltiempo.com/cultura/cine-y-tv/revelan-la-causa-de-muerte-de-clint-eastwood-actor-y-director-ganador-de-cuatro-premios-oscar-quien-fallecio-a-los-96-anos-en-carmel-california-3611670",
-          "title": "Revelan la causa de muerte de Clint Eastwood, actor y director ganador de cuatro premios Óscar, quien falleció a los 96 años en Carmel, California",
-          "source": "El Tiempo",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.milenio.com/espectaculos/famosos/de-que-murio-clint-eastwood-esto-sabemos",
-          "title": "De qué murió Clint Eastwood; esto sabemos de su muerte",
-          "source": "Grupo Milenio",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://www.lanacion.com.ar/espectaculos/murio-el-emblematico-actor-clint-eastwood-a-los-96-anos-nid22122026/",
-          "title": "Murió el emblemático actor y director Clint Eastwood, a los 96 años",
-          "source": "LA NACION",
-          "date": "2026-12-22"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Clint%20Eastwood&hl=es"
-      }
-    },
-    {
-      "rank": 2,
       "title": "Cayetana Álvarez de Toledo",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cayetana Álvarez de Toledo</span></span>",
       "description": "política, periodista y aristócrata española",
       "extract": "Cayetana Álvarez de Toledo Peralta-Ramos, xv marquesa de Casa Fuerte, es una doctora en Historia y política española. También posee nacionalidad argentina y francesa. Desde el 23 de diciembre de 2026 es presidenta del Congreso de los Diputados.",
-      "views": 370772,
+      "views": 177776,
       "url": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg/330px-Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -95,12 +50,98 @@
       }
     },
     {
+      "rank": 2,
+      "title": "Clint Eastwood",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
+      "description": "actor y director de cine estadounidense (1930-2026)",
+      "extract": "Clinton Eastwood Jr. fue un actor, cineasta y guionista estadounidense. Su primer papel relevante fue como secundario en el reparto de la serie de televisión Rawhide (1959-1965). Alcanzó la fama interpretando al Hombre sin nombre en los spaghetti western conocidos como Trilogía del dólar, que dirigió Sergio Leone en la década de 1960 —Por un puñado de dólares, La muerte tenía un precio y El bueno, el feo y el malo—, y a Harry Callahan en la serie de películas de Harry el Sucio entre los años 1971 y 1988. Estos papeles, entre otros, lo convirtieron en un icono cultural de masculinidad.",
+      "views": 95395,
+      "url": "https://es.wikipedia.org/wiki/Clint_Eastwood",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Clint_Eastwood_%282019%29.jpg/330px-Clint_Eastwood_%282019%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "researched_on": "2026-12-24",
+      "summary": "Clint Eastwood murió el 22 de diciembre de 2026 a los 96 años en su rancho de Carmel, California, y el anuncio de su fallecimiento explica el fuerte aumento de visitas a su biografía. La familia atribuyó la muerte a causas naturales, según confirmó después el forense del condado de Monterey. La noticia generó una cobertura internacional y homenajes a una carrera de más de siete décadas como actor y director, con títulos como Harry el Sucio y Million Dollar Baby.",
+      "news": [
+        {
+          "url": "https://www.elespanol.com/sociedad/20261223/muere-clint-eastwood-anos-ultima-hora-directo-hollywood-da-ultimo-adios-harry-sucio/1003744504851_10.html",
+          "title": "Muere Clint Eastwood a los 96 años: causa del fallecimiento, última hora y reacciones en directo",
+          "source": "El Español",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.eltiempo.com/cultura/cine-y-tv/revelan-la-causa-de-muerte-de-clint-eastwood-actor-y-director-ganador-de-cuatro-premios-oscar-quien-fallecio-a-los-96-anos-en-carmel-california-3611670",
+          "title": "Revelan la causa de muerte de Clint Eastwood, actor y director ganador de cuatro premios Óscar, quien falleció a los 96 años en Carmel, California",
+          "source": "El Tiempo",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.milenio.com/espectaculos/famosos/de-que-murio-clint-eastwood-esto-sabemos",
+          "title": "De qué murió Clint Eastwood; esto sabemos de su muerte",
+          "source": "Grupo Milenio",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://www.lanacion.com.ar/espectaculos/murio-el-emblematico-actor-clint-eastwood-a-los-96-anos-nid22122026/",
+          "title": "Murió el emblemático actor y director Clint Eastwood, a los 96 años",
+          "source": "LA NACION",
+          "date": "2026-12-22"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Clint%20Eastwood&hl=es"
+      }
+    },
+    {
       "rank": 3,
+      "title": "Pedro Rosemblat",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pedro Rosemblat</span></span>",
+      "description": "periodista y streamer argentino",
+      "extract": "Pedro Rosemblat es un conductor de radio, humorista, streamer, columnista y escritor argentino. Es el fundador del canal de streaming Gelatina.",
+      "views": 25007,
+      "url": "https://es.wikipedia.org/wiki/Pedro_Rosemblat",
+      "thumbnail": null,
+      "summary": "El interés por el artículo se debe sobre todo a la entrevista en vivo que el presidente Javier Milei concedió a Pedro Rosemblat en la Casa Rosada el 23 de diciembre de 2026. La transmisión alcanzó un pico de más de 726.000 espectadores simultáneos en YouTube, en el canal Gelatina, del que Rosemblat es fundador. Tras el encuentro, Rosemblat reconoció que el intercambio fue difícil, y la prensa argentina también retomó su vida personal, incluida su relación con Lali Espósito.",
+      "news": [
+        {
+          "url": "https://www.ambito.com/politica/pedro-rosemblat-hablo-el-mano-mano-javier-milei-sabiamos-que-era-dificil-n6359384",
+          "title": "Pedro Rosemblat habló tras el mano a mano con Javier Milei: \"Sabíamos que era difícil\"",
+          "source": "Ámbito",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://rionegro.com.ar/politica/en-vivo-la-entrevista-de-pedro-rosemblat-a-javier-milei-en-casa-rosada-hora-como-verla-y-minuto-a-minuto-4846576",
+          "title": "Milei con Rosemblat: qué dijo sobre $Libra y ANDIS, el rol de Vaca Muerta para Malvinas y las elecciones 2027",
+          "source": "Diario Río Negro",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.eldia.com/politica-y-economia/vivo-entrevista-de-pedro-rosemblat-a-javier-milei-politica-y-economia_1798049243",
+          "title": "Entrevista de Pedro Rosemblat a Javier Milei: LIBRA y ANDIS, Malvinas y un áspero cierre",
+          "source": "El Día",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.lanacion.com.ar/politica/quien-es-pedro-rosemblat-el-streamer-que-entrevistara-a-milei-nid18122026/",
+          "title": "Quién es Pedro Rosemblat, el streamer que entrevistará a Milei",
+          "source": "La Nación",
+          "date": "2026-12-18"
+        }
+      ],
+      "researched_on": "2026-12-25",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Pedro%20Rosemblat&hl=es"
+      }
+    },
+    {
+      "rank": 4,
       "title": "Marquesado de Casa Fuerte",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Marquesado de Casa Fuerte</span></span>",
       "description": "título nobiliario español",
       "extract": "El marquesado de Casa Fuerte es un título de la nobleza española otorgado a Juan Vázquez de Acuña y Bejarano, capitán general de los Reales Ejércitos, virrey de Aragón, Mallorca y Nueva España, caballero de la Orden de Santiago, por el rey Felipe V de España, mediante real decreto del 12 de julio de 1708, real despacho del 27 de febrero de 1709, con el vizcondado previo de Hinestrosa.",
-      "views": 41058,
+      "views": 21996,
       "url": "https://es.wikipedia.org/wiki/Marquesado_de_Casa_Fuerte",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Coat_of_Arms_of_the_Marquisate_of_Casa_Fuerte.svg/langes-330px-Coat_of_Arms_of_the_Marquisate_of_Casa_Fuerte.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -140,12 +181,102 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "title": "Raphael (cantante)",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Raphael (cantante)</span></span>",
+      "description": "cantante y actor español",
+      "extract": "Miguel Rafael Martos Sánchez, conocido como Raphael, es un cantante y actor español. Popular a nivel mundial por su amplio rango vocal y su presencia escénica, ha vendido más de 70 millones de álbumes en hasta 7 idiomas. Su carrera se expande por más de 60 años, con una gran influencia en el mercado hispanohablante desde principios de la década de 1960 hasta la actualidad.",
+      "views": 20602,
+      "url": "https://es.wikipedia.org/wiki/Raphael_(cantante)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Raphael_at_2014_MIFF.jpg/330px-Raphael_at_2014_MIFF.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 470
+      },
+      "summary": "El interés se concentra en la Nochebuena de 2026, cuando TVE emite en La 1 un especial musical protagonizado por Raphael, titulado \"Yo sigo siendo aquel\", que conmemora los 60 años de su debut en Eurovisión. Días antes, el cantante había cerrado su gira Raphaelísimo con un Movistar Arena lleno en Madrid, tras recuperarse de un episodio de salud que obligó a suspender un concierto en A Coruña en noviembre. También ha anunciado nuevas fechas para 2027, lo que mantiene su nombre en la actualidad.",
+      "news": [
+        {
+          "url": "https://elfolio.es/raphael-especial-navidad-2026",
+          "title": "Raphael regresa a TVE y celebra los 60 años de su debut en Eurovisión",
+          "source": "El Folio",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://www.hola.com/actualidad/20261224942735/raphael-incombustible-a-los-83-especial-nochebuena/",
+          "title": "Raphael, incombustible a los 83 años: protagonista del especial de Nochebuena tras su espectacular regreso en Madrid y sus nuevos planes para 2027",
+          "source": "Hola",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://www.elvigia.net/espectaculos/2026/12/24/raphael-vuelve-con-fuerza-a-los-escenarios-481077.html",
+          "title": "Raphael vuelve con fuerza a los escenarios",
+          "source": "El Vigía",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://www.cibaonoticias.com/raphael-cierra-gira-2026-madrid/",
+          "title": "Raphael cierra su gira de 2026 con un lleno total en Madrid",
+          "source": "Cibao Noticias",
+          "date": "2026-12-20"
+        }
+      ],
+      "researched_on": "2026-12-25",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Raphael%20%28cantante%29&hl=es"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Avengers: Doomsday",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Doomsday</span></span>",
+      "description": "película de 2026 dirigida por Anthony Russo y Joe Russo",
+      "extract": "Avengers: Doomsday es una película de superhéroes estadounidense de 2026 basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, es la quinta película de la hexalogía de Avengers, después de Avengers: Endgame (2019), y la película número 39 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo y escrita por Michael Waldron, Stephen McFeely, Chris McKenna y Erik Sommers, la película cuenta con un reparto coral liderado por Robert Downey Jr. como Doctor Doom. Después de que Doom desencadena el colapso del multiverso, miembros de los Vengadores, los Cuatro Fantásticos y los X-Men de tres universos supervivientes se unen en un intento por salvar sus respectivos mundos.",
+      "views": 17854,
+      "url": "https://es.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Avengers_Doomsday_logo.png/330px-Avengers_Doomsday_logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 131
+      },
+      "researched_on": "2026-12-16",
+      "summary": "El interés parece deberse al estreno de Avengers: Doomsday en cines, previsto para el 18 de diciembre de 2026, apenas tres días después de la fecha de consulta. Algunos medios latinoamericanos citan el 17 de diciembre, pero Marvel y Disney indican el 18 en Estados Unidos. La promoción reciente, con un nuevo tráiler y la venta de entradas ya abierta, suma atención al título. Las coberturas destacan el reparto coral encabezado por Robert Downey Jr. como Doctor Doom y la reunión de personajes de distintos universos.",
+      "news": [
+        {
+          "url": "https://www.eluniversal.com.co/farandula/2026/12/15/vengadores-doomsday-fecha-de-estreno-reparto-y-detalles-de-la-pelicula-de-marvel/",
+          "title": "‘Vengadores: Doomsday’: fecha de estreno, reparto y detalles de la película de Marvel",
+          "source": "El Universal",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://www.infobae.com/entretenimiento/2026/11/26/tres-franquicias-un-solo-universo-todo-lo-que-se-sabe-sobre-el-estreno-de-avengers-doomsday/",
+          "title": "Tres franquicias, un solo universo: todo lo que se sabe sobre el estreno de “Avengers: Doomsday”",
+          "source": "Infobae",
+          "date": "2026-11-26"
+        },
+        {
+          "url": "https://www.sensacine.com.mx/noticias/noticia-1000235509/",
+          "title": "De los Vengadores a los X-Men: todo lo que sabemos de 'Avengers: Doomsday'",
+          "source": "SensaCine México",
+          "date": ""
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/articles/cu-ndo-se-estrena-avengers-200221387.html",
+          "title": "¿Cuándo se estrena Avengers: Doomsday? Esto es lo que sabemos",
+          "source": "Yahoo Entretenimiento",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Avengers%3A%20Doomsday&hl=es"
+      }
+    },
+    {
+      "rank": 7,
       "title": "Scott Eastwood",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Scott Eastwood</span></span>",
       "description": "actor y modelo estadounidense",
       "extract": "Scott Clinton Reeves-Eastwood, más conocido como Scott Eastwood o como Scott Reeves, es un actor, modelo y productor cinematográfico estadounidense.",
-      "views": 40794,
+      "views": 15116,
       "url": "https://es.wikipedia.org/wiki/Scott_Eastwood",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scott_Eastwood_2025.jpg/330px-Scott_Eastwood_2025.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -185,98 +316,57 @@
       }
     },
     {
-      "rank": 5,
-      "title": "Morgan Eastwood",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Morgan Eastwood</span></span>",
-      "description": "actriz estadounidense",
-      "extract": "Morgan Eastwood es una actriz estadounidense, conocida principalmente por sus apariciones esporádicas en producciones dirigidas por su padre, el cineasta Clint Eastwood.",
-      "views": 32342,
-      "url": "https://es.wikipedia.org/wiki/Morgan_Eastwood",
-      "thumbnail": null,
-      "researched_on": "2026-12-24",
-      "summary": "El interés por Morgan Eastwood parece estar ligado a la muerte de su padre, el cineasta y actor Clint Eastwood, cuyo fallecimiento motivó homenajes de Hollywood en las fechas previas al 23 de diciembre de 2026. Las publicaciones de esos días repasan la vida familiar del director, y Morgan aparece como su única hija con Dina Ruiz y la menor de sus ocho hijos conocidos. El artículo de la wiki recoge además sus breves apariciones infantiles en películas de su padre, como Million Dollar Baby y El sustituto.",
-      "news": [
-        {
-          "url": "https://www.ambito.com/espectaculos/hollywood-despidio-clint-eastwood-los-emotivos-mensajes-arnold-schwarzenegger-morgan-freeman-y-otras-estrellas-n6359027",
-          "title": "Hollywood despidió a Clint Eastwood: los emotivos mensajes de Arnold Schwarzenegger, Morgan Freeman y otras estrellas",
-          "source": "Ámbito",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.milenio.com/espectaculos/famosos/hijos-de-clint-eastwood-quienes-son-a-que-se-dedican",
-          "title": "¿Quiénes son los HIJOS de Clint Eastwood y a qué se dedican?",
-          "source": "Grupo Milenio",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.hola.com/us-es/celebrities/20261223942806/clint-eastwood-esposas-romances-ocho-hijos/",
-          "title": "Clint Eastwood: quiénes fueron los grandes amores de su vida y cuántos hijos tuvo",
-          "source": "Hola",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.lanacion.com.ar/espectaculos/quienes-son-los-8-hijos-de-clint-eastwood-y-a-que-se-dedican-nid23122026/",
-          "title": "Quiénes son los ocho hijos de Clint Eastwood y a qué se dedican",
-          "source": "La Nación",
-          "date": "2026-12-23"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Morgan%20Eastwood&hl=es"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Dina Ruiz",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dina Ruiz</span></span>",
-      "description": "Presentadora de noticias, filántropa",
-      "extract": "Dina Marie Ruiz es una reportera y presentadora de televisión en Estados Unidos.",
-      "views": 31377,
-      "url": "https://es.wikipedia.org/wiki/Dina_Ruiz",
+      "rank": 8,
+      "title": "Navidad",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Navidad</span></span>",
+      "description": "festividad del cristianismo que celebra el nacimiento de Jesús",
+      "extract": "La Navidad es una fiesta anual que conmemora el nacimiento de Jesucristo y que se celebra principalmente el 25 de diciembre como fiesta religiosa y cultural entre miles de millones de personas de todo el mundo. Fiesta central del año litúrgico en el cristianismo, sigue al tiempo de Adviento o al Ayuno de la Natividad, e inicia el tiempo de Navidad, que históricamente en Occidente dura doce días y culmina en la Noche de Reyes. El día de Navidad es festivo en muchos países, es celebrado religiosamente por la mayoría de los cristianos, así como culturalmente por muchos no cristianos, y forma parte integrante de la temporada festiva que lo rodea.",
+      "views": 14284,
+      "url": "https://es.wikipedia.org/wiki/Navidad",
       "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/DinaEastwood.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 275,
-        "height": 559
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Mural_-_Birth_of_Christ.jpg/330px-Mural_-_Birth_of_Christ.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 220
       },
-      "researched_on": "2026-12-24",
-      "summary": "El interés por el artículo de Dina Ruiz parece estar motivado por la muerte de su exesposo, el actor y director Clint Eastwood, ocurrida el 22 de diciembre de 2026 a los 96 años. Ruiz, periodista y presentadora de televisión, se casó con Eastwood en 1996 y se divorciaron en 2014, y juntos tuvieron a su hija Morgan. La cobertura de la muerte de Eastwood incluyó también repasos de su vida sentimental, lo que probablemente ha llevado a más lectores a consultar la biografía de Ruiz.",
+      "summary": "El artículo sobre la Navidad recibió mucho interés el 24 de diciembre de 2026 porque ese día es la Nochebuena, la víspera de la festividad que se celebra el 25. Ese mismo jueves, en España, el Rey Felipe VI pronunció su tradicional mensaje navideño, y la Navidad estuvo presente en la actualidad internacional, como la tregua de 48 horas entre Rusia y Ucrania por las fiestas o la misa del gallo en Belén. La mayor parte de los lectores parece buscar información sobre costumbres de la noche, como la cena familiar, los villancicos y la misa de medianoche.",
       "news": [
         {
-          "url": "https://univision.com/noticias/estados-unidos/muere-clint-eastwood-leyenda-del-cine-en-ho-a-los-96-anos",
-          "title": "Muere Clint Eastwood, leyenda del cine en Ho, a los 96 años",
-          "source": "Univision",
+          "url": "https://infobae.com/espana/agencias/2026/12/23/hoy-sera-noticia-jueves-24-de-diciembre",
+          "title": "Hoy será noticia. Jueves, 24 de diciembre",
+          "source": "Infobae (EFE)",
           "date": "2026-12-23"
         },
         {
-          "url": "https://www.infobae.com/america/agencias/2026/12/23/muere-clint-eastwood-una-de-las-grandes-leyendas-de-hollywood-a-los-96-anos/",
-          "title": "Muere Clint Eastwood, una de las grandes leyendas de Hollywood, a los 96 años",
-          "source": "Infobae",
-          "date": "2026-12-23"
+          "url": "https://www.telemundo.com/noticias/noticias-telemundo/internacional/video/esto-es-noticia-en-el-mundo-este-jueves-24-de-diciembre-de-2026-tmvo13257721",
+          "title": "Esto es noticia en el mundo este jueves 24 de diciembre de 2026",
+          "source": "Telemundo",
+          "date": "2026-12-24"
         },
         {
-          "url": "https://www.hola.com/actualidad/20261223942640/muere-clint-eastwood-96-anyos/",
-          "title": "Muere Clint Eastwood a los 96 años en su rancho de Carmel: el hombre que esquió hasta los 90 y que tuvo 8 hijos con 6 mujeres diferentes",
-          "source": "Hola",
-          "date": "2026-12-23"
+          "url": "https://es-us.noticias.yahoo.com/noticias-24-diciembre-2026-tarde-170034417.html",
+          "title": "Últimas noticias | 24 diciembre 2026 - Tarde",
+          "source": "Yahoo Noticias (EFE)",
+          "date": "2026-12-24"
         },
         {
-          "url": "https://okdiario.com/cool/famosos/intensa-vida-sentimental-clint-eastwood-dos-matrimonios-ocho-hijos-ultimo-amor-que-perdio-2024-21457784",
-          "title": "La intensa vida sentimental de Clint Eastwood: dos matrimonios, ocho hijos y un último amor que perdió en 2024",
-          "source": "OKDiario",
-          "date": "2026-12-23"
+          "url": "https://www.ambito.com/informacion-general/navidad-2026-como-funcionaran-los-servicios-el-transporte-y-los-comercios-este-24-y-25-diciembre-n6359536",
+          "title": "Navidad 2026: cómo funcionarán los servicios, el transporte y los comercios este 24 y 25 de diciembre en CABA",
+          "source": "Ámbito",
+          "date": "2026-12-24"
         }
       ],
+      "researched_on": "2026-12-25",
       "search_links": {
-        "news": "https://news.google.com/search?q=Dina%20Ruiz&hl=es"
+        "news": "https://news.google.com/search?q=Navidad&hl=es"
       }
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "Pepa Millán",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pepa Millán</span></span>",
       "description": "política española de Vox y vicepresidenta primera del Congreso de los Diputados",
       "extract": "María José Rodríguez de Millán Parro, más conocida como Pepa Millán, es una jurista, columnista y política española del partido Vox, es la vicepresidenta primera del Congreso de los Diputados desde el 23 de Diciembre del 2026.",
-      "views": 30764,
+      "views": 13233,
       "url": "https://es.wikipedia.org/wiki/Pepa_Mill%C3%A1n",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/20250911_Visita_Pepa_Feria_Albacete-37_%2854780954632%29_%28cropped%29.jpg/330px-20250911_Visita_Pepa_Feria_Albacete-37_%2854780954632%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -316,134 +406,48 @@
       }
     },
     {
-      "rank": 8,
-      "title": "Kimber Lynn Eastwood",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kimber Lynn Eastwood</span></span>",
-      "description": "actriz estadounidense",
-      "extract": "Kimber Lynn Eastwood Los Ángeles, California, Estados Unidos, 17 de junio de 1964) también conocida como Kimber Tunnis, es una productora de cine estadounidense.",
-      "views": 27543,
-      "url": "https://es.wikipedia.org/wiki/Kimber_Lynn_Eastwood",
-      "thumbnail": null,
-      "researched_on": "2026-12-24",
-      "summary": "Es probable que el interés esté relacionado con la muerte de su padre, Clint Eastwood, ya que una cobertura reciente sobre la hija del actor incluye una sección titulada «Latest: Death of Clint Eastwood». No se ha podido confirmar la fecha exacta de ese suceso ni encontrar cobertura en español. Kimber Eastwood, hija del actor con la bailarina y especialista de cine Roxanne Tunis, es maquilladora profesional y ha trabajado en programas como Wheel of Fortune.",
-      "news": [
-        {
-          "url": "https://www.nacionale.com/en/articles/who-is-kimber-eastwood-clint-eastwood-daughter-roxanne-tunis-wheel-of-fortune",
-          "title": "Who is Kimber Eastwood? Clint Eastwood's daughter with Roxanne Tunis, who did makeup on Wheel of Fortune",
-          "source": "Nacionale",
-          "date": ""
-        },
-        {
-          "url": "https://www.foxnews.com/entertainment/clint-eastwood-daughter-turned-family-tradition-wheel-fortune-career",
-          "title": "Clint Eastwood's daughter turned family tradition into 'Wheel of Fortune' career",
-          "source": "Fox News",
-          "date": ""
-        },
-        {
-          "url": "https://eldiario.es/cultura/clint-eastwood-leyenda-cine-fallece-96-anos-edad_1_13754983.html",
-          "title": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
-          "source": "eldiario.es",
-          "date": ""
-        },
-        {
-          "url": "https://fox56.com/news/local/clint-eastwood-dies-at-96-daughter-recalls-familys-scranton-roots",
-          "title": "Clint Eastwood dies at 96; daughter recalls family's Scranton roots",
-          "source": "Fox 56",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Kimber%20Lynn%20Eastwood&hl=es"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Sondra Locke",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sondra Locke</span></span>",
-      "description": "actriz estadounidense",
-      "extract": "Sandra Louise Smith, más conocida por su nombre artístico Sondra Locke, fue una actriz, cantante y directora de cine estadounidense, conocida por aparecer en varias películas del actor y director Clint Eastwood, del que fue compañera sentimental entre 1975 y 1989.",
-      "views": 26104,
-      "url": "https://es.wikipedia.org/wiki/Sondra_Locke",
+      "rank": 10,
+      "title": "Camilo (cantante)",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Camilo (cantante)</span></span>",
+      "description": "cantante colombiano",
+      "extract": "Camilo Echeverry Correa, conocido simplemente como Camilo, es un cantante, compositor y músico colombiano. Debutó en el 2008, tras ganar el concurso de talentos Factor Xs de su país en el año 2007.",
+      "views": 11816,
+      "url": "https://es.wikipedia.org/wiki/Camilo_(cantante)",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sondra_Locke_1976.jpg/330px-Sondra_Locke_1976.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Camilo_in_2019.jpg/330px-Camilo_in_2019.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
         "height": 444
       },
-      "researched_on": "2026-12-24",
-      "summary": "El interés parece estar impulsado por la muerte reciente de Clint Eastwood, con quien Sondra Locke fue pareja entre 1975 y 1989, según informan medios estadounidenses en inglés. La cobertura recuerda la relación de la pareja, marcada por una batalla legal, y las seis películas que hicieron juntos. Locke murió en 2018, y no se han encontrado noticias recientes en español que confirmen el motivo.",
+      "summary": "Camilo es tendencia por el cierre de su gira mundial \"Camilo Worldwide Tour 2026\", con dos conciertos en el Movistar Arena de Bogotá los días 11 y 12 de diciembre de 2026. Antes, el cantante se había presentado en Barranquilla a comienzos de diciembre, y después anunció cuatro funciones adicionales en Colombia para abril de 2027, cuya preventa comenzó el 14 de diciembre. No se ha reportado un hecho específico del 24 de diciembre, por lo que el interés probablemente se debe a la repercusión de esas fechas de fin de año y a la popularidad de canciones como \"Vida de Rico\", \"Tutu\", \"Índigo\" y \"Pegao\".",
       "news": [
         {
-          "url": "https://www.primetimer.com/news/what-happened-to-sondra-locke-fans-recall-clint-eastwoods-troubled-relationship-with-actress",
-          "title": "What happened to Sondra Locke? Fans recall Clint Eastwood's troubled relationship with actress",
-          "source": "PRIMETIMER",
+          "url": "https://citytv.eltiempo.com/noticias/cultura-y-entretenimiento/camilo-en-bogota-2026-guia-completa-y-nuevas-fechas-de-su-tour-en-colombia_98114",
+          "title": "Camilo en Bogotá 2026: guía completa y nuevas fechas de su tour en Colombia",
+          "source": "Citytv",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://canaltrece.com.co/noticias/camilo-en-colombia-2026-fechas-boletas-y-lugares-de-sus-conciertos/",
+          "title": "Camilo en Colombia 2026: fechas, boletas y lugares de sus conciertos",
+          "source": "Canal Trece",
           "date": ""
         },
         {
-          "url": "https://hollywoodlife.com/feature/who-was-sondra-locke-clint-eastwood-former-partner-5592162/",
-          "title": "Who Was Sondra Locke? About Clint Eastwood's Former Partner",
-          "source": "HollywoodLife",
+          "url": "https://www.eltiempo.com/cultura/musica-y-libros/camilo-suma-una-segunda-fecha-en-bogota-y-se-prepara-para-celebrar-diciembre-con-la-tribu-3582722",
+          "title": "Camilo suma una segunda fecha en Bogotá y se prepara para celebrar diciembre con La Tribu",
+          "source": "El Tiempo",
           "date": ""
         },
         {
-          "url": "https://www.soapcentral.com/entertainment/what-happened-sondra-locke-clint-eastwood-fan-recalls-feud-actor-passes-away",
-          "title": "What happened between Sondra Locke and Clint Eastwood? A look back at their tumultuous relationship and legal battle",
-          "source": "Soap Central",
-          "date": ""
-        },
-        {
-          "url": "https://www.justjared.com/2026/12/22/who-were-clint-eastwoods-wives-partners-his-most-recent-girlfriend-passed-away-two-years-before-his-death/",
-          "title": "Who Were Clint Eastwood's Wives & Partners? His Most Recent Girlfriend Passed Away Two Years Before His Death",
-          "source": "Just Jared",
-          "date": "2026-12-22"
+          "url": "https://www.eluniversal.com.co/farandula/2026/06/03/camilo-anuncio-concierto-en-bogota-fecha-precios-y-todo-lo-que-debe-saber/",
+          "title": "Camilo anunció concierto en Bogotá: fecha, precios y todo lo que debe saber",
+          "source": "El Universal",
+          "date": "2026-06-03"
         }
       ],
+      "researched_on": "2026-12-25",
       "search_links": {
-        "news": "https://news.google.com/search?q=Sondra%20Locke&hl=es"
-      }
-    },
-    {
-      "rank": 10,
-      "title": "Alberto Asarta",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Asarta</span></span>",
-      "description": "militar y político español",
-      "extract": "Alberto Asarta Cuevas es un político y militar retirado español. Ascendido a general de división en septiembre de 2009, ha participado en misiones internacionales de paz en El Salvador, Bosnia-Herzegovina y Líbano, y en la Fuerza multinacional desplegada en la guerra de Irak.",
-      "views": 25940,
-      "url": "https://es.wikipedia.org/wiki/Alberto_Asarta",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Comisi%C3%B3n_mixta_de_Seguridad_Nacional_%28cropped%29.jpg/330px-Comisi%C3%B3n_mixta_de_Seguridad_Nacional_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 470
-      },
-      "researched_on": "2026-12-24",
-      "summary": "El interés por el artículo se debe a que Alberto Asarta, diputado de Vox, presidió la Mesa de Edad en la sesión constitutiva de la XVI Legislatura del Congreso de los Diputados, celebrada el 23 de diciembre de 2026. Por ser el miembro de mayor edad, con 75 años, le correspondió dirigir la apertura, y al terminar su intervención con una felicitación navideña y un «viva España» generó reacciones políticas y en redes sociales. Su trayectoria militar, que incluye el ascenso a general de división en 2009 y misiones de paz en El Salvador, Bosnia, Líbano e Irak, también despierta curiosidad entre los lectores.",
-      "news": [
-        {
-          "url": "https://www.elindependiente.com/espana/2026/12/23/general-asarte-termina-discurso-congreso-navidad-espana/",
-          "title": "El general Asarta termina su discurso en el Congreso con un \"¡Feliz Navidad a todos y viva España!\"",
-          "source": "El Independiente",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.diariocritico.com/nacional/discurso-alberto-asarta-viva-espana-congreso",
-          "title": "El discurso del militar de Vox que estremeció a izquierda y nacionalistas en el Congreso: \"Viva España\"",
-          "source": "Diario Crítico",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.elespanol.com/espana/politica/20261223/asarta-diputado-mayor-edad-discrepancia-legitima-necesaria-mision-debe-comun-servir-espana/1003744505072_0.html",
-          "title": "Asarta, diputado de mayor edad: \"La discrepancia es legítima y necesaria, pero la misión debe ser común, servir a España\"",
-          "source": "El Español",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://diariodeespana.es/politica/quien-es-alberto-asarta-el-general-de-vox-que-presidira-la-mesa-de-edad-del-congreso",
-          "title": "Quién es Alberto Asarta, el general de Vox que presidirá la Mesa de Edad del Congreso",
-          "source": "Diario de España",
-          "date": "2026-12-23"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Alberto%20Asarta&hl=es"
+        "news": "https://news.google.com/search?q=Camilo%20%28cantante%29&hl=es"
       }
     }
   ]

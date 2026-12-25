@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "date": "2026-12-24",
-  "views_date": "2026-12-23",
-  "generated_at": "2026-12-24T13:07:59-08:00",
+  "date": "2026-12-25",
+  "views_date": "2026-12-24",
+  "generated_at": "2026-12-25T04:08:31-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
       "description": "acteur, réalisateur et compositeur américain (1930 – 2026)",
       "extract": "Clint Eastwood [klɪnt iːstwʊd] est un acteur, réalisateur, compositeur et producteur de cinéma américain, né le 31 mai 1930 à San Francisco (Californie) et mort le 22 décembre 2026 à Carmel (Californie). Autodidacte, il entre grâce à des amis au studio Universal où il interprète d'abord de petits rôles dans des séries B, puis l'un des rôles phares de la série Rawhide.",
-      "views": 642815,
+      "views": 141360,
       "url": "https://fr.wikipedia.org/wiki/Clint_Eastwood",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Clint_Eastwood_1976_%28cropped%29.jpg/330px-Clint_Eastwood_1976_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -55,7 +55,7 @@
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Filmographie de Clint Eastwood</span></span>",
       "description": "filmographie",
       "extract": "Voici la filmographie complète de Clint Eastwood avec la mention du box-office, si elle est disponible.",
-      "views": 190616,
+      "views": 58422,
       "url": "https://fr.wikipedia.org/wiki/Filmographie_de_Clint_Eastwood",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/ClintEastwoodCannesMay08.jpg/330px-ClintEastwoodCannesMay08.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -96,11 +96,304 @@
     },
     {
       "rank": 3,
+      "title": "Le Bon, la Brute et le Truand",
+      "display_title": "<i>Le Bon, la Brute et le Truand</i>",
+      "description": "film de Sergio Leone en 1966",
+      "extract": "Le Bon, la Brute et le Truand est un film ouest-allemand-hispano-italien réalisé par Sergio Leone et sorti en 1966. Parmi les plus célèbres westerns de l'histoire du cinéma, il est considéré comme la quintessence du style « western spaghetti ».",
+      "views": 44105,
+      "url": "https://fr.wikipedia.org/wiki/Le_Bon%2C_la_Brute_et_le_Truand",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/9/97/Le_Bon_la_Brute_et_le_Truand_Logo.svg/langfr-330px-Le_Bon_la_Brute_et_le_Truand_Logo.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 155
+      },
+      "summary": "L'article est probablement consulté en raison du décès de Clint Eastwood, l'un des trois acteurs principaux, le 22 décembre 2026, selon une mention relevée sur Letterboxd qui le présente comme un hommage, mais cette information n'a pas été confirmée par les articles d'actualité trouvés. Le film est aussi programmé sur France 3 dans une version restaurée à la date du 24 décembre, ce qui peut accroître la fréquentation de la page. Une sortie Blu-ray et 4K Ultra HD en novembre 2026 et une reprise en salles annoncée pour août 2026 contribuent également à l'actualité du film.",
+      "news": [
+        {
+          "url": "https://cineomnia.substack.com/p/the-good-the-bad-and-the-ugly",
+          "title": "The Good, the Bad and the Ugly",
+          "source": "CineOmnia",
+          "date": "2026-12-17"
+        },
+        {
+          "url": "https://regard-critique.fr/home-cinema/le-bon-la-brute-et-le-truand/",
+          "title": "LE BON, LA BRUTE ET LE TRUAND",
+          "source": "Regard Critique",
+          "date": "2026-11-23"
+        },
+        {
+          "url": "https://www.hdnumerique.com/actualite/articles/22760-bon-brute-truand-4k.html",
+          "title": "Le Bon, la Brute et le Truand (1966) en 4K Ultra HD Blu-ray le 4 novembre en France",
+          "source": "HD Numérique",
+          "date": ""
+        },
+        {
+          "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=19395.html",
+          "title": "Le Bon, la brute et le truand de Sergio Leone",
+          "source": "AlloCiné",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-25",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Le%20Bon%2C%20la%20Brute%20et%20le%20Truand&hl=fr"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
+      "description": "page de liste de Wikimédia",
+      "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 11 avril 2027 et 25 avril 2027.",
+      "views": 34136,
+      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+      "thumbnail": null,
+      "researched_on": "2026-11-29",
+      "summary": "La page est très consultée parce que de nouveaux sondages sur la présidentielle de 2027 ont été publiés fin novembre 2026, dont un sondage OpinionWay pour CNews qui place Marine Le Pen en tête avec 33 %. Jean-Luc Mélenchon reste second avec 16 % et David Lisnard progresse jusqu'à la troisième place dans ce même sondage. Le retrait de François Ruffin, le 21 novembre, et l'entrée en lice de nouveaux candidats comme Dominique de Villepin ont aussi alimenté l'attention autour de la course. Le scrutin doit se tenir les 18 avril et 2 mai 2027.",
+      "news": [
+        {
+          "url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
+          "title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
+          "source": "CNews",
+          "date": "2026-11-26"
+        },
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-a-50-chez-les-18-24-ans-contre-5-chez-les-plus-de-65-ans-189843",
+          "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
+          "source": "Le JDD",
+          "date": ""
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion",
+          "title": "Sondage : le vainqueur de l'élection présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
+          "source": "Public Sénat",
+          "date": ""
+        },
+        {
+          "url": "https://fr.news.yahoo.com/sport/francois-ruffin-retire-candidature-a-181352223.html",
+          "title": "François Ruffin retire sa candidature à la présidentielle 2027 face à « l'impasse » à gauche",
+          "source": "Yahoo! Actualités",
+          "date": "2026-11-21"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Cédric Doumbè",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cédric Doumbè</span></span>",
+      "description": "kick-boxeur et pratiquant d’arts martiaux mixtes franco-camerounais",
+      "extract": "Cédric Doumbé, né le 30 août 1992 à Douala (Cameroun), est un pratiquant franco-camerounais d'arts martiaux mixtes (MMA) et précédemment kick-boxeur. Depuis 2023, il est engagé dans la catégorie des poids mi-moyens au Professional Fighters League (PFL).",
+      "views": 24286,
+      "url": "https://fr.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A8",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Cedric-Doumbe-2017.jpg/330px-Cedric-Doumbe-2017.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 248
+      },
+      "summary": "Cédric Doumbé est en tête d'affiche de la soirée Jake Paul vs Cedric Doumbe, disputée le 24 décembre 2026 à la Coca-Cola Arena de Dubaï, ce qui explique l'afflux de lecteurs ce jour-là. Il s'agissait de son premier combat de boxe en plus de deux ans, face à la vedette de YouTube américaine. Selon les comptes rendus publiés, il l'a emporté par KO au sixième round.",
+      "news": [
+        {
+          "url": "https://www.ouest-france.fr/sport/boxe/boxe-la-reaction-de-cedric-doumbe-vainqueur-de-jake-paul-par-ko-je-suis-le-visage-du-sport-de-combat-en-france-aujourdhui-080b1fbc-004a-11f2-8655-5e6c9321deed",
+          "title": "Boxe. La réaction de Cédric Doumbè, vainqueur de Jake Paul par KO : « Je suis le visage du sport de combat en France aujourd'hui… »",
+          "source": "Ouest-France",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://boxemag.ouest-france.fr/resultat/boxe-resultat/resultats-des-combats-jake-paul-vs-cedric-doumbe-en-direct",
+          "title": "Résultats des combats Jake Paul vs Cédric Doumbé en direct",
+          "source": "Boxemag (Ouest-France)",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://lasueur.com/fighter/cedric-doumbe",
+          "title": "Cédric Doumbé : fiche, palmarès et actus MMA",
+          "source": "La Sueur",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://www.flashscore.fr/actualites/cedric-doumbe-de-retour-en-boxe-face-a-jake-paul-le-24-decembre-a-dubai/AVu6utE4/",
+          "title": "Cédric Doumbé de retour en boxe face à Jake Paul le 24 décembre à Dubaï",
+          "source": "Flashscore",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-25",
+      "search_links": {
+        "news": "https://news.google.com/search?q=C%C3%A9dric%20Doumb%C3%A8&hl=fr"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Lee Van Cleef",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lee Van Cleef</span></span>",
+      "description": "acteur américain (1925-1989), figure emblématique du western spaghetti",
+      "extract": "Lee Van Cleef, né le 9 janvier 1925 à Somerville et mort le 16 décembre 1989 à Oxnard (Californie) est un acteur américain.",
+      "views": 22126,
+      "url": "https://fr.wikipedia.org/wiki/Lee_Van_Cleef",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lee_Van_Cleef_-_Death_Rides_A_Horse_%281%29.jpg/330px-Lee_Van_Cleef_-_Death_Rides_A_Horse_%281%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 437
+      },
+      "summary": "L'intérêt pour Lee Van Cleef semble lié à la ressortie en version restaurée 4K de Le Bon, la Brute et le Truand, qui fête ses 60 ans en 2026. Le film de Sergio Leone, dans lequel il tient le rôle de Sentenza, est l'un des monuments du western spaghetti, le genre que l'article décrit comme son emblème. Aucune autre actualité récente le concernant n'a été relevée dans les sources consultées, de sorte que cette explication reste la plus plausible, sans confirmation de l'effet précis de la ressortie sur les consultations du 24 décembre.",
+      "news": [
+        {
+          "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=904.html",
+          "title": "Lee Van Cleef - Actualités (AlloCiné)",
+          "source": "AlloCiné",
+          "date": "2026-12-06"
+        }
+      ],
+      "researched_on": "2026-12-25",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Lee%20Van%20Cleef&hl=fr"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Jake Paul",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jake Paul</span></span>",
+      "description": "vidéaste web américain",
+      "extract": "Jake Paul, né le 17 janvier 1997 à Cleveland, est un vidéaste web, acteur et un boxeur américain.",
+      "views": 21219,
+      "url": "https://fr.wikipedia.org/wiki/Jake_Paul",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Jake_Paul_%2853116882732%29.jpg/330px-Jake_Paul_%2853116882732%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "summary": "Jake Paul est très consulté le 24 décembre 2026 parce qu'il effectue son retour sur le ring ce jour-là, lors d'une soirée de boxe à Dubaï. Selon Hypebeast, le combat est programmé pour la veille de Noël et oppose Paul à Cédric Doumbé, champion de kickboxing, dans une rencontre en huit rounds en catégorie cruiser. Ce retour fait suite à une longue absence due à une blessure, après sa défaite contre Anthony Joshua à Miami en décembre 2025, où il avait subi une fracture de la mâchoire.",
+      "news": [
+        {
+          "url": "https://hypebeast.com/2026/11/jake-paul-boxing-return-dubai-december-christmas-eve-2026-announcement",
+          "title": "Jake Paul to Make Boxing Return in Dubai Following Year-Long Injury Hiatus",
+          "source": "Hypebeast",
+          "date": "2026-11-02"
+        },
+        {
+          "url": "https://libnanews.com/boxe-cedric-doumbe-bat-jake-paul-par-ko-a-dubai/",
+          "title": "Boxe : Cédric Doumbé bat Jake Paul par KO à Dubaï",
+          "source": "Libnanews",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://rdcsport.cd/news/jake-paul-ko-cedric-doumbe-dubai",
+          "title": "Jake Paul mis KO par Cédric Doumbé à Dubaï",
+          "source": "RDC Sport",
+          "date": ""
+        },
+        {
+          "url": "https://hypebeast.com/2026/12/cedric-doumbe-knocks-out-jake-paul-sixth-round-dubai-ksi",
+          "title": "Cédric Doumbé Knocks Out Jake Paul in Dubai",
+          "source": "Hypebeast",
+          "date": "2026-12-24"
+        }
+      ],
+      "researched_on": "2026-12-25",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Jake%20Paul&hl=fr"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Eli Wallach",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Eli Wallach</span></span>",
+      "description": "acteur américain",
+      "extract": "Eli Wallach est un acteur américain, né le 7 décembre 1915 à New York et mort le 24 juin 2014 dans la même ville.",
+      "views": 20486,
+      "url": "https://fr.wikipedia.org/wiki/Eli_Wallach",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Eli_Wallach_-_publicity.jpg/330px-Eli_Wallach_-_publicity.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 410
+      },
+      "summary": "Eli Wallach figure au casting du western « Le Bon, la Brute et le Truand », diffusé sur France 3 le 24 décembre 2026 dans le cadre d'un marathon d'hommage à Clint Eastwood, décédé quelques jours plus tôt. Le film de Sergio Leone, où Wallach incarne Tuco, a été programmé en soirée après la mort de l'acteur, ce qui explique la hausse de fréquentation de sa page. Selon la presse française, la chaîne a déprogrammé en urgence une fiction pour lancer cet hommage.",
+      "news": [
+        {
+          "url": "https://programmetv.ouest-france.fr/chaines/programme-tv-france-3-80/mort-de-clint-eastwood-pourquoi-france-3-a-t-elle-deprogramme-en-urgence-alex-hugo-avec-samuel-le-bihan-ce-jeudi-24-decembre-c975ec50-ffa4-11f1-83ca-55352d6cd7ec",
+          "title": "Mort de Clint Eastwood : pourquoi France 3 a-t-elle déprogrammé en urgence « Alex Hugo » avec Samuel Le Bihan ce jeudi 24 décembre ?",
+          "source": "Ouest-France",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://geekslands.fr/clint-eastwood-films-tele-ce-soir-hommage-programme",
+          "title": "Hommage à Clint Eastwood : les films à voir à la télé ce soir et jusqu'au 3 janvier",
+          "source": "Geekslands",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.feminactu.com/2026/12/le-bon-la-brute-et-le-truand-france-3/",
+          "title": "« Le Bon, la Brute et le Truand » ce soir sur France 3 : la chaîne déprogramme « Alex Hugo » pour rendre hommage à Clint Eastwood",
+          "source": "Femin Actu",
+          "date": ""
+        },
+        {
+          "url": "https://www.leblogtvnews.com/2026/12/deprogrammations-tv-en-hommage-a-clint-eastwood-diffusion-de-films-et-documentaires.html",
+          "title": "Nombreuses déprogrammations TV en hommage à Clint Eastwood sur TF1, France 2, France 3, France 5 et Paris Première.",
+          "source": "LeBlogTVNews",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-25",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Eli%20Wallach&hl=fr"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Sylvain Durif",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sylvain Durif</span></span>",
+      "description": "personnalité médiatique française née en 1969",
+      "extract": "Sylvain Durif, né le 23 août 1969 à Nantua, est un vidéaste web français, connu notamment sous les appellations de « Christ cosmique » et de « Grand Monarque ». Il acquiert une notoriété sur l'Internet francophone en décembre 2012, lors de la médiatisation des prédictions de fin du monde associées au village de Bugarach, dans l'Aude.",
+      "views": 19043,
+      "url": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png/330px-Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 186
+      },
+      "summary": "Sylvain Durif, connu sous les surnoms de « Christ cosmique » et « Grand Monarque », a annoncé le 23 août 2026 sa candidature à l'élection présidentielle de 2027, ce qui relance l'attention sur son profil. Son entrée dans la course a provoqué une forte exposition sur les réseaux sociaux, notamment après son passage dans l'émission LEGEND et un débat prévu sur GPTV le 18 décembre. Figure d'internet depuis sa notoriété acquise à Bugarach en 2012, il fait aussi l'objet de critiques sur ses propos complotistes.",
+      "news": [
+        {
+          "url": "https://fr.news.yahoo.com/face-sombre-sylvain-durif-christ-175208264.html",
+          "title": "La face sombre de Sylvain Durif, le « Christ cosmique »",
+          "source": "Yahoo! Actualités",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.sudradio.fr/sud-radio/retro-2026-sylvain-durif-la-personnalite-cosmique-de-lannee",
+          "title": "Rétro 2026 : Sylvain Durif, la personnalité cosmique de l'année",
+          "source": "Sud Radio",
+          "date": ""
+        },
+        {
+          "url": "https://www.onefm.ch/podcasts/le-tour-des-reseaux-avec-herve-10-12-2026-1651/",
+          "title": "Sylvain Durif, le Christ cosmique et ses pouvoirs",
+          "source": "ONE FM",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://www.zinfos974.com/il-se-prend-pour-le-christ-cosmique-et-veut-interdire-le-wi-fi-qui-est-sylvain-durif-candidat-lunaire-a-la-presidentielle-2027/",
+          "title": "Il se prend pour le \"christ cosmique\" et veut interdire le Wi-Fi… Qui est Sylvain Durif, candidat lunaire à la présidentielle 2027 ?",
+          "source": "Zinfos974",
+          "date": "2026-11-29"
+        }
+      ],
+      "researched_on": "2026-12-25",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Sylvain%20Durif&hl=fr"
+      }
+    },
+    {
+      "rank": 10,
       "title": "Sondra Locke",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sondra Locke</span></span>",
       "description": "actrice américaine",
       "extract": "Sondra Locke est une actrice, réalisatrice et productrice américaine, née le 28 mai 1944 à Shelbyville (Tennessee) et morte le 3 novembre 2018 à Los Angeles (Californie).",
-      "views": 57133,
+      "views": 18499,
       "url": "https://fr.wikipedia.org/wiki/Sondra_Locke",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sondra_Locke_1976.jpg/330px-Sondra_Locke_1976.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -137,305 +430,6 @@
       ],
       "search_links": {
         "news": "https://news.google.com/search?q=Sondra%20Locke&hl=fr"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "Josey Wales hors-la-loi",
-      "display_title": "<i>Josey Wales hors-la-loi</i>",
-      "description": "film sorti en 1976",
-      "extract": "Josey Wales hors-la-loi est un film américain réalisé par Clint Eastwood et sorti en 1976. Il s'agit d'une adaptation du roman The Rebel Outlaw: Josey Wales de Forrest Carter.",
-      "views": 56454,
-      "url": "https://fr.wikipedia.org/wiki/Josey_Wales_hors-la-loi",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Clint_Eastwood_filming_The_Outlaw_Josey_Wales_%281976_publicity_photo%29.jpg/330px-Clint_Eastwood_filming_The_Outlaw_Josey_Wales_%281976_publicity_photo%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 279
-      },
-      "researched_on": "2026-12-24",
-      "summary": "Aucun événement récent précis n'a pu être confirmé comme cause de cet intérêt ; l'intérêt est probablement lié au 50e anniversaire de la sortie du film en 1976. Le film, réalisé et interprété par Clint Eastwood, adapte le roman The Rebel Outlaw: Josey Wales de Forrest Carter. Le pic de 56 454 consultations un 23 décembre suggère aussi une consultation saisonnière, par exemple à l'occasion de diffusions télévisées ou de rétrospectives de fin d'année, sans que cela soit vérifié.",
-      "news": [
-        {
-          "url": "https://www.rts.ch/info/culture/cinema/2026/article/clint-eastwood-mort-a-96-ans-d-une-figure-complexe-d-hollywood-29457497.html",
-          "title": "Clint Eastwood: mort à 96 ans d'une figure complexe d'Hollywood",
-          "source": "RTS",
-          "date": ""
-        },
-        {
-          "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
-          "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
-          "source": "ABC News",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Josey%20Wales%20hors-la-loi&hl=fr"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
-      "description": "page de liste de Wikimédia",
-      "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 11 avril 2027 et 25 avril 2027.",
-      "views": 40432,
-      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-      "thumbnail": null,
-      "researched_on": "2026-11-29",
-      "summary": "La page est très consultée parce que de nouveaux sondages sur la présidentielle de 2027 ont été publiés fin novembre 2026, dont un sondage OpinionWay pour CNews qui place Marine Le Pen en tête avec 33 %. Jean-Luc Mélenchon reste second avec 16 % et David Lisnard progresse jusqu'à la troisième place dans ce même sondage. Le retrait de François Ruffin, le 21 novembre, et l'entrée en lice de nouveaux candidats comme Dominique de Villepin ont aussi alimenté l'attention autour de la course. Le scrutin doit se tenir les 18 avril et 2 mai 2027.",
-      "news": [
-        {
-          "url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
-          "title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
-          "source": "CNews",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-a-50-chez-les-18-24-ans-contre-5-chez-les-plus-de-65-ans-189843",
-          "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
-          "source": "Le JDD",
-          "date": ""
-        },
-        {
-          "url": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion",
-          "title": "Sondage : le vainqueur de l'élection présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
-          "source": "Public Sénat",
-          "date": ""
-        },
-        {
-          "url": "https://fr.news.yahoo.com/sport/francois-ruffin-retire-candidature-a-181352223.html",
-          "title": "François Ruffin retire sa candidature à la présidentielle 2027 face à « l'impasse » à gauche",
-          "source": "Yahoo! Actualités",
-          "date": "2026-11-21"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Scott Eastwood",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Scott Eastwood</span></span>",
-      "description": "acteur américain",
-      "extract": "Scott Eastwood, de son vrai nom Scott Reeves, né le 21 mars 1986 à Carmel-by-the-Sea, en Californie (États-Unis), est un acteur américain.",
-      "views": 38402,
-      "url": "https://fr.wikipedia.org/wiki/Scott_Eastwood",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Scott_Eastwood_by_Gage_Skidmore_2.jpg/330px-Scott_Eastwood_by_Gage_Skidmore_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 423
-      },
-      "researched_on": "2026-12-24",
-      "summary": "Scott Eastwood est recherché depuis l'annonce de la mort de son père, Clint Eastwood, décédé le 22 décembre 2026 à son domicile de Carmel-by-the-Sea (Californie), à l'âge de 96 ans. Le fils de l'acteur et réalisateur est donc naturellement consulté par les lecteurs qui veulent en savoir plus sur sa famille et sa carrière. Le 23 décembre, plusieurs médias ont republié des propos anciens de Scott sur sa crainte de perdre son père et sur les auditions qu'il a dû passer pour décrocher des rôles dans les films de Clint.",
-      "news": [
-        {
-          "url": "https://stylecaster.com/entertainment/celebrity-news/1234977604/scott-eastwood-clint-death/",
-          "title": "Scott Eastwood Revealed His Biggest Fear Months Before His Dad Clint's Death: 'That Does Scare Me'",
-          "source": "StyleCaster",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.promiflash.de/news/2026/12/23/scott-eastwood-fuerchtete-beim-abschied-von-clint-zu-fehlen.html",
-          "title": "Scott Eastwood fürchtete, beim Abschied von Clint zu fehlen",
-          "source": "Promiflash",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://uk.news.yahoo.com/scott-eastwood-reveals-auditioned-clint-045557085.html",
-          "title": "Scott Eastwood Reveals He Auditioned for Clint Eastwood's Films Despite Being His Son",
-          "source": "Yahoo News UK",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://fr.mediamass.net/people/clint-eastwood",
-          "title": "Clint Eastwood : Info, actualité, potins - Médiamass",
-          "source": "Médiamass",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Scott%20Eastwood&hl=fr"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "William Sheller",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">William Sheller</span></span>",
-      "description": "compositeur et chanteur français (1946-2026)",
-      "extract": "William Sheller est un auteur-compositeur-interprète et musicien français, né le 9 juillet 1946 dans le 17e arrondissement de Paris et mort le 17 décembre 2026 à Saint-Hilaire-Saint-Mesmin (Loiret).",
-      "views": 26255,
-      "url": "https://fr.wikipedia.org/wiki/William_Sheller",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Identite-WilliamSheller-1976-Sacem.png/330px-Identite-WilliamSheller-1976-Sacem.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 341
-      },
-      "researched_on": "2026-12-19",
-      "summary": "L'auteur-compositeur-interprète William Sheller est mort le 17 décembre 2026 à l'âge de 80 ans, ce qui explique l'afflux de lecteurs sur son article le 18 décembre. Retiré de la scène depuis la fin des années 2010, il vivait dans le Loiret, et la nouvelle de son décès a été relayée dans la presse française dès le lendemain. Son décès a suscité de nombreux hommages, notamment de Pascal Obispo, avec qui il avait enregistré un dernier titre.",
-      "news": [
-        {
-          "url": "https://www.franceinfo.fr/culture/le-chanteur-william-sheller-est-mort-a-l-age-de-80-ans_8335353.html",
-          "title": "Le chanteur William Sheller est mort à l'âge de 80 ans",
-          "source": "franceinfo",
-          "date": "2026-12-18"
-        },
-        {
-          "url": "https://www.deltafm.fr/mort-de-william-sheller-le-pianiste-s-est-eteint-a-80-ans",
-          "title": "Mort de William Sheller : le pianiste s'est éteint à 80 ans",
-          "source": "Delta FM",
-          "date": "2026-12-18"
-        },
-        {
-          "url": "https://www.parismatch.be/actualites/people/2026/12/18/jai-quinze-ans-devant-moi-quelles-sont-les-causes-de-la-mort-de-william-sheller-LW7PBBVEPBFZ3GAFIA5N6JZXZU/",
-          "title": "\"J'ai quinze ans devant moi\" : quelles sont les causes de la mort de William Sheller ?",
-          "source": "Paris Match Belgique",
-          "date": "2026-12-18"
-        },
-        {
-          "url": "https://www.cnews.fr/culture/2026-12-18/mort-de-william-sheller-emmanuel-macron-pascal-obispo-didier-barbelivien-les",
-          "title": "Mort de William Sheller : Emmanuel Macron, Pascal Obispo, Didier Barbelivien... Les hommages se multiplient après la disparition du chanteur",
-          "source": "CNews",
-          "date": "2026-12-18"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=William%20Sheller&hl=fr"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Kyle Eastwood",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kyle Eastwood</span></span>",
-      "description": "compositeur de film, acteur et bassiste de jazz américain",
-      "extract": "Kyle Eastwood, né le 19 mai 1968 à Los Angeles (États-Unis), est un musicien et acteur américain.",
-      "views": 23952,
-      "url": "https://fr.wikipedia.org/wiki/Kyle_Eastwood",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Kyle_Eastwood.jpg/330px-Kyle_Eastwood.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 221
-      },
-      "researched_on": "2026-12-24",
-      "summary": "Kyle Eastwood fait l'objet d'un regain d'intérêt après la mort de son père, le cinéaste Clint Eastwood, décédé le 22 décembre 2026 à l'âge de 96 ans. Les médias ont largement repris les déclarations récentes du musicien, qui évoquait peu avant ce décès la fin de vie paisible de son père. Kyle Eastwood, contrebassiste de jazz et compositeur, a par ailleurs signé la musique de plusieurs films de son père.",
-      "news": [
-        {
-          "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238645.html",
-          "title": "\"Il était heureux, détendu\" : voici comment Clint Eastwood a passé ses derniers jours selon ses enfants Kyle et Alison",
-          "source": "AlloCiné",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/kyle-eastwood-honors-father-clint-051229189.html",
-          "title": "Kyle Eastwood Honors Late Father Clint Eastwood, Shares Fond Memories After His Passing",
-          "source": "Yahoo Entertainment",
-          "date": ""
-        },
-        {
-          "url": "https://www.news24.com.au/lifestyle/celebrity-life/clint-eastwoods-son-kyle-revealed-how-hollywood-legend-spent-his-final-days-in-interview-weeks-before-death/news-story/e1c274d98fdcd1a8d06e04edd8a3dfd2?nk=3bf65a5b4d26edd58a2a800cbd60a445-1798108168",
-          "title": "Clint Eastwood's son Kyle revealed how Hollywood legend spent his final days in interview just weeks before death",
-          "source": "News24",
-          "date": ""
-        },
-        {
-          "url": "https://www.nacionale.com/en/articles/who-is-kyle-eastwood-clint-eastwood-son-jazz-bassist-film-scores",
-          "title": "Who is Kyle Eastwood? Clint Eastwood's son is a jazz bassist who scored his father's films",
-          "source": "Nacionale",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Kyle%20Eastwood&hl=fr"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Francesca Eastwood",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Francesca Eastwood</span></span>",
-      "description": "actrice américaine",
-      "extract": "Francesca Eastwood, née le 7 août 1993 à Redding, en Californie (États-Unis) est une actrice américaine.",
-      "views": 23891,
-      "url": "https://fr.wikipedia.org/wiki/Francesca_Eastwood",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8_%28cropped%29.jpg/330px-Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 412
-      },
-      "researched_on": "2026-12-24",
-      "summary": "L'article attire l'attention parce que l'acteur et réalisateur Clint Eastwood, père de Francesca Eastwood, est mort à l'âge de 96 ans le 22 décembre 2026 dans son ranch de Californie. Sa famille a confirmé le décès, et la presse internationale a rappelé que l'actrice fait partie de ses huit enfants. Des photos de famille publiées par sa mère, l'actrice Frances Fisher, et les hommages des proches ont suscité un regain de curiosité pour la vie de la comédienne.",
-      "news": [
-        {
-          "url": "https://www.lessentiel.lu/fr/story/de-clint-eastwood-clint-eastwood-laisse-dans-la-peine-8-enfants-nes-de-6-compagnes-103690912",
-          "title": "Clint Eastwood meurt à 96 ans: comment il vivait ses derniers mois",
-          "source": "L'Essentiel",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://fr.news.yahoo.com/sport/tr%C3%A8s-grande-famille-clint-eastwood-132406331.html",
-          "title": "La (très) grande famille de Clint Eastwood avait eu droit à sa téléréalité façon Kardashian",
-          "source": "Yahoo Actualités",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541",
-          "title": "Clint Eastwood's Cause Of Death Confirmed",
-          "source": "Deadline",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.20min.ch/fr/story/deces-de-clint-eastwood-comment-se-portait-la-legende-du-cinema-avant-sa-mort-103690737",
-          "title": "Mort de Clint Eastwood: ses derniers moments paisibles en famille",
-          "source": "20 minutes",
-          "date": "2026-12-22"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Francesca%20Eastwood&hl=fr"
-      }
-    },
-    {
-      "rank": 10,
-      "title": "Sur la route de Madison",
-      "display_title": "<i>Sur la route de Madison</i>",
-      "description": "film de Clint Eastwood sorti en 1995",
-      "extract": "Sur la route de Madison est un film américain réalisé par Clint Eastwood et sorti en 1995. Il s'agit d'une adaptation du roman du même nom de Robert James Waller, best-seller paru en 1992.",
-      "views": 22890,
-      "url": "https://fr.wikipedia.org/wiki/Sur_la_route_de_Madison",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Roseman_Bridge.jpg/330px-Roseman_Bridge.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 248
-      },
-      "researched_on": "2026-12-24",
-      "summary": "Le réalisateur et acteur américain Clint Eastwood est mort le 22 décembre 2026 à l'âge de 96 ans, ce qui explique l'afflux de lecteurs vers ce film qu'il a réalisé en 1995. La famille a annoncé un décès de causes naturelles survenu à son domicile de Carmel, en Californie. Le film, adapté du roman de Robert James Waller, réunit Clint Eastwood et Meryl Streep et figure parmi les titres les plus connus de sa filmographie.",
-      "news": [
-        {
-          "url": "https://www.france24.com/fr/culture/20261223-cinema-hollywood-clint-eastwood-mort-deces-96-ans",
-          "title": "Le géant du cinéma américain Clint Eastwood est mort à l'âge de 96 ans",
-          "source": "France 24",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.boursorama.com/actualite-economique/actualites/clint-eastwood-geant-de-hollywood-est-mort-a-96-ans-797feb4b6485a77709cb7fca195f46de",
-          "title": "Clint Eastwood, géant de Hollywood, est mort à 96 ans",
-          "source": "Boursorama",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=12994.html",
-          "title": "Mort de Clint Eastwood : L'Inspecteur Harry, Impitoyable, Gran Torino...",
-          "source": "AlloCiné",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
-          "title": "Clint Eastwood, 'Dirty Harry' Star and Oscar-Winning Director, Dies at 96",
-          "source": "Variety",
-          "date": "2026-12-22"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Sur%20la%20route%20de%20Madison&hl=fr"
       }
     }
   ]
