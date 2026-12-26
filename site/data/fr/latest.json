@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "date": "2026-12-25",
-  "views_date": "2026-12-24",
-  "generated_at": "2026-12-25T13:08:00-08:00",
+  "date": "2026-12-26",
+  "views_date": "2026-12-25",
+  "generated_at": "2026-12-26T04:08:28-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,12 +10,12 @@
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
       "description": "acteur, réalisateur et compositeur américain (1930 – 2026)",
       "extract": "Clint Eastwood [klɪnt iːstwʊd] est un acteur, réalisateur, compositeur et producteur de cinéma américain, né le 31 mai 1930 à San Francisco (Californie) et mort le 22 décembre 2026 à Carmel (Californie). Autodidacte, il entre grâce à des amis au studio Universal où il interprète d'abord de petits rôles dans des séries B, puis l'un des rôles phares de la série Rawhide.",
-      "views": 141360,
+      "views": 105747,
       "url": "https://fr.wikipedia.org/wiki/Clint_Eastwood",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Clint_Eastwood_1976_%28cropped%29.jpg/330px-Clint_Eastwood_1976_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 440
+        "height": 495
       },
       "researched_on": "2026-12-24",
       "summary": "L'acteur et réalisateur américain Clint Eastwood est mort le 22 décembre 2026 à son domicile de Carmel, en Californie, à l'âge de 96 ans, ce qui explique l'afflux de lecteurs sur sa page. Sa famille a indiqué qu'il était décédé de causes naturelles. Figure majeure d'Hollywood, il a été acteur dans des westerns et des films policiers, puis réalisateur, avec quatre Oscars obtenus pour ses films. Les hommages venant de nombreuses personnalités du cinéma ont suivi l'annonce.",
@@ -51,11 +51,56 @@
     },
     {
       "rank": 2,
+      "title": "Harry Potter (série télévisée)",
+      "display_title": "<i>Harry Potter</i> (série télévisée)",
+      "description": "série télévisée",
+      "extract": "Harry Potter est une série télévisée américano-britannique développée par Francesca Gardiner et Jon Brown diffusée depuis le 25 décembre 2026 sur HBO Max. La série est une adaptation des aventures de Harry Potter écrites par la romancière J. K. Rowling entre le 26 juin 1997 et le 21 juillet 2007. Elle est produite par HBO Entertainment, Brontë Film & TV, Warner Bros. Television Studios et Heyday Films.",
+      "views": 54336,
+      "url": "https://fr.wikipedia.org/wiki/Harry_Potter_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 158
+      },
+      "summary": "La série Harry Potter de HBO Max, diffusée à partir du 25 décembre 2026, suscite l'intérêt des lecteurs pour sa sortie le jour de Noël. Les deux premiers épisodes ont été mis en ligne à 9h (heure française), et les six suivants doivent sortir chaque semaine à partir de janvier. Une campagne promotionnelle quotidienne, « 25 jours à Poudlard », lancée par HBO Max le 1er décembre, a préparé cette sortie.",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/monicamercuri/2026/12/25/harry-potter-release-schedule-when-do-new-episodes-drop-on-hbo-max/",
+          "title": "Harry Potter’ Release Schedule—When Do New Episodes Drop On HBO Max?",
+          "source": "Forbes",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://serieously.ouest-france.fr/harry-potter-la-serie-quand-sortiront-les-prochains-episodes-sur-hbo-max/",
+          "title": "Harry Potter, la série : quand sortiront les prochains épisodes sur HBO Max ?",
+          "source": "Ouest-France",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://portail.free.fr/mag-free/nouveautes/serie-harry-potter-hbo-max-date-de-sortie/",
+          "title": "Harry Potter à l'école des sorciers : la série arrive sur HBO Max le 25 décembre",
+          "source": "Free",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://www.tv-direct.fr/actualites/serie-harry-potter-date-sortie-hbo-max/",
+          "title": "Harry Potter HBO Max : dates et heures de sortie des 8 épisodes",
+          "source": "TV-Direct",
+          "date": "2026-12-12"
+        }
+      ],
+      "researched_on": "2026-12-26",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Harry%20Potter%20%28s%C3%A9rie%20t%C3%A9l%C3%A9vis%C3%A9e%29&hl=fr"
+      }
+    },
+    {
+      "rank": 3,
       "title": "Filmographie de Clint Eastwood",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Filmographie de Clint Eastwood</span></span>",
       "description": "filmographie",
       "extract": "Voici la filmographie complète de Clint Eastwood avec la mention du box-office, si elle est disponible.",
-      "views": 58422,
+      "views": 50880,
       "url": "https://fr.wikipedia.org/wiki/Filmographie_de_Clint_Eastwood",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/ClintEastwoodCannesMay08.jpg/330px-ClintEastwoodCannesMay08.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -95,89 +140,48 @@
       }
     },
     {
-      "rank": 3,
-      "title": "Le Bon, la Brute et le Truand",
-      "display_title": "<i>Le Bon, la Brute et le Truand</i>",
-      "description": "film de Sergio Leone en 1966",
-      "extract": "Le Bon, la Brute et le Truand est un film ouest-allemand-hispano-italien réalisé par Sergio Leone et sorti en 1966. Parmi les plus célèbres westerns de l'histoire du cinéma, il est considéré comme la quintessence du style « western spaghetti ».",
-      "views": 44105,
-      "url": "https://fr.wikipedia.org/wiki/Le_Bon%2C_la_Brute_et_le_Truand",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/9/97/Le_Bon_la_Brute_et_le_Truand_Logo.svg/langfr-330px-Le_Bon_la_Brute_et_le_Truand_Logo.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 155
-      },
-      "researched_on": "2026-12-25",
-      "summary": "L'article est probablement consulté en raison du décès de Clint Eastwood, l'un des trois acteurs principaux, le 22 décembre 2026, selon une mention relevée sur Letterboxd qui le présente comme un hommage, mais cette information n'a pas été confirmée par les articles d'actualité trouvés. Le film est aussi programmé sur France 3 dans une version restaurée à la date du 24 décembre, ce qui peut accroître la fréquentation de la page. Une sortie Blu-ray et 4K Ultra HD en novembre 2026 et une reprise en salles annoncée pour août 2026 contribuent également à l'actualité du film.",
-      "news": [
-        {
-          "url": "https://cineomnia.substack.com/p/the-good-the-bad-and-the-ugly",
-          "title": "The Good, the Bad and the Ugly",
-          "source": "CineOmnia",
-          "date": "2026-12-17"
-        },
-        {
-          "url": "https://regard-critique.fr/home-cinema/le-bon-la-brute-et-le-truand/",
-          "title": "LE BON, LA BRUTE ET LE TRUAND",
-          "source": "Regard Critique",
-          "date": "2026-11-23"
-        },
-        {
-          "url": "https://www.hdnumerique.com/actualite/articles/22760-bon-brute-truand-4k.html",
-          "title": "Le Bon, la Brute et le Truand (1966) en 4K Ultra HD Blu-ray le 4 novembre en France",
-          "source": "HD Numérique",
-          "date": ""
-        },
-        {
-          "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=19395.html",
-          "title": "Le Bon, la brute et le truand de Sergio Leone",
-          "source": "AlloCiné",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Le%20Bon%2C%20la%20Brute%20et%20le%20Truand&hl=fr"
-      }
-    },
-    {
       "rank": 4,
-      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
-      "description": "page de liste de Wikimédia",
-      "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 11 avril 2027 et 25 avril 2027.",
-      "views": 34136,
-      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-      "thumbnail": null,
-      "researched_on": "2026-11-29",
-      "summary": "La page est très consultée parce que de nouveaux sondages sur la présidentielle de 2027 ont été publiés fin novembre 2026, dont un sondage OpinionWay pour CNews qui place Marine Le Pen en tête avec 33 %. Jean-Luc Mélenchon reste second avec 16 % et David Lisnard progresse jusqu'à la troisième place dans ce même sondage. Le retrait de François Ruffin, le 21 novembre, et l'entrée en lice de nouveaux candidats comme Dominique de Villepin ont aussi alimenté l'attention autour de la course. Le scrutin doit se tenir les 18 avril et 2 mai 2027.",
+      "title": "La Mule (film, 2018)",
+      "display_title": "<i>La Mule</i> (film, 2018)",
+      "description": "film américain de 2018 réalisé par Clint Eastwood",
+      "extract": "La Mule (The Mule) est un film américain réalisé par Clint Eastwood et sorti en 2018. Le réalisateur tient également le rôle principal, inspiré en partie de l'histoire de Leo Sharp.",
+      "views": 49600,
+      "url": "https://fr.wikipedia.org/wiki/La_Mule_(film%2C_2018)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/9/93/La_Mule_%28film%2C_2018%29-logo.png/330px-La_Mule_%28film%2C_2018%29-logo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 109
+      },
+      "summary": "La Mule est très consultée le 25 décembre 2026 surtout parce que Clint Eastwood, réalisateur et acteur principal du film, est mort le 23 décembre à l'âge de 96 ans. TF1 a programmé le film en hommage le soir de Noël, à 21h10, ce qui a sans doute amplifié l'intérêt des lecteurs. Plusieurs médias français et internationaux ont relayé l'annonce du décès et rappelé la carrière du cinéaste.",
       "news": [
         {
-          "url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
-          "title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
-          "source": "CNews",
-          "date": "2026-11-26"
+          "url": "https://tf1pro.com/actualites/article/en-hommage-clint-eastwood",
+          "title": "En hommage à Clint Eastwood",
+          "source": "TF1 Pro",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-a-50-chez-les-18-24-ans-contre-5-chez-les-plus-de-65-ans-189843",
-          "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
-          "source": "Le JDD",
-          "date": ""
+          "url": "https://www.france24.com/fr/culture/20261223-cinema-hollywood-clint-eastwood-mort-deces-96-ans",
+          "title": "Le géant du cinéma américain Clint Eastwood est mort à l'âge de 96 ans",
+          "source": "France 24",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion",
-          "title": "Sondage : le vainqueur de l'élection présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
-          "source": "Public Sénat",
-          "date": ""
+          "url": "https://www.rts.ch/info/culture/cinema/2026/article/clint-eastwood-mort-a-96-ans-d-une-figure-complexe-d-hollywood-29457497.html",
+          "title": "Clint Eastwood: mort à 96 ans d'une figure complexe d'Hollywood",
+          "source": "RTS",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://fr.news.yahoo.com/sport/francois-ruffin-retire-candidature-a-181352223.html",
-          "title": "François Ruffin retire sa candidature à la présidentielle 2027 face à « l'impasse » à gauche",
-          "source": "Yahoo! Actualités",
-          "date": "2026-11-21"
+          "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+          "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at age 96",
+          "source": "CBS News",
+          "date": "2026-12-23"
         }
       ],
+      "researched_on": "2026-12-26",
       "search_links": {
-        "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
+        "news": "https://news.google.com/search?q=La%20Mule%20%28film%2C%202018%29&hl=fr"
       }
     },
     {
@@ -186,7 +190,7 @@
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cédric Doumbè</span></span>",
       "description": "kick-boxeur et pratiquant d’arts martiaux mixtes franco-camerounais",
       "extract": "Cédric Doumbé, né le 30 août 1992 à Douala (Cameroun), est un pratiquant franco-camerounais d'arts martiaux mixtes (MMA) et précédemment kick-boxeur. Depuis 2023, il est engagé dans la catégorie des poids mi-moyens au Professional Fighters League (PFL).",
-      "views": 24286,
+      "views": 40561,
       "url": "https://fr.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A8",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Cedric-Doumbe-2017.jpg/330px-Cedric-Doumbe-2017.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -227,38 +231,11 @@
     },
     {
       "rank": 6,
-      "title": "Lee Van Cleef",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lee Van Cleef</span></span>",
-      "description": "acteur américain (1925-1989), figure emblématique du western spaghetti",
-      "extract": "Lee Van Cleef, né le 9 janvier 1925 à Somerville et mort le 16 décembre 1989 à Oxnard (Californie) est un acteur américain.",
-      "views": 22126,
-      "url": "https://fr.wikipedia.org/wiki/Lee_Van_Cleef",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lee_Van_Cleef_-_Death_Rides_A_Horse_%281%29.jpg/330px-Lee_Van_Cleef_-_Death_Rides_A_Horse_%281%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 437
-      },
-      "researched_on": "2026-12-25",
-      "summary": "L'intérêt pour Lee Van Cleef semble lié à la ressortie en version restaurée 4K de Le Bon, la Brute et le Truand, qui fête ses 60 ans en 2026. Le film de Sergio Leone, dans lequel il tient le rôle de Sentenza, est l'un des monuments du western spaghetti, le genre que l'article décrit comme son emblème. Aucune autre actualité récente le concernant n'a été relevée dans les sources consultées, de sorte que cette explication reste la plus plausible, sans confirmation de l'effet précis de la ressortie sur les consultations du 24 décembre.",
-      "news": [
-        {
-          "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=904.html",
-          "title": "Lee Van Cleef - Actualités (AlloCiné)",
-          "source": "AlloCiné",
-          "date": "2026-12-06"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Lee%20Van%20Cleef&hl=fr"
-      }
-    },
-    {
-      "rank": 7,
       "title": "Jake Paul",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jake Paul</span></span>",
       "description": "vidéaste web américain",
       "extract": "Jake Paul, né le 17 janvier 1997 à Cleveland, est un vidéaste web, acteur et un boxeur américain.",
-      "views": 21219,
+      "views": 32444,
       "url": "https://fr.wikipedia.org/wiki/Jake_Paul",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Jake_Paul_%2853116882732%29.jpg/330px-Jake_Paul_%2853116882732%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -298,48 +275,89 @@
       }
     },
     {
-      "rank": 8,
-      "title": "Eli Wallach",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Eli Wallach</span></span>",
-      "description": "acteur américain",
-      "extract": "Eli Wallach est un acteur américain, né le 7 décembre 1915 à New York et mort le 24 juin 2014 dans la même ville.",
-      "views": 20486,
-      "url": "https://fr.wikipedia.org/wiki/Eli_Wallach",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Eli_Wallach_-_publicity.jpg/330px-Eli_Wallach_-_publicity.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 410
-      },
-      "researched_on": "2026-12-25",
-      "summary": "Eli Wallach figure au casting du western « Le Bon, la Brute et le Truand », diffusé sur France 3 le 24 décembre 2026 dans le cadre d'un marathon d'hommage à Clint Eastwood, décédé quelques jours plus tôt. Le film de Sergio Leone, où Wallach incarne Tuco, a été programmé en soirée après la mort de l'acteur, ce qui explique la hausse de fréquentation de sa page. Selon la presse française, la chaîne a déprogrammé en urgence une fiction pour lancer cet hommage.",
+      "rank": 7,
+      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
+      "description": "page de liste de Wikimédia",
+      "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 11 avril 2027 et 25 avril 2027.",
+      "views": 29614,
+      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+      "thumbnail": null,
+      "researched_on": "2026-11-29",
+      "summary": "La page est très consultée parce que de nouveaux sondages sur la présidentielle de 2027 ont été publiés fin novembre 2026, dont un sondage OpinionWay pour CNews qui place Marine Le Pen en tête avec 33 %. Jean-Luc Mélenchon reste second avec 16 % et David Lisnard progresse jusqu'à la troisième place dans ce même sondage. Le retrait de François Ruffin, le 21 novembre, et l'entrée en lice de nouveaux candidats comme Dominique de Villepin ont aussi alimenté l'attention autour de la course. Le scrutin doit se tenir les 18 avril et 2 mai 2027.",
       "news": [
         {
-          "url": "https://programmetv.ouest-france.fr/chaines/programme-tv-france-3-80/mort-de-clint-eastwood-pourquoi-france-3-a-t-elle-deprogramme-en-urgence-alex-hugo-avec-samuel-le-bihan-ce-jeudi-24-decembre-c975ec50-ffa4-11f1-83ca-55352d6cd7ec",
-          "title": "Mort de Clint Eastwood : pourquoi France 3 a-t-elle déprogrammé en urgence « Alex Hugo » avec Samuel Le Bihan ce jeudi 24 décembre ?",
-          "source": "Ouest-France",
-          "date": "2026-12-24"
+          "url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
+          "title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
+          "source": "CNews",
+          "date": "2026-11-26"
         },
         {
-          "url": "https://geekslands.fr/clint-eastwood-films-tele-ce-soir-hommage-programme",
-          "title": "Hommage à Clint Eastwood : les films à voir à la télé ce soir et jusqu'au 3 janvier",
-          "source": "Geekslands",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.feminactu.com/2026/12/le-bon-la-brute-et-le-truand-france-3/",
-          "title": "« Le Bon, la Brute et le Truand » ce soir sur France 3 : la chaîne déprogramme « Alex Hugo » pour rendre hommage à Clint Eastwood",
-          "source": "Femin Actu",
+          "url": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-a-50-chez-les-18-24-ans-contre-5-chez-les-plus-de-65-ans-189843",
+          "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
+          "source": "Le JDD",
           "date": ""
         },
         {
-          "url": "https://www.leblogtvnews.com/2026/12/deprogrammations-tv-en-hommage-a-clint-eastwood-diffusion-de-films-et-documentaires.html",
-          "title": "Nombreuses déprogrammations TV en hommage à Clint Eastwood sur TF1, France 2, France 3, France 5 et Paris Première.",
-          "source": "LeBlogTVNews",
+          "url": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion",
+          "title": "Sondage : le vainqueur de l'élection présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
+          "source": "Public Sénat",
           "date": ""
+        },
+        {
+          "url": "https://fr.news.yahoo.com/sport/francois-ruffin-retire-candidature-a-181352223.html",
+          "title": "François Ruffin retire sa candidature à la présidentielle 2027 face à « l'impasse » à gauche",
+          "source": "Yahoo! Actualités",
+          "date": "2026-11-21"
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Eli%20Wallach&hl=fr"
+        "news": "https://news.google.com/search?q=Liste%20de%20sondages%20sur%20l%27%C3%A9lection%20pr%C3%A9sidentielle%20fran%C3%A7aise%20de%202027&hl=fr"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Cry Macho",
+      "display_title": "<i><span lang=\"en\">Cry Macho</span></i>",
+      "description": "film de 2021 réalisé par Clint Eastwood",
+      "extract": "Cry Macho, ou Cry Macho : Le Chemin de la rédemption au Québec, est un film américain réalisé par Clint Eastwood et sorti en 2021. Il s'agit d'une adaptation du roman du même titre de N. Richard Nash publié en 1975.",
+      "views": 17722,
+      "url": "https://fr.wikipedia.org/wiki/Cry_Macho",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Cry_Macho_logo_-_Clint_Eastwood_film.png/330px-Cry_Macho_logo_-_Clint_Eastwood_film.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 176
+      },
+      "summary": "Clint Eastwood, réalisateur et acteur de Cry Macho, est mort à l'âge de 96 ans, et le film, qui fut son dernier rôle à l'écran, est diffusé le soir de Noël sur TF1 en hommage. La chaîne a programmé à 23h25 l'inédit Cry Macho, après La Mule à 21h10. Cette double actualité explique le regain de consultations de la fiche française du film.",
+      "news": [
+        {
+          "url": "https://tf1pro.com/actualites/article/en-hommage-clint-eastwood",
+          "title": "En hommage à Clint Eastwood",
+          "source": "TF1 Pro",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/257312-cry-macho-tonight-on-tf1-clint-eastwood-s-western-following-the-mule",
+          "title": "Cry Macho tonight on TF1, Clint Eastwood's western following The Mule",
+          "source": "Sortiraparis.com",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://tv.fr/actualites/clint-eastwood-films-tele-hommage-dates-chaines-2026-12-24",
+          "title": "Clint Eastwood à la télé : films, dates et chaînes — 24 décembre 2026",
+          "source": "tv.fr",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://screenplus.fr/mort-clint-eastwood-hommage-tf1-la-mule-cry-macho/",
+          "title": "Hommage à Clint Eastwood : TF1 modifie son prime time de Noël",
+          "source": "SCREEN+",
+          "date": "2026-12-22"
+        }
+      ],
+      "researched_on": "2026-12-26",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Cry%20Macho&hl=fr"
       }
     },
     {
@@ -348,7 +366,7 @@
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sylvain Durif</span></span>",
       "description": "personnalité médiatique française née en 1969",
       "extract": "Sylvain Durif, né le 23 août 1969 à Nantua, est un vidéaste web français, connu notamment sous les appellations de « Christ cosmique » et de « Grand Monarque ». Il acquiert une notoriété sur l'Internet francophone en décembre 2012, lors de la médiatisation des prédictions de fin du monde associées au village de Bugarach, dans l'Aude.",
-      "views": 19043,
+      "views": 17442,
       "url": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png/330px-Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -389,47 +407,47 @@
     },
     {
       "rank": 10,
-      "title": "Sondra Locke",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sondra Locke</span></span>",
-      "description": "actrice américaine",
-      "extract": "Sondra Locke est une actrice, réalisatrice et productrice américaine, née le 28 mai 1944 à Shelbyville (Tennessee) et morte le 3 novembre 2018 à Los Angeles (Californie).",
-      "views": 18499,
-      "url": "https://fr.wikipedia.org/wiki/Sondra_Locke",
+      "title": "Mourir peut attendre",
+      "display_title": "<i>Mourir peut attendre</i>",
+      "description": "film de Cary Joji Fukunaga, sorti en 2021",
+      "extract": "Mourir peut attendre est un film d'espionnage britannique sorti à l'automne 2021. Réalisé par Cary Joji Fukunaga et coécrit par ce dernier avec Neal Purvis, Robert Wade et Phoebe Waller-Bridge, il s'agit de la vingt-cinquième aventure cinématographique de James Bond, et surtout de l'ultime film à mettre en scène l'acteur Daniel Craig dans le rôle du brillant agent secret, concluant ainsi l'arc narratif entamé dans Casino Royale (2006) et poursuivi dans Quantum of Solace (2008), Skyfall (2012) puis 007 Spectre (2015). Premier grand succès commercial de l'ère post-Covid-19, le film est aussi reconnu pour sa qualité technique, qui confirme le virage de « prestige » opéré par les producteurs de James Bond dans les années 2010, en engageant une distribution et une équipe technique de plus en plus reconnues par la profession.",
+      "views": 16837,
+      "url": "https://fr.wikipedia.org/wiki/Mourir_peut_attendre",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sondra_Locke_1976.jpg/330px-Sondra_Locke_1976.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/No_Time_To_Die_08.svg/langfr-330px-No_Time_To_Die_08.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 444
+        "height": 174
       },
-      "researched_on": "2026-12-24",
-      "summary": "L'article de Sondra Locke connaît un regain d'intérêt après la mort de Clint Eastwood, son ancien compagnon, survenue le 22 décembre 2026 selon les médias. Les lecteurs cherchent à en savoir plus sur leur relation, longue d'une dizaine d'années, ponctuée de tensions et de procès. Plusieurs médias rappellent aussi qu'ils ont tourné ensemble plusieurs films.",
+      "summary": "Aucun événement récent précis lié au film n'a pu être confirmé ; l'intérêt semble surtout s'expliquer par la période de fêtes de fin d'année, où les films à grand spectacle sont souvent regardés, et par les débats persistants sur la suite donnée à la franchise par Amazon. Le film conclut l'ère de Daniel Craig dans le rôle de James Bond, ce qui continue d'alimenter les discussions sur sa fin. Les sources retrouvées ne sont pas datées et ne permettent pas de relier directement la consultation du 25 décembre 2026 à une actualité particulière.",
       "news": [
         {
-          "url": "https://kohenavocats.com/sondra-locke-clint-eastwood-rupture-deux-proces-droits-compagne-jamais-mariee/",
-          "title": "Sondra Locke et Clint Eastwood, treize ans de vie commune, une rupture et deux procès : quels droits en France pour la compagne jamais mariée ?",
-          "source": "Kohen Avocats",
+          "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=212358.html",
+          "title": "James Bond 007: Mourir peut attendre - Film 2021 - AlloCiné",
+          "source": "AlloCiné",
           "date": ""
         },
         {
-          "url": "https://fr.style.yahoo.com/mort-clint-eastwood-deux-%C3%A9pouses-145800159.html",
-          "title": "Mort de Clint Eastwood : ses deux épouses, ses compagnes… Retour sur sa vie amoureuse",
-          "source": "Yahoo Style France",
+          "url": "https://www.imdb.com/news/ni65566525/",
+          "title": "James Bond's Shocking Ending in 'No Time To Die' Gives Amazon's New Creators a Major Headache",
+          "source": "IMDb",
           "date": ""
         },
         {
-          "url": "https://www.primetimer.com/news/what-happened-to-sondra-locke-fans-recall-clint-eastwoods-troubled-relationship-with-actress",
-          "title": "What happened to Sondra Locke? Fans recall Clint Eastwood's troubled relationship with actress",
-          "source": "PRIMETIMER",
-          "date": "2026-12-23"
+          "url": "https://20min.ch/fr/story/lady-gaga-coup-double-dans-le-prochain-james-bond-la-rumeur-enfle-103691802",
+          "title": "Lady Gaga en James Bond Girl et voix du générique? - 20 minutes",
+          "source": "20 minutes",
+          "date": ""
         },
         {
-          "url": "https://www.soapcentral.com/entertainment/what-happened-sondra-locke-clint-eastwood-fan-recalls-feud-actor-passes-away",
-          "title": "What happened between Sondra Locke and Clint Eastwood? A look back at their tumultuous relationship and legal battle",
-          "source": "Soap Central",
+          "url": "https://www.24matins.fr/james-bond-denis-villeneuve-promet-un-007-plus-sombre-et-imprevisible-1426450",
+          "title": "James Bond : Denis Villeneuve promet un 007 plus sombre et imprévisible",
+          "source": "24matins",
           "date": ""
         }
       ],
+      "researched_on": "2026-12-26",
       "search_links": {
-        "news": "https://news.google.com/search?q=Sondra%20Locke&hl=fr"
+        "news": "https://news.google.com/search?q=Mourir%20peut%20attendre&hl=fr"
       }
     }
   ]

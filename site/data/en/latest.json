@@ -1,61 +1,16 @@
 {
   "lang": "en",
-  "date": "2026-12-25",
-  "views_date": "2026-12-24",
-  "generated_at": "2026-12-25T13:07:56-08:00",
+  "date": "2026-12-26",
+  "views_date": "2026-12-25",
+  "generated_at": "2026-12-26T04:07:55-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Clint Eastwood",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
-      "description": "American actor and filmmaker (1930–2026)",
-      "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s, and as antihero police officer Harry Callahan in the five Dirty Harry films throughout the 1970s and 1980s. These roles, among others, made Eastwood an enduring cultural icon of masculinity. Eastwood also served as the mayor of Carmel-by-the-Sea, California, from 1986 to 1988.",
-      "views": 892220,
-      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Clint_Eastwood_-_Dirty_Harry_NBC_press_photo.webp/330px-Clint_Eastwood_-_Dirty_Harry_NBC_press_photo.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 420
-      },
-      "researched_on": "2026-12-24",
-      "summary": "Clint Eastwood died on December 22, 2026, at the age of 96 at his ranch in Carmel, California, which is driving the surge in readership. His family said he died of natural causes, and tributes followed from figures such as Steven Spielberg and Arnold Schwarzenegger. Readers are also revisiting his career, from the Dollars Trilogy and the Dirty Harry films to his Oscar wins for Unforgiven and Million Dollar Baby.",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
-          "title": "Clint Eastwood's Cause Of Death Confirmed",
-          "source": "Deadline",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96",
-          "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
-          "source": "Al Jazeera",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
-          "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
-          "source": "ABC News",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
-          "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at age 96",
-          "source": "CBS News",
-          "date": "2026-12-22"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Clint%20Eastwood&hl=en"
-      }
-    },
-    {
-      "rank": 2,
       "title": "King (2026 film)",
       "display_title": "<i>King</i> (2026 film)",
       "description": "Indian film by Siddharth Anand",
-      "extract": "King is a 2026 Indian Hindi-language action thriller film directed by Siddharth Anand, who also co-wrote the screenplay with Sujoy Ghosh and Suresh Nair. Produced by Gauri Khan and Mamta Anand under Red Chillies Entertainment and Marflix Pictures, the film stars Shah Rukh Khan in the titular role alongside, Suhana Khan, Deepika Padukone, Anil Kapoor, Abhishek Bachchan, Rani Mukerji, Jaideep Ahlawat, Raghav Juyal, Jackie Shroff, Arshad Warsi, Abhay Verma and Akshay Oberoi. The film follows a ruthless assassin who trains a young woman seeking revenge for her parents' deaths. As they pursue those responsible, they become entangled in the criminal underworld, where shifting alliances force him to confront his violent past and personal losses.",
-      "views": 536651,
+      "extract": "King is a 2026 Indian Hindi-language action thriller film co-written and directed by Siddharth Anand. Produced by Gauri Khan and Mamta Anand under Red Chillies Entertainment and Marflix Pictures, the film stars Shah Rukh Khan in the titular role alongside Suhana Khan, Abhishek Bachchan, Jaideep Ahlawat, Raghav Juyal, Jackie Shroff, Arshad Warsi, Abhay Verma and Akshay Oberoi with Deepika Padukone, Anil Kapoor, and Rani Mukerji in special appearances. The film follows a ruthless assassin who trains a young woman seeking revenge for her parents' deaths. As they pursue those responsible, they become entangled in the criminal underworld, where shifting alliances force him to confront his violent past and personal losses.",
+      "views": 617898,
       "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -95,12 +50,57 @@
       }
     },
     {
+      "rank": 2,
+      "title": "Harry Potter (TV series)",
+      "display_title": "<i>Harry Potter</i> (TV series)",
+      "description": "HBO fantasy television series",
+      "extract": "Harry Potter is a fantasy television series developed by Francesca Gardiner for HBO, based on the book series by J. K. Rowling. It is the second screen adaptation of the books, following the film series distributed by Warner Bros. Pictures, and is part of the Wizarding World franchise. Produced by HBO Entertainment, Brontë Film & TV, Heyday Television, and Warner Bros. Television, the series stars Dominic McLaughlin as Harry Potter, with Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley. The cast also includes Nick Frost as Rubeus Hagrid, John Lithgow as Albus Dumbledore, Janet McTeer as Minerva McGonagall, and Paapa Essiedu as Severus Snape, among others.",
+      "views": 446017,
+      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 158
+      },
+      "summary": "Interest is driven by the series' premiere on Christmas Day 2026, when the first two episodes debut on HBO and HBO Max. The page's traffic spike coincides with the launch of HBO's adaptation of Harry Potter and the Philosopher's Stone, the first season of an eight-episode series. A final trailer released in early December 2026 built additional anticipation for the premiere.",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/",
+          "title": "Where to Watch 'Harry Potter and the Philosopher's Stone' TV Series",
+          "source": "The Hollywood Reporter",
+          "date": ""
+        },
+        {
+          "url": "https://www.tvline.com/2339477/harry-potter-season-1-hbo-final-trailer-voldemort-peeves/",
+          "title": "HBO's Harry Potter Series Reveals Voldemort And Peeves In Final Season 1 Trailer — Watch",
+          "source": "TVLine",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://mugglenet.com/resources/harry-potter-tv-series-trailers-teasers/",
+          "title": "HBO's Harry Potter TV Series Trailers and Teasers",
+          "source": "MuggleNet",
+          "date": ""
+        },
+        {
+          "url": "https://www.fanbolt.com/185197/harry-potter-hbo-series-release-date/",
+          "title": "When Does the 'Harry Potter' HBO Series Come Out? Release Date, Cast and Episode Schedule",
+          "source": "FanBolt",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-26",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Harry%20Potter%20%28TV%20series%29&hl=en"
+      }
+    },
+    {
       "rank": 3,
       "title": "Avengers: Doomsday",
       "display_title": "<i>Avengers: Doomsday</i>",
       "description": "2026 Marvel Studios film",
       "extract": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Victor von Doom / Doctor Doom. In the film, after Doom triggers the collapse of the multiverse, members of the Avengers, Fantastic Four, and X-Men unite in an attempt to save their three respective universes.",
-      "views": 501149,
+      "views": 432678,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -141,11 +141,166 @@
     },
     {
       "rank": 4,
+      "title": "Clint Eastwood",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
+      "description": "American actor and filmmaker (1930–2026)",
+      "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s, and as antihero police officer Harry Callahan in the five Dirty Harry films throughout the 1970s and 1980s. These roles, among others, made Eastwood an enduring cultural icon of masculinity. Eastwood also served as the mayor of Carmel-by-the-Sea, California, from 1986 to 1988.",
+      "views": 386300,
+      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "researched_on": "2026-12-24",
+      "summary": "Clint Eastwood died on December 22, 2026, at the age of 96 at his ranch in Carmel, California, which is driving the surge in readership. His family said he died of natural causes, and tributes followed from figures such as Steven Spielberg and Arnold Schwarzenegger. Readers are also revisiting his career, from the Dollars Trilogy and the Dirty Harry films to his Oscar wins for Unforgiven and Million Dollar Baby.",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
+          "title": "Clint Eastwood's Cause Of Death Confirmed",
+          "source": "Deadline",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96",
+          "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+          "source": "Al Jazeera",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
+          "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
+          "source": "ABC News",
+          "date": "2026-12-22"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+          "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at age 96",
+          "source": "CBS News",
+          "date": "2026-12-22"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Clint%20Eastwood&hl=en"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Saturday night special",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Saturday night special</span></span>",
+      "description": "Inexpensive, compact, small-caliber handgun",
+      "extract": "Saturday night special is a colloquial term in the United States and Canada for inexpensive, compact, small-caliber handguns made of poor-quality metal. Sometimes known as junk guns, some states define these guns by means of composition or material strength. In the late 19th century and early 20th century, they were commonly referred to as suicide specials.",
+      "views": 345976,
+      "url": "https://en.wikipedia.org/wiki/Saturday_night_special",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/R%C3%B6hm_RG-14_at_Regan_Presidential_Library.jpg/330px-R%C3%B6hm_RG-14_at_Regan_Presidential_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 220
+      },
+      "summary": "No specific recent news event has been identified that explains why this article ranked fifth among English Wikipedia's most-read pages on 2026-12-25. Interest is likely driven by ongoing public debate over cheap handguns and gun-control laws in the United States and Canada, where the term is used. The article's own history, including its use in state laws that define these guns by composition or material strength, may also attract readers.",
+      "news": [],
+      "researched_on": "2026-12-26",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Saturday%20night%20special&hl=en"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Werwulf",
+      "display_title": "<i>Werwulf</i>",
+      "description": "2026 film by Robert Eggers",
+      "extract": "Werwulf is a 2026 period gothic supernatural folk horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón. It stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in fourteenth-century England, the film follows a village haunted by a beast that threatens the safety of a man and his family.",
+      "views": 333235,
+      "url": "https://en.wikipedia.org/wiki/Werwulf",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 260,
+        "height": 383
+      },
+      "researched_on": "2026-12-25",
+      "summary": "Werwulf, Robert Eggers' folk horror film, is drawing readers because it opens in US theaters on Christmas Day, 25 December 2026, with reviews appearing just before the release. The film, set in 14th-century England and starring Aaron Taylor-Johnson, Willem Dafoe and Lily-Rose Depp, follows a town hunted by a beast that threatens a man and his family. Critical reaction has been mixed, and the film's December 9 premiere in Los Angeles and its planned January 1, 2027 UK release add to the interest.",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-reviews-roundup-critics-aaron-taylor-johnson-horror-1236782996/",
+          "title": "'Werwulf' Gets Mixed Reviews: Here's What the Critics Are Saying",
+          "source": "The Hollywood Reporter",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://avclub.com/werwulf-review-robert-eggers-aaron-taylor-johnson-werewolf-horror",
+          "title": "Monsters and magic dwell inside us in Robert Eggers' brutal, esoteric Werwulf",
+          "source": "The A.V. Club",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://qz.com/robert-eggers-werwulf-from-nosferatu-follow-up-to-dec-25-release",
+          "title": "Robert Eggers' Werwulf moved from idea to Dec. 25 release in theaters",
+          "source": "Quartz",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.broadwayworld.com/bwwtv/article/Robert-Eggers-Aaron-Taylor-Johnson-and-Willem-Dafoe-Attend-WERWULF-Premiere-in-Los-Angeles-20261210",
+          "title": "Robert Eggers, Aaron Taylor-Johnson and Willem Dafoe Attend WERWULF Premiere in Los Angeles",
+          "source": "BroadwayWorld",
+          "date": "2026-12-10"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Werwulf&hl=en"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Cédric Doumbé",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cédric Doumbé</span></span>",
+      "description": "French mixed martial artist and kickboxer (born 1992)",
+      "extract": "Cédric Doumbé is a Cameroonian-French professional mixed martial artist, boxer, and former kickboxer, currently fighting in the Welterweight division of the Professional Fighters League (PFL).",
+      "views": 308034,
+      "url": "https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Cedric-Doumbe-2017.jpg/330px-Cedric-Doumbe-2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 248
+      },
+      "summary": "Cédric Doumbé is being read heavily because he stopped Jake Paul in the sixth round of an eight-round cruiserweight boxing bout on Christmas Eve 2026 in Dubai. The result was a major upset that drew wide coverage, and Doumbé's own profile is now getting attention as a result. Reports also say he has no next fight booked and is weighing whether to continue in boxing or MMA as the PFL merges into MVP.",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/boxing/articles/c-dric-doumb-brutally-kos-015822801.html",
+          "title": "Cédric Doumbé brutally KOs Jake Paul",
+          "source": "Yahoo Sports",
+          "date": ""
+        },
+        {
+          "url": "https://www.maxboxing.com/news/cdric-doumb-next-fight-boxing-mma-or-a-night-in-france",
+          "title": "Cédric Doumbé next fight: what comes after Jake Paul?",
+          "source": "Max Boxing",
+          "date": ""
+        },
+        {
+          "url": "https://heavy.com/sports/ufc/edric-doumbe-kos-jake-paul-boxing/",
+          "title": "VIDEO: Former PFL Fighter Cedric Doumbe KOs Jake Paul in Boxing",
+          "source": "Heavy.com",
+          "date": ""
+        },
+        {
+          "url": "https://www.boxingscene.com/events/jake-paul-vs-cedric-doumbe",
+          "title": "Paul vs Doumbé Result & Full Card Results",
+          "source": "BoxingScene",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-26",
+      "search_links": {
+        "news": "https://news.google.com/search?q=C%C3%A9dric%20Doumb%C3%A9&hl=en"
+      }
+    },
+    {
+      "rank": 8,
       "title": "The Further Mis-Adventures of Cliff Booth",
       "display_title": "<i>The Further Mis-Adventures of Cliff Booth</i>",
       "description": "2026 film by David Fincher",
-      "extract": "The Further Mis-Adventures of Cliff Booth is a 2026 American crime comedy drama film directed by David Fincher and written by Quentin Tarantino. Produced by Peter Mavromates, Ceán Chaffin, and Brad Pitt, it is a spin-off to Once Upon a Time in Hollywood (2019), with Pitt reprising his role as stunt double Cliff Booth. The cast also features Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, and Karren Karagulian.",
-      "views": 207045,
+      "extract": "The Further Mis-Adventures of Cliff Booth is a 2026 American crime comedy drama film directed by David Fincher and written by Quentin Tarantino. Produced by Peter Mavromates, Ceán Chaffin, and Brad Pitt, it is a standalone sequel and spin-off to Once Upon a Time in Hollywood (2019), with Pitt reprising his role as stunt double Cliff Booth. The cast also features Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, and Karren Karagulian.",
+      "views": 177509,
       "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/a/a2/The_Further_Mis-Adventures_of_Cliff_Booth_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -185,269 +340,93 @@
       }
     },
     {
-      "rank": 5,
-      "title": "Clint Eastwood filmography",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood filmography</span></span>",
-      "description": "American actor and filmmaker (1930–2026)",
-      "extract": "Clint Eastwood (1930–2026) was an American actor, director, producer, singer, composer, and lyricist. He appeared in over 60 films over a 72-year career that began with small, uncredited film roles and television appearances, including the eight-season series Rawhide (1959–1965). His breakout film role was as the Man with No Name in the Sergio Leone–directed Dollars Trilogy: A Fistful of Dollars (1964), For a Few Dollars More (1965), and The Good, the Bad and the Ugly (1966). In 1971, Eastwood made his directorial debut with Play Misty for Me. Also that year, he starred as San Francisco police inspector Harry Callahan in Dirty Harry. The film received critical acclaim, and spawned four more films: Magnum Force (1973), The Enforcer (1976), Sudden Impact (1983), and The Dead Pool (1988).",
-      "views": 188140,
-      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Clint_Eastwood_1976_%28cropped%29.jpg/330px-Clint_Eastwood_1976_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "researched_on": "2026-12-24",
-      "summary": "Clint Eastwood, the actor and director behind the Dirty Harry and Dollars Trilogy films, died on December 22, 2026, at age 96, which is driving readers to his filmography. His family said he died of natural causes at his ranch in Carmel, California, and the cause was later confirmed by the Monterey County Coroner's office. Tributes followed from figures including Steven Spielberg and Arnold Schwarzenegger, and readers are looking up the full list of his film roles.",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
-          "title": "Clint Eastwood's Cause Of Death Confirmed",
-          "source": "Deadline",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96",
-          "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
-          "source": "Al Jazeera",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
-          "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at age 96",
-          "source": "CBS News",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
-          "title": "Clint Eastwood, 'Dirty Harry' Star and Oscar-Winning Director, Dies at 96",
-          "source": "Variety",
-          "date": "2026-12-22"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Clint%20Eastwood%20filmography&hl=en"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Werwulf",
-      "display_title": "<i>Werwulf</i>",
-      "description": "2026 film by Robert Eggers",
-      "extract": "Werwulf is a 2026 period gothic supernatural folk horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón. The film stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in 14th-century England, the film follows a town haunted by a beast that threatens the safety of a man and his family.",
-      "views": 179375,
-      "url": "https://en.wikipedia.org/wiki/Werwulf",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 283,
-        "height": 354
-      },
-      "researched_on": "2026-12-25",
-      "summary": "Werwulf, Robert Eggers' folk horror film, is drawing readers because it opens in US theaters on Christmas Day, 25 December 2026, with reviews appearing just before the release. The film, set in 14th-century England and starring Aaron Taylor-Johnson, Willem Dafoe and Lily-Rose Depp, follows a town hunted by a beast that threatens a man and his family. Critical reaction has been mixed, and the film's December 9 premiere in Los Angeles and its planned January 1, 2027 UK release add to the interest.",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-reviews-roundup-critics-aaron-taylor-johnson-horror-1236782996/",
-          "title": "'Werwulf' Gets Mixed Reviews: Here's What the Critics Are Saying",
-          "source": "The Hollywood Reporter",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://avclub.com/werwulf-review-robert-eggers-aaron-taylor-johnson-werewolf-horror",
-          "title": "Monsters and magic dwell inside us in Robert Eggers' brutal, esoteric Werwulf",
-          "source": "The A.V. Club",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://qz.com/robert-eggers-werwulf-from-nosferatu-follow-up-to-dec-25-release",
-          "title": "Robert Eggers' Werwulf moved from idea to Dec. 25 release in theaters",
-          "source": "Quartz",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.broadwayworld.com/bwwtv/article/Robert-Eggers-Aaron-Taylor-Johnson-and-Willem-Dafoe-Attend-WERWULF-Premiere-in-Los-Angeles-20261210",
-          "title": "Robert Eggers, Aaron Taylor-Johnson and Willem Dafoe Attend WERWULF Premiere in Los Angeles",
-          "source": "BroadwayWorld",
-          "date": "2026-12-10"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Werwulf&hl=en"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Dune: Part Three",
-      "display_title": "<i>Dune: Part Three</i>",
-      "description": "2026 film by Denis Villeneuve",
-      "extract": "Dune: Part Three is a 2026 epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Villeneuve and Legendary Pictures. Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary's Mary Parent and Cale Boyter. Timothée Chalamet leads an ensemble cast as Paul Atreides, the despotic Emperor of the Known Universe forced to contend with the fallout of his ascent to the throne, including threats of an insurgency and visions of widespread pandemonium. Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach de Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, and Javier Bardem appear in supporting roles.",
-      "views": 166360,
-      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 260,
-        "height": 385
-      },
-      "researched_on": "2026-12-16",
-      "summary": "Interest is likely driven by the release of Dune: Part Three, the final film in Denis Villeneuve's trilogy, which opens in US cinemas on December 18, 2026, just as reviews appear and box office forecasts are published. Early-screening reviews began appearing around December 15–16, and the film's Los Angeles premiere took place on December 2. Analysts expect a domestic opening of roughly $91–115 million, a franchise record that would run alongside Avengers: Doomsday's opening weekend.",
-      "news": [
-        {
-          "url": "https://abc.net.au/news/2026-12-16/dune-part-three-review-zendaya-timothee-chalamet/107500282",
-          "title": "Dune: Part Three soars visually but can't stick the landing",
-          "source": "ABC News",
-          "date": "2026-12-16"
-        },
-        {
-          "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
-          "title": "Doomsday & Dune 3 $612M+ WW Presales Point To $1.1B Combined Opening Weekend",
-          "source": "Deadline",
-          "date": "2026-12-16"
-        },
-        {
-          "url": "https://www.slashfilm.com/2327399/dune-part-three-box-office-preview/",
-          "title": "Dune 3 Will Set A Box Office Record For The Franchise (But It Can't Compete With Doomsday)",
-          "source": "SlashFilm",
-          "date": ""
-        },
-        {
-          "url": "https://screenrant.com/dune-part-3-los-angeles-premiere-postponed/",
-          "title": "Dune 3 Premiere Postponed",
-          "source": "Screen Rant",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Dune%3A%20Part%20Three&hl=en"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Deaths in 2026",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
-      "description": "",
-      "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
-      "views": 149494,
-      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-      "thumbnail": null,
-      "researched_on": "2026-12-01",
-      "summary": "Interest is most likely driven by a cluster of high-profile deaths reported in late November 2026, most prominently former NFL defensive tackle Haloti Ngata, whose death was announced on November 30. Beach Boys co-founder Mike Love also died on November 28 at age 85, and his death drew wide tributes. Other recent deaths listed on the page include Duran Duran guitarist Andy Taylor, WWE wrestler Bronson Reed, and Nigerian actor Pete Edochie. No source ties the page's traffic directly to these events, so this is an inference from the timing.",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/sports/nfl/haloti-ngata-super-bowl-champion-dies-age-42-baltimore-ravens-rcna612120",
-          "title": "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion, dies at age 42",
-          "source": "NBC News",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://www.deseret.com/entertainment/2026/11/30/tributes-for-mike-love-who-died-at-85/",
-          "title": "Tributes pour in for Mike Love, The Beach Boys co-founder",
-          "source": "Deseret News",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25539836-haloti-ngata-dies-age-42-nfl-legend-won-super-bowl-47-ravens",
-          "title": "Haloti Ngata Dies at Age 42, NFL Legend Won Super Bowl 47 With Ravens",
-          "source": "Bleacher Report",
-          "date": "2026-11-30"
-        },
-        {
-          "url": "https://deadline.com/2026/11/mike-love-tributes-john-stamos-beach-boys-founding-member-1237234865/",
-          "title": "Mike Love Tributes: John Stamos Remembers Beach Boys Founding Member",
-          "source": "Deadline",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Deaths%20in%202026&hl=en"
-      }
-    },
-    {
       "rank": 9,
-      "title": "Sondra Locke",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sondra Locke</span></span>",
-      "description": "American actress & director (1944–2018)",
-      "extract": "Sandra Louise Anderson, professionally known as Sondra Locke, was an American actress and director.",
-      "views": 144904,
-      "url": "https://en.wikipedia.org/wiki/Sondra_Locke",
+      "title": "George Michael",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">George Michael</span></span>",
+      "description": "English singer-songwriter (1963–2016)",
+      "extract": "Georgios Kyriacos Panayiotou, known professionally as George Michael, was an English singer, songwriter, and record producer. Regarded as a pop culture icon, he is one of the best-selling recording artists of all time. Michael has been widely recognised as a creative force in songwriting, vocal performance, and visual presentation. He was inducted into the Rock and Roll Hall of Fame in 2023. The Radio Academy named him the most played artist on British radio during the period 1984–2004.",
+      "views": 160512,
+      "url": "https://en.wikipedia.org/wiki/George_Michael",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Sondra_Locke_1969.jpg/330px-Sondra_Locke_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/George_Michael.jpeg/330px-George_Michael.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 411
+        "height": 468
       },
-      "researched_on": "2026-12-24",
-      "summary": "Sondra Locke is drawing renewed attention because her former partner, Clint Eastwood, died at 96 on December 22, 2026, and readers are revisiting their 14-year relationship. Interest centers on the bitter split that followed, which led to a palimony suit in 1989 and a later fraud suit against Eastwood. Locke, who died in 2018, is also being remembered as an Oscar-nominated actress and director in her own right.",
+      "summary": "Interest is most likely driven by the tenth anniversary of George Michael's death on Christmas Day 2016, which fell on the day these views were recorded. Fans gathered in Oxfordshire and called for a statue, and his estate was reported to be still funding Christmas lights in Highgate. Coverage also marked his legacy ahead of the anniversary, including a tribute at the 2026 MTV Video Music Awards and a June 2026 fundraising event at his former home.",
       "news": [
         {
-          "url": "https://www.nacionale.com/en/articles/who-was-sondra-locke-clint-eastwood-partner-lawsuit-movies-together",
-          "title": "Who was Sondra Locke? Clint Eastwood's partner for 14 years and co-star in six films",
-          "source": "Nacionale",
-          "date": "2026-12-23"
+          "url": "https://uk.news.yahoo.com/george-michael-remembered-10-death-050000733.html",
+          "title": "George Michael remembered 10 on from his death in Oxfordshire",
+          "source": "Yahoo News UK",
+          "date": "2026-12-25"
         },
         {
-          "url": "https://hollywoodlife.com/feature/who-was-sondra-locke-clint-eastwood-former-partner-5592162/",
-          "title": "Who Was Sondra Locke? About Clint Eastwood's Former Partner",
-          "source": "HollywoodLife",
-          "date": "2026-12-23"
+          "url": "https://www.itv.com/news/meridian/2026-12-25/george-michael-fans-call-for-statue-on-10th-anniversary-of-his-death",
+          "title": "George Michael fans call for statue in Oxfordshire on tenth anniversary of his death",
+          "source": "ITV News",
+          "date": "2026-12-25"
         },
         {
-          "url": "https://www.aol.com/articles/happened-between-sondra-locke-clint-095654000.html",
-          "title": "What happened between Sondra Locke and Clint Eastwood? Fan recalls feud as actor passes away",
-          "source": "AOL",
-          "date": "2026-12-23"
+          "url": "https://discover.swns.com/2026/12/george-michaels-secret-christmas-gift-lives-on-10-years-after-his-death/",
+          "title": "George Michael's secret Christmas gift lives on 10 years after his death",
+          "source": "SWNS",
+          "date": "2026-12-22"
         },
         {
-          "url": "https://www.primetimer.com/news/what-happened-to-sondra-locke-fans-recall-clint-eastwoods-troubled-relationship-with-actress",
-          "title": "What happened to Sondra Locke? Fans recall Clint Eastwood's troubled relationship with actress",
-          "source": "PRIMETIMER",
-          "date": "2026-12-23"
+          "url": "https://www.billboard.com/music/pop/george-michael-faith-legacy-1236402528/",
+          "title": "George Michael's Rise From 'Heartthrob' to Pop Giant & His Legacy",
+          "source": "Billboard",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-26",
       "search_links": {
-        "news": "https://news.google.com/search?q=Sondra%20Locke&hl=en"
+        "news": "https://news.google.com/search?q=George%20Michael&hl=en"
       }
     },
     {
       "rank": 10,
-      "title": "Scott Eastwood",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Scott Eastwood</span></span>",
-      "description": "American actor & producer (born 1986)",
-      "extract": "Scott Eastwood is an American actor. The son of the late Hollywood actor Clint Eastwood, he has starred in several of his father's films, including Flags of Our Fathers (2006), Gran Torino (2008), Invictus (2009), and Trouble with the Curve (2012). He also starred in Fury (2014), The Longest Ride (2015), Suicide Squad (2016), Snowden (2016), The Fate of the Furious (2017), Pacific Rim Uprising (2018), The Outpost (2020), Wrath of Man (2021), Fast X (2023), 1992 (2024), and Lucky Strike (2026).",
-      "views": 129984,
-      "url": "https://en.wikipedia.org/wiki/Scott_Eastwood",
+      "title": "Jake Paul",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jake Paul</span></span>",
+      "description": "American influencer and professional boxer (born 1997)",
+      "extract": "Jake Joseph Paul is an American professional boxer, influencer, and former actor. He began his career posting videos on Vine in September 2013 and had amassed 5.3 million followers and 2 billion views before the app was discontinued. He launched his YouTube channel, Jake Paul, in May 2014, dedicated to vlogs and was ranked by Forbes as one of the highest-paid YouTube creators of the 2010s and 2020s.",
+      "views": 152434,
+      "url": "https://en.wikipedia.org/wiki/Jake_Paul",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scott_Eastwood_2025.jpg/330px-Scott_Eastwood_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Jake_Paul_March_2026_%283x4_cropped%29.jpg/330px-Jake_Paul_March_2026_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 320
+        "height": 440
       },
-      "researched_on": "2026-12-24",
-      "summary": "Scott Eastwood's article is drawing readers because his father, the actor and director Clint Eastwood, died on December 22, 2026, at age 96. Coverage of the death has revived attention to Scott's earlier comments about him, including a fear of losing his father that he voiced months before the death and his joking remarks about auditioning for his father's films. His most recent release, the World War II thriller Lucky Strike, came out in June 2026, which may also add to interest.",
+      "summary": "Jake Paul is drawing readers after he was knocked out by former kickboxing champion Cédric Doumbé in an eight-round cruiserweight bout in Dubai on Christmas Eve 2026, his first fight since Anthony Joshua broke his jaw a year earlier. Coverage on December 25 focused on his post-fight medical checks, including CT scan results and concussion protocol, and on whether he will continue boxing. Interest is likely amplified by the holiday-day timing of the fight, which was broadcast on DAZN pay-per-view.",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/scott-eastwood-revealed-biggest-fear-173209571.html",
-          "title": "Scott Eastwood Revealed His Biggest Fear Months Before His Dad Clint's Death: 'That Does Scare Me'",
-          "source": "Yahoo",
-          "date": "2026-12-23"
+          "url": "https://sports.yahoo.com/boxing/articles/jake-paul-addresses-boxing-future-130523866.html",
+          "title": "Jake Paul Addresses Boxing Future After Embarrassing Knockout",
+          "source": "Yahoo Sports (Athlon Sports)",
+          "date": "2026-12-25"
         },
         {
-          "url": "https://stylecaster.com/entertainment/celebrity-news/1234977604/scott-eastwood-clint-death/",
-          "title": "Scott Eastwood Revealed His Biggest Fear Months Before His Dad Clint's Death: 'That Does Scare Me'",
-          "source": "StyleCaster",
-          "date": "2026-12-23"
+          "url": "https://www.tmz.com/2026/12/25/jake-paul-knocked-out-by-cedric-doumbe-boxing-match/",
+          "title": "Jake Paul knocked out by Cedric Doumbe in boxing match",
+          "source": "TMZ",
+          "date": "2026-12-25"
         },
         {
-          "url": "https://parade.com/news/scott-eastwood-once-revealed-why-his-father-clint-made-him-audition-for-his-movies",
-          "title": "Scott Eastwood Once Revealed Why His Father Clint Made Him Audition for His Movies",
-          "source": "Parade",
-          "date": "2026-12-23"
+          "url": "https://www.dazn.com/en-US/news/boxing/jake-paul-vs-cedric-doumbe-live-updates-results-highlights/jhjcbmps4x4b189x7gqyze1i9",
+          "title": "Jake Paul vs Cedric Doumbe live updates, highlights and results",
+          "source": "DAZN",
+          "date": ""
         },
         {
-          "url": "https://nacionale.com/en/articles/who-is-scott-eastwood-clint-eastwood-son-actor-movies-mother-jacelyn-reeves",
-          "title": "Who is Scott Eastwood? Clint Eastwood's actor son, from Fury and Fast X to Lucky Strike",
-          "source": "Nacionale",
+          "url": "https://www.si.com/fannation/boxing/jake-paul-targeting-one-former-world-champion-and-one-internet-star-for-2026-bouts-says-manager",
+          "title": "Jake Paul targeting one former world champion and one internet star for 2026 bouts, says manager",
+          "source": "Sports Illustrated",
           "date": ""
         }
       ],
+      "researched_on": "2026-12-26",
       "search_links": {
-        "news": "https://news.google.com/search?q=Scott%20Eastwood&hl=en"
+        "news": "https://news.google.com/search?q=Jake%20Paul&hl=en"
       }
     }
   ]
