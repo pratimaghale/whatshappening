@@ -2,7 +2,7 @@
   "lang": "fr",
   "date": "2026-12-27",
   "views_date": "2026-12-26",
-  "generated_at": "2026-12-27T04:08:32-08:00",
+  "generated_at": "2026-12-27T13:07:58-08:00",
   "articles": [
     {
       "rank": 1,
@@ -193,9 +193,9 @@
         "width": 330,
         "height": 186
       },
+      "researched_on": "2026-12-27",
       "summary": "Aucun événement récent précis n'a pu être confirmé pour expliquer cette hausse de consultation, car la recherche d'actualité n'a pas abouti. L'intérêt est probablement lié au statut de l'émission, diffusée deux fois par jour sur France 2 depuis 2007 et sur La Deux puis Tipik en Belgique, ce qui la rend régulièrement consultée. Le 26 décembre, période de fêtes où la télévision propose souvent des rediffusions et des émissions spéciales, peut aussi accroître l'audience et les visites de sa page.",
       "news": [],
-      "researched_on": "2026-12-27",
       "search_links": {
         "news": "https://news.google.com/search?q=N%27oubliez%20pas%20les%20paroles%20%21&hl=fr"
       }
@@ -209,6 +209,7 @@
       "views": 16730,
       "url": "https://fr.wikipedia.org/wiki/Les_Nouvelles_M%C3%A9saventures_de_Cliff_Booth",
       "thumbnail": null,
+      "researched_on": "2026-12-27",
       "summary": "L'intérêt pour cet article le 26 décembre 2026 s'explique surtout par la sortie du film sur Netflix le 23 décembre 2026, trois jours plus tôt. Réalisé par David Fincher, le long-métrage est une suite de Once Upon a Time… in Hollywood, avec Brad Pitt dans le rôle de Cliff Booth et un scénario signé Quentin Tarantino. Une diffusion limitée en salles IMAX était prévue le 25 novembre 2026 avant cette mise en ligne, et l'intrigue se déroule en 1977.",
       "news": [
         {
@@ -230,7 +231,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-27",
       "search_links": {
         "news": "https://news.google.com/search?q=Les%20Nouvelles%20M%C3%A9saventures%20de%20Cliff%20Booth&hl=fr"
       }
@@ -278,7 +278,12 @@
       "extract": "Dominic McLaughlin, né en 2014, est un acteur britannique. Il accède à une notoriété internationale en 2025 lorsqu'il est choisi pour interpréter le rôle-titre d’Harry Potter dans la série télévisée Harry Potter, produite par HBO.",
       "views": 13914,
       "url": "https://fr.wikipedia.org/wiki/Dominic_McLaughlin",
-      "thumbnail": null,
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/DominicMcLaughlin_Actor.jpg/330px-DominicMcLaughlin_Actor.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "researched_on": "2026-12-27",
       "summary": "L'article est consulté en masse parce que la série télévisée Harry Potter de HBO, dans laquelle Dominic McLaughlin incarne le rôle-titre, a été diffusée à partir du 25 décembre 2026. Le jeune acteur écossais, alors âgé de 12 ans, succède à Daniel Radcliffe, ce qui suscite un vif intérêt du public. Les premières critiques et réactions, publiées dans les jours précédant la diffusion, ont largement salué sa prestation. Les médias ont aussi relayé ses déclarations sur ses échanges avec Radcliffe, ce qui a alimenté la curiosité autour de son parcours. Aucun article de presse francophone n'a été retrouvé pour cette période, les sources ci-dessous sont donc en anglais.",
       "news": [
         {
@@ -306,7 +311,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-27",
       "search_links": {
         "news": "https://news.google.com/search?q=Dominic%20McLaughlin&hl=fr"
       }
@@ -324,6 +328,7 @@
         "width": 330,
         "height": 426
       },
+      "researched_on": "2026-12-27",
       "summary": "Nick Frost est très consulté en ce moment parce qu'il incarne Hagrid dans la nouvelle série Harry Potter de HBO. Le 26 décembre 2026, il a expliqué au magazine Variety comment les trucages du personnage sont réalisés, notamment grâce à une doublure de plus de 2,15 m et à une tête animatronique à son effigie. Début décembre, il évoquait aussi les auditions qui ont précédé son engagement dans ce rôle.",
       "news": [
         {
@@ -351,7 +356,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-27",
       "search_links": {
         "news": "https://news.google.com/search?q=Nick%20Frost&hl=fr"
       }

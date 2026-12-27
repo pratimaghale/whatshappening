@@ -2,7 +2,7 @@
   "lang": "es",
   "date": "2026-12-27",
   "views_date": "2026-12-26",
-  "generated_at": "2026-12-27T04:08:09-08:00",
+  "generated_at": "2026-12-27T13:07:57-08:00",
   "articles": [
     {
       "rank": 1,
@@ -144,7 +144,7 @@
       "title": "Avengers: Doomsday",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Doomsday</span></span>",
       "description": "película de 2026 dirigida por Anthony Russo y Joe Russo",
-      "extract": "Avengers: Doomsday es una película de superhéroes estadounidense de 2026 basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, es la quinta película de la hexalogía de Avengers, después de Avengers: Endgame (2019), y la película número 39 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo y escrita por Michael Waldron, Stephen McFeely, Chris McKenna y Erik Sommers, la película cuenta con un reparto coral liderado por Robert Downey Jr. como Doctor Doom. Después de que Doom desencadena el colapso del multiverso, miembros de los Vengadores, los Cuatro Fantásticos y los X-Men de tres universos supervivientes se unen en un intento por salvar sus respectivos mundos.",
+      "extract": "Avengers: Doomsday es una película de superhéroes estadounidense de 2026 basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, es la quinta película de la hexalogía de Avengers, después de Avengers: Endgame (2019), y la película número 39 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo y escrita por Michael Waldron y Stephen McFeely, la película cuenta con un reparto coral liderado por Robert Downey Jr. como Doctor Doom. Después de que Doom desencadena el colapso del multiverso, miembros de los Vengadores, los Cuatro Fantásticos y los X-Men de tres universos supervivientes se unen en un intento por salvar sus respectivos mundos.",
       "views": 19536,
       "url": "https://es.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
@@ -282,7 +282,12 @@
       "extract": "Dominic McLaughlin es un actor infantil escocés.",
       "views": 15528,
       "url": "https://es.wikipedia.org/wiki/Dominic_McLaughlin",
-      "thumbnail": null,
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/DominicMcLaughlin_Actor.jpg/330px-DominicMcLaughlin_Actor.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 495
+      },
+      "researched_on": "2026-12-27",
       "summary": "El interés se debe sobre todo al estreno de la nueva serie de HBO basada en Harry Potter, que llegó a HBO y HBO Max el 25 de diciembre de 2026 con Dominic McLaughlin como protagonista. El actor escocés, de 12 años, fue elegido entre más de 30.000 aspirantes para interpretar a Harry. Tras el estreno, la figura de McLaughlin ha recibido mucha atención, con reacciones muy favorables de los aficionados y una entrevista en la que relata su encuentro con Daniel Radcliffe, el Harry de las películas.",
       "news": [
         {
@@ -310,7 +315,6 @@
           "date": "2026-12-11"
         }
       ],
-      "researched_on": "2026-12-27",
       "search_links": {
         "news": "https://news.google.com/search?q=Dominic%20McLaughlin&hl=es"
       }
@@ -373,6 +377,7 @@
         "width": 330,
         "height": 426
       },
+      "researched_on": "2026-12-27",
       "summary": "Nick Frost está en el centro de atención por su debut como Rubeus Hagrid en la nueva serie de Harry Potter de HBO, estrenada el 25 de diciembre de 2026. El estreno incluyó dos episodios en HBO Max, coincidiendo con la temporada navideña. Además, el actor ha contado en entrevistas cómo consiguió el papel, incluido el hecho de haber pasado por cuatro audiciones.",
       "news": [
         {
@@ -400,7 +405,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-27",
       "search_links": {
         "news": "https://news.google.com/search?q=Nick%20Frost&hl=es"
       }
@@ -418,6 +422,7 @@
         "width": 330,
         "height": 382
       },
+      "researched_on": "2026-12-27",
       "summary": "El interés se debe sobre todo al partido de Navidad del 25 de diciembre de 2026, en el que LeBron James, ya con los Philadelphia 76ers, regresó a Los Ángeles para enfrentarse a los Lakers, su antiguo equipo. Durante ese encuentro, que ganaron los Sixers por 126-104, se convirtió en el primer padre que se enfrentó a su hijo, Bronny James, en un partido oficial de la NBA. Además, superó a Oscar Robertson en asistencias y a Russell Westbrook en robos acumulados. El próximo 30 de diciembre cumple 42 años, una fecha que también puede generar visitas a su artículo.",
       "news": [
         {
@@ -445,7 +450,6 @@
           "date": "2026-12-24"
         }
       ],
-      "researched_on": "2026-12-27",
       "search_links": {
         "news": "https://news.google.com/search?q=LeBron%20James&hl=es"
       }

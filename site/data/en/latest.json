@@ -2,7 +2,7 @@
   "lang": "en",
   "date": "2026-12-27",
   "views_date": "2026-12-26",
-  "generated_at": "2026-12-27T04:07:48-08:00",
+  "generated_at": "2026-12-27T13:07:55-08:00",
   "articles": [
     {
       "rank": 1,
@@ -99,13 +99,13 @@
       "title": "Avengers: Doomsday",
       "display_title": "<i>Avengers: Doomsday</i>",
       "description": "2026 Marvel Studios film",
-      "extract": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Victor von Doom / Doctor Doom. In the film, after the collapse of the multiverse is triggered, members of the Avengers, Fantastic Four, and X-Men unite in an attempt to save their three respective universes.",
+      "extract": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Victor von Doom / Doctor Doom. In the film, after Doom triggers the collapse of the multiverse, members of the Avengers, Fantastic Four, and X-Men unite in an attempt to save their three respective universes.",
       "views": 438750,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 250,
-        "height": 371
+        "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ee/Avengers_Doomsday_poster.jpg/330px-Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 476
       },
       "researched_on": "2026-12-09",
       "summary": "Readers are likely looking up Avengers: Doomsday ahead of its December 18, 2026 release, with its Los Angeles premiere set for December 14. The final trailer, released on November 23, drew about 563 million views in a day, and advance ticket tracking points to a possible record December opening. The film also opens the same day as Dune: Part Three, a head-to-head release that has drawn wide press attention.",
@@ -287,6 +287,7 @@
         "width": 330,
         "height": 514
       },
+      "researched_on": "2026-12-27",
       "summary": "Bel Powley is in the spotlight because she plays Aunt Petunia Dursley in HBO's new Harry Potter series, which launched around Christmas 2026. Her interviews about the role have drawn fresh attention, as she discussed the character's motives and the show's production. Coverage also surfaced her disclosure of private pregnancy losses in 2025, which she said were not visible on her social media.",
       "news": [
         {
@@ -314,7 +315,6 @@
           "date": "2026-12-22"
         }
       ],
-      "researched_on": "2026-12-27",
       "search_links": {
         "news": "https://news.google.com/search?q=Bel%20Powley&hl=en"
       }
@@ -377,6 +377,7 @@
         "width": 330,
         "height": 198
       },
+      "researched_on": "2026-12-27",
       "summary": "Boxing Day was being read on 26 December 2026 simply because it is the holiday itself, a day that is widely observed in the UK and several Commonwealth countries. Interest also reflects the day's major sporting fixtures, including a full Premier League programme and two Test cricket matches. Shopping sales that run alongside the holiday add to the traffic.",
       "news": [
         {
@@ -404,7 +405,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-27",
       "search_links": {
         "news": "https://news.google.com/search?q=Boxing%20Day&hl=en"
       }
