@@ -1,16 +1,106 @@
 {
   "lang": "es",
-  "date": "2026-12-28",
-  "views_date": "2026-12-27",
-  "generated_at": "2026-12-28T13:08:07-08:00",
+  "date": "2026-12-29",
+  "views_date": "2026-12-28",
+  "generated_at": "2026-12-29T04:08:28-08:00",
   "articles": [
     {
       "rank": 1,
+      "title": "Cuba",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cuba</span></span>",
+      "description": "país insular del Caribe",
+      "extract": "Cuba, oficialmente República de Cuba, es un Estado soberano e insular ubicado en las Antillas del mar Caribe en la región de Norteamérica. El territorio está organizado en quince provincias y un municipio especial con La Habana como capital y ciudad más poblada.",
+      "views": 40704,
+      "url": "https://es.wikipedia.org/wiki/Cuba",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/langes-330px-Flag_of_Cuba.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 165
+      },
+      "summary": "Es probable que el interés por Cuba se deba a la cobertura informativa reciente sobre la isla, en particular a la confrontación entre Estados Unidos y Cuba que sigue siendo seguida por los medios internacionales. No se ha confirmado un único acontecimiento desencadenante, y el artículo también recibe lecturas habituales por tratarse de una referencia general sobre el país, su geografía y su organización territorial. Las fuentes siguen actualizándose a finales de diciembre de 2026.",
+      "news": [
+        {
+          "url": "https://www.cubanet.org/ultimas-noticias/",
+          "title": "Últimas Noticias",
+          "source": "CubaNet",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/u-s-confrontation-with-cuba/alerts",
+          "title": "Latest News",
+          "source": "Council on Foreign Relations",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.infobae.com/cuba/2026/12/29/gobierno-de-estados-unidos-recomienda-a-sus-ciudadanos-permanecer-refugiados-tras-la-operacion-militar-cerca-de-la-habana/",
+          "title": "Gobierno de Estados Unidos recomienda a sus ciudadanos permanecer refugiados tras la operación militar cerca de La Habana",
+          "source": "Infobae",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.wfla.com/tampa-hoy/cuba/estados-unidos-cuba-ultimas-noticias-diciembre-2026/",
+          "title": "Cuba anuncia ruptura de relaciones con Estados Unidos y suspensión de vuelos de devolución de migrantes",
+          "source": "WFLA",
+          "date": "2026-12-28"
+        }
+      ],
+      "researched_on": "2026-12-29",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Cuba&hl=es"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Miguel Díaz-Canel",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miguel Díaz-Canel</span></span>",
+      "description": "presidente de Cuba",
+      "extract": "Miguel Mario Díaz-Canel Bermúdez es un ingeniero electrónico, docente y político cubano. Desde el 10 de octubre de 2019 se desempeña como presidente de la República de Cuba, cargo para el que fue reelegido el 13 de octubre de 2023, y desde el 19 de abril de 2021 ocupa el puesto de primer secretario del Partido Comunista de Cuba. Es el primer mandatario del país en nacer después de la Revolución cubana.",
+      "views": 40648,
+      "url": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg/330px-Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 438
+      },
+      "summary": "No se ha identificado un hecho reciente concreto que explique el aumento de visitas, por lo que el interés probablemente responde a que Miguel Díaz-Canel es presidente de Cuba y primer secretario del Partido Comunista, cargos que lo mantienen en el centro de la actualidad política de la isla. Su mandato, iniciado en 2019 y renovado en 2023, hace que sus decisiones sobre la crisis económica, las relaciones con Estados Unidos y la política interna generen cobertura constante. Las visitas diarias al artículo suelen crecer cuando surgen noticias sobre el gobierno cubano, aunque en este caso no pudo confirmarse un detonante específico.",
+      "news": [
+        {
+          "url": "https://www.infobae.com/cuba/2026/12/28/el-dictador-cubano-miguel-diaz-canel-volvio-a-desafiar-a-estados-unidos-tras-el-bombardeo-en-la-habana-no-habra-dialogo-bajo-coaccion/",
+          "title": "Díaz-Canel: Cuba no dialoga bajo coacción ni intimidación",
+          "source": "Infobae",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.elespectador.com/mundo/america/cuba-rompe-relaciones-estados-unidos-tras-ataque/",
+          "title": "Cuba rompe relaciones con Estados Unidos tras el ataque: ¿qué pasó la última vez?",
+          "source": "El Espectador",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.ambito.com/mundo/eeuu-ataque-cuba-la-habana-bombardeo-ofensiva-militar-donald-trump-en-vivo-minuto-a-minuto-28-diciembre",
+          "title": "EEUU atacó Cuba EN VIVO: Donald Trump defendió la intervención",
+          "source": "Ámbito",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.latercera.com/mundo/noticia/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-el-ataque-contra-la-habana/",
+          "title": "Cuba rompe relaciones diplomáticas con EE.UU. tras el ataque contra La Habana",
+          "source": "La Tercera",
+          "date": "2026-12-28"
+        }
+      ],
+      "researched_on": "2026-12-29",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Miguel%20D%C3%ADaz-Canel&hl=es"
+      }
+    },
+    {
+      "rank": 3,
       "title": "Cayetana Álvarez de Toledo",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cayetana Álvarez de Toledo</span></span>",
       "description": "política, periodista y aristócrata española",
       "extract": "Cayetana Álvarez de Toledo Peralta-Ramos, xv marquesa de Casa Fuerte, es una historiadora y política española. También posee nacionalidad argentina y francesa. Desde el 23 de diciembre de 2026 es presidenta del Congreso de los Diputados.",
-      "views": 43963,
+      "views": 27298,
       "url": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg/330px-Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -50,12 +140,237 @@
       }
     },
     {
-      "rank": 2,
+      "rank": 4,
+      "title": "Día de los Santos Inocentes",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Día de los Santos Inocentes</span></span>",
+      "description": "tradición tomada de un episodio hagiográfico en el cristianismo",
+      "extract": "El Día de los Santos Inocentes es la conmemoración de un episodio hagiográfico del cristianismo: la matanza de los niños menores de dos años nacidos en Belén (Judea), ordenada por el rey Herodes I el Grande con el fin de deshacerse del recién nacido Jesús de Nazaret.",
+      "views": 26961,
+      "url": "https://es.wikipedia.org/wiki/D%C3%ADa_de_los_Santos_Inocentes",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Massacre_of_the_Innocents_-_Maest%C3%A0_by_Duccio_-_Museo_dell%27Opera_del_Duomo_-_Siena_2016.jpg/330px-Massacre_of_the_Innocents_-_Maest%C3%A0_by_Duccio_-_Museo_dell%27Opera_del_Duomo_-_Siena_2016.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 335
+      },
+      "summary": "El Día de los Santos Inocentes se celebra el 28 de diciembre de 2026, lo que explica el interés por el artículo: es la fecha en que en España y gran parte de Hispanoamérica se gastan bromas, las llamadas inocentadas. La tradición conmemora la matanza de niños de Belén ordenada por Herodes, un episodio religioso que con los siglos se mezcló con celebraciones medievales como la Fiesta de los Locos. Los medios publicaron explicaciones sobre su origen y listas de bromas justo en estos días, lo que probablemente impulsó las visitas.",
+      "news": [
+        {
+          "url": "https://www.elcomercio.com/tendencias/curiosidades/dia-de-inocentes-origen-tradicion-bromas/",
+          "title": "Día de los Santos Inocentes: ¿cuál es el origen de esta tradición que se celebra con bromas?",
+          "source": "El Comercio",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://elnacional.com.do/fama-y-vida/dia-santos-inocentes-fecha-dolor-convirtio-motivo-bromas_589902.html",
+          "title": "Día de los Santos Inocentes: ¿por qué una fecha de dolor se convirtió en motivo de bromas?",
+          "source": "El Nacional",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.metroecuador.com.ec/estilo-vida/2026/12/28/dia-de-los-inocentes-el-origen-del-28-de-diciembre-que-va-mas-alla-de-las-bromas/",
+          "title": "Día de los Inocentes: el origen del 28 de diciembre que va más allá de las bromas",
+          "source": "Metro Ecuador",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://elfolio.es/dia-de-los-santos-inocentes-2026/",
+          "title": "Día de los Santos Inocentes 2026: 30 bromas para WhatsApp",
+          "source": "El Folio",
+          "date": "2026-12-27"
+        }
+      ],
+      "researched_on": "2026-12-29",
+      "search_links": {
+        "news": "https://news.google.com/search?q=D%C3%ADa%20de%20los%20Santos%20Inocentes&hl=es"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Fidel Castro",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fidel Castro</span></span>",
+      "description": "político y revolucionario cubano",
+      "extract": "Fidel Alejandro Castro Ruz fue un político revolucionario marxista y abogado cubano que ejerció el poder ejecutivo en su país durante casi 50 años, como primer ministro entre 1959 y 1976 y presidente de 1976 a 2008, siendo uno de los gobernantes no monárquicos con el mandato más largo en la historia. Llegó al poder tras derrocar la dictadura de Fulgencio Batista mediante una guerra de guerrillas durante la Revolución cubana. Es considerado por diversas fuentes como un dictador.",
+      "views": 24025,
+      "url": "https://es.wikipedia.org/wiki/Fidel_Castro",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fidel_Castro_1950s.jpg/330px-Fidel_Castro_1950s.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 488
+      },
+      "summary": "El interés parece deberse al ataque militar de Estados Unidos contra instalaciones de las Fuerzas Armadas Revolucionarias en el puerto de La Habana, ocurrido la madrugada del 28 de diciembre de 2026, tras el cual su nieto, Fidel Antonio Castro Smirnov, condenó la acción públicamente. Durante diciembre también se han sucedido homenajes por el décimo aniversario de la muerte de Fidel Castro, con actos culturales, científicos y políticos en Cuba y en otros países. Una exposición en São Paulo, dedicada al centenario de su nacimiento, se inauguró el 3 de diciembre.",
+      "news": [
+        {
+          "url": "https://www.cibercuba.com/noticias/2026-12-28-u1-e129488-s27061-nid349383-nieto-fidel-castro-desafia-trump-tras-ataque-eeuu",
+          "title": "Nieto de Fidel Castro desafía a Trump tras el ataque de EE.UU. a Cuba y llama a los aliados del régimen a sumarse",
+          "source": "CiberCuba",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.breitbart.com/latin-america/2026/12/21/fidel-castros-influencer-grandson-goes-turkey-cringeworthy-christmas-video/",
+          "title": "Fidel Castro's Influencer Grandson Flees to 'Turkey' in Cringeworthy Christmas Video",
+          "source": "Breitbart",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://www.prensa-latina.cu/2026/12/16/jovenes-creadores-de-cuba-rendiran-homenaje-a-fidel-castro/",
+          "title": "Jóvenes creadores de Cuba rendirán homenaje a Fidel Castro",
+          "source": "Prensa Latina",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://noticiassin.com/mundo/mundo-general/2026/12/04/diaz-canel-encabeza-homenaje-a-fidel-castro-en-santiago-de-cuba-2182457",
+          "title": "Díaz-Canel encabeza homenaje a Fidel Castro en Santiago de Cuba",
+          "source": "Noticias SIN",
+          "date": "2026-12-04"
+        }
+      ],
+      "researched_on": "2026-12-29",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Fidel%20Castro&hl=es"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Raúl Castro",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Raúl Castro</span></span>",
+      "description": "primer secretario del Partido Comunista de Cuba (2011-2021)",
+      "extract": "Raúl Modesto Castro Ruz es un general y político cubano. Fue presidente del Consejo de Estado de Cuba y del Consejo de Ministros, y por tanto, presidente de la República de Cuba desde el 24 de febrero de 2008 hasta el 18 de abril de 2018, aunque desempeñaba el cargo de manera interina desde el 31 de julio de 2006. Desde abril de 2011 hasta abril de 2021, fue el primer secretario del Partido Comunista de Cuba, sucediendo a su hermano Fidel Castro.",
+      "views": 23796,
+      "url": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Castro",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ra%C3%BAl_Castro_Ruz_en_M%C3%A9xico%2C_2015_%28cropped%29.jpg/330px-Ra%C3%BAl_Castro_Ruz_en_M%C3%A9xico%2C_2015_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 452
+      },
+      "summary": "El interés por Raúl Castro se explica sobre todo por el ataque militar de Estados Unidos contra instalaciones militares cercanas al puerto de La Habana el 28 de diciembre de 2026, que lo colocó en el centro de la crisis. El canciller cubano Bruno Rodríguez afirmó ese mismo día que Castro y Miguel Díaz-Canel seguirán en la isla, y Cuba anunció la ruptura de relaciones diplomáticas con Washington. Además, un informe citado por The Telegraph sostiene que el exmandatario pidió a su familia que lo matara antes de dejarse capturar, mientras su ausencia en un acto oficialista de ese lunes también llamó la atención.",
+      "news": [
+        {
+          "url": "https://english.alarabiya.net/News/world/2026/12/29/cuba-s-raul-castro-tells-family-to-kill-him-if-us-forces-attempt-to-arrest-him-report",
+          "title": "Cuba's Raul Castro tells family to kill him if US forces attempt to arrest him: Report",
+          "source": "Al Arabiya English",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.infobae.com/cuba/2026/12/29/la-ausencia-de-raul-castro-marca-la-movilizacion-oficialista-tras-la-intervencion-de-eeuu-en-cuba/",
+          "title": "La ausencia de Raúl Castro marca la movilización del régimen tras la intervención de EE.UU. en Cuba",
+          "source": "Infobae",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/28/bruno-rodriguez-declara-que-raul-castro-y-diaz-canel-estan-en-cuba-y-moririan-si-es-necesario.shtml",
+          "title": "Canciller cubano declara que Raúl Castro y Díaz-Canel están en la isla y morirían \"si es necesario\"",
+          "source": "BioBioChile",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://en.cibercuba.com/noticias/2026-12-21-u1-e207888-s27061-nid348822-rick-scott-advierte-raul-castro-sera-arrestado",
+          "title": "Rick Scott warns that Raúl Castro will be arrested within the next 12 months if he does not leave Cuba",
+          "source": "CiberCuba",
+          "date": "2026-12-21"
+        }
+      ],
+      "researched_on": "2026-12-29",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Ra%C3%BAl%20Castro&hl=es"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Marco Rubio",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Marco Rubio</span></span>",
+      "description": "72.º secretario de Estado de los Estados Unidos desde 2025",
+      "extract": "Marco Antonio Rubio es un político y diplomático conservador estadounidense de ascendencia cubana, perteneciente al Partido Republicano. Es el secretario de Estado de los Estados Unidos desde el 21 de enero de 2025 y, como tal, el cuarto en la línea de sucesión presidencial del país, convirtiéndose en el primer político de ascendencia hispana en obtenerlo.\nEs también el primer político estadounidense en ser elegido para ocupar cargos públicos de forma simultánea: secretario de estado, consejero de seguridad nacional, administrador de USAID y archivista de los Estados Unidos.",
+      "views": 20929,
+      "url": "https://es.wikipedia.org/wiki/Marco_Rubio",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Official_portrait_of_Secretary_Marco_Rubio%2C_January_2025.jpg/330px-Official_portrait_of_Secretary_Marco_Rubio%2C_January_2025.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 454
+      },
+      "summary": "Marco Rubio aparece con frecuencia en la actualidad de finales de 2026 por su cargo como secretario de Estado y por la especulación sobre sus aspiraciones políticas de cara a 2028, lo que probablemente explica el aumento de lecturas. A comienzos de diciembre ofreció una rueda de prensa poco habitual en la sala de briefings del Departamento de Estado, donde se esperaban preguntas sobre su futuro político, Irán, Rusia y Ucrania, Cuba y Venezuela. Después, el Departamento de Estado anunció nuevas sanciones contra el régimen cubano y restricciones de visado relacionadas con China en el hemisferio occidental. No se ha identificado un acontecimiento concreto del 28 de diciembre, por lo que el interés parece derivar de esta cobertura continuada.",
+      "news": [
+        {
+          "url": "https://www.wpxi.com/news/politics/rubio-is-set-take/ZQGVNK6ZII4OPOBD2D5AXIFVWU/",
+          "title": "Rubio is set to take questions on his political future and divisive Trump policies",
+          "source": "WPXI",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.state.gov/translations/spanish/declaraciones-del-secretario-de-estado-marco-rubio-a-la-prensa-26",
+          "title": "Declaraciones del secretario de Estado Marco Rubio a la prensa",
+          "source": "Departamento de Estado de EE. UU.",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.infobae.com/estados-unidos/2026/12/28/marco-rubio-defendio-la-operacion-militar-en-cuba-y-acuso-al-regimen-de-amenazar-la-seguridad-nacional-de-estados-unidos/",
+          "title": "Marco Rubio defendió la operación militar en Cuba y acusó al régimen de amenazar la seguridad nacional de Estados Unidos",
+          "source": "Infobae",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.primerahora.com/noticias/estados-unidos/notas/marco-rubio-tras-ataque-de-estados-unidos-contra-cuba-el-proceso-de-cambio-debe-comenzar/",
+          "title": "Marco Rubio tras ataque de Estados Unidos contra Cuba: el proceso de cambio \"debe comenzar\"",
+          "source": "Primera Hora",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-29",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Marco%20Rubio&hl=es"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Julián Andrés Quiñones",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Julián Andrés Quiñones</span></span>",
+      "description": "futbolista mexicano",
+      "extract": "Julián Andrés Quiñones Quiñones es un futbolista colombiano naturalizado mexicano, que juega como delantero centro o extremo en el Al-Qadisiyah Football Club de la Saudi Pro League. Es jugador internacional absoluto con la selección mexicana desde 2023. En 2026 fue nominado al Balón de Oro, convirtiéndose en el tercer mexicano en el listado de finalistas, junto a Guillermo Ochoa (2007) y Scarlett Camberos (2026).",
+      "views": 18331,
+      "url": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Andr%C3%A9s_Qui%C3%B1ones",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Juli%C3%A1n_Qui%C3%B1ones.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 309,
+        "height": 386
+      },
+      "summary": "Julián Quiñones es tema de interés tras conocerse el 28 de diciembre de 2026 el fallecimiento de su esposa, Ana Gabriela Amato, lo que llevó a clubes y dirigentes del fútbol mexicano a expresarle sus condolencias. Además, el lector que consulta su artículo probablemente recuerda su año récord: el delantero, nacido en Colombia y naturalizado mexicano, figuró en la lista de 30 finalistas del Balón de Oro 2026 (puesto 28), un hecho que no ocurría con un mexicano desde 2015. También destacó con la Selección Mexicana en el Mundial 2026 y con 33 goles en la Saudi Pro League con el Al-Qadisiyah.",
+      "news": [
+        {
+          "url": "https://infobae.com/mexico/deportes/2026/12/28/el-mundo-del-futbol-mexicano-se-une-a-la-pena-de-julian-quinones-por-el-fallecimiento-de-su-esposa",
+          "title": "El mundo del futbol mexicano se une a la pena de Julián Quiñones por el fallecimiento de su esposa",
+          "source": "Infobae",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://flashscore.es/noticias/futbol-al-qadsiah-julian-quinones-fallece-su-mujer/hzwiWdHF",
+          "title": "Conmoción para Julián Quiñones, fallece su mujer",
+          "source": "Flashscore",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.excelsior.com.mx/deportes/julian-quinones-heroe-mexicano-que-consagro-2026",
+          "title": "Julián Quiñones: el héroe mexicano que se consagró en 2026",
+          "source": "Excélsior",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://www.razon.com.mx/deportes/2026/10/26/en-que-lugares-quedaron-scarlett-camberos-y-julian-quinones-en-el-balon-de-oro-2026/",
+          "title": "¿En qué lugares quedaron Scarlett Camberos y Julián Quiñones en el Balón de Oro 2026?",
+          "source": "La Razón",
+          "date": "2026-10-26"
+        }
+      ],
+      "researched_on": "2026-12-29",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Juli%C3%A1n%20Andr%C3%A9s%20Qui%C3%B1ones&hl=es"
+      }
+    },
+    {
+      "rank": 9,
       "title": "Clint Eastwood",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
-      "description": "actor y director de cine estadounidense",
+      "description": "actor y cineasta estadounidense",
       "extract": "Clinton Eastwood Jr. fue un actor, cineasta y guionista estadounidense. Su primer papel relevante fue como secundario en el reparto de la serie de televisión Rawhide (1959-1965). Alcanzó la fama interpretando al Hombre sin nombre en los spaghetti western conocidos como Trilogía del dólar, que dirigió Sergio Leone en la década de 1960 —Por un puñado de dólares, La muerte tenía un precio y El bueno, el feo y el malo—, y a Harry Callahan en la serie de películas de Harry el Sucio entre los años 1971 y 1988. Estos papeles, entre otros, lo convirtieron en un icono cultural de masculinidad.",
-      "views": 27345,
+      "views": 17121,
       "url": "https://es.wikipedia.org/wiki/Clint_Eastwood",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Clint_Eastwood_-_Dirty_Harry_NBC_press_photo.webp/330px-Clint_Eastwood_-_Dirty_Harry_NBC_press_photo.webp?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -95,57 +410,12 @@
       }
     },
     {
-      "rank": 3,
-      "title": "Pinito del Oro",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pinito del Oro</span></span>",
-      "description": "trapecista, escritora y empresaria española",
-      "extract": "María Cristina del Pino Segura Gómez, de nombre artístico Pinito del Oro fue una trapecista, escritora y empresaria española. Entre otros reconocimientos, fue la primera artista que recibió el Premio Nacional de Circo de España en 1990, y fue condecorada con la Medalla de Oro al Mérito en las Bellas Artes en 1998.",
-      "views": 22081,
-      "url": "https://es.wikipedia.org/wiki/Pinito_del_Oro",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Pinito_del_Oro%2C_1957.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 281,
-        "height": 386
-      },
-      "researched_on": "2026-12-28",
-      "summary": "El interés por Pinito del Oro se explica probablemente por el estreno en La 2 de RTVE del documental «A ras de cielo: Pinito del Oro», previsto para este domingo. La producción, dirigida por Pilar Ruiz Cruz y Núria Barreiro Gómez, repasa la trayectoria de la trapecista canaria, desde sus números sin red hasta su etapa en el Circo Ringling y su despedida en el Price de Madrid. A ello se suma la película «Tal vez», dirigida por Arima León e interpretada por Adriana Ugarte, que llegó a los cines españoles en julio de 2026 y ha devuelto su figura al debate público.",
-      "news": [
-        {
-          "url": "https://www.beloud.com/news/154318022",
-          "title": "¿Quién fue Pinito del Oro? Este programa la recuerda hoy domingo",
-          "source": "Beloud",
-          "date": "2026-12-27"
-        },
-        {
-          "url": "https://primerahora.es/arte-y-cultura/pinito-del-oro-legado-cine/",
-          "title": "El legado de Pinito del Oro: la trapecista que conquistó el mundo y ahora revive en la pantalla",
-          "source": "Primera Hora",
-          "date": "2026-07-11"
-        },
-        {
-          "url": "https://www.telecinco.es/noticias/cultura/20260703/adriana-ugarte-encarna-pinito-oro-artista-conquisto-trapecio-romper-normas-franquismo-espectacular-verse-con-plumas_18_019623617.html",
-          "title": "Adriana Ugarte encarna a Pinito del Oro, la artista que conquistó el trapecio y rompió las normas del franquismo",
-          "source": "Telecinco",
-          "date": "2026-07-03"
-        },
-        {
-          "url": "https://www.eldiario.es/canariasahora/cultura/legendaria-trapecista-pinito-oro-canaria-altura_1_13366658.html",
-          "title": "La legendaria trapecista Pinito del Oro, una canaria con altura",
-          "source": "elDiario.es",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Pinito%20del%20Oro&hl=es"
-      }
-    },
-    {
-      "rank": 4,
+      "rank": 10,
       "title": "Avengers: Doomsday",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Doomsday</span></span>",
       "description": "película de 2026 dirigida por Anthony Russo y Joe Russo",
       "extract": "Avengers: Doomsday es una película de superhéroes estadounidense de 2026 basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, es la quinta película de la hexalogía de Avengers, después de Avengers: Endgame (2019), y la película número 39 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo y escrita por Michael Waldron y Stephen McFeely, la película cuenta con un reparto coral liderado por Robert Downey Jr. como Doctor Doom. Después de que Doom desencadena el colapso del multiverso, miembros de los Vengadores, los Cuatro Fantásticos y los X-Men de tres universos supervivientes se unen en un intento por salvar sus respectivos mundos.",
-      "views": 20544,
+      "views": 16603,
       "url": "https://es.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Avengers_Doomsday_logo.png/330px-Avengers_Doomsday_logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -182,252 +452,6 @@
       ],
       "search_links": {
         "news": "https://news.google.com/search?q=Avengers%3A%20Doomsday&hl=es"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "Harry Potter (serie de televisión)",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Harry Potter (serie de televisión)</span></span>",
-      "description": "serie de televisión estadounidense de HBO de 2026",
-      "extract": "Harry Potter es una serie de televisión de fantasía de HBO basada en la saga de novelas epónima de J. K. Rowling. La producción corre a cargo de HBO Entertainment, Brontë Film and TV, Warner Bros. Television y Heyday Films. Estará protagonizada por Dominic McLaughlin en el rol del personaje titular, mientras que Alastair Stout y Arabella Stanton lo harán como Ron Weasley y Hermione Granger, respectivamente. En el reparto principal también se encuentran John Lithgow como Albus Dumbledore, Janet McTeer como Minerva McGonagall, Paapa Essiedu como Severus Snape y Nick Frost como Rubeus Hagrid.",
-      "views": 18985,
-      "url": "https://es.wikipedia.org/wiki/Harry_Potter_(serie_de_televisi%C3%B3n)",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 158
-      },
-      "researched_on": "2026-12-26",
-      "summary": "El artículo está en auge porque la serie de HBO sobre Harry Potter se estrena el 25 de diciembre de 2026, el mismo día en que se registraron las visitas. Los dos primeros episodios llegan a HBO y HBO Max en esa fecha, con el resto de la temporada programado para los domingos hasta febrero de 2027. El interés se ha alimentado también por los avances promocionales y el anuncio del reparto, que incluye a Dominic McLaughlin como Harry y a John Lithgow como Dumbledore.",
-      "news": [
-        {
-          "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/17/estreno-serie-harry-potter-fecha-horario-capitulos-reparto/",
-          "title": "Estreno de la serie de 'Harry Potter': Fecha, horario, capítulos, reparto y todo lo que debes saber",
-          "source": "El Financiero",
-          "date": "2026-12-17"
-        },
-        {
-          "url": "https://www.infobae.com/entretenimiento/2026/12/16/harry-potter-en-hbo-max-los-horarios-del-estreno-de-navidad-y-todo-lo-que-se-sabe-del-elenco/",
-          "title": "Harry Potter en HBO Max: los horarios del estreno de Navidad y todo lo que se sabe del elenco",
-          "source": "Infobae",
-          "date": "2026-12-16"
-        },
-        {
-          "url": "https://cnnespanol.cnn.com/2026/03/25/entretenimiento/harry-potter-serie-hbo-estreno-actores-temporadas-orix",
-          "title": "Así será la nueva serie de Harry Potter en HBO: actores, fecha de estreno, temporadas y más",
-          "source": "CNN en Español",
-          "date": "2026-03-25"
-        },
-        {
-          "url": "https://www.dallasnews.com/espanol/al-dia/espectaculos/article/harry-potter-serie-estreno-hbo-max-22595738.php",
-          "title": "Llega el estreno de la serie de Harry Potter a HBO Max",
-          "source": "The Dallas Morning News (en español)",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Harry%20Potter%20%28serie%20de%20televisi%C3%B3n%29&hl=es"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Dominic McLaughlin",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dominic McLaughlin</span></span>",
-      "description": "actor escocés",
-      "extract": "Dominic McLaughlin es un actor infantil escocés. Es conocido por interpretar el papel principal en la adaptación televisiva de Harry Potter de HBO.",
-      "views": 11815,
-      "url": "https://es.wikipedia.org/wiki/Dominic_McLaughlin",
-      "thumbnail": null,
-      "researched_on": "2026-12-27",
-      "summary": "El interés se debe sobre todo al estreno de la nueva serie de HBO basada en Harry Potter, que llegó a HBO y HBO Max el 25 de diciembre de 2026 con Dominic McLaughlin como protagonista. El actor escocés, de 12 años, fue elegido entre más de 30.000 aspirantes para interpretar a Harry. Tras el estreno, la figura de McLaughlin ha recibido mucha atención, con reacciones muy favorables de los aficionados y una entrevista en la que relata su encuentro con Daniel Radcliffe, el Harry de las películas.",
-      "news": [
-        {
-          "url": "https://ecijaweb.com/mas/nuevo-trio-harry-potter-dominic-mclaughlin-arabella-stanton/20261227093025035605.html",
-          "title": "Nuevo trío de Harry Potter en HBO: quiénes son Dominic McLaughlin, Arabella Stanton y Alastair Stout",
-          "source": "Ecija Web",
-          "date": "2026-12-27"
-        },
-        {
-          "url": "https://elcomercio.pe/mag/fama/celebs/fue-increible-dominic-mclaughlin-cuenta-como-conocio-a-daniel-radcliffe-antes-de-convertirse-en-el-nuevo-harry-potter-hbo-nnda-nnni-noticia/",
-          "title": "“Fue increíble”: Dominic McLaughlin cuenta cómo conoció a Daniel Radcliffe antes de convertirse en el nuevo Harry Potter",
-          "source": "El Comercio",
-          "date": "2026-12-26"
-        },
-        {
-          "url": "https://vanguardia.com.mx/show/serie-de-harry-potter-dominic-mclaughlin-conquista-en-su-estreno-MD25730279",
-          "title": "Serie de Harry Potter: Dominic McLaughlin conquista en su estreno",
-          "source": "Vanguardia",
-          "date": "2026-12-25"
-        },
-        {
-          "url": "https://www.infobae.com/entretenimiento/2026/12/11/el-consejo-que-daniel-radcliffe-le-dio-a-dominic-mclaughlin-antes-de-convertirse-en-harry-potter/",
-          "title": "El consejo que Daniel Radcliffe le dio a Dominic McLaughlin antes de convertirse en Harry Potter",
-          "source": "Infobae",
-          "date": "2026-12-11"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Dominic%20McLaughlin&hl=es"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "XXX",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">XXX</span></span>",
-      "description": "página de desambiguación de Wikimedia",
-      "extract": "XXX puede referirse a:Treinta en números romanos;\nXXX, película de acción estadounidense de 2002;\nXXX 2: estado de emergencia, película de acción estadounidense de 2005, continuación de la previa;\nXXX: Return of Xander Cage, película estadounidense de acción y continuación de las dos anteriores;\nXXX (1987), noveno álbum del cantante español Miguel Bosé;\nXXX (1999), álbum de la banda estadounidense ZZ Top;\nXXX (2012), álbum de la banda británica Asia;\nEl síndrome triple X;\nXXXTentacion, cantante estadounidense de rap y trap;\nTerminal Tres Cruces, terminal de ómnibus y centro comercial de Montevideo (Uruguay), en el barrio homónimo;\nXXX, designando pornografía;.\nXXX, del Siglo XXX.",
-      "views": 11621,
-      "url": "https://es.wikipedia.org/wiki/XXX",
-      "thumbnail": null,
-      "researched_on": "2026-12-28",
-      "summary": "El interés por la página de desambiguación \"XXX\" coincide con la noticia de que tres hombres fueron condenados a cadena perpetua por el asesinato del rapero XXXTentacion, publicada el 27 de diciembre de 2026. La noticia probablemente llevó a más lectores a buscar el término, que remite entre otras entradas al artista. Según la cobertura, los tres acusados fueron hallados culpables de asesinato en primer grado y robo a mano armada, y la Fiscalía no pidió la pena de muerte. Esta vinculación es una explicación probable y no una confirmación directa de la causa de las visitas.",
-      "news": [
-        {
-          "url": "https://www.elcomercio.com/actualidad/mundo/cadena-perpetua-3-jovenes-asesinato-rapero-xxxtentacion-eeuu/",
-          "title": "Cadena perpetua para los tres jóvenes que asesinaron al rapero XXXTentacion en EE.UU.",
-          "source": "El Comercio",
-          "date": "2026-12-27"
-        },
-        {
-          "url": "https://tucson.com/news/article_fe577975-5770-57c8-a71b-a62afad23981.html",
-          "title": "XXXTentacion's convicted killers sentenced to life in prison",
-          "source": "Tucson.com",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=XXX&hl=es"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Elizabeth Debicki",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elizabeth Debicki</span></span>",
-      "description": "actriz australiana",
-      "extract": "Elizabeth Debicki es una actriz y modelo polacoaustraliana nacida en Francia, conocida por sus papeles como Jordan Baker en El gran Gatsby, Lady Macduff en Macbeth, Ayesha en Guardianes de la Galaxia vol. 2 y Guardianes de la Galaxia vol. 3, Alice en Viudas, Kat en Tenet y la princesa Diana de Gales en The Crown.",
-      "views": 9877,
-      "url": "https://es.wikipedia.org/wiki/Elizabeth_Debicki",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Elizabeth_Debicki_by_Gage_Skidmore.jpg/330px-Elizabeth_Debicki_by_Gage_Skidmore.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "researched_on": "2026-12-28",
-      "summary": "El interés por Elizabeth Debicki se explica sobre todo por el estreno en Netflix, el 23 de diciembre de 2026, de The Further Mis-Adventures of Cliff Booth, la película de David Fincher en la que interpreta a Karen Crosby junto a Brad Pitt. En los días posteriores, la actriz concedió entrevistas en las que habló de su papel, de los nervios que le produjo la escena en la que abofetea a Pitt y de cómo improvisó parte de su personaje. También han circulado sus declaraciones sobre su carrera tras The Crown y su próximo papel protagonista como Ricardo II en la Royal Shakespeare Company, prevista para 2027.",
-      "news": [
-        {
-          "url": "https://www.infobae.com/entretenimiento/2026/12/27/elizabeth-debicki-revelo-por-que-le-puso-nerviosa-abofetear-a-brad-pitt-en-su-nueva-pelicula-de-netflix/",
-          "title": "Elizabeth Debicki reveló por qué le puso nerviosa abofetear a Brad Pitt en su nueva película de Netflix",
-          "source": "Infobae",
-          "date": "2026-12-27"
-        },
-        {
-          "url": "https://cotilleo.es/2026/12/27/brad-pitt-cliff-booth-netflix-reparto-trama-542043",
-          "title": "Brad Pitt vuelve en Netflix: trama y reparto de «Las nuevas desventuras de Cliff Booth»",
-          "source": "Cotilleo",
-          "date": "2026-12-27"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/elizabeth-debicki-admits-took-while-130608572.html",
-          "title": "Elizabeth Debicki admits it 'took a while' to find exciting jobs after The Crown",
-          "source": "Yahoo Entertainment",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://www.newsbreak.com/upi-news-510013/5087502781913-elizabeth-debicki-says-her-cliff-booth-character-is-the-only-grown-up-in-the-room",
-          "title": "Elizabeth Debicki says her 'Cliff Booth' character is the only grown-up in the room",
-          "source": "UPI",
-          "date": "2026-12-22"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Elizabeth%20Debicki&hl=es"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "John Lithgow",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">John Lithgow</span></span>",
-      "description": "actor estadounidense",
-      "extract": "John Arthur Lithgow es un actor estadounidense. Estudió en la Universidad de Harvard y en la Academia de Música y Arte Dramático de Londres antes de hacerse conocido por su diverso trabajo en el escenario y la pantalla. Ha recibido numerosos galardones, incluidos seis premios Emmy, dos Globos de Oro y tres premios Tony, así como nominaciones a dos premios Óscar, un premio BAFTA y cuatro premios Grammy. Lithgow recibió una estrella en el Paseo de la Fama de Hollywood en 2001 y fue incluido en el Salón de la Fama del Teatro Americano en 2005.",
-      "views": 8641,
-      "url": "https://es.wikipedia.org/wiki/John_Lithgow",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/John_Lithgow_at_Met_Opera_Opening_in_2008.jpg/330px-John_Lithgow_at_Met_Opera_Opening_in_2008.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 443
-      },
-      "researched_on": "2026-12-28",
-      "summary": "John Lithgow interesa a los lectores por su papel de Albus Dumbledore en la serie de HBO basada en Harry Potter, cuyo estreno está previsto para el 25 de diciembre de 2026. En las semanas previas, el actor, de 81 años, concedió entrevistas en las que habló de su personaje y de su relación con las películas anteriores. Su presencia en el reparto ha generado cobertura en medios de habla hispana e inglesa.",
-      "news": [
-        {
-          "url": "https://www.sensacine.com.mx/noticias/noticia-1000237865/",
-          "title": "John Lithgow sobre el sentido del humor de su edad y su llegada a Hogwarts (Harry Potter, HBO)",
-          "source": "SensaCine México",
-          "date": "2026-12-17"
-        },
-        {
-          "url": "https://parade.com/news/john-lithgow-reveals-what-he-believes-is-one-of-the-best-roles-of-his-career",
-          "title": "John Lithgow Reveals What He Believes Is 'One of The Best Roles' Of His Career",
-          "source": "Parade",
-          "date": "2026-12-20"
-        },
-        {
-          "url": "https://www.superherohype.com/news/719398-harry-potter-john-lithgow-shocking-reason-not-watching-movies",
-          "title": "Harry Potter: John Lithgow Has Shocking Reason for Not Watching Any of the Movies",
-          "source": "SuperHeroHype",
-          "date": "2026-12-21"
-        },
-        {
-          "url": "https://www.sensacine.com/actores/actor-5293/",
-          "title": "John Lithgow, Albus Dumbledore en 'Harry Potter': \"Necesitaban a un hombre mayor que todavía pudiera recordar sus diálogos\"",
-          "source": "SensaCine",
-          "date": "2026-12-15"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=John%20Lithgow&hl=es"
-      }
-    },
-    {
-      "rank": 10,
-      "title": "Asesinato de JonBenét Ramsey",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asesinato de JonBenét Ramsey</span></span>",
-      "description": "caso de homicidio en Boulder, Colorado, Estados Unidos",
-      "extract": "El asesinato de JonBenét Ramsey fue un caso de homicidio de una modelo y reina de belleza infantil estadounidense de seis años de edad llamada JonBenét Ramsey, que ocurrió dentro de su casa familiar en Boulder, Colorado el 26 de diciembre de 1996. En la casa se encontró una larga nota de rescate escrita a mano. Su padre, John, encontró el cuerpo de la niña en el sótano de su casa unas siete horas después de haber sido denunciada como persona desaparecida. Había sufrido una fractura de cráneo por un golpe en la cabeza y había sido estrangulada; se encontró un garrote atado alrededor de su cuello. El informe de la autopsia declaró que la causa oficial de la muerte de JonBenét fue \"asfixia por estrangulación asociada con trauma craneoencefálico\". Su muerte fue catalogada como homicidio. El caso generó interés público. El crimen aún no se ha resuelto y sigue siendo una investigación abierta con el Departamento de Policía de Boulder. El caso ganó atención pública y de los medios de comunicación a nivel nacional, en parte porque su madre Patsy Ramsey había inscrito a JonBenét en una serie de concursos de belleza infantil, además cuando no se presentaron cargos contra ningún sospechoso.",
-      "views": 8330,
-      "url": "https://es.wikipedia.org/wiki/Asesinato_de_JonBen%C3%A9t_Ramsey",
-      "thumbnail": null,
-      "researched_on": "2026-12-12",
-      "summary": "El caso vuelve a la atención pública por el estreno en Netflix de una serie de seis capítulos sobre el asesinato, lanzada a inicios de diciembre de 2026, casi 30 años después de los hechos. La producción ha reavivado las teorías sobre el crimen, que sigue sin resolverse, y ha llevado a medios de habla hispana a revisar por qué el caso perdura. El interés también se explica por la figura de Patsy Ramsey, quien murió sin conocer una resolución definitiva.",
-      "news": [
-        {
-          "url": "https://infobae.com/espana/cultura/2026/12/11/netflix-recupera-uno-de-los-casos-mas-mediaticos-de-la-historia-de-estados-unidos-el-asesinato-de-la-nina-que-triunfaba-en-los-certamenes-de-reina-de-belleza",
-          "title": "Netflix recupera uno de los casos más mediáticos de la historia de Estados Unidos: el asesinato de la niña que triunfaba en los certámenes de reina de belleza",
-          "source": "Infobae",
-          "date": "2026-12-11"
-        },
-        {
-          "url": "https://www.heraldousa.com/es/entretenimiento/2026/12/10/caso-de-jonbenet-ramsey-serie-revive-teorias-sobre-famoso-crimen-106730.html",
-          "title": "Caso de JonBenét Ramsey: Serie revive teorías sobre famoso crimen",
-          "source": "Herald USA",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://viapais.com.ar/streaming/jonbenetramsey-johnramsey-patsyramsey-crimen-caso_0_CRWqmgIF1f.html",
-          "title": "JonBenét Ramsey: qué pasó con sus padres a casi 30 años del crimen que conmocionó a Estados Unidos",
-          "source": "Viapaís",
-          "date": "2026-12-10"
-        },
-        {
-          "url": "https://kesq.com/kunamundo/noticias-cnn/cnn-spanish/2026/12/08/una-nueva-serie-sobre-jonbenet-ramsey-llega-en-un-momento-clave-por-que-ha-perdurado-el-caso/",
-          "title": "Una nueva serie sobre JonBenét Ramsey llega en un momento clave. ¿Por qué ha perdurado el caso?",
-          "source": "CNN en Español (vía KESQ)",
-          "date": "2026-12-08"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Asesinato%20de%20JonBen%C3%A9t%20Ramsey&hl=es"
       }
     }
   ]
