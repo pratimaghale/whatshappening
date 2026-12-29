@@ -2,7 +2,7 @@
   "lang": "fr",
   "date": "2026-12-29",
   "views_date": "2026-12-28",
-  "generated_at": "2026-12-29T04:08:55-08:00",
+  "generated_at": "2026-12-29T13:08:00-08:00",
   "articles": [
     {
       "rank": 1,
@@ -62,6 +62,7 @@
         "width": 330,
         "height": 330
       },
+      "researched_on": "2026-12-29",
       "summary": "Les États-Unis ont frappé des installations militaires cubaines dans le port de La Havane le 28 décembre 2026, ce qui explique l'afflux de lecteurs vers l'article sur Cuba. Selon les dépêches du jour, Donald Trump revendique cette frappe, et un témoin de l'AFP décrit des explosions dans le port. Cette attaque s'inscrit dans une montée des tensions depuis plusieurs semaines, marquée par la présence navale américaine dans les Caraïbes et la crise économique et énergétique que traverse l'île depuis le début de l'année.",
       "news": [
         {
@@ -77,7 +78,6 @@
           "date": "2026-12-28"
         }
       ],
-      "researched_on": "2026-12-29",
       "search_links": {
         "news": "https://news.google.com/search?q=Cuba&hl=fr"
       }
@@ -87,7 +87,7 @@
       "title": "Clint Eastwood",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
       "description": "acteur, réalisateur et compositeur américain",
-      "extract": "Clint Eastwood [klɪnt iːstwʊd] est un acteur, réalisateur, compositeur et producteur de cinéma américain, né le 31 mai 1930 à San Francisco (Californie) et mort le 22 décembre 2026 à Carmel (Californie). Autodidacte, il entre grâce à des amis au studio Universal où il interprète d'abord de petits rôles dans des séries B, puis l'un des rôles phares de la série Rawhide.",
+      "extract": "Clinton Eastwood Jr., dit Clint Eastwood [klɪnt iːstwʊd], est un acteur, réalisateur, compositeur et producteur de cinéma américain, né le 31 mai 1930 à San Francisco (Californie) et mort le 22 décembre 2026 à Carmel (Californie). Autodidacte, il entre grâce à des amis au studio Universal où il interprète d'abord de petits rôles dans des séries B, puis l'un des rôles phares de la série Rawhide.",
       "views": 43556,
       "url": "https://fr.wikipedia.org/wiki/Clint_Eastwood",
       "thumbnail": {
@@ -140,6 +140,7 @@
         "width": 330,
         "height": 440
       },
+      "researched_on": "2026-12-29",
       "summary": "L'intérêt pour Meryl Streep découle surtout de la mort de Clint Eastwood, son partenaire à l'écran dans Sur la route de Madison, survenue le 22 décembre 2026 à l'âge de 96 ans. Le 28 décembre, France 3 a diffusé en soirée ce film de 1995 en hommage au réalisateur, ce qui a ramené l'attention sur le rôle de Streep. Dans les jours qui ont suivi, l'actrice a publié un hommage à Eastwood et évoqué des souvenirs de tournage, dont un accès de colère du cinéaste qui avait marqué l'équipe.",
       "news": [
         {
@@ -167,7 +168,6 @@
           "date": "2026-12-23"
         }
       ],
-      "researched_on": "2026-12-29",
       "search_links": {
         "news": "https://news.google.com/search?q=Meryl%20Streep&hl=fr"
       }
@@ -217,7 +217,7 @@
       "rank": 6,
       "title": "Harry Potter (série télévisée)",
       "display_title": "<i>Harry Potter</i> (série télévisée)",
-      "description": "série télévisée",
+      "description": "série télévisée fantastique de HBO",
       "extract": "Harry Potter est une série télévisée américano-britannique développée par Francesca Gardiner et Jon Brown diffusée depuis le 25 décembre 2026 sur HBO Max. La série est une adaptation des aventures de Harry Potter écrites par la romancière J. K. Rowling entre le 26 juin 1997 et le 21 juillet 2007. Elle est produite par HBO Entertainment, Brontë Film & TV, Warner Bros. Television Studios et Heyday Films.",
       "views": 30560,
       "url": "https://fr.wikipedia.org/wiki/Harry_Potter_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)",
@@ -271,6 +271,7 @@
         "width": 330,
         "height": 456
       },
+      "researched_on": "2026-12-29",
       "summary": "Miguel Díaz-Canel fait l'objet d'une forte attention après une attaque militaire américaine contre des installations liées aux forces armées cubaines à La Havane, à la suite de laquelle Cuba a rompu ses relations diplomatiques avec Washington. Le président cubain a qualifié cette attaque de « complètement injustifiée », affirmant qu'une personne avait été blessée, et a promis une riposte ferme à toute nouvelle agression. Ces événements s'inscrivent dans une montée des tensions depuis plusieurs semaines, marquée par des mouvements militaires américains près de l'île et par des déclarations du dirigeant excluant tout exil.",
       "news": [
         {
@@ -298,7 +299,6 @@
           "date": "2026-12-27"
         }
       ],
-      "researched_on": "2026-12-29",
       "search_links": {
         "news": "https://news.google.com/search?q=Miguel%20D%C3%ADaz-Canel&hl=fr"
       }
@@ -312,6 +312,7 @@
       "views": 19377,
       "url": "https://fr.wikipedia.org/wiki/Le_Myst%C3%A8re_de_la_chambre_jaune_(film%2C_2003)",
       "thumbnail": null,
+      "researched_on": "2026-12-29",
       "summary": "La popularité de l'article s'explique surtout par la diffusion du film sur Arte le lundi 28 décembre 2026 à 20 h 55, jour de la hausse de consultations. Cette rediffusion fait suite à une première programmation sur la même chaîne le 23 décembre, ce qui attire à nouveau le public vers ce film de Bruno Podalydès. L'annonce d'une nouvelle adaptation en six épisodes sur TF1, qui transpose l'intrigue de Gaston Leroux à notre époque, peut aussi nourrir l'intérêt pour l'œuvre d'origine.",
       "news": [
         {
@@ -339,7 +340,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-29",
       "search_links": {
         "news": "https://news.google.com/search?q=Le%20Myst%C3%A8re%20de%20la%20chambre%20jaune%20%28film%2C%202003%29&hl=fr"
       }
@@ -357,6 +357,7 @@
         "width": 330,
         "height": 488
       },
+      "researched_on": "2026-12-29",
       "summary": "La consultation élevée de l'article le 28 décembre 2026 semble liée à une attaque militaire américaine contre des installations à La Havane, rapportée ce jour-là, qui ravive l'attention portée à l'ancien dirigeant cubain. L'année 2026 a aussi été décrétée par le gouvernement cubain « année du centenaire » de sa naissance, ce qui entretient l'intérêt pour sa figure. La sortie américaine du film « Killing Castro », avec Al Pacino, prévue le 11 décembre 2026, peut également contribuer à la curiosité du public.",
       "news": [
         {
@@ -384,7 +385,6 @@
           "date": "2025-12-25"
         }
       ],
-      "researched_on": "2026-12-29",
       "search_links": {
         "news": "https://news.google.com/search?q=Fidel%20Castro&hl=fr"
       }
@@ -402,6 +402,7 @@
         "width": 330,
         "height": 423
       },
+      "researched_on": "2026-12-29",
       "summary": "L'article est surtout consulté en raison de l'annonce de frappes américaines contre Cuba le 28 décembre 2026, qui a relancé les débats autour de la figure du Che et de son image. Des manifestants ont brandi des t-shirts à son effigie lors de rassemblements, notamment devant le consulat américain à São Paulo. D'autres controverses récentes, comme le retrait d'un buste à San Miguel en Argentine et la tentative de fermeture d'un centre d'études à son nom à Rosario, ont également suscité de l'attention.",
       "news": [
         {
@@ -429,7 +430,6 @@
           "date": "2026-12-09"
         }
       ],
-      "researched_on": "2026-12-29",
       "search_links": {
         "news": "https://news.google.com/search?q=Che%20Guevara&hl=fr"
       }

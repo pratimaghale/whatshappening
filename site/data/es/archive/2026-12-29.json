@@ -2,7 +2,7 @@
   "lang": "es",
   "date": "2026-12-29",
   "views_date": "2026-12-28",
-  "generated_at": "2026-12-29T04:08:28-08:00",
+  "generated_at": "2026-12-29T13:07:54-08:00",
   "articles": [
     {
       "rank": 1,
@@ -17,6 +17,7 @@
         "width": 330,
         "height": 165
       },
+      "researched_on": "2026-12-29",
       "summary": "Es probable que el interés por Cuba se deba a la cobertura informativa reciente sobre la isla, en particular a la confrontación entre Estados Unidos y Cuba que sigue siendo seguida por los medios internacionales. No se ha confirmado un único acontecimiento desencadenante, y el artículo también recibe lecturas habituales por tratarse de una referencia general sobre el país, su geografía y su organización territorial. Las fuentes siguen actualizándose a finales de diciembre de 2026.",
       "news": [
         {
@@ -44,7 +45,6 @@
           "date": "2026-12-28"
         }
       ],
-      "researched_on": "2026-12-29",
       "search_links": {
         "news": "https://news.google.com/search?q=Cuba&hl=es"
       }
@@ -62,6 +62,7 @@
         "width": 330,
         "height": 438
       },
+      "researched_on": "2026-12-29",
       "summary": "No se ha identificado un hecho reciente concreto que explique el aumento de visitas, por lo que el interés probablemente responde a que Miguel Díaz-Canel es presidente de Cuba y primer secretario del Partido Comunista, cargos que lo mantienen en el centro de la actualidad política de la isla. Su mandato, iniciado en 2019 y renovado en 2023, hace que sus decisiones sobre la crisis económica, las relaciones con Estados Unidos y la política interna generen cobertura constante. Las visitas diarias al artículo suelen crecer cuando surgen noticias sobre el gobierno cubano, aunque en este caso no pudo confirmarse un detonante específico.",
       "news": [
         {
@@ -89,7 +90,6 @@
           "date": "2026-12-28"
         }
       ],
-      "researched_on": "2026-12-29",
       "search_links": {
         "news": "https://news.google.com/search?q=Miguel%20D%C3%ADaz-Canel&hl=es"
       }
@@ -98,8 +98,8 @@
       "rank": 3,
       "title": "Cayetana Álvarez de Toledo",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cayetana Álvarez de Toledo</span></span>",
-      "description": "política, periodista y aristócrata española",
-      "extract": "Cayetana Álvarez de Toledo Peralta-Ramos, xv marquesa de Casa Fuerte, es una historiadora y política española. También posee nacionalidad argentina y francesa. Desde el 23 de diciembre de 2026 es presidenta del Congreso de los Diputados.",
+      "description": "Presidenta del Congreso de los Diputados de España",
+      "extract": "Cayetana Álvarez de Toledo Peralta-Ramos, xv marquesa de Casa Fuerte, es una historiadora, periodista y política española. También posee nacionalidad argentina y francesa. Desde el 23 de diciembre de 2026 es presidenta del Congreso de los Diputados.",
       "views": 27298,
       "url": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo",
       "thumbnail": {
@@ -152,6 +152,7 @@
         "width": 330,
         "height": 335
       },
+      "researched_on": "2026-12-29",
       "summary": "El Día de los Santos Inocentes se celebra el 28 de diciembre de 2026, lo que explica el interés por el artículo: es la fecha en que en España y gran parte de Hispanoamérica se gastan bromas, las llamadas inocentadas. La tradición conmemora la matanza de niños de Belén ordenada por Herodes, un episodio religioso que con los siglos se mezcló con celebraciones medievales como la Fiesta de los Locos. Los medios publicaron explicaciones sobre su origen y listas de bromas justo en estos días, lo que probablemente impulsó las visitas.",
       "news": [
         {
@@ -179,7 +180,6 @@
           "date": "2026-12-27"
         }
       ],
-      "researched_on": "2026-12-29",
       "search_links": {
         "news": "https://news.google.com/search?q=D%C3%ADa%20de%20los%20Santos%20Inocentes&hl=es"
       }
@@ -197,6 +197,7 @@
         "width": 330,
         "height": 488
       },
+      "researched_on": "2026-12-29",
       "summary": "El interés parece deberse al ataque militar de Estados Unidos contra instalaciones de las Fuerzas Armadas Revolucionarias en el puerto de La Habana, ocurrido la madrugada del 28 de diciembre de 2026, tras el cual su nieto, Fidel Antonio Castro Smirnov, condenó la acción públicamente. Durante diciembre también se han sucedido homenajes por el décimo aniversario de la muerte de Fidel Castro, con actos culturales, científicos y políticos en Cuba y en otros países. Una exposición en São Paulo, dedicada al centenario de su nacimiento, se inauguró el 3 de diciembre.",
       "news": [
         {
@@ -224,7 +225,6 @@
           "date": "2026-12-04"
         }
       ],
-      "researched_on": "2026-12-29",
       "search_links": {
         "news": "https://news.google.com/search?q=Fidel%20Castro&hl=es"
       }
@@ -242,6 +242,7 @@
         "width": 330,
         "height": 452
       },
+      "researched_on": "2026-12-29",
       "summary": "El interés por Raúl Castro se explica sobre todo por el ataque militar de Estados Unidos contra instalaciones militares cercanas al puerto de La Habana el 28 de diciembre de 2026, que lo colocó en el centro de la crisis. El canciller cubano Bruno Rodríguez afirmó ese mismo día que Castro y Miguel Díaz-Canel seguirán en la isla, y Cuba anunció la ruptura de relaciones diplomáticas con Washington. Además, un informe citado por The Telegraph sostiene que el exmandatario pidió a su familia que lo matara antes de dejarse capturar, mientras su ausencia en un acto oficialista de ese lunes también llamó la atención.",
       "news": [
         {
@@ -269,7 +270,6 @@
           "date": "2026-12-21"
         }
       ],
-      "researched_on": "2026-12-29",
       "search_links": {
         "news": "https://news.google.com/search?q=Ra%C3%BAl%20Castro&hl=es"
       }
@@ -287,6 +287,7 @@
         "width": 330,
         "height": 454
       },
+      "researched_on": "2026-12-29",
       "summary": "Marco Rubio aparece con frecuencia en la actualidad de finales de 2026 por su cargo como secretario de Estado y por la especulación sobre sus aspiraciones políticas de cara a 2028, lo que probablemente explica el aumento de lecturas. A comienzos de diciembre ofreció una rueda de prensa poco habitual en la sala de briefings del Departamento de Estado, donde se esperaban preguntas sobre su futuro político, Irán, Rusia y Ucrania, Cuba y Venezuela. Después, el Departamento de Estado anunció nuevas sanciones contra el régimen cubano y restricciones de visado relacionadas con China en el hemisferio occidental. No se ha identificado un acontecimiento concreto del 28 de diciembre, por lo que el interés parece derivar de esta cobertura continuada.",
       "news": [
         {
@@ -314,7 +315,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-29",
       "search_links": {
         "news": "https://news.google.com/search?q=Marco%20Rubio&hl=es"
       }
@@ -332,6 +332,7 @@
         "width": 309,
         "height": 386
       },
+      "researched_on": "2026-12-29",
       "summary": "Julián Quiñones es tema de interés tras conocerse el 28 de diciembre de 2026 el fallecimiento de su esposa, Ana Gabriela Amato, lo que llevó a clubes y dirigentes del fútbol mexicano a expresarle sus condolencias. Además, el lector que consulta su artículo probablemente recuerda su año récord: el delantero, nacido en Colombia y naturalizado mexicano, figuró en la lista de 30 finalistas del Balón de Oro 2026 (puesto 28), un hecho que no ocurría con un mexicano desde 2015. También destacó con la Selección Mexicana en el Mundial 2026 y con 33 goles en la Saudi Pro League con el Al-Qadisiyah.",
       "news": [
         {
@@ -359,7 +360,6 @@
           "date": "2026-10-26"
         }
       ],
-      "researched_on": "2026-12-29",
       "search_links": {
         "news": "https://news.google.com/search?q=Juli%C3%A1n%20Andr%C3%A9s%20Qui%C3%B1ones&hl=es"
       }
