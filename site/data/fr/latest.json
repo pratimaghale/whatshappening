@@ -2,7 +2,7 @@
   "lang": "fr",
   "date": "2026-12-30",
   "views_date": "2026-12-29",
-  "generated_at": "2026-12-30T04:08:53-08:00",
+  "generated_at": "2026-12-30T15:52:52-08:00",
   "articles": [
     {
       "rank": 1,
@@ -13,6 +13,7 @@
       "views": 33296,
       "url": "https://fr.wikipedia.org/wiki/Joseph_Menconi",
       "thumbnail": null,
+      "researched_on": "2026-12-30",
       "summary": "Joseph Menconi, figure du grand banditisme corse, a été abattu par balles le 29 décembre 2026 en centre-ville de Cannes, ce qui explique l'afflux de lecteurs sur sa page. Selon le procureur de Grasse, il se trouvait au volant de son véhicule lorsque les coups de feu ont été tirés, et un tireur présumé a été interpellé. Il avait été acquitté en juillet 2026 d'un double assassinat commis à Bastia en décembre 2017, et il s'était évadé à deux reprises de la prison de Borgo.",
       "news": [
         {
@@ -40,7 +41,6 @@
           "date": "2026-12-29"
         }
       ],
-      "researched_on": "2026-12-30",
       "search_links": {
         "news": "https://news.google.com/search?q=Joseph%20Menconi&hl=fr"
       }
@@ -259,7 +259,7 @@
       "title": "Les Éternels (film, 2021)",
       "display_title": "<i>Les Éternels</i> (film, 2021)",
       "description": "film de Chloé Zhao sorti en 2021",
-      "extract": "Les Éternels, ou Éternels au Québec est un film de super-héros américain réalisé par Chloé Zhao, sorti en 2021.",
+      "extract": "Les Éternels, ou Éternels au Québec, est un film de super-héros américain réalisé par Chloé Zhao et sorti en 2021.",
       "views": 19465,
       "url": "https://fr.wikipedia.org/wiki/Les_%C3%89ternels_(film%2C_2021)",
       "thumbnail": {
@@ -267,6 +267,7 @@
         "width": 330,
         "height": 109
       },
+      "researched_on": "2026-12-30",
       "summary": "L'article est probablement consulté en grande partie parce que le film est diffusé à la télévision le soir même, le 29 décembre 2026, sur TF1. Les pages consacrées à un film diffusé en prime time attirent souvent un pic de lecture au moment de la diffusion, pour découvrir l'histoire et la distribution. Un regain d'intérêt lié à l'actualité de l'univers Marvel, notamment autour des prochains films, pourrait aussi contribuer à cette fréquentation.",
       "news": [
         {
@@ -294,7 +295,6 @@
           "date": "2026-12-29"
         }
       ],
-      "researched_on": "2026-12-30",
       "search_links": {
         "news": "https://news.google.com/search?q=Les%20%C3%89ternels%20%28film%2C%202021%29&hl=fr"
       }
@@ -357,6 +357,7 @@
         "width": 330,
         "height": 520
       },
+      "researched_on": "2026-12-30",
       "summary": "Le regain d'intérêt pour Raúl Castro fait suite à des informations, publiées le 29 décembre 2026, selon lesquelles il aurait demandé à sa famille de le tuer plutôt que de le laisser être capturé par les forces américaines. Ces informations, rapportées d'abord par le quotidien britannique The Telegraph, restent non confirmées officiellement. Elles s'inscrivent dans un contexte de tensions croissantes entre Washington et La Havane, où des frappes et une action militaire américaine sont évoquées par la presse, et où le ministre cubain des Affaires étrangères a déclaré le 28 décembre que Raúl Castro et Miguel Díaz-Canel resteraient à Cuba.",
       "news": [
         {
@@ -384,7 +385,6 @@
           "date": "2026-12-28"
         }
       ],
-      "researched_on": "2026-12-30",
       "search_links": {
         "news": "https://news.google.com/search?q=Ra%C3%BAl%20Castro&hl=fr"
       }

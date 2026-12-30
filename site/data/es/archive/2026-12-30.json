@@ -2,7 +2,7 @@
   "lang": "es",
   "date": "2026-12-30",
   "views_date": "2026-12-29",
-  "generated_at": "2026-12-30T04:08:28-08:00",
+  "generated_at": "2026-12-30T15:52:50-08:00",
   "articles": [
     {
       "rank": 1,
@@ -99,7 +99,7 @@
       "title": "Fidel Castro",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fidel Castro</span></span>",
       "description": "político y revolucionario cubano",
-      "extract": "Fidel Alejandro Castro Ruz fue un dictador marxista y abogado cubano que ejerció el poder ejecutivo en su país durante casi 50 años, como primer ministro entre 1959 y 1976 y presidente de 1976 a 2008, siendo uno de los gobernantes no monárquicos con el mandato más largo en la historia. Llegó al poder tras derrocar el gobierno de Fulgencio Batista mediante una guerra de guerrillas durante la Revolución cubana. Es considerado por diversas fuentes como un dictador.",
+      "extract": "Fidel Alejandro Castro Ruz fue un político revolucionario marxista y abogado cubano que ejerció el poder ejecutivo en su país durante casi 50 años, como primer ministro entre 1959 y 1976 y presidente de 1976 a 2008, siendo uno de los gobernantes no monárquicos con el mandato más largo en la historia. Llegó al poder tras derrocar la dictadura de Fulgencio Batista mediante una guerra de guerrillas durante la Revolución cubana. Es considerado por diversas fuentes como un dictador.",
       "views": 28855,
       "url": "https://es.wikipedia.org/wiki/Fidel_Castro",
       "thumbnail": {
@@ -143,7 +143,7 @@
       "rank": 4,
       "title": "Miguel Díaz-Canel",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miguel Díaz-Canel</span></span>",
-      "description": "primer secretario del Partido Comunista de Cuba desde 2021",
+      "description": "presidente de Cuba desde 2019",
       "extract": "Miguel Mario Díaz-Canel Bermúdez es un ingeniero electrónico, docente y político cubano. Desde el 10 de octubre de 2019 se desempeña como presidente de la República de Cuba, cargo para el que fue reelegido el 13 de octubre de 2023, y desde el 19 de abril de 2021 ocupa el puesto de primer secretario del Partido Comunista de Cuba. Es el primer mandatario del país en nacer después de la Revolución cubana.",
       "views": 23800,
       "url": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
@@ -287,6 +287,7 @@
         "width": 330,
         "height": 382
       },
+      "researched_on": "2026-12-30",
       "summary": "No se ha identificado un hecho concreto y reciente que explique el interés por el artículo el 29 de diciembre de 2026, por lo que lo más probable es que el tráfico responda al interés sostenido por la figura del Che Guevara como símbolo de la cultura popular. Los titulares recientes de la sección temática de La Nación incluyen la celebración del cumpleaños del Che por parte del gobierno cubano en junio de 2026 y la exaltación de su legado por el régimen cubano con motivo del aniversario de su muerte en octubre de 2026. Estas conmemoraciones y los reportajes periódicos sobre su vida y su imagen ayudan a mantener alto el número de lecturas.",
       "news": [
         {
@@ -296,7 +297,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-30",
       "search_links": {
         "news": "https://news.google.com/search?q=Che%20Guevara&hl=es"
       }
