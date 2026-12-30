@@ -1,106 +1,16 @@
 {
   "lang": "es",
-  "date": "2026-12-29",
-  "views_date": "2026-12-28",
-  "generated_at": "2026-12-29T13:07:54-08:00",
+  "date": "2026-12-30",
+  "views_date": "2026-12-29",
+  "generated_at": "2026-12-30T04:08:28-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Cuba",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cuba</span></span>",
-      "description": "país insular del Caribe",
-      "extract": "Cuba, oficialmente República de Cuba, es un Estado soberano e insular ubicado en las Antillas del mar Caribe en la región de Norteamérica. El territorio está organizado en quince provincias y un municipio especial con La Habana como capital y ciudad más poblada.",
-      "views": 40704,
-      "url": "https://es.wikipedia.org/wiki/Cuba",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/langes-330px-Flag_of_Cuba.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 165
-      },
-      "researched_on": "2026-12-29",
-      "summary": "Es probable que el interés por Cuba se deba a la cobertura informativa reciente sobre la isla, en particular a la confrontación entre Estados Unidos y Cuba que sigue siendo seguida por los medios internacionales. No se ha confirmado un único acontecimiento desencadenante, y el artículo también recibe lecturas habituales por tratarse de una referencia general sobre el país, su geografía y su organización territorial. Las fuentes siguen actualizándose a finales de diciembre de 2026.",
-      "news": [
-        {
-          "url": "https://www.cubanet.org/ultimas-noticias/",
-          "title": "Últimas Noticias",
-          "source": "CubaNet",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.cfr.org/global-conflict-tracker/conflict/u-s-confrontation-with-cuba/alerts",
-          "title": "Latest News",
-          "source": "Council on Foreign Relations",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.infobae.com/cuba/2026/12/29/gobierno-de-estados-unidos-recomienda-a-sus-ciudadanos-permanecer-refugiados-tras-la-operacion-militar-cerca-de-la-habana/",
-          "title": "Gobierno de Estados Unidos recomienda a sus ciudadanos permanecer refugiados tras la operación militar cerca de La Habana",
-          "source": "Infobae",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://www.wfla.com/tampa-hoy/cuba/estados-unidos-cuba-ultimas-noticias-diciembre-2026/",
-          "title": "Cuba anuncia ruptura de relaciones con Estados Unidos y suspensión de vuelos de devolución de migrantes",
-          "source": "WFLA",
-          "date": "2026-12-28"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Cuba&hl=es"
-      }
-    },
-    {
-      "rank": 2,
-      "title": "Miguel Díaz-Canel",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miguel Díaz-Canel</span></span>",
-      "description": "presidente de Cuba",
-      "extract": "Miguel Mario Díaz-Canel Bermúdez es un ingeniero electrónico, docente y político cubano. Desde el 10 de octubre de 2019 se desempeña como presidente de la República de Cuba, cargo para el que fue reelegido el 13 de octubre de 2023, y desde el 19 de abril de 2021 ocupa el puesto de primer secretario del Partido Comunista de Cuba. Es el primer mandatario del país en nacer después de la Revolución cubana.",
-      "views": 40648,
-      "url": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg/330px-Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 438
-      },
-      "researched_on": "2026-12-29",
-      "summary": "No se ha identificado un hecho reciente concreto que explique el aumento de visitas, por lo que el interés probablemente responde a que Miguel Díaz-Canel es presidente de Cuba y primer secretario del Partido Comunista, cargos que lo mantienen en el centro de la actualidad política de la isla. Su mandato, iniciado en 2019 y renovado en 2023, hace que sus decisiones sobre la crisis económica, las relaciones con Estados Unidos y la política interna generen cobertura constante. Las visitas diarias al artículo suelen crecer cuando surgen noticias sobre el gobierno cubano, aunque en este caso no pudo confirmarse un detonante específico.",
-      "news": [
-        {
-          "url": "https://www.infobae.com/cuba/2026/12/28/el-dictador-cubano-miguel-diaz-canel-volvio-a-desafiar-a-estados-unidos-tras-el-bombardeo-en-la-habana-no-habra-dialogo-bajo-coaccion/",
-          "title": "Díaz-Canel: Cuba no dialoga bajo coacción ni intimidación",
-          "source": "Infobae",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.elespectador.com/mundo/america/cuba-rompe-relaciones-estados-unidos-tras-ataque/",
-          "title": "Cuba rompe relaciones con Estados Unidos tras el ataque: ¿qué pasó la última vez?",
-          "source": "El Espectador",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.ambito.com/mundo/eeuu-ataque-cuba-la-habana-bombardeo-ofensiva-militar-donald-trump-en-vivo-minuto-a-minuto-28-diciembre",
-          "title": "EEUU atacó Cuba EN VIVO: Donald Trump defendió la intervención",
-          "source": "Ámbito",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.latercera.com/mundo/noticia/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-el-ataque-contra-la-habana/",
-          "title": "Cuba rompe relaciones diplomáticas con EE.UU. tras el ataque contra La Habana",
-          "source": "La Tercera",
-          "date": "2026-12-28"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Miguel%20D%C3%ADaz-Canel&hl=es"
-      }
-    },
-    {
-      "rank": 3,
       "title": "Cayetana Álvarez de Toledo",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cayetana Álvarez de Toledo</span></span>",
       "description": "Presidenta del Congreso de los Diputados de España",
       "extract": "Cayetana Álvarez de Toledo Peralta-Ramos, xv marquesa de Casa Fuerte, es una historiadora, periodista y política española. También posee nacionalidad argentina y francesa. Desde el 23 de diciembre de 2026 es presidenta del Congreso de los Diputados.",
-      "views": 27298,
+      "views": 58903,
       "url": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg/330px-Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -140,57 +50,57 @@
       }
     },
     {
-      "rank": 4,
-      "title": "Día de los Santos Inocentes",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Día de los Santos Inocentes</span></span>",
-      "description": "tradición tomada de un episodio hagiográfico en el cristianismo",
-      "extract": "El Día de los Santos Inocentes es la conmemoración de un episodio hagiográfico del cristianismo: la matanza de los niños menores de dos años nacidos en Belén (Judea), ordenada por el rey Herodes I el Grande con el fin de deshacerse del recién nacido Jesús de Nazaret.",
-      "views": 26961,
-      "url": "https://es.wikipedia.org/wiki/D%C3%ADa_de_los_Santos_Inocentes",
+      "rank": 2,
+      "title": "Julián Andrés Quiñones",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Julián Andrés Quiñones</span></span>",
+      "description": "futbolista mexicano",
+      "extract": "Julián Andrés Quiñones Quiñones es un futbolista colombiano naturalizado mexicano, que juega como delantero centro o extremo en el Al-Qadisiyah Football Club de la Saudi Pro League. Es jugador internacional absoluto con la selección mexicana desde 2023. En 2026 fue nominado al Balón de Oro, convirtiéndose en el tercer mexicano en el listado de finalistas, junto a Guillermo Ochoa (2007) y Scarlett Camberos (2026).",
+      "views": 47351,
+      "url": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Andr%C3%A9s_Qui%C3%B1ones",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Massacre_of_the_Innocents_-_Maest%C3%A0_by_Duccio_-_Museo_dell%27Opera_del_Duomo_-_Siena_2016.jpg/330px-Massacre_of_the_Innocents_-_Maest%C3%A0_by_Duccio_-_Museo_dell%27Opera_del_Duomo_-_Siena_2016.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 335
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Juli%C3%A1n_Qui%C3%B1ones.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 309,
+        "height": 386
       },
       "researched_on": "2026-12-29",
-      "summary": "El Día de los Santos Inocentes se celebra el 28 de diciembre de 2026, lo que explica el interés por el artículo: es la fecha en que en España y gran parte de Hispanoamérica se gastan bromas, las llamadas inocentadas. La tradición conmemora la matanza de niños de Belén ordenada por Herodes, un episodio religioso que con los siglos se mezcló con celebraciones medievales como la Fiesta de los Locos. Los medios publicaron explicaciones sobre su origen y listas de bromas justo en estos días, lo que probablemente impulsó las visitas.",
+      "summary": "Julián Quiñones es tema de interés tras conocerse el 28 de diciembre de 2026 el fallecimiento de su esposa, Ana Gabriela Amato, lo que llevó a clubes y dirigentes del fútbol mexicano a expresarle sus condolencias. Además, el lector que consulta su artículo probablemente recuerda su año récord: el delantero, nacido en Colombia y naturalizado mexicano, figuró en la lista de 30 finalistas del Balón de Oro 2026 (puesto 28), un hecho que no ocurría con un mexicano desde 2015. También destacó con la Selección Mexicana en el Mundial 2026 y con 33 goles en la Saudi Pro League con el Al-Qadisiyah.",
       "news": [
         {
-          "url": "https://www.elcomercio.com/tendencias/curiosidades/dia-de-inocentes-origen-tradicion-bromas/",
-          "title": "Día de los Santos Inocentes: ¿cuál es el origen de esta tradición que se celebra con bromas?",
-          "source": "El Comercio",
+          "url": "https://infobae.com/mexico/deportes/2026/12/28/el-mundo-del-futbol-mexicano-se-une-a-la-pena-de-julian-quinones-por-el-fallecimiento-de-su-esposa",
+          "title": "El mundo del futbol mexicano se une a la pena de Julián Quiñones por el fallecimiento de su esposa",
+          "source": "Infobae",
           "date": "2026-12-28"
         },
         {
-          "url": "https://elnacional.com.do/fama-y-vida/dia-santos-inocentes-fecha-dolor-convirtio-motivo-bromas_589902.html",
-          "title": "Día de los Santos Inocentes: ¿por qué una fecha de dolor se convirtió en motivo de bromas?",
-          "source": "El Nacional",
+          "url": "https://flashscore.es/noticias/futbol-al-qadsiah-julian-quinones-fallece-su-mujer/hzwiWdHF",
+          "title": "Conmoción para Julián Quiñones, fallece su mujer",
+          "source": "Flashscore",
           "date": "2026-12-28"
         },
         {
-          "url": "https://www.metroecuador.com.ec/estilo-vida/2026/12/28/dia-de-los-inocentes-el-origen-del-28-de-diciembre-que-va-mas-alla-de-las-bromas/",
-          "title": "Día de los Inocentes: el origen del 28 de diciembre que va más allá de las bromas",
-          "source": "Metro Ecuador",
-          "date": "2026-12-28"
+          "url": "https://www.excelsior.com.mx/deportes/julian-quinones-heroe-mexicano-que-consagro-2026",
+          "title": "Julián Quiñones: el héroe mexicano que se consagró en 2026",
+          "source": "Excélsior",
+          "date": "2026-12-21"
         },
         {
-          "url": "https://elfolio.es/dia-de-los-santos-inocentes-2026/",
-          "title": "Día de los Santos Inocentes 2026: 30 bromas para WhatsApp",
-          "source": "El Folio",
-          "date": "2026-12-27"
+          "url": "https://www.razon.com.mx/deportes/2026/10/26/en-que-lugares-quedaron-scarlett-camberos-y-julian-quinones-en-el-balon-de-oro-2026/",
+          "title": "¿En qué lugares quedaron Scarlett Camberos y Julián Quiñones en el Balón de Oro 2026?",
+          "source": "La Razón",
+          "date": "2026-10-26"
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=D%C3%ADa%20de%20los%20Santos%20Inocentes&hl=es"
+        "news": "https://news.google.com/search?q=Juli%C3%A1n%20Andr%C3%A9s%20Qui%C3%B1ones&hl=es"
       }
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "Fidel Castro",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fidel Castro</span></span>",
       "description": "político y revolucionario cubano",
-      "extract": "Fidel Alejandro Castro Ruz fue un político revolucionario marxista y abogado cubano que ejerció el poder ejecutivo en su país durante casi 50 años, como primer ministro entre 1959 y 1976 y presidente de 1976 a 2008, siendo uno de los gobernantes no monárquicos con el mandato más largo en la historia. Llegó al poder tras derrocar la dictadura de Fulgencio Batista mediante una guerra de guerrillas durante la Revolución cubana. Es considerado por diversas fuentes como un dictador.",
-      "views": 24025,
+      "extract": "Fidel Alejandro Castro Ruz fue un dictador marxista y abogado cubano que ejerció el poder ejecutivo en su país durante casi 50 años, como primer ministro entre 1959 y 1976 y presidente de 1976 a 2008, siendo uno de los gobernantes no monárquicos con el mandato más largo en la historia. Llegó al poder tras derrocar el gobierno de Fulgencio Batista mediante una guerra de guerrillas durante la Revolución cubana. Es considerado por diversas fuentes como un dictador.",
+      "views": 28855,
       "url": "https://es.wikipedia.org/wiki/Fidel_Castro",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fidel_Castro_1950s.jpg/330px-Fidel_Castro_1950s.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -230,12 +140,102 @@
       }
     },
     {
+      "rank": 4,
+      "title": "Miguel Díaz-Canel",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miguel Díaz-Canel</span></span>",
+      "description": "primer secretario del Partido Comunista de Cuba desde 2021",
+      "extract": "Miguel Mario Díaz-Canel Bermúdez es un ingeniero electrónico, docente y político cubano. Desde el 10 de octubre de 2019 se desempeña como presidente de la República de Cuba, cargo para el que fue reelegido el 13 de octubre de 2023, y desde el 19 de abril de 2021 ocupa el puesto de primer secretario del Partido Comunista de Cuba. Es el primer mandatario del país en nacer después de la Revolución cubana.",
+      "views": 23800,
+      "url": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg/330px-Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 438
+      },
+      "researched_on": "2026-12-29",
+      "summary": "No se ha identificado un hecho reciente concreto que explique el aumento de visitas, por lo que el interés probablemente responde a que Miguel Díaz-Canel es presidente de Cuba y primer secretario del Partido Comunista, cargos que lo mantienen en el centro de la actualidad política de la isla. Su mandato, iniciado en 2019 y renovado en 2023, hace que sus decisiones sobre la crisis económica, las relaciones con Estados Unidos y la política interna generen cobertura constante. Las visitas diarias al artículo suelen crecer cuando surgen noticias sobre el gobierno cubano, aunque en este caso no pudo confirmarse un detonante específico.",
+      "news": [
+        {
+          "url": "https://www.infobae.com/cuba/2026/12/28/el-dictador-cubano-miguel-diaz-canel-volvio-a-desafiar-a-estados-unidos-tras-el-bombardeo-en-la-habana-no-habra-dialogo-bajo-coaccion/",
+          "title": "Díaz-Canel: Cuba no dialoga bajo coacción ni intimidación",
+          "source": "Infobae",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.elespectador.com/mundo/america/cuba-rompe-relaciones-estados-unidos-tras-ataque/",
+          "title": "Cuba rompe relaciones con Estados Unidos tras el ataque: ¿qué pasó la última vez?",
+          "source": "El Espectador",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.ambito.com/mundo/eeuu-ataque-cuba-la-habana-bombardeo-ofensiva-militar-donald-trump-en-vivo-minuto-a-minuto-28-diciembre",
+          "title": "EEUU atacó Cuba EN VIVO: Donald Trump defendió la intervención",
+          "source": "Ámbito",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.latercera.com/mundo/noticia/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-el-ataque-contra-la-habana/",
+          "title": "Cuba rompe relaciones diplomáticas con EE.UU. tras el ataque contra La Habana",
+          "source": "La Tercera",
+          "date": "2026-12-28"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Miguel%20D%C3%ADaz-Canel&hl=es"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Cuba",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cuba</span></span>",
+      "description": "país insular del Caribe",
+      "extract": "Cuba, oficialmente República de Cuba, es un Estado soberano e insular ubicado en las Antillas del mar Caribe en la región de Norteamérica. El territorio está organizado en quince provincias y un municipio especial con La Habana como capital y ciudad más poblada.",
+      "views": 23422,
+      "url": "https://es.wikipedia.org/wiki/Cuba",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/langes-330px-Flag_of_Cuba.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 165
+      },
+      "researched_on": "2026-12-29",
+      "summary": "Es probable que el interés por Cuba se deba a la cobertura informativa reciente sobre la isla, en particular a la confrontación entre Estados Unidos y Cuba que sigue siendo seguida por los medios internacionales. No se ha confirmado un único acontecimiento desencadenante, y el artículo también recibe lecturas habituales por tratarse de una referencia general sobre el país, su geografía y su organización territorial. Las fuentes siguen actualizándose a finales de diciembre de 2026.",
+      "news": [
+        {
+          "url": "https://www.cubanet.org/ultimas-noticias/",
+          "title": "Últimas Noticias",
+          "source": "CubaNet",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/u-s-confrontation-with-cuba/alerts",
+          "title": "Latest News",
+          "source": "Council on Foreign Relations",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.infobae.com/cuba/2026/12/29/gobierno-de-estados-unidos-recomienda-a-sus-ciudadanos-permanecer-refugiados-tras-la-operacion-militar-cerca-de-la-habana/",
+          "title": "Gobierno de Estados Unidos recomienda a sus ciudadanos permanecer refugiados tras la operación militar cerca de La Habana",
+          "source": "Infobae",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.wfla.com/tampa-hoy/cuba/estados-unidos-cuba-ultimas-noticias-diciembre-2026/",
+          "title": "Cuba anuncia ruptura de relaciones con Estados Unidos y suspensión de vuelos de devolución de migrantes",
+          "source": "WFLA",
+          "date": "2026-12-28"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Cuba&hl=es"
+      }
+    },
+    {
       "rank": 6,
       "title": "Raúl Castro",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Raúl Castro</span></span>",
       "description": "primer secretario del Partido Comunista de Cuba (2011-2021)",
       "extract": "Raúl Modesto Castro Ruz es un general y político cubano. Fue presidente del Consejo de Estado de Cuba y del Consejo de Ministros, y por tanto, presidente de la República de Cuba desde el 24 de febrero de 2008 hasta el 18 de abril de 2018, aunque desempeñaba el cargo de manera interina desde el 31 de julio de 2006. Desde abril de 2011 hasta abril de 2021, fue el primer secretario del Partido Comunista de Cuba, sucediendo a su hermano Fidel Castro.",
-      "views": 23796,
+      "views": 22776,
       "url": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Castro",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ra%C3%BAl_Castro_Ruz_en_M%C3%A9xico%2C_2015_%28cropped%29.jpg/330px-Ra%C3%BAl_Castro_Ruz_en_M%C3%A9xico%2C_2015_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -276,11 +276,83 @@
     },
     {
       "rank": 7,
+      "title": "Che Guevara",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Che Guevara</span></span>",
+      "description": "revolucionario y político argentino",
+      "extract": "Ernesto Guevara, también conocido como el Che,\nfue un médico, político, guerrillero, escritor, periodista y revolucionario comunista marxista argentino. Fue uno de los ideólogos y comandantes de la Revolución cubana. Su imagen se ha convertido en un símbolo contracultural de rebelión, además de una insignia global en la cultura popular.",
+      "views": 14078,
+      "url": "https://es.wikipedia.org/wiki/Che_Guevara",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg/330px-Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 382
+      },
+      "summary": "No se ha identificado un hecho concreto y reciente que explique el interés por el artículo el 29 de diciembre de 2026, por lo que lo más probable es que el tráfico responda al interés sostenido por la figura del Che Guevara como símbolo de la cultura popular. Los titulares recientes de la sección temática de La Nación incluyen la celebración del cumpleaños del Che por parte del gobierno cubano en junio de 2026 y la exaltación de su legado por el régimen cubano con motivo del aniversario de su muerte en octubre de 2026. Estas conmemoraciones y los reportajes periódicos sobre su vida y su imagen ayudan a mantener alto el número de lecturas.",
+      "news": [
+        {
+          "url": "https://www.lanacion.com.ar/tema/ernesto-che-guevara-tid61940/",
+          "title": "Últimas noticias de Ernesto Che Guevara en LA NACION",
+          "source": "La Nación",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-30",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Che%20Guevara&hl=es"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Avengers: Doomsday",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Doomsday</span></span>",
+      "description": "película de 2026 dirigida por Anthony Russo y Joe Russo",
+      "extract": "Avengers: Doomsday es una película de superhéroes estadounidense de 2026 basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, es la quinta película de la hexalogía de Avengers, después de Avengers: Endgame (2019), y la película número 39 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo y escrita por Michael Waldron y Stephen McFeely, la película cuenta con un reparto coral liderado por Robert Downey Jr. como Doctor Doom. Después de que Doom desencadena el colapso del multiverso, miembros de los Vengadores, los Cuatro Fantásticos y los X-Men de tres universos supervivientes se unen en un intento por salvar sus respectivos mundos.",
+      "views": 13853,
+      "url": "https://es.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Avengers_Doomsday_logo.png/330px-Avengers_Doomsday_logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 131
+      },
+      "researched_on": "2026-12-16",
+      "summary": "El interés parece deberse al estreno de Avengers: Doomsday en cines, previsto para el 18 de diciembre de 2026, apenas tres días después de la fecha de consulta. Algunos medios latinoamericanos citan el 17 de diciembre, pero Marvel y Disney indican el 18 en Estados Unidos. La promoción reciente, con un nuevo tráiler y la venta de entradas ya abierta, suma atención al título. Las coberturas destacan el reparto coral encabezado por Robert Downey Jr. como Doctor Doom y la reunión de personajes de distintos universos.",
+      "news": [
+        {
+          "url": "https://www.eluniversal.com.co/farandula/2026/12/15/vengadores-doomsday-fecha-de-estreno-reparto-y-detalles-de-la-pelicula-de-marvel/",
+          "title": "‘Vengadores: Doomsday’: fecha de estreno, reparto y detalles de la película de Marvel",
+          "source": "El Universal",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://www.infobae.com/entretenimiento/2026/11/26/tres-franquicias-un-solo-universo-todo-lo-que-se-sabe-sobre-el-estreno-de-avengers-doomsday/",
+          "title": "Tres franquicias, un solo universo: todo lo que se sabe sobre el estreno de “Avengers: Doomsday”",
+          "source": "Infobae",
+          "date": "2026-11-26"
+        },
+        {
+          "url": "https://www.sensacine.com.mx/noticias/noticia-1000235509/",
+          "title": "De los Vengadores a los X-Men: todo lo que sabemos de 'Avengers: Doomsday'",
+          "source": "SensaCine México",
+          "date": ""
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/articles/cu-ndo-se-estrena-avengers-200221387.html",
+          "title": "¿Cuándo se estrena Avengers: Doomsday? Esto es lo que sabemos",
+          "source": "Yahoo Entretenimiento",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Avengers%3A%20Doomsday&hl=es"
+      }
+    },
+    {
+      "rank": 9,
       "title": "Marco Rubio",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Marco Rubio</span></span>",
       "description": "72.º secretario de Estado de los Estados Unidos desde 2025",
       "extract": "Marco Antonio Rubio es un político y diplomático conservador estadounidense de ascendencia cubana, perteneciente al Partido Republicano. Es el secretario de Estado de los Estados Unidos desde el 21 de enero de 2025 y, como tal, el cuarto en la línea de sucesión presidencial del país, convirtiéndose en el primer político de ascendencia hispana en obtenerlo.\nEs también el primer político estadounidense en ser elegido para ocupar cargos públicos de forma simultánea: secretario de estado, consejero de seguridad nacional, administrador de USAID y archivista de los Estados Unidos.",
-      "views": 20929,
+      "views": 13574,
       "url": "https://es.wikipedia.org/wiki/Marco_Rubio",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Official_portrait_of_Secretary_Marco_Rubio%2C_January_2025.jpg/330px-Official_portrait_of_Secretary_Marco_Rubio%2C_January_2025.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -320,57 +392,12 @@
       }
     },
     {
-      "rank": 8,
-      "title": "Julián Andrés Quiñones",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Julián Andrés Quiñones</span></span>",
-      "description": "futbolista mexicano",
-      "extract": "Julián Andrés Quiñones Quiñones es un futbolista colombiano naturalizado mexicano, que juega como delantero centro o extremo en el Al-Qadisiyah Football Club de la Saudi Pro League. Es jugador internacional absoluto con la selección mexicana desde 2023. En 2026 fue nominado al Balón de Oro, convirtiéndose en el tercer mexicano en el listado de finalistas, junto a Guillermo Ochoa (2007) y Scarlett Camberos (2026).",
-      "views": 18331,
-      "url": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Andr%C3%A9s_Qui%C3%B1ones",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Juli%C3%A1n_Qui%C3%B1ones.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 309,
-        "height": 386
-      },
-      "researched_on": "2026-12-29",
-      "summary": "Julián Quiñones es tema de interés tras conocerse el 28 de diciembre de 2026 el fallecimiento de su esposa, Ana Gabriela Amato, lo que llevó a clubes y dirigentes del fútbol mexicano a expresarle sus condolencias. Además, el lector que consulta su artículo probablemente recuerda su año récord: el delantero, nacido en Colombia y naturalizado mexicano, figuró en la lista de 30 finalistas del Balón de Oro 2026 (puesto 28), un hecho que no ocurría con un mexicano desde 2015. También destacó con la Selección Mexicana en el Mundial 2026 y con 33 goles en la Saudi Pro League con el Al-Qadisiyah.",
-      "news": [
-        {
-          "url": "https://infobae.com/mexico/deportes/2026/12/28/el-mundo-del-futbol-mexicano-se-une-a-la-pena-de-julian-quinones-por-el-fallecimiento-de-su-esposa",
-          "title": "El mundo del futbol mexicano se une a la pena de Julián Quiñones por el fallecimiento de su esposa",
-          "source": "Infobae",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://flashscore.es/noticias/futbol-al-qadsiah-julian-quinones-fallece-su-mujer/hzwiWdHF",
-          "title": "Conmoción para Julián Quiñones, fallece su mujer",
-          "source": "Flashscore",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.excelsior.com.mx/deportes/julian-quinones-heroe-mexicano-que-consagro-2026",
-          "title": "Julián Quiñones: el héroe mexicano que se consagró en 2026",
-          "source": "Excélsior",
-          "date": "2026-12-21"
-        },
-        {
-          "url": "https://www.razon.com.mx/deportes/2026/10/26/en-que-lugares-quedaron-scarlett-camberos-y-julian-quinones-en-el-balon-de-oro-2026/",
-          "title": "¿En qué lugares quedaron Scarlett Camberos y Julián Quiñones en el Balón de Oro 2026?",
-          "source": "La Razón",
-          "date": "2026-10-26"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Juli%C3%A1n%20Andr%C3%A9s%20Qui%C3%B1ones&hl=es"
-      }
-    },
-    {
-      "rank": 9,
+      "rank": 10,
       "title": "Clint Eastwood",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
       "description": "actor y cineasta estadounidense",
       "extract": "Clinton Eastwood Jr. fue un actor, cineasta y guionista estadounidense. Su primer papel relevante fue como secundario en el reparto de la serie de televisión Rawhide (1959-1965). Alcanzó la fama interpretando al Hombre sin nombre en los spaghetti western conocidos como Trilogía del dólar, que dirigió Sergio Leone en la década de 1960 —Por un puñado de dólares, La muerte tenía un precio y El bueno, el feo y el malo—, y a Harry Callahan en la serie de películas de Harry el Sucio entre los años 1971 y 1988. Estos papeles, entre otros, lo convirtieron en un icono cultural de masculinidad.",
-      "views": 17121,
+      "views": 13036,
       "url": "https://es.wikipedia.org/wiki/Clint_Eastwood",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Clint_Eastwood_-_Dirty_Harry_NBC_press_photo.webp/330px-Clint_Eastwood_-_Dirty_Harry_NBC_press_photo.webp?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -407,51 +434,6 @@
       ],
       "search_links": {
         "news": "https://news.google.com/search?q=Clint%20Eastwood&hl=es"
-      }
-    },
-    {
-      "rank": 10,
-      "title": "Avengers: Doomsday",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Doomsday</span></span>",
-      "description": "película de 2026 dirigida por Anthony Russo y Joe Russo",
-      "extract": "Avengers: Doomsday es una película de superhéroes estadounidense de 2026 basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, es la quinta película de la hexalogía de Avengers, después de Avengers: Endgame (2019), y la película número 39 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo y escrita por Michael Waldron y Stephen McFeely, la película cuenta con un reparto coral liderado por Robert Downey Jr. como Doctor Doom. Después de que Doom desencadena el colapso del multiverso, miembros de los Vengadores, los Cuatro Fantásticos y los X-Men de tres universos supervivientes se unen en un intento por salvar sus respectivos mundos.",
-      "views": 16603,
-      "url": "https://es.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Avengers_Doomsday_logo.png/330px-Avengers_Doomsday_logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 131
-      },
-      "researched_on": "2026-12-16",
-      "summary": "El interés parece deberse al estreno de Avengers: Doomsday en cines, previsto para el 18 de diciembre de 2026, apenas tres días después de la fecha de consulta. Algunos medios latinoamericanos citan el 17 de diciembre, pero Marvel y Disney indican el 18 en Estados Unidos. La promoción reciente, con un nuevo tráiler y la venta de entradas ya abierta, suma atención al título. Las coberturas destacan el reparto coral encabezado por Robert Downey Jr. como Doctor Doom y la reunión de personajes de distintos universos.",
-      "news": [
-        {
-          "url": "https://www.eluniversal.com.co/farandula/2026/12/15/vengadores-doomsday-fecha-de-estreno-reparto-y-detalles-de-la-pelicula-de-marvel/",
-          "title": "‘Vengadores: Doomsday’: fecha de estreno, reparto y detalles de la película de Marvel",
-          "source": "El Universal",
-          "date": "2026-12-15"
-        },
-        {
-          "url": "https://www.infobae.com/entretenimiento/2026/11/26/tres-franquicias-un-solo-universo-todo-lo-que-se-sabe-sobre-el-estreno-de-avengers-doomsday/",
-          "title": "Tres franquicias, un solo universo: todo lo que se sabe sobre el estreno de “Avengers: Doomsday”",
-          "source": "Infobae",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://www.sensacine.com.mx/noticias/noticia-1000235509/",
-          "title": "De los Vengadores a los X-Men: todo lo que sabemos de 'Avengers: Doomsday'",
-          "source": "SensaCine México",
-          "date": ""
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/articles/cu-ndo-se-estrena-avengers-200221387.html",
-          "title": "¿Cuándo se estrena Avengers: Doomsday? Esto es lo que sabemos",
-          "source": "Yahoo Entretenimiento",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Avengers%3A%20Doomsday&hl=es"
       }
     }
   ]
