@@ -2,7 +2,7 @@
   "lang": "en",
   "date": "2026-12-31",
   "views_date": "2026-12-30",
-  "generated_at": "2026-12-31T04:07:55-08:00",
+  "generated_at": "2026-12-31T13:07:49-08:00",
   "articles": [
     {
       "rank": 1,
@@ -193,6 +193,7 @@
         "width": 154,
         "height": 271
       },
+      "researched_on": "2026-12-31",
       "summary": "Interest is driven by the death of Santos goalkeeper Diógenes Vinicius da Silva, 25, in a boating accident off Búzios in Rio de Janeiro state, which the club announced on 30 December 2026. The accident also killed his 11-month-old son, his mother and the child's nanny. He had become Santos's first-choice goalkeeper during 2026, which made his sudden death widely reported.",
       "news": [
         {
@@ -220,7 +221,6 @@
           "date": "2026-12-30"
         }
       ],
-      "researched_on": "2026-12-31",
       "search_links": {
         "news": "https://news.google.com/search?q=Di%C3%B3genes%20%28footballer%2C%20born%202001%29&hl=en"
       }
@@ -365,6 +365,7 @@
       "views": 137087,
       "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
       "thumbnail": null,
+      "researched_on": "2026-12-31",
       "summary": "The 2027 PDC World Darts Championship is still in progress at Alexandra Palace, so the event page is attracting heavy readership during its busy run of matches around the end of December. Play resumed on 27 December after a Christmas break, and 30 December was a day of round matches in the tournament. The event runs until 3 January 2027, and interest typically peaks as the later rounds and final approach.",
       "news": [
         {
@@ -392,7 +393,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2026-12-31",
       "search_links": {
         "news": "https://news.google.com/search?q=2027%20PDC%20World%20Darts%20Championship&hl=en"
       }
