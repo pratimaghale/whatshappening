@@ -1,57 +1,129 @@
 {
   "lang": "fr",
-  "date": "2026-12-30",
-  "views_date": "2026-12-29",
-  "generated_at": "2026-12-30T15:52:52-08:00",
+  "date": "2026-12-31",
+  "views_date": "2026-12-30",
+  "generated_at": "2026-12-31T04:08:30-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Joseph Menconi",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joseph Menconi</span></span>",
-      "description": "braqueur français",
-      "extract": "Joseph Menconi, dit « José Menconi », né le 7 août 1965 à Bastia (Haute-Corse) et mort le 29 décembre 2026 à Cannes (Alpes-Maritimes) est un braqueur français, considéré comme membre du gang criminel corse de la Brise de mer et allié du Gang du Petit bar d'Ajaccio.",
-      "views": 33296,
-      "url": "https://fr.wikipedia.org/wiki/Joseph_Menconi",
+      "title": "Alain Jérôme",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alain Jérôme</span></span>",
+      "description": "journaliste français, présentateur de télévision et producteur de films d'entreprise",
+      "extract": "Alain Jérôme est un journaliste et présentateur de télévision français, né le 17 mars 1936 à Paris 9e et mort le 29 décembre 2026 à Paris.",
+      "views": 70827,
+      "url": "https://fr.wikipedia.org/wiki/Alain_J%C3%A9r%C3%B4me",
       "thumbnail": null,
-      "researched_on": "2026-12-30",
-      "summary": "Joseph Menconi, figure du grand banditisme corse, a été abattu par balles le 29 décembre 2026 en centre-ville de Cannes, ce qui explique l'afflux de lecteurs sur sa page. Selon le procureur de Grasse, il se trouvait au volant de son véhicule lorsque les coups de feu ont été tirés, et un tireur présumé a été interpellé. Il avait été acquitté en juillet 2026 d'un double assassinat commis à Bastia en décembre 2017, et il s'était évadé à deux reprises de la prison de Borgo.",
+      "summary": "Le journaliste et présentateur Alain Jérôme est mort à Paris dans la nuit du 29 décembre 2026, à l'âge de 90 ans, ce qui explique l'afflux de lectures de sa page. Sa famille a confirmé le décès à l'AFP et a indiqué qu'il souffrait d'un cancer. Il était surtout connu pour avoir animé « Les Dossiers de l'écran » de 1967 à 1991, d'abord sur l'ORTF puis sur Antenne 2.",
       "news": [
         {
-          "url": "https://www.ici.fr/provence-alpes-cote-d-azur/bouches-du-rhone-13/une-figure-du-grand-banditisme-corse-tuee-a-cannes-2074249",
-          "title": "Mort de Joseph Menconi à Cannes : cette figure du grand banditisme corse avait été interpellé à Aubagne en 2003",
-          "source": "ICI",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/cannes/cannes-un-membre-du-grand-banditisme-corse-abattu-au-volant-de-sa-voiture-3473105.html",
-          "title": "Fusillade à Cannes : la figure du grand banditisme corse Joseph Menconi abattue en plein centre-ville, le tireur présumé interpellé par la police",
-          "source": "France 3 Régions",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://actu.orange.fr/societe/fait-divers/joseph-menconi-la-figure-du-banditisme-corse-tuee-par-balles-a-cannes-le-tireur-presume-interpelle-6medias-CNT000002ujEEd.html",
-          "title": "Joseph Menconi : la figure du banditisme corse tuée par balles à Cannes, le tireur présumé interpellé",
-          "source": "Orange Actu",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://www.cnews.fr/faits-divers/2026-12-29/qui-etait-joseph-menconi-figure-du-banditisme-corse-assassine-cannes",
-          "title": "Qui était Joseph Menconi, figure du banditisme corse, assassiné à Cannes ?",
+          "url": "https://www.cnews.fr/france/2026-12-30/disparition-alain-jerome-presentateur-emblematique-des-dossiers-de-lecran-est",
+          "title": "Disparition : Alain Jérôme, présentateur emblématique des «Dossiers de l'écran», est mort à l'âge de 90 ans",
           "source": "CNews",
-          "date": "2026-12-29"
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://www.ouest-france.fr/culture/people/le-journaliste-alain-jerome-presentateur-emblematique-de-lemission-les-dossiers-de-lecran-est-decede-e2d0ef84-043f-11f2-a857-f1736a6d7287",
+          "title": "Le journaliste Alain Jérôme, présentateur emblématique de l'émission « Les Dossiers de l'écran », est mort à l'âge de 90 ans",
+          "source": "Ouest-France",
+          "date": ""
+        },
+        {
+          "url": "https://actu.orange.fr/france/alain-jerome-presentateur-des-dossiers-de-l-ecran-est-mort-6medias-CNT000002ujQSz.html",
+          "title": "Alain Jérôme, présentateur des \"Dossiers de l'écran, est mort",
+          "source": "Orange actualités",
+          "date": ""
+        },
+        {
+          "url": "https://www.rts.ch/info/culture/2026/article/mort-d-alain-jerome-presentateur-des-dossiers-de-l-ecran-29462575.html",
+          "title": "Mort d'Alain Jérôme, présentateur des Dossiers de l'Écran",
+          "source": "RTS",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-31",
       "search_links": {
-        "news": "https://news.google.com/search?q=Joseph%20Menconi&hl=fr"
+        "news": "https://news.google.com/search?q=Alain%20J%C3%A9r%C3%B4me&hl=fr"
       }
     },
     {
       "rank": 2,
+      "title": "Élisabeth Ire (reine d'Angleterre)",
+      "display_title": "<span class=\"nowrap\">Élisabeth <abbr class=\"abbr\" title=\"première\"><span class=\"romain\" style=\"text-transform:uppercase\">I</span><sup>re</sup></abbr></span> (reine d'Angleterre)",
+      "description": "reine d’Angleterre et d'Irlande de 1558 à 1603",
+      "extract": "Élisabeth Ire, née le 7 septembre 1533 au palais de Placentia à Londres et morte le 24 mars 1603 au palais de Richmond dans la même ville, est reine d'Angleterre et d'Irlande de 1558 à sa mort.",
+      "views": 67837,
+      "url": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_Ire_(reine_d'Angleterre)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Elizabeth1England.jpg/330px-Elizabeth1England.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 400
+      },
+      "summary": "L'intérêt pour cet article s'explique probablement par la diffusion, le mercredi 30 décembre 2026 à 20h55 sur Arte, du film « Elizabeth » de Shekhar Kapur, consacré au règne d'Élisabeth Ire. Le long-métrage, sorti en 1998 avec Cate Blanchett dans le rôle principal, retrace son accession au trône en 1558 et les complots de sa cour. Aucune actualité propre à la reine elle-même n'a été relevée dans les sources consultées, et la date de diffusion coïncide avec le jour de consultation de l'article.",
+      "news": [
+        {
+          "url": "https://programmetv.ouest-france.fr/film/biographie/elizabeth-c80690/",
+          "title": "Elizabeth mercredi 30 décembre 2026 sur Arte : résumé et diffusions",
+          "source": "Programme TV Ouest-France",
+          "date": "2026-12-30"
+        }
+      ],
+      "researched_on": "2026-12-31",
+      "search_links": {
+        "news": "https://news.google.com/search?q=%C3%89lisabeth%20Ire%20%28reine%20d%27Angleterre%29&hl=fr"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Elizabeth (film)",
+      "display_title": "<i>Elizabeth</i> (film)",
+      "description": "film de 1998",
+      "extract": "Elizabeth est un film britannique du réalisateur indien Shekhar Kapur, sorti en 1998, sur la vie de la reine d'Angleterre Élisabeth Ire.",
+      "views": 38277,
+      "url": "https://fr.wikipedia.org/wiki/Elizabeth_(film)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Elizabeth_I_in_coronation_robes.jpg/330px-Elizabeth_I_in_coronation_robes.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 443
+      },
+      "summary": "La page attire beaucoup de lecteurs surtout parce que le film est diffusé sur Arte le mercredi 30 décembre 2026 à 20 h 55. La presse télévisuelle française a annoncé cette programmation dans les jours précédents, en mettant en avant Cate Blanchett dans le rôle d'Élisabeth Ire. Certains articles reviennent aussi sur la part de fiction du scénario et sur des anecdotes de casting, ce qui peut également nourrir la curiosité des lecteurs.",
+      "news": [
+        {
+          "url": "https://toutelatele.ouest-france.fr/elizabeth-marlon-brando-a-ete-ecarte-du-role-du-pape-pour-une-raison-tres-precise-192466",
+          "title": "Elizabeth : Marlon Brando a été écarté du rôle du pape pour une raison très précise",
+          "source": "Ouest-France (Toute la télé)",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://www.coulisses-tv.fr/index.php/cin%C3%A9ma/item/58312-elizabeth-avec-cate-blanchett-%C3%A0-revoir-sur-arte-mercredi-30-d%C3%A9cembre-2026",
+          "title": "\"Elizabeth\" avec Cate Blanchett à revoir sur Arte mercredi 30 décembre 2026",
+          "source": "Coulisses TV",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://castprod.com/distribution-delizabeth-film-1998/",
+          "title": "Distribution d'Elizabeth (1998) : Cate Blanchett et les acteurs du film historique",
+          "source": "Castprod",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://stephanelarue.com/elizabeth-avec-cate-blanchett-est-il-une-histoire-vraie/",
+          "title": "Elizabeth, avec Cate Blanchett, est-il une histoire vraie ?",
+          "source": "stephanelarue.com",
+          "date": "2026-12-26"
+        }
+      ],
+      "researched_on": "2026-12-31",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Elizabeth%20%28film%29&hl=fr"
+      }
+    },
+    {
+      "rank": 4,
       "title": "Liste de sondages sur l'élection présidentielle française de 2027",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
       "description": "page de liste de Wikimédia",
       "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 11 avril 2027 et 25 avril 2027.",
-      "views": 31999,
+      "views": 31197,
       "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
       "thumbnail": null,
       "researched_on": "2026-11-29",
@@ -87,45 +159,98 @@
       }
     },
     {
-      "rank": 3,
-      "title": "Cuba",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cuba</span></span>",
-      "description": "pays de l'archipel caraïbe indépendant depuis 1902",
-      "extract": "Cuba, en forme longue la république de Cuba, est un État insulaire des Caraïbes formé de l'île de Cuba, de l'île de la Jeunesse et de 4 095 cayes et îlots. Il est situé dans l'ouest des Grandes Antilles, à la confluence de la mer des Caraïbes, du golfe du Mexique et de l'océan Atlantique ; au nord-est des îles Caïmans ; au nord-ouest de la Jamaïque ; à l'est du Mexique (Yucatán) ; au sud-est de la péninsule de Floride ; au sud-ouest des Bahamas ; à l'ouest d'Haïti et des îles Turques-et-Caïques.",
-      "views": 29826,
-      "url": "https://fr.wikipedia.org/wiki/Cuba",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Cuba_%28orthographic_projection%29.svg/langfr-330px-Cuba_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 330
-      },
-      "researched_on": "2026-12-29",
-      "summary": "Les États-Unis ont frappé des installations militaires cubaines dans le port de La Havane le 28 décembre 2026, ce qui explique l'afflux de lecteurs vers l'article sur Cuba. Selon les dépêches du jour, Donald Trump revendique cette frappe, et un témoin de l'AFP décrit des explosions dans le port. Cette attaque s'inscrit dans une montée des tensions depuis plusieurs semaines, marquée par la présence navale américaine dans les Caraïbes et la crise économique et énergétique que traverse l'île depuis le début de l'année.",
+      "rank": 5,
+      "title": "Joseph Menconi",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joseph Menconi</span></span>",
+      "description": "braqueur français",
+      "extract": "Joseph Menconi, dit « José Menconi », né le 7 août 1965 à Bastia (Haute-Corse) et mort assassiné le 29 décembre 2026 à Cannes (Alpes-Maritimes), est un braqueur français et figure du crime organisé corse, considéré comme membre du gang criminel corse de la Brise de mer et allié du Gang du Petit bar d'Ajaccio.",
+      "views": 30499,
+      "url": "https://fr.wikipedia.org/wiki/Joseph_Menconi",
+      "thumbnail": null,
+      "researched_on": "2026-12-30",
+      "summary": "Joseph Menconi, figure du grand banditisme corse, a été abattu par balles le 29 décembre 2026 en centre-ville de Cannes, ce qui explique l'afflux de lecteurs sur sa page. Selon le procureur de Grasse, il se trouvait au volant de son véhicule lorsque les coups de feu ont été tirés, et un tireur présumé a été interpellé. Il avait été acquitté en juillet 2026 d'un double assassinat commis à Bastia en décembre 2017, et il s'était évadé à deux reprises de la prison de Borgo.",
       "news": [
         {
-          "url": "https://www.revueconflits.com/attaque-a-cuba-fil-dactualite/",
-          "title": "Attaque à Cuba — Fil d'actualité",
-          "source": "Revue Conflits",
-          "date": "2026-12-28"
+          "url": "https://www.ici.fr/provence-alpes-cote-d-azur/bouches-du-rhone-13/une-figure-du-grand-banditisme-corse-tuee-a-cannes-2074249",
+          "title": "Mort de Joseph Menconi à Cannes : cette figure du grand banditisme corse avait été interpellé à Aubagne en 2003",
+          "source": "ICI",
+          "date": "2026-12-29"
         },
         {
-          "url": "https://www.ouest-france.fr/monde/cuba/",
-          "title": "Cuba : actualités en direct",
-          "source": "Ouest-France",
-          "date": "2026-12-28"
+          "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/cannes/cannes-un-membre-du-grand-banditisme-corse-abattu-au-volant-de-sa-voiture-3473105.html",
+          "title": "Fusillade à Cannes : la figure du grand banditisme corse Joseph Menconi abattue en plein centre-ville, le tireur présumé interpellé par la police",
+          "source": "France 3 Régions",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://actu.orange.fr/societe/fait-divers/joseph-menconi-la-figure-du-banditisme-corse-tuee-par-balles-a-cannes-le-tireur-presume-interpelle-6medias-CNT000002ujEEd.html",
+          "title": "Joseph Menconi : la figure du banditisme corse tuée par balles à Cannes, le tireur présumé interpellé",
+          "source": "Orange Actu",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.cnews.fr/faits-divers/2026-12-29/qui-etait-joseph-menconi-figure-du-banditisme-corse-assassine-cannes",
+          "title": "Qui était Joseph Menconi, figure du banditisme corse, assassiné à Cannes ?",
+          "source": "CNews",
+          "date": "2026-12-29"
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Cuba&hl=fr"
+        "news": "https://news.google.com/search?q=Joseph%20Menconi&hl=fr"
       }
     },
     {
-      "rank": 4,
+      "rank": 6,
+      "title": "Elizabeth Holmes",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elizabeth Holmes</span></span>",
+      "description": "entrepreneuse américaine coupable de fraudes",
+      "extract": "Elizabeth Holmes, née le 3 février 1984 à Washington, D.C., est une femme d'affaire et personnalité américaine, connue pour avoir fondé et dirigé l'ancienne entreprise de biotechnologie Theranos, spécialisée dans les services médicaux. Elle est reconnue coupable de fraudes scientifiques sur les preuves des technologies mises en œuvre par cette entreprise, et sur les résultats financiers de cette société.",
+      "views": 29806,
+      "url": "https://fr.wikipedia.org/wiki/Elizabeth_Holmes",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg/330px-Elizabeth_Holmes_2014_%28cropped_2%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "summary": "L'article figure parmi les plus consultés le 30 décembre 2026 parce que les avocats d'Elizabeth Holmes ont demandé à un juge fédéral d'annuler sa condamnation pour fraude, en invoquant des données de Theranos présentées comme des preuves que le parquet aurait dissimulées. Selon Bloomberg, le ministère public juge cette requête tardive et pourrait la contester pour des motifs de procédure, le juge Edward Davila ayant fixé les prochaines étapes lors d'une audience à San José. Le cabinet d'avocats historique de Holmes s'est retiré du dossier, et une nouvelle équipe, celle du cabinet Kasowitz, la représente désormais pour la phase post-condamnation. Cette actualité judiciaire intervient après la sortie en 2026 du documentaire « You Can See Everything », qui a relancé l'intérêt pour son histoire.",
+      "news": [
+        {
+          "url": "https://www.inquirer.com/news/nation-world/elizabeth-holmes-theranos-fraud-appeal-overturn-documentary-20261229.html",
+          "title": "Judge sets next steps in Elizabeth Holmes' attempt to overturn sentence",
+          "source": "The Philadelphia Inquirer",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/elizabeth-holmes-bid-to-toss-conviction-comes-too-late-us-says",
+          "title": "Elizabeth Holmes' Bid To Toss Conviction Comes Too Late, US Says",
+          "source": "Bloomberg",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+          "title": "Elizabeth Holmes has a new legal team",
+          "source": "TechCrunch",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://france24.com/fr/am%C3%A9riques/20261230-you-can-see-everything-elisabeth-holmes-justice-theranos",
+          "title": "\"You can see everything\" : le film peut-il influencer le sort judiciaire d'Elizabeth Holmes ?",
+          "source": "France 24",
+          "date": "2026-12-30"
+        }
+      ],
+      "researched_on": "2026-12-31",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Elizabeth%20Holmes&hl=fr"
+      }
+    },
+    {
+      "rank": 7,
       "title": "Clint Eastwood",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
       "description": "acteur, réalisateur et compositeur américain",
       "extract": "Clinton Eastwood Jr., dit Clint Eastwood [klɪnt iːstwʊd], est un acteur, réalisateur, compositeur et producteur de cinéma américain, né le 31 mai 1930 à San Francisco (Californie) et mort le 22 décembre 2026 à Carmel (Californie). Autodidacte, il entre grâce à des amis au studio Universal où il interprète d'abord de petits rôles dans des séries B, puis l'un des rôles phares de la série Rawhide.",
-      "views": 25856,
+      "views": 18057,
       "url": "https://fr.wikipedia.org/wiki/Clint_Eastwood",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -165,57 +290,12 @@
       }
     },
     {
-      "rank": 5,
-      "title": "Fidel Castro",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fidel Castro</span></span>",
-      "description": "chef d'État de Cuba de 1959 à 2008",
-      "extract": "Fidel Castro ou Fidel Alejandro Castro Ruz, né le 13 août 1926 à Birán et mort le 25 novembre 2016 à La Havane, est un révolutionnaire et homme d'État cubain. Il dirige la république de Cuba, pendant 49 ans, comme Premier ministre de 1959 à 1976 et ensuite comme président du Conseil d'État et président du Conseil des ministres de 1976 à 2008. C'est son frère Raúl Castro qui lui succède.",
-      "views": 23448,
-      "url": "https://fr.wikipedia.org/wiki/Fidel_Castro",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fidel_Castro_1950s.jpg/330px-Fidel_Castro_1950s.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 488
-      },
-      "researched_on": "2026-12-29",
-      "summary": "La consultation élevée de l'article le 28 décembre 2026 semble liée à une attaque militaire américaine contre des installations à La Havane, rapportée ce jour-là, qui ravive l'attention portée à l'ancien dirigeant cubain. L'année 2026 a aussi été décrétée par le gouvernement cubain « année du centenaire » de sa naissance, ce qui entretient l'intérêt pour sa figure. La sortie américaine du film « Killing Castro », avec Al Pacino, prévue le 11 décembre 2026, peut également contribuer à la curiosité du public.",
-      "news": [
-        {
-          "url": "https://www.lejdd.fr/politique/gloria-fidel-quand-melenchon-rendait-un-hommage-vibrant-a-fidel-castro-192420",
-          "title": "« Gloria Fidel ! » : quand Mélenchon rendait un hommage vibrant à Fidel Castro",
-          "source": "Le JDD",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://en.cibercuba.com/noticias/2026-12-28-u1-e129488-s27061-nid349383-nieto-fidel-castro-desafia-trump-tras-ataque-eeuu",
-          "title": "Grandson of Fidel Castro challenges Trump after the U.S. attack on Cuba and calls on the regime's allies to join in",
-          "source": "CiberCuba",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.eklecty-city.fr/cinema/killing-castro-al-pacino-bande-annonce/",
-          "title": "Killing Castro : Al Pacino traque Fidel Castro dans une bande-annonce sous tension",
-          "source": "Eklecty-City",
-          "date": "2026-11-12"
-        },
-        {
-          "url": "https://misiones.cubaminrex.cu/en/articulo/2026-year-centenary-commander-chief-fidel-castro-ruz",
-          "title": "2026: Year of the Centenary of Commander-in-Chief Fidel Castro Ruz",
-          "source": "Misiones de Cuba (MINREX)",
-          "date": "2025-12-25"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Fidel%20Castro&hl=fr"
-      }
-    },
-    {
-      "rank": 6,
+      "rank": 8,
       "title": "Harry Potter (série télévisée)",
       "display_title": "<i>Harry Potter</i> (série télévisée)",
       "description": "série télévisée fantastique de HBO",
       "extract": "Harry Potter est une série télévisée américano-britannique développée par Francesca Gardiner et Jon Brown diffusée depuis le 25 décembre 2026 sur HBO Max. La série est une adaptation des aventures de Harry Potter écrites par la romancière J. K. Rowling entre le 26 juin 1997 et le 21 juillet 2007. Elle est produite par HBO Entertainment, Brontë Film & TV, Warner Bros. Television Studios et Heyday Films.",
-      "views": 22478,
+      "views": 17802,
       "url": "https://fr.wikipedia.org/wiki/Harry_Potter_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -255,183 +335,83 @@
       }
     },
     {
-      "rank": 7,
-      "title": "Les Éternels (film, 2021)",
-      "display_title": "<i>Les Éternels</i> (film, 2021)",
-      "description": "film de Chloé Zhao sorti en 2021",
-      "extract": "Les Éternels, ou Éternels au Québec, est un film de super-héros américain réalisé par Chloé Zhao et sorti en 2021.",
-      "views": 19465,
-      "url": "https://fr.wikipedia.org/wiki/Les_%C3%89ternels_(film%2C_2021)",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/5/5f/Logo_les_%C3%A9ternels.png/330px-Logo_les_%C3%A9ternels.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 109
-      },
-      "researched_on": "2026-12-30",
-      "summary": "L'article est probablement consulté en grande partie parce que le film est diffusé à la télévision le soir même, le 29 décembre 2026, sur TF1. Les pages consacrées à un film diffusé en prime time attirent souvent un pic de lecture au moment de la diffusion, pour découvrir l'histoire et la distribution. Un regain d'intérêt lié à l'actualité de l'univers Marvel, notamment autour des prochains films, pourrait aussi contribuer à cette fréquentation.",
-      "news": [
-        {
-          "url": "https://www.mediaterranee.com/2922026-que-regarder-ce-soir-la-tele-face-la-finale-de-prodiges.html",
-          "title": "Programme TV du mardi 29 décembre 2026 sur huit chaînes",
-          "source": "La Méditerranée",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://www.nrmagazine.com/les-eternels-repasse-sur-tf1-mais-qua-fait-marvel-de-ses-heros-depuis-2021",
-          "title": "Les Éternels sur TF1 : qu'a fait Marvel de ses héros ?",
-          "source": "NR Magazine",
-          "date": ""
-        },
-        {
-          "url": "https://stephanelarue.com/les-eternels-la-fin-expliquee-cachee-pour-ceux-qui-n-ont-pas-encore-vu-le-film/",
-          "title": "Les Éternels : la fin expliquée, cachée pour ceux qui n'ont pas encore vu le film",
-          "source": "Stéphane Larue",
-          "date": ""
-        },
-        {
-          "url": "https://programmetv.ouest-france.fr/film/fantastique/les-eternels-c158192209/",
-          "title": "Les Eternels mardi 29 décembre 2026 sur TF1 : résumé et diffusions",
-          "source": "Ouest-France Programme TV",
-          "date": "2026-12-29"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Les%20%C3%89ternels%20%28film%2C%202021%29&hl=fr"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Che Guevara",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Che Guevara</span></span>",
-      "description": "révolutionnaire marxiste et internationaliste argentin",
-      "extract": "Ernesto Rafael Guevara De La Serna, simplement nommé Ernesto Guevara et plus connu sous le nom de « Che Guevara » ou « le Che », né le 14 juin 1928 d'après son acte de naissance à Rosario (Argentine) et mort exécuté le 9 octobre 1967 à La Higuera (Bolivie), est un révolutionnaire marxiste-léniniste et internationaliste argentin ainsi qu'un homme politique d'Amérique latine. Fondateur et emblème du mouvement guévariste, il a notamment été un acteur majeur dans la guerre froide aux côtés de l'URSS et un dirigeant communiste de la révolution cubaine, qu'il a théorisée et tenté d'exporter, sans succès, vers le Congo puis la Bolivie, où il meurt.",
-      "views": 19017,
-      "url": "https://fr.wikipedia.org/wiki/Che_Guevara",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/CheHigh.jpg/330px-CheHigh.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 423
-      },
-      "researched_on": "2026-12-29",
-      "summary": "L'article est surtout consulté en raison de l'annonce de frappes américaines contre Cuba le 28 décembre 2026, qui a relancé les débats autour de la figure du Che et de son image. Des manifestants ont brandi des t-shirts à son effigie lors de rassemblements, notamment devant le consulat américain à São Paulo. D'autres controverses récentes, comme le retrait d'un buste à San Miguel en Argentine et la tentative de fermeture d'un centre d'études à son nom à Rosario, ont également suscité de l'attention.",
-      "news": [
-        {
-          "url": "https://boursorama.com/actualite-economique/actualites/frappes-americaines-contre-cuba-choses-vues-et-entendues-5c64ed397b0306524514cb9aaae973a2",
-          "title": "Frappes américaines contre Cuba : choses vues et entendues",
-          "source": "Boursorama (AFP)",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/tarrant-county-judge-elect-draws-231512864.html",
-          "title": "Tarrant County Judge-Elect Draws Criticism Over Che Guevara Photo",
-          "source": "Yahoo News",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.plenglish.com/news/2026/12/21/far-right-fails-to-close-che-center-in-rosario-argentina/",
-          "title": "Far-right fails to close Che Center in Rosario, Argentina",
-          "source": "Prensa Latina",
-          "date": "2026-12-21"
-        },
-        {
-          "url": "https://en.cibercuba.com/noticias/2026-12-09-u1-e74-s27061-nid347739-retiran-martillazos-busto-che-guevara-plaza-argentina",
-          "title": "A bust of Che Guevara is removed from a square in Argentina with hammer blows",
-          "source": "CiberCuba",
-          "date": "2026-12-09"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Che%20Guevara&hl=fr"
-      }
-    },
-    {
       "rank": 9,
-      "title": "Raúl Castro",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Raúl Castro</span></span>",
-      "description": "homme d'État cubain",
-      "extract": "Raúl Castro, né le 3 juin 1931 à Birán, est un homme d'État cubain.",
-      "views": 18218,
-      "url": "https://fr.wikipedia.org/wiki/Ra%C3%BAl_Castro",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Raul_Castro_cropped.jpg/330px-Raul_Castro_cropped.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 520
-      },
-      "researched_on": "2026-12-30",
-      "summary": "Le regain d'intérêt pour Raúl Castro fait suite à des informations, publiées le 29 décembre 2026, selon lesquelles il aurait demandé à sa famille de le tuer plutôt que de le laisser être capturé par les forces américaines. Ces informations, rapportées d'abord par le quotidien britannique The Telegraph, restent non confirmées officiellement. Elles s'inscrivent dans un contexte de tensions croissantes entre Washington et La Havane, où des frappes et une action militaire américaine sont évoquées par la presse, et où le ministre cubain des Affaires étrangères a déclaré le 28 décembre que Raúl Castro et Miguel Díaz-Canel resteraient à Cuba.",
+      "title": "XXX",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">XXX</span></span>",
+      "description": "page d'homonymie de Wikimedia",
+      "extract": "XXX, voire XXX, est la représentation du nombre 30 en chiffres romains, traditionnellement écrit en lettres X le plus souvent capitales.",
+      "views": 15545,
+      "url": "https://fr.wikipedia.org/wiki/XXX",
+      "thumbnail": null,
+      "researched_on": "2026-12-20",
+      "summary": "L'intérêt pour cette page d'homonymie semble lié à la franchise de films xXx de Vin Diesel, sans événement précis confirmé à la date du 19 décembre 2026. Le film de 2002 a été annoncé comme arrivant sur Paramount+ en juillet 2026, puis comme quittant Netflix le 1er décembre 2026. La page couvre aussi le nombre 30 en chiffres romains, mais les recherches n'ont rien relié à cet usage. Ces articles sont en anglais, faute de couverture française trouvée.",
       "news": [
         {
-          "url": "https://www.lebrief.ma/100178686-cuba-usa-raul-castro/",
-          "title": "Cuba : Raúl Castro aurait demandé à sa famille de le tuer en cas de capture par les États-Unis",
-          "source": "Le Brief",
-          "date": "2026-12-29"
+          "url": "https://showtimespot.com/article/vin-diesel-s-xxx-blasts-onto-paramount-in-july-2026-24-years-later",
+          "title": "Vin Diesel's 'xXx' Blasts Onto Paramount+ in July 2026, 24 Years Later",
+          "source": "ShowtimeSpot",
+          "date": "2026-07-04"
         },
         {
-          "url": "https://www.washingtontimes.com/news/2026/dec/29/raul-castro-told-family-kill-us-tries-capture-report/",
-          "title": "Raul Castro told family to kill him if U.S. tries to capture him: Report",
-          "source": "The Washington Times",
-          "date": "2026-12-29"
+          "url": "https://www.comingsoon.net/movies/news/2219280-xxx-vin-diesel-movie-leaving-netflix-date",
+          "title": "xXx Movie Leaving Netflix Before It Leaves Streaming",
+          "source": "ComingSoon",
+          "date": ""
         },
         {
-          "url": "https://www.aa.com.tr/en/americas/ex-cuban-president-raul-castro-told-family-to-kill-him-if-us-invades-report/4174546",
-          "title": "Ex-Cuban President Raul Castro told family to kill him if US invades: Report",
-          "source": "Anadolu Agency",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://en.apa.az/america/cuban-fm-raul-castro-and-miguel-diaz-canel-will-remain-in-cuba-and-fight-545062",
-          "title": "Cuban FM: Raúl Castro and Miguel Díaz-Canel will remain in Cuba and fight",
-          "source": "APA",
-          "date": "2026-12-28"
+          "url": "https://www.thestatesman.com/entertainment/hollywood/xxx-4-is-coming-but-you-wont-believe-whats-in-store-for-vin-diesel-1503420889.html",
+          "title": "xXx 4 is Coming, But You Won't Believe What's in Store for Vin Diesel!",
+          "source": "The Statesman",
+          "date": ""
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Ra%C3%BAl%20Castro&hl=fr"
+        "news": "https://news.google.com/search?q=XXX&hl=fr"
       }
     },
     {
       "rank": 10,
-      "title": "Sur la route de Madison",
-      "display_title": "<i>Sur la route de Madison</i>",
-      "description": "film de Clint Eastwood sorti en 1993",
-      "extract": "Sur la route de Madison est un film américain réalisé par Clint Eastwood et sorti en 1995. Il s'agit d'une adaptation du roman du même nom de Robert James Waller, best-seller paru en 1992.",
-      "views": 17228,
-      "url": "https://fr.wikipedia.org/wiki/Sur_la_route_de_Madison",
+      "title": "Paula Jacques",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Paula Jacques</span></span>",
+      "description": "romancière et animatrice de radio française",
+      "extract": "Paula Jacques, née Paula Abadi le 8 mai 1949 au Caire et morte le 29 décembre 2026 à Paris, est une animatrice et productrice de radio française, figure de France Inter. Également écrivaine, autrice de plus d'une douzaine d'ouvrages, elle reçoit le prix Femina en 1991, et fait partie du jury à partir de 1996.",
+      "views": 15070,
+      "url": "https://fr.wikipedia.org/wiki/Paula_Jacques",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Roseman_Bridge.jpg/330px-Roseman_Bridge.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Paula_Jacques_20100328_Salon_du_livre_de_Paris_2.jpg/330px-Paula_Jacques_20100328_Salon_du_livre_de_Paris_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 248
+        "height": 220
       },
-      "researched_on": "2026-12-24",
-      "summary": "Le réalisateur et acteur américain Clint Eastwood est mort le 22 décembre 2026 à l'âge de 96 ans, ce qui explique l'afflux de lecteurs vers ce film qu'il a réalisé en 1995. La famille a annoncé un décès de causes naturelles survenu à son domicile de Carmel, en Californie. Le film, adapté du roman de Robert James Waller, réunit Clint Eastwood et Meryl Streep et figure parmi les titres les plus connus de sa filmographie.",
+      "summary": "Paula Jacques, figure historique de France Inter, est morte le 29 décembre 2026 à l'âge de 77 ans, ce qui explique l'afflux de lecteurs sur sa page. Elle a présenté et produit des émissions sur la station de 1975 à 2016, dont « L'Oreille en coin » et « Cosmopolitaine ». Romancière, elle avait reçu le prix Femina en 1991 et rejoint le jury de ce prix à partir de 1996.",
       "news": [
         {
-          "url": "https://www.france24.com/fr/culture/20261223-cinema-hollywood-clint-eastwood-mort-deces-96-ans",
-          "title": "Le géant du cinéma américain Clint Eastwood est mort à l'âge de 96 ans",
-          "source": "France 24",
-          "date": "2026-12-23"
+          "url": "https://www.franceinfo.fr/economie/medias/l-ancienne-animatrice-et-productrice-de-france-inter-paula-jacques-est-morte-a-l-age-de-77-ans_8349962.html",
+          "title": "L'ancienne animatrice et productrice de France Inter Paula Jacques est morte à l'âge de 77 ans",
+          "source": "franceinfo",
+          "date": "2026-12-30"
         },
         {
-          "url": "https://www.boursorama.com/actualite-economique/actualites/clint-eastwood-geant-de-hollywood-est-mort-a-96-ans-797feb4b6485a77709cb7fca195f46de",
-          "title": "Clint Eastwood, géant de Hollywood, est mort à 96 ans",
-          "source": "Boursorama",
-          "date": "2026-12-23"
+          "url": "https://www.jeanmarcmorandini.com/article-661387-l-ancienne-animatrice-et-productrice-paula-jacques-figure-historique-de-france-inter-pendant-40-ans-est-decedee-a-l-age-de-77-ans.html",
+          "title": "L'ancienne animatrice et productrice Paula Jacques, figure historique de France Inter pendant 40 ans, est décédée à l'âge de 77 ans",
+          "source": "Jean-Marc Morandini",
+          "date": "2026-12-30"
         },
         {
-          "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=12994.html",
-          "title": "Mort de Clint Eastwood : L'Inspecteur Harry, Impitoyable, Gran Torino...",
-          "source": "AlloCiné",
-          "date": "2026-12-23"
+          "url": "https://www.radioactu.com/mort-de-paula-jacques-la-voix-emblematique-de-france-inter-seteint-a-77-ans/",
+          "title": "Mort de Paula Jacques : la voix emblématique de France Inter s'éteint à 77 ans",
+          "source": "Radioactu",
+          "date": ""
         },
         {
-          "url": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
-          "title": "Clint Eastwood, 'Dirty Harry' Star and Oscar-Winning Director, Dies at 96",
-          "source": "Variety",
-          "date": "2026-12-22"
+          "url": "https://www.livreshebdo.fr/article/deces-de-paula-jacques-romanciere-et-grande-voix-de-france-inter",
+          "title": "Décès de Paula Jacques, romancière et grande voix de France Inter",
+          "source": "Livres Hebdo",
+          "date": ""
         }
       ],
+      "researched_on": "2026-12-31",
       "search_links": {
-        "news": "https://news.google.com/search?q=Sur%20la%20route%20de%20Madison&hl=fr"
+        "news": "https://news.google.com/search?q=Paula%20Jacques&hl=fr"
       }
     }
   ]

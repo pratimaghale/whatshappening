@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "date": "2026-12-30",
-  "views_date": "2026-12-29",
-  "generated_at": "2026-12-30T15:52:50-08:00",
+  "date": "2026-12-31",
+  "views_date": "2026-12-30",
+  "generated_at": "2026-12-31T04:08:08-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cayetana Álvarez de Toledo</span></span>",
       "description": "Presidenta del Congreso de los Diputados de España",
       "extract": "Cayetana Álvarez de Toledo Peralta-Ramos, xv marquesa de Casa Fuerte, es una historiadora, periodista y política española. También posee nacionalidad argentina y francesa. Desde el 23 de diciembre de 2026 es presidenta del Congreso de los Diputados.",
-      "views": 58903,
+      "views": 36055,
       "url": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg/330px-Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -51,47 +51,47 @@
     },
     {
       "rank": 2,
-      "title": "Julián Andrés Quiñones",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Julián Andrés Quiñones</span></span>",
-      "description": "futbolista mexicano",
-      "extract": "Julián Andrés Quiñones Quiñones es un futbolista colombiano naturalizado mexicano, que juega como delantero centro o extremo en el Al-Qadisiyah Football Club de la Saudi Pro League. Es jugador internacional absoluto con la selección mexicana desde 2023. En 2026 fue nominado al Balón de Oro, convirtiéndose en el tercer mexicano en el listado de finalistas, junto a Guillermo Ochoa (2007) y Scarlett Camberos (2026).",
-      "views": 47351,
-      "url": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Andr%C3%A9s_Qui%C3%B1ones",
+      "title": "Manuel Azaña",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Manuel Azaña</span></span>",
+      "description": "político, escritor y periodista español, jefe de Estado de España",
+      "extract": "Manuel Azaña Díaz-Gallo fue un político, escritor y periodista español, presidente del Consejo de Ministros (1931-1933) y presidente de la Segunda República (1936-1939). Destacó por las reformas que implementó durante su gobierno, el llamado bienio social-azañista, y por su papel como presidente republicano durante la guerra civil española.",
+      "views": 32213,
+      "url": "https://es.wikipedia.org/wiki/Manuel_Aza%C3%B1a",
       "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Juli%C3%A1n_Qui%C3%B1ones.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 309,
-        "height": 386
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Manuel_Aza%C3%B1a_cropped.jpg/330px-Manuel_Aza%C3%B1a_cropped.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 413
       },
-      "researched_on": "2026-12-29",
-      "summary": "Julián Quiñones es tema de interés tras conocerse el 28 de diciembre de 2026 el fallecimiento de su esposa, Ana Gabriela Amato, lo que llevó a clubes y dirigentes del fútbol mexicano a expresarle sus condolencias. Además, el lector que consulta su artículo probablemente recuerda su año récord: el delantero, nacido en Colombia y naturalizado mexicano, figuró en la lista de 30 finalistas del Balón de Oro 2026 (puesto 28), un hecho que no ocurría con un mexicano desde 2015. También destacó con la Selección Mexicana en el Mundial 2026 y con 33 goles en la Saudi Pro League con el Al-Qadisiyah.",
+      "summary": "La visita del presidente del Gobierno en funciones, Pedro Sánchez, a la tumba de Manuel Azaña en el cementerio de Montauban (Francia) el 30 de diciembre de 2026 es el motivo más probable del aumento de lecturas. El acto, organizado por el Ministerio de Memoria Democrática, se produjo pocos días antes de que Sánchez dejara la presidencia del Gobierno y reavivó el debate sobre la memoria histórica. Azaña murió y está enterrado en Montauban, donde su figura vuelve a estar en el foco público.",
       "news": [
         {
-          "url": "https://infobae.com/mexico/deportes/2026/12/28/el-mundo-del-futbol-mexicano-se-une-a-la-pena-de-julian-quinones-por-el-fallecimiento-de-su-esposa",
-          "title": "El mundo del futbol mexicano se une a la pena de Julián Quiñones por el fallecimiento de su esposa",
-          "source": "Infobae",
-          "date": "2026-12-28"
+          "url": "https://www.eldiario.es/politica/sanchez-visita-tumba-azana-francia-dias-abandonar-moncloa_1_13765876.html",
+          "title": "Sánchez visita la tumba de Azaña en Francia a pocos días de abandonar la Moncloa",
+          "source": "elDiario.es",
+          "date": "2026-12-30"
         },
         {
-          "url": "https://flashscore.es/noticias/futbol-al-qadsiah-julian-quinones-fallece-su-mujer/hzwiWdHF",
-          "title": "Conmoción para Julián Quiñones, fallece su mujer",
-          "source": "Flashscore",
-          "date": "2026-12-28"
+          "url": "https://es.euronews.com/2026/12/30/sanchez-vuelve-a-francia-para-rendir-homenaje-a-azana",
+          "title": "Sánchez vuelve a Francia para rendir homenaje al presidente de la II República española, Manuel Azaña",
+          "source": "Euronews",
+          "date": "2026-12-30"
         },
         {
-          "url": "https://www.excelsior.com.mx/deportes/julian-quinones-heroe-mexicano-que-consagro-2026",
-          "title": "Julián Quiñones: el héroe mexicano que se consagró en 2026",
-          "source": "Excélsior",
-          "date": "2026-12-21"
+          "url": "https://www.elindependiente.com/espana/2026/12/30/sanchez-retoma-agenda-publica-visita-tumba-manuel-azana-montauban-francia/",
+          "title": "Sánchez retoma su agenda pública con una visita a la tumba de Azaña en Francia",
+          "source": "El Independiente",
+          "date": "2026-12-30"
         },
         {
-          "url": "https://www.razon.com.mx/deportes/2026/10/26/en-que-lugares-quedaron-scarlett-camberos-y-julian-quinones-en-el-balon-de-oro-2026/",
-          "title": "¿En qué lugares quedaron Scarlett Camberos y Julián Quiñones en el Balón de Oro 2026?",
-          "source": "La Razón",
-          "date": "2026-10-26"
+          "url": "https://www.lamoncloa.gob.es/presidente/actividades/paginas/2026/301226-sanchez-homenaje-azana.aspx",
+          "title": "Pedro Sánchez rinde homenaje al expresidente de la Segunda República, Manuel Azaña, en un acto de recuerdo en Montauban (Francia)",
+          "source": "La Moncloa",
+          "date": "2026-12-30"
         }
       ],
+      "researched_on": "2026-12-31",
       "search_links": {
-        "news": "https://news.google.com/search?q=Juli%C3%A1n%20Andr%C3%A9s%20Qui%C3%B1ones&hl=es"
+        "news": "https://news.google.com/search?q=Manuel%20Aza%C3%B1a&hl=es"
       }
     },
     {
@@ -100,7 +100,7 @@
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fidel Castro</span></span>",
       "description": "político y revolucionario cubano",
       "extract": "Fidel Alejandro Castro Ruz fue un político revolucionario marxista y abogado cubano que ejerció el poder ejecutivo en su país durante casi 50 años, como primer ministro entre 1959 y 1976 y presidente de 1976 a 2008, siendo uno de los gobernantes no monárquicos con el mandato más largo en la historia. Llegó al poder tras derrocar la dictadura de Fulgencio Batista mediante una guerra de guerrillas durante la Revolución cubana. Es considerado por diversas fuentes como un dictador.",
-      "views": 28855,
+      "views": 18409,
       "url": "https://es.wikipedia.org/wiki/Fidel_Castro",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fidel_Castro_1950s.jpg/330px-Fidel_Castro_1950s.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -141,173 +141,56 @@
     },
     {
       "rank": 4,
-      "title": "Miguel Díaz-Canel",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miguel Díaz-Canel</span></span>",
-      "description": "presidente de Cuba desde 2019",
-      "extract": "Miguel Mario Díaz-Canel Bermúdez es un ingeniero electrónico, docente y político cubano. Desde el 10 de octubre de 2019 se desempeña como presidente de la República de Cuba, cargo para el que fue reelegido el 13 de octubre de 2023, y desde el 19 de abril de 2021 ocupa el puesto de primer secretario del Partido Comunista de Cuba. Es el primer mandatario del país en nacer después de la Revolución cubana.",
-      "views": 23800,
-      "url": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+      "title": "Diógenes Vinicius da Silva",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Diógenes Vinicius da Silva</span></span>",
+      "description": "futbolista brasileño",
+      "extract": "Diógenes Vinicius da Silva ,conocido simplemente como Diógenes, fue un futbolista brasileño que jugó de arquero en el Santos F. C. del Campeonato Brasileño de Serie A.",
+      "views": 17983,
+      "url": "https://es.wikipedia.org/wiki/Di%C3%B3genes_Vinicius_da_Silva",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg/330px-Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Diogenes_Santos_2023.png/330px-Diogenes_Santos_2023.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 438
+        "height": 408
       },
-      "researched_on": "2026-12-29",
-      "summary": "No se ha identificado un hecho reciente concreto que explique el aumento de visitas, por lo que el interés probablemente responde a que Miguel Díaz-Canel es presidente de Cuba y primer secretario del Partido Comunista, cargos que lo mantienen en el centro de la actualidad política de la isla. Su mandato, iniciado en 2019 y renovado en 2023, hace que sus decisiones sobre la crisis económica, las relaciones con Estados Unidos y la política interna generen cobertura constante. Las visitas diarias al artículo suelen crecer cuando surgen noticias sobre el gobierno cubano, aunque en este caso no pudo confirmarse un detonante específico.",
+      "summary": "El futbolista brasileño Diógenes Vinicius da Silva, portero del Santos, murió el 30 de diciembre de 2026 tras un accidente de lancha en Búzios, Río de Janeiro, y el interés por su figura responde a esa noticia. El siniestro, ocurrido el 29 de diciembre, también causó la muerte de su hijo de once meses, de su madre y de la niñera del niño. Diógenes había sido titular en buena parte de la temporada 2026 tras la lesión de Gabriel Brazão, y el club lamentó oficialmente su fallecimiento.",
       "news": [
         {
-          "url": "https://www.infobae.com/cuba/2026/12/28/el-dictador-cubano-miguel-diaz-canel-volvio-a-desafiar-a-estados-unidos-tras-el-bombardeo-en-la-habana-no-habra-dialogo-bajo-coaccion/",
-          "title": "Díaz-Canel: Cuba no dialoga bajo coacción ni intimidación",
-          "source": "Infobae",
-          "date": "2026-12-28"
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/santos/quem-e-diogenes-goleiro-do-santos-desaparecido-em-acidente-com-lanchas/",
+          "title": "Quem foi Diógenes, goleiro do Santos morto em acidente com lancha",
+          "source": "CNN Brasil",
+          "date": "2026-12-30"
         },
         {
-          "url": "https://www.elespectador.com/mundo/america/cuba-rompe-relaciones-estados-unidos-tras-ataque/",
-          "title": "Cuba rompe relaciones con Estados Unidos tras el ataque: ¿qué pasó la última vez?",
-          "source": "El Espectador",
-          "date": "2026-12-28"
+          "url": "https://www.lance.com.br/santos/diogenes-goleiro-do-santos-morre-aos-25-anos-apos-acidente-de-lancha-em-buzios.html",
+          "title": "Diógenes, goleiro do Santos, morre aos 25 anos após acidente de lancha em Búzios",
+          "source": "Lance",
+          "date": "2026-12-30"
         },
         {
-          "url": "https://www.ambito.com/mundo/eeuu-ataque-cuba-la-habana-bombardeo-ofensiva-militar-donald-trump-en-vivo-minuto-a-minuto-28-diciembre",
-          "title": "EEUU atacó Cuba EN VIVO: Donald Trump defendió la intervención",
-          "source": "Ámbito",
-          "date": "2026-12-28"
+          "url": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687220/quem-diogenes-vinicius-goleiro-santos-morreu-acidente-lancha-buzios-ferias",
+          "title": "Quem é Diógenes, goleiro do Santos que morreu após acidente de lancha em Búzios",
+          "source": "ESPN",
+          "date": "2026-12-30"
         },
         {
-          "url": "https://www.latercera.com/mundo/noticia/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-el-ataque-contra-la-habana/",
-          "title": "Cuba rompe relaciones diplomáticas con EE.UU. tras el ataque contra La Habana",
-          "source": "La Tercera",
-          "date": "2026-12-28"
+          "url": "https://www.band.com.br/esportes/futebol/times/santos/quem-e-diogenes-goleiro-do-santos-desaparecido-apos-acidente-em-buzios",
+          "title": "Quem é Diógenes, goleiro do Santos desaparecido após acidente em Búzios",
+          "source": "Band",
+          "date": "2026-12-29"
         }
       ],
+      "researched_on": "2026-12-31",
       "search_links": {
-        "news": "https://news.google.com/search?q=Miguel%20D%C3%ADaz-Canel&hl=es"
+        "news": "https://news.google.com/search?q=Di%C3%B3genes%20Vinicius%20da%20Silva&hl=es"
       }
     },
     {
       "rank": 5,
-      "title": "Cuba",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cuba</span></span>",
-      "description": "país insular del Caribe",
-      "extract": "Cuba, oficialmente República de Cuba, es un Estado soberano e insular ubicado en las Antillas del mar Caribe en la región de Norteamérica. El territorio está organizado en quince provincias y un municipio especial con La Habana como capital y ciudad más poblada.",
-      "views": 23422,
-      "url": "https://es.wikipedia.org/wiki/Cuba",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/langes-330px-Flag_of_Cuba.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 165
-      },
-      "researched_on": "2026-12-29",
-      "summary": "Es probable que el interés por Cuba se deba a la cobertura informativa reciente sobre la isla, en particular a la confrontación entre Estados Unidos y Cuba que sigue siendo seguida por los medios internacionales. No se ha confirmado un único acontecimiento desencadenante, y el artículo también recibe lecturas habituales por tratarse de una referencia general sobre el país, su geografía y su organización territorial. Las fuentes siguen actualizándose a finales de diciembre de 2026.",
-      "news": [
-        {
-          "url": "https://www.cubanet.org/ultimas-noticias/",
-          "title": "Últimas Noticias",
-          "source": "CubaNet",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.cfr.org/global-conflict-tracker/conflict/u-s-confrontation-with-cuba/alerts",
-          "title": "Latest News",
-          "source": "Council on Foreign Relations",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.infobae.com/cuba/2026/12/29/gobierno-de-estados-unidos-recomienda-a-sus-ciudadanos-permanecer-refugiados-tras-la-operacion-militar-cerca-de-la-habana/",
-          "title": "Gobierno de Estados Unidos recomienda a sus ciudadanos permanecer refugiados tras la operación militar cerca de La Habana",
-          "source": "Infobae",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://www.wfla.com/tampa-hoy/cuba/estados-unidos-cuba-ultimas-noticias-diciembre-2026/",
-          "title": "Cuba anuncia ruptura de relaciones con Estados Unidos y suspensión de vuelos de devolución de migrantes",
-          "source": "WFLA",
-          "date": "2026-12-28"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Cuba&hl=es"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Raúl Castro",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Raúl Castro</span></span>",
-      "description": "primer secretario del Partido Comunista de Cuba (2011-2021)",
-      "extract": "Raúl Modesto Castro Ruz es un general y político cubano. Fue presidente del Consejo de Estado de Cuba y del Consejo de Ministros, y por tanto, presidente de la República de Cuba desde el 24 de febrero de 2008 hasta el 18 de abril de 2018, aunque desempeñaba el cargo de manera interina desde el 31 de julio de 2006. Desde abril de 2011 hasta abril de 2021, fue el primer secretario del Partido Comunista de Cuba, sucediendo a su hermano Fidel Castro.",
-      "views": 22776,
-      "url": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Castro",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ra%C3%BAl_Castro_Ruz_en_M%C3%A9xico%2C_2015_%28cropped%29.jpg/330px-Ra%C3%BAl_Castro_Ruz_en_M%C3%A9xico%2C_2015_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 452
-      },
-      "researched_on": "2026-12-29",
-      "summary": "El interés por Raúl Castro se explica sobre todo por el ataque militar de Estados Unidos contra instalaciones militares cercanas al puerto de La Habana el 28 de diciembre de 2026, que lo colocó en el centro de la crisis. El canciller cubano Bruno Rodríguez afirmó ese mismo día que Castro y Miguel Díaz-Canel seguirán en la isla, y Cuba anunció la ruptura de relaciones diplomáticas con Washington. Además, un informe citado por The Telegraph sostiene que el exmandatario pidió a su familia que lo matara antes de dejarse capturar, mientras su ausencia en un acto oficialista de ese lunes también llamó la atención.",
-      "news": [
-        {
-          "url": "https://english.alarabiya.net/News/world/2026/12/29/cuba-s-raul-castro-tells-family-to-kill-him-if-us-forces-attempt-to-arrest-him-report",
-          "title": "Cuba's Raul Castro tells family to kill him if US forces attempt to arrest him: Report",
-          "source": "Al Arabiya English",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://www.infobae.com/cuba/2026/12/29/la-ausencia-de-raul-castro-marca-la-movilizacion-oficialista-tras-la-intervencion-de-eeuu-en-cuba/",
-          "title": "La ausencia de Raúl Castro marca la movilización del régimen tras la intervención de EE.UU. en Cuba",
-          "source": "Infobae",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/28/bruno-rodriguez-declara-que-raul-castro-y-diaz-canel-estan-en-cuba-y-moririan-si-es-necesario.shtml",
-          "title": "Canciller cubano declara que Raúl Castro y Díaz-Canel están en la isla y morirían \"si es necesario\"",
-          "source": "BioBioChile",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://en.cibercuba.com/noticias/2026-12-21-u1-e207888-s27061-nid348822-rick-scott-advierte-raul-castro-sera-arrestado",
-          "title": "Rick Scott warns that Raúl Castro will be arrested within the next 12 months if he does not leave Cuba",
-          "source": "CiberCuba",
-          "date": "2026-12-21"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Ra%C3%BAl%20Castro&hl=es"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Che Guevara",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Che Guevara</span></span>",
-      "description": "revolucionario y político argentino",
-      "extract": "Ernesto Guevara, también conocido como el Che,\nfue un médico, político, guerrillero, escritor, periodista y revolucionario comunista marxista argentino. Fue uno de los ideólogos y comandantes de la Revolución cubana. Su imagen se ha convertido en un símbolo contracultural de rebelión, además de una insignia global en la cultura popular.",
-      "views": 14078,
-      "url": "https://es.wikipedia.org/wiki/Che_Guevara",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg/330px-Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 382
-      },
-      "researched_on": "2026-12-30",
-      "summary": "No se ha identificado un hecho concreto y reciente que explique el interés por el artículo el 29 de diciembre de 2026, por lo que lo más probable es que el tráfico responda al interés sostenido por la figura del Che Guevara como símbolo de la cultura popular. Los titulares recientes de la sección temática de La Nación incluyen la celebración del cumpleaños del Che por parte del gobierno cubano en junio de 2026 y la exaltación de su legado por el régimen cubano con motivo del aniversario de su muerte en octubre de 2026. Estas conmemoraciones y los reportajes periódicos sobre su vida y su imagen ayudan a mantener alto el número de lecturas.",
-      "news": [
-        {
-          "url": "https://www.lanacion.com.ar/tema/ernesto-che-guevara-tid61940/",
-          "title": "Últimas noticias de Ernesto Che Guevara en LA NACION",
-          "source": "La Nación",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Che%20Guevara&hl=es"
-      }
-    },
-    {
-      "rank": 8,
       "title": "Avengers: Doomsday",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Doomsday</span></span>",
       "description": "película de 2026 dirigida por Anthony Russo y Joe Russo",
       "extract": "Avengers: Doomsday es una película de superhéroes estadounidense de 2026 basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, es la quinta película de la hexalogía de Avengers, después de Avengers: Endgame (2019), y la película número 39 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo y escrita por Michael Waldron y Stephen McFeely, la película cuenta con un reparto coral liderado por Robert Downey Jr. como Doctor Doom. Después de que Doom desencadena el colapso del multiverso, miembros de los Vengadores, los Cuatro Fantásticos y los X-Men de tres universos supervivientes se unen en un intento por salvar sus respectivos mundos.",
-      "views": 13853,
+      "views": 12545,
       "url": "https://es.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Avengers_Doomsday_logo.png/330px-Avengers_Doomsday_logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -347,57 +230,102 @@
       }
     },
     {
-      "rank": 9,
-      "title": "Marco Rubio",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Marco Rubio</span></span>",
-      "description": "72.º secretario de Estado de los Estados Unidos desde 2025",
-      "extract": "Marco Antonio Rubio es un político y diplomático conservador estadounidense de ascendencia cubana, perteneciente al Partido Republicano. Es el secretario de Estado de los Estados Unidos desde el 21 de enero de 2025 y, como tal, el cuarto en la línea de sucesión presidencial del país, convirtiéndose en el primer político de ascendencia hispana en obtenerlo.\nEs también el primer político estadounidense en ser elegido para ocupar cargos públicos de forma simultánea: secretario de estado, consejero de seguridad nacional, administrador de USAID y archivista de los Estados Unidos.",
-      "views": 13574,
-      "url": "https://es.wikipedia.org/wiki/Marco_Rubio",
+      "rank": 6,
+      "title": "Julián Andrés Quiñones",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Julián Andrés Quiñones</span></span>",
+      "description": "futbolista mexicano",
+      "extract": "Julián Andrés Quiñones Quiñones es un futbolista colombiano naturalizado mexicano, que juega como delantero centro o extremo en el Al-Qadisiyah Football Club de la Saudi Pro League. Es jugador internacional absoluto con la selección mexicana desde 2023. En 2026 fue nominado al Balón de Oro, convirtiéndose en el tercer mexicano en el listado de finalistas, junto a Guillermo Ochoa (2007) y Scarlett Camberos (2026).",
+      "views": 12368,
+      "url": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Andr%C3%A9s_Qui%C3%B1ones",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Official_portrait_of_Secretary_Marco_Rubio%2C_January_2025.jpg/330px-Official_portrait_of_Secretary_Marco_Rubio%2C_January_2025.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 454
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Juli%C3%A1n_Qui%C3%B1ones.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 309,
+        "height": 386
       },
       "researched_on": "2026-12-29",
-      "summary": "Marco Rubio aparece con frecuencia en la actualidad de finales de 2026 por su cargo como secretario de Estado y por la especulación sobre sus aspiraciones políticas de cara a 2028, lo que probablemente explica el aumento de lecturas. A comienzos de diciembre ofreció una rueda de prensa poco habitual en la sala de briefings del Departamento de Estado, donde se esperaban preguntas sobre su futuro político, Irán, Rusia y Ucrania, Cuba y Venezuela. Después, el Departamento de Estado anunció nuevas sanciones contra el régimen cubano y restricciones de visado relacionadas con China en el hemisferio occidental. No se ha identificado un acontecimiento concreto del 28 de diciembre, por lo que el interés parece derivar de esta cobertura continuada.",
+      "summary": "Julián Quiñones es tema de interés tras conocerse el 28 de diciembre de 2026 el fallecimiento de su esposa, Ana Gabriela Amato, lo que llevó a clubes y dirigentes del fútbol mexicano a expresarle sus condolencias. Además, el lector que consulta su artículo probablemente recuerda su año récord: el delantero, nacido en Colombia y naturalizado mexicano, figuró en la lista de 30 finalistas del Balón de Oro 2026 (puesto 28), un hecho que no ocurría con un mexicano desde 2015. También destacó con la Selección Mexicana en el Mundial 2026 y con 33 goles en la Saudi Pro League con el Al-Qadisiyah.",
       "news": [
         {
-          "url": "https://www.wpxi.com/news/politics/rubio-is-set-take/ZQGVNK6ZII4OPOBD2D5AXIFVWU/",
-          "title": "Rubio is set to take questions on his political future and divisive Trump policies",
-          "source": "WPXI",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://www.state.gov/translations/spanish/declaraciones-del-secretario-de-estado-marco-rubio-a-la-prensa-26",
-          "title": "Declaraciones del secretario de Estado Marco Rubio a la prensa",
-          "source": "Departamento de Estado de EE. UU.",
-          "date": "2026-12-09"
-        },
-        {
-          "url": "https://www.infobae.com/estados-unidos/2026/12/28/marco-rubio-defendio-la-operacion-militar-en-cuba-y-acuso-al-regimen-de-amenazar-la-seguridad-nacional-de-estados-unidos/",
-          "title": "Marco Rubio defendió la operación militar en Cuba y acusó al régimen de amenazar la seguridad nacional de Estados Unidos",
+          "url": "https://infobae.com/mexico/deportes/2026/12/28/el-mundo-del-futbol-mexicano-se-une-a-la-pena-de-julian-quinones-por-el-fallecimiento-de-su-esposa",
+          "title": "El mundo del futbol mexicano se une a la pena de Julián Quiñones por el fallecimiento de su esposa",
           "source": "Infobae",
           "date": "2026-12-28"
         },
         {
-          "url": "https://www.primerahora.com/noticias/estados-unidos/notas/marco-rubio-tras-ataque-de-estados-unidos-contra-cuba-el-proceso-de-cambio-debe-comenzar/",
-          "title": "Marco Rubio tras ataque de Estados Unidos contra Cuba: el proceso de cambio \"debe comenzar\"",
-          "source": "Primera Hora",
-          "date": ""
+          "url": "https://flashscore.es/noticias/futbol-al-qadsiah-julian-quinones-fallece-su-mujer/hzwiWdHF",
+          "title": "Conmoción para Julián Quiñones, fallece su mujer",
+          "source": "Flashscore",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.excelsior.com.mx/deportes/julian-quinones-heroe-mexicano-que-consagro-2026",
+          "title": "Julián Quiñones: el héroe mexicano que se consagró en 2026",
+          "source": "Excélsior",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://www.razon.com.mx/deportes/2026/10/26/en-que-lugares-quedaron-scarlett-camberos-y-julian-quinones-en-el-balon-de-oro-2026/",
+          "title": "¿En qué lugares quedaron Scarlett Camberos y Julián Quiñones en el Balón de Oro 2026?",
+          "source": "La Razón",
+          "date": "2026-10-26"
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Marco%20Rubio&hl=es"
+        "news": "https://news.google.com/search?q=Juli%C3%A1n%20Andr%C3%A9s%20Qui%C3%B1ones&hl=es"
       }
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "title": "Raúl Castro",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Raúl Castro</span></span>",
+      "description": "primer secretario del Partido Comunista de Cuba (2011-2021)",
+      "extract": "Raúl Modesto Castro Ruz es un general y político cubano. Fue presidente del Consejo de Estado de Cuba y del Consejo de Ministros, y por tanto, presidente de la República de Cuba desde el 24 de febrero de 2008 hasta el 18 de abril de 2018, aunque desempeñaba el cargo de manera interina desde el 31 de julio de 2006. Desde abril de 2011 hasta abril de 2021, fue el primer secretario del Partido Comunista de Cuba, sucediendo a su hermano Fidel Castro.",
+      "views": 11368,
+      "url": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Castro",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ra%C3%BAl_Castro_Ruz_en_M%C3%A9xico%2C_2015_%28cropped%29.jpg/330px-Ra%C3%BAl_Castro_Ruz_en_M%C3%A9xico%2C_2015_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 452
+      },
+      "researched_on": "2026-12-29",
+      "summary": "El interés por Raúl Castro se explica sobre todo por el ataque militar de Estados Unidos contra instalaciones militares cercanas al puerto de La Habana el 28 de diciembre de 2026, que lo colocó en el centro de la crisis. El canciller cubano Bruno Rodríguez afirmó ese mismo día que Castro y Miguel Díaz-Canel seguirán en la isla, y Cuba anunció la ruptura de relaciones diplomáticas con Washington. Además, un informe citado por The Telegraph sostiene que el exmandatario pidió a su familia que lo matara antes de dejarse capturar, mientras su ausencia en un acto oficialista de ese lunes también llamó la atención.",
+      "news": [
+        {
+          "url": "https://english.alarabiya.net/News/world/2026/12/29/cuba-s-raul-castro-tells-family-to-kill-him-if-us-forces-attempt-to-arrest-him-report",
+          "title": "Cuba's Raul Castro tells family to kill him if US forces attempt to arrest him: Report",
+          "source": "Al Arabiya English",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.infobae.com/cuba/2026/12/29/la-ausencia-de-raul-castro-marca-la-movilizacion-oficialista-tras-la-intervencion-de-eeuu-en-cuba/",
+          "title": "La ausencia de Raúl Castro marca la movilización del régimen tras la intervención de EE.UU. en Cuba",
+          "source": "Infobae",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/28/bruno-rodriguez-declara-que-raul-castro-y-diaz-canel-estan-en-cuba-y-moririan-si-es-necesario.shtml",
+          "title": "Canciller cubano declara que Raúl Castro y Díaz-Canel están en la isla y morirían \"si es necesario\"",
+          "source": "BioBioChile",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://en.cibercuba.com/noticias/2026-12-21-u1-e207888-s27061-nid348822-rick-scott-advierte-raul-castro-sera-arrestado",
+          "title": "Rick Scott warns that Raúl Castro will be arrested within the next 12 months if he does not leave Cuba",
+          "source": "CiberCuba",
+          "date": "2026-12-21"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Ra%C3%BAl%20Castro&hl=es"
+      }
+    },
+    {
+      "rank": 8,
       "title": "Clint Eastwood",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
       "description": "actor y cineasta estadounidense",
       "extract": "Clinton Eastwood Jr. fue un actor, cineasta y guionista estadounidense. Su primer papel relevante fue como secundario en el reparto de la serie de televisión Rawhide (1959-1965). Alcanzó la fama interpretando al Hombre sin nombre en los spaghetti western conocidos como Trilogía del dólar, que dirigió Sergio Leone en la década de 1960 —Por un puñado de dólares, La muerte tenía un precio y El bueno, el feo y el malo—, y a Harry Callahan en la serie de películas de Harry el Sucio entre los años 1971 y 1988. Estos papeles, entre otros, lo convirtieron en un icono cultural de masculinidad.",
-      "views": 13036,
+      "views": 11331,
       "url": "https://es.wikipedia.org/wiki/Clint_Eastwood",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Clint_Eastwood_-_Dirty_Harry_NBC_press_photo.webp/330px-Clint_Eastwood_-_Dirty_Harry_NBC_press_photo.webp?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -434,6 +362,96 @@
       ],
       "search_links": {
         "news": "https://news.google.com/search?q=Clint%20Eastwood&hl=es"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Miguel Díaz-Canel",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miguel Díaz-Canel</span></span>",
+      "description": "presidente de Cuba desde 2019",
+      "extract": "Miguel Mario Díaz-Canel Bermúdez es un ingeniero electrónico, docente y político cubano. Desde el 10 de octubre de 2019 se desempeña como presidente de la República de Cuba, cargo para el que fue reelegido el 13 de octubre de 2023, y desde el 19 de abril de 2021 ocupa el puesto de primer secretario del Partido Comunista de Cuba. Es el primer mandatario del país en nacer después de la Revolución cubana.",
+      "views": 11010,
+      "url": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg/330px-Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 438
+      },
+      "researched_on": "2026-12-29",
+      "summary": "No se ha identificado un hecho reciente concreto que explique el aumento de visitas, por lo que el interés probablemente responde a que Miguel Díaz-Canel es presidente de Cuba y primer secretario del Partido Comunista, cargos que lo mantienen en el centro de la actualidad política de la isla. Su mandato, iniciado en 2019 y renovado en 2023, hace que sus decisiones sobre la crisis económica, las relaciones con Estados Unidos y la política interna generen cobertura constante. Las visitas diarias al artículo suelen crecer cuando surgen noticias sobre el gobierno cubano, aunque en este caso no pudo confirmarse un detonante específico.",
+      "news": [
+        {
+          "url": "https://www.infobae.com/cuba/2026/12/28/el-dictador-cubano-miguel-diaz-canel-volvio-a-desafiar-a-estados-unidos-tras-el-bombardeo-en-la-habana-no-habra-dialogo-bajo-coaccion/",
+          "title": "Díaz-Canel: Cuba no dialoga bajo coacción ni intimidación",
+          "source": "Infobae",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.elespectador.com/mundo/america/cuba-rompe-relaciones-estados-unidos-tras-ataque/",
+          "title": "Cuba rompe relaciones con Estados Unidos tras el ataque: ¿qué pasó la última vez?",
+          "source": "El Espectador",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.ambito.com/mundo/eeuu-ataque-cuba-la-habana-bombardeo-ofensiva-militar-donald-trump-en-vivo-minuto-a-minuto-28-diciembre",
+          "title": "EEUU atacó Cuba EN VIVO: Donald Trump defendió la intervención",
+          "source": "Ámbito",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.latercera.com/mundo/noticia/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-el-ataque-contra-la-habana/",
+          "title": "Cuba rompe relaciones diplomáticas con EE.UU. tras el ataque contra La Habana",
+          "source": "La Tercera",
+          "date": "2026-12-28"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Miguel%20D%C3%ADaz-Canel&hl=es"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Cuba",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cuba</span></span>",
+      "description": "país insular del Caribe",
+      "extract": "Cuba, oficialmente República de Cuba, es un Estado soberano e insular ubicado en las Antillas del mar Caribe en la región de Norteamérica. El territorio está organizado en quince provincias y un municipio especial con La Habana como capital y ciudad más poblada.",
+      "views": 10995,
+      "url": "https://es.wikipedia.org/wiki/Cuba",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/langes-330px-Flag_of_Cuba.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 165
+      },
+      "researched_on": "2026-12-29",
+      "summary": "Es probable que el interés por Cuba se deba a la cobertura informativa reciente sobre la isla, en particular a la confrontación entre Estados Unidos y Cuba que sigue siendo seguida por los medios internacionales. No se ha confirmado un único acontecimiento desencadenante, y el artículo también recibe lecturas habituales por tratarse de una referencia general sobre el país, su geografía y su organización territorial. Las fuentes siguen actualizándose a finales de diciembre de 2026.",
+      "news": [
+        {
+          "url": "https://www.cubanet.org/ultimas-noticias/",
+          "title": "Últimas Noticias",
+          "source": "CubaNet",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/u-s-confrontation-with-cuba/alerts",
+          "title": "Latest News",
+          "source": "Council on Foreign Relations",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.infobae.com/cuba/2026/12/29/gobierno-de-estados-unidos-recomienda-a-sus-ciudadanos-permanecer-refugiados-tras-la-operacion-militar-cerca-de-la-habana/",
+          "title": "Gobierno de Estados Unidos recomienda a sus ciudadanos permanecer refugiados tras la operación militar cerca de La Habana",
+          "source": "Infobae",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.wfla.com/tampa-hoy/cuba/estados-unidos-cuba-ultimas-noticias-diciembre-2026/",
+          "title": "Cuba anuncia ruptura de relaciones con Estados Unidos y suspensión de vuelos de devolución de migrantes",
+          "source": "WFLA",
+          "date": "2026-12-28"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Cuba&hl=es"
       }
     }
   ]

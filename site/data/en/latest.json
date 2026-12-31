@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "date": "2026-12-30",
-  "views_date": "2026-12-29",
-  "generated_at": "2026-12-30T15:52:49-08:00",
+  "date": "2026-12-31",
+  "views_date": "2026-12-30",
+  "generated_at": "2026-12-31T04:07:55-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "display_title": "<i>Avengers: Doomsday</i>",
       "description": "2026 Marvel Studios film",
       "extract": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Victor von Doom / Doctor Doom. In Doomsday, after Doom triggers the collapse of the multiverse, members of the Avengers, Fantastic Four, and X-Men unite in an attempt to save their three respective universes.",
-      "views": 332375,
+      "views": 314008,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -51,52 +51,11 @@
     },
     {
       "rank": 2,
-      "title": "National Payments Corporation of India",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">National Payments Corporation of India</span></span>",
-      "description": "Indian public sector company",
-      "extract": "National Payments Corporation of India (NPCI) is an Indian public sector company that operates retail payments and settlement systems in India. The organization is an initiative of the Reserve Bank of India (RBI) and the Indian Banks' Association (IBA) under the provisions of the Payment and Settlement Systems Act, 2007, for creating a robust payment and settlement infrastructure in India.",
-      "views": 324263,
-      "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
-      "thumbnail": null,
-      "researched_on": "2026-12-30",
-      "summary": "Interest is likely driven by reports that the National Payments Corporation of India (NPCI) may again postpone the 30% market-share cap on third-party UPI apps, with the December 31, 2026 deadline expected to move to December 31, 2027. Coverage of the cap and of the deferred rollout of a proposed merchant discount rate (MDR) on UPI has kept the company in the news in the days before the spike. A government reply in the Rajya Sabha on December 22 confirmed the MDR rollout had been deferred, and no official announcement on the cap had been made at the time of the reports.",
-      "news": [
-        {
-          "url": "https://www.newsbytesapp.com/news/business/npci-may-push-3rd-party-upi-app-cap-to-2027/tldr",
-          "title": "NPCI may push 3rd-party UPI app cap to 2027",
-          "source": "NewsBytes",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://m.thewire.in/article/banking/npci-likely-to-defer-enforcement-of-30-upi-market-cap-deadline-for-third-time-report",
-          "title": "NPCI Likely to Defer Enforcement of 30% UPI Market Cap Deadline For Third Time: Report",
-          "source": "The Wire",
-          "date": ""
-        },
-        {
-          "url": "https://www.medianama.com/2026/12/223-npci-defers-upi-mdr-implementation-deferred/",
-          "title": "NPCI defers UPI MDR rollout indefinitely, leaving fintech firms in limbo",
-          "source": "MediaNama",
-          "date": "2026-12-24"
-        },
-        {
-          "url": "https://inc42.com/buzz/npci-likely-to-defer-upi-market-cap-deadline-amid-mdr-uncertainty-report/",
-          "title": "NPCI Likely To Defer UPI Market Cap Deadline Amid MDR Uncertainty: Report",
-          "source": "Inc42",
-          "date": "2026-12-01"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=National%20Payments%20Corporation%20of%20India&hl=en"
-      }
-    },
-    {
-      "rank": 3,
       "title": "King (2026 film)",
       "display_title": "<i>King</i> (2026 film)",
       "description": "Indian film by Siddharth Anand",
       "extract": "King is a 2026 Indian Hindi-language action thriller film co-written and directed by Siddharth Anand. Produced by Gauri Khan and Mamta Anand under Red Chillies Entertainment and Marflix Pictures, the film stars Shah Rukh Khan in the titular role alongside Suhana Khan, Abhishek Bachchan, Jaideep Ahlawat, Raghav Juyal, Jackie Shroff, Arshad Warsi, Abhay Verma and Akshay Oberoi with Deepika Padukone, Anil Kapoor, and Rani Mukerji in special appearances. The film follows a ruthless assassin who trains a young woman seeking revenge for her parents' deaths. As they pursue those responsible, they become entangled in the criminal underworld, where shifting alliances force him to confront his violent past and personal losses.",
-      "views": 310490,
+      "views": 270276,
       "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -136,12 +95,53 @@
       }
     },
     {
+      "rank": 3,
+      "title": "National Payments Corporation of India",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">National Payments Corporation of India</span></span>",
+      "description": "Indian public sector company",
+      "extract": "National Payments Corporation of India (NPCI) is an Indian public sector company that operates retail payments and settlement systems in India. The organization is an initiative of the Reserve Bank of India (RBI) and the Indian Banks' Association (IBA) under the provisions of the Payment and Settlement Systems Act, 2007, for creating a robust payment and settlement infrastructure in India.",
+      "views": 236507,
+      "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+      "thumbnail": null,
+      "researched_on": "2026-12-30",
+      "summary": "Interest is likely driven by reports that the National Payments Corporation of India (NPCI) may again postpone the 30% market-share cap on third-party UPI apps, with the December 31, 2026 deadline expected to move to December 31, 2027. Coverage of the cap and of the deferred rollout of a proposed merchant discount rate (MDR) on UPI has kept the company in the news in the days before the spike. A government reply in the Rajya Sabha on December 22 confirmed the MDR rollout had been deferred, and no official announcement on the cap had been made at the time of the reports.",
+      "news": [
+        {
+          "url": "https://www.newsbytesapp.com/news/business/npci-may-push-3rd-party-upi-app-cap-to-2027/tldr",
+          "title": "NPCI may push 3rd-party UPI app cap to 2027",
+          "source": "NewsBytes",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://m.thewire.in/article/banking/npci-likely-to-defer-enforcement-of-30-upi-market-cap-deadline-for-third-time-report",
+          "title": "NPCI Likely to Defer Enforcement of 30% UPI Market Cap Deadline For Third Time: Report",
+          "source": "The Wire",
+          "date": ""
+        },
+        {
+          "url": "https://www.medianama.com/2026/12/223-npci-defers-upi-mdr-implementation-deferred/",
+          "title": "NPCI defers UPI MDR rollout indefinitely, leaving fintech firms in limbo",
+          "source": "MediaNama",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://inc42.com/buzz/npci-likely-to-defer-upi-market-cap-deadline-amid-mdr-uncertainty-report/",
+          "title": "NPCI Likely To Defer UPI Market Cap Deadline Amid MDR Uncertainty: Report",
+          "source": "Inc42",
+          "date": "2026-12-01"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=National%20Payments%20Corporation%20of%20India&hl=en"
+      }
+    },
+    {
       "rank": 4,
       "title": "Werwulf",
       "display_title": "<i>Werwulf</i>",
       "description": "2026 film by Robert Eggers",
       "extract": "Werwulf is a 2026 period gothic horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón. It stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in early fourteenth-century England, the film follows a village haunted by a beast that threatens the safety of a man and his family.",
-      "views": 205728,
+      "views": 208736,
       "url": "https://en.wikipedia.org/wiki/Werwulf",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -182,11 +182,56 @@
     },
     {
       "rank": 5,
+      "title": "Diógenes (footballer, born 2001)",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Diógenes (footballer, born 2001)</span></span>",
+      "description": "Brazilian footballer (2001–2026)",
+      "extract": "Diógenes Vinicius da Silva, better known mononymously as Diógenes, was a Brazilian footballer who played as a goalkeeper.",
+      "views": 156615,
+      "url": "https://en.wikipedia.org/wiki/Di%C3%B3genes_(footballer%2C_born_2001)",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Diogenes_Santos_2023_-_4.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 154,
+        "height": 271
+      },
+      "summary": "Interest is driven by the death of Santos goalkeeper Diógenes Vinicius da Silva, 25, in a boating accident off Búzios in Rio de Janeiro state, which the club announced on 30 December 2026. The accident also killed his 11-month-old son, his mother and the child's nanny. He had become Santos's first-choice goalkeeper during 2026, which made his sudden death widely reported.",
+      "news": [
+        {
+          "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio",
+          "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
+          "source": "Al Jazeera",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://www.witn.com/2026/12/30/brazilian-soccer-player-killed-boat-crash-along-with-mother-infant-son-nanny/?outputType=amp",
+          "title": "Brazilian soccer player killed in boat crash along with mother, infant son and nanny",
+          "source": "AP",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://www.upi.com/Sports_News/Soccer/2026/12/30/latam-brazil-Santos-Diogenes-missing-boat/9741798633395",
+          "title": "Santos goalie Diógenes dies with mother, son in Brazil boat accident",
+          "source": "UPI",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://www.skysports.com/football/news/13628638/santos-goalkeeper-diogenes-vinicius-da-silva-dies-following-boating-accident-in-brazil",
+          "title": "Santos goalkeeper Diogenes Vinicius da Silva dies following boating accident in Brazil",
+          "source": "Sky Sports",
+          "date": "2026-12-30"
+        }
+      ],
+      "researched_on": "2026-12-31",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Di%C3%B3genes%20%28footballer%2C%20born%202001%29&hl=en"
+      }
+    },
+    {
+      "rank": 6,
       "title": "Harry Potter (TV series)",
       "display_title": "<i>Harry Potter</i> (TV series)",
       "description": "HBO fantasy television series",
       "extract": "Harry Potter is a fantasy television series developed by Francesca Gardiner for HBO, based on the book series by J. K. Rowling. It is the second screen adaptation of the books, following the film series distributed by Warner Bros. Pictures, and is part of the Wizarding World franchise. Produced by HBO Entertainment, Brontë Film & TV, Heyday Television, and Warner Bros. Television, the series stars Dominic McLaughlin as Harry Potter, with Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley. The cast also includes Nick Frost as Rubeus Hagrid, John Lithgow as Albus Dumbledore, Janet McTeer as Minerva McGonagall, and Paapa Essiedu as Severus Snape, among others.",
-      "views": 205443,
+      "views": 155740,
       "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -226,147 +271,12 @@
       }
     },
     {
-      "rank": 6,
-      "title": "Cuba",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cuba</span></span>",
-      "description": "Country in the Caribbean",
-      "extract": "Cuba, officially known as the Republic of Cuba, is an island country in the Caribbean. It comprises the eponymous main island as well as 4,195 islands, islets, and cays. Situated at the convergence of the Caribbean Sea, Gulf of Mexico, and Atlantic Ocean, Cuba is located east of the Yucatán Peninsula, south of both Florida and the Bahamas, west of Hispaniola, and north of Jamaica and the Cayman Islands. Cuba is the largest country in the Caribbean by area and the third-largest by population, after Haiti and the Dominican Republic. Culturally, Cuba is considered to be part of Latin America. Its capital and largest city is Havana.",
-      "views": 177047,
-      "url": "https://en.wikipedia.org/wiki/Cuba",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/330px-Flag_of_Cuba.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 165
-      },
-      "researched_on": "2026-12-29",
-      "summary": "Interest is most likely driven by US military strikes on a naval shipyard and other military facilities in Havana in the early hours of 28 December 2026, the first American military operation against Cuba since the 1961 Bay of Pigs invasion. Washington said the strikes targeted Cuba's drone and missile program, and Havana responded by cutting diplomatic ties with the United States and rejecting the attack as unjustified. The UN Security Council was set to hold an emergency meeting, President Miguel Díaz-Canel accused Washington of genocide, and President Trump has left further military action on the table.",
-      "news": [
-        {
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
-          "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
-          "source": "Al Jazeera",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
-          "title": "US strikes Cuba and Trump suggests 'we may go all the way'",
-          "source": "ABC News",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.timesofisrael.com/liveblog-december-28-2026/",
-          "title": "Dec. 28: Netanyahu reportedly delayed publication of deal on his book royalties",
-          "source": "The Times of Israel",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.foxnews.com/opinion/president-trump-ordered-strikes-cuba-americas-bigger-test-lies-ahead",
-          "title": "President Trump ordered strikes on Cuba. America's bigger test now lies ahead",
-          "source": "Fox News",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Cuba&hl=en"
-      }
-    },
-    {
       "rank": 7,
-      "title": "Clint Eastwood",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
-      "description": "American actor and filmmaker (1930–2026)",
-      "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. He was known as one of Hollywood's most recognizable film stars through his distinct tough but quiet leading man roles in Westerns and crime dramas before establishing himself as an acclaimed film director. Eastwood is considered an enduring cultural icon of masculinity. His accolades include four Academy Awards, five Golden Globe Awards, and three César Awards as well as nominations for an Actor Award, three BAFTA Awards, and a Grammy Award.",
-      "views": 164781,
-      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg/330px-Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 367
-      },
-      "researched_on": "2026-12-24",
-      "summary": "Clint Eastwood died on December 22, 2026, at the age of 96 at his ranch in Carmel, California, which is driving the surge in readership. His family said he died of natural causes, and tributes followed from figures such as Steven Spielberg and Arnold Schwarzenegger. Readers are also revisiting his career, from the Dollars Trilogy and the Dirty Harry films to his Oscar wins for Unforgiven and Million Dollar Baby.",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
-          "title": "Clint Eastwood's Cause Of Death Confirmed",
-          "source": "Deadline",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96",
-          "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
-          "source": "Al Jazeera",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
-          "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
-          "source": "ABC News",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
-          "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at age 96",
-          "source": "CBS News",
-          "date": "2026-12-22"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Clint%20Eastwood&hl=en"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "2026 United States attack on Cuba",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">2026 United States attack on Cuba</span></span>",
-      "description": "Airstrikes on Havana, Cuba",
-      "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island. It is the most direct military action by the US against Cuba since the Bay of Pigs Invasion in 1961 and received widespread international concern and condemnation, including from allies of the United States. Legal experts and Amnesty International have described the attack as likely being unlawful under international law.",
-      "views": 159204,
-      "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2026_United_States_Attack_on_Cuba_Location_Map.svg/330px-2026_United_States_Attack_on_Cuba_Location_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 158
-      },
-      "researched_on": "2026-12-29",
-      "summary": "The article is trending because the United States launched airstrikes on Havana Harbor on December 28, 2026, the most direct US military action against Cuba since the 1961 Bay of Pigs invasion. The strikes came after a year-long US fuel blockade that has produced a severe economic and humanitarian crisis on the island. President Donald Trump said the targets were a military facility and naval shipyard that housed drone and missile production, and he said the US was \"not finished.\" Reporting on the strikes has been widespread, and the Associated Press quoted legal experts who said the attacks likely violated international law.",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba",
-          "title": "Trump announces US 'precision strike' against military facility, naval shipyard in Cuba",
-          "source": "Fox News",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
-          "title": "US military strikes Cuba, destroying a military facility and naval shipyard in Havana",
-          "source": "Al Jazeera",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-          "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
-          "source": "NPR",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://chicago.suntimes.com/nation-world/2026/12/28/us-launches-airstrikes-on-cuba-a-major-escalation-after-threatening-the-island-for-months",
-          "title": "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
-          "source": "Chicago Sun-Times",
-          "date": "2026-12-28"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=2026%20United%20States%20attack%20on%20Cuba&hl=en"
-      }
-    },
-    {
-      "rank": 9,
       "title": "Irandu Vaanam",
       "display_title": "<i>Irandu Vaanam</i>",
       "description": "2026 Indian film",
       "extract": "Irandu Vaanam is a 2026 Indian Tamil-language romantic fantasy drama film written and directed by Ram Kumar. Produced by Sathya Jyothi Films, the film stars Vishnu Vishal and Mamitha Baiju as a teacher and a radio jockey who form an unlikely bond through a community radio station, helping each other navigate life's challenges.",
-      "views": 157633,
+      "views": 146739,
       "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -406,48 +316,130 @@
       }
     },
     {
-      "rank": 10,
-      "title": "Jarman Impey",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jarman Impey</span></span>",
-      "description": "Australian rules footballer (1995–2026)",
-      "extract": "Jarman Impey was a professional Australian rules footballer who played in the Australian Football League (AFL). He played for the Port Adelaide Football Club from 2014 to 2017 and the Hawthorn Football Club from 2018 to 2026. Impey was nominated for the AFL Rising Star award during his debut season in 2014, represented the Indigenous All-Stars on two occasions and was selected in the 2026 All-Australian team in what would ultimately be his final season. He died in a boating accident in the Murray River in December 2026.",
-      "views": 156184,
-      "url": "https://en.wikipedia.org/wiki/Jarman_Impey",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Jarman_Impey_2026.jpg/330px-Jarman_Impey_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 495
-      },
-      "researched_on": "2026-12-30",
-      "summary": "Jarman Impey is trending because the former Port Adelaide and Hawthorn defender died in a boating accident on the Murray River, with the death confirmed on 29 December 2026. The 31-year-old was one of four men on a boat that capsized near Torrumbarry, and his body was found after a multi-hour search on the Tuesday. Hawthorn, the AFL and fans have since paid tribute, including flowers and messages left at the club's Dingley training centre.",
+      "rank": 8,
+      "title": "Deaths in 2026",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
+      "description": "",
+      "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
+      "views": 144943,
+      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+      "thumbnail": null,
+      "researched_on": "2026-12-01",
+      "summary": "Interest is most likely driven by a cluster of high-profile deaths reported in late November 2026, most prominently former NFL defensive tackle Haloti Ngata, whose death was announced on November 30. Beach Boys co-founder Mike Love also died on November 28 at age 85, and his death drew wide tributes. Other recent deaths listed on the page include Duran Duran guitarist Andy Taylor, WWE wrestler Bronson Reed, and Nigerian actor Pete Edochie. No source ties the page's traffic directly to these events, so this is an inference from the timing.",
       "news": [
         {
-          "url": "https://www.afl.com.au/news/1647856/hawthorn-player-jarman-impey-dies-aged-31-after-boating-accident-on-the-murray-river",
-          "title": "Hawthorn player Jarman Impey dies, aged 31, after boating accident on the Murray River",
-          "source": "AFL.com.au",
-          "date": "2026-12-29"
+          "url": "https://www.nbcnews.com/sports/nfl/haloti-ngata-super-bowl-champion-dies-age-42-baltimore-ravens-rcna612120",
+          "title": "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion, dies at age 42",
+          "source": "NBC News",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428",
-          "title": "Hawthorn AFL star Jarman Impey dead after Murray River boat crash",
-          "source": "ABC News",
-          "date": "2026-12-29"
+          "url": "https://www.deseret.com/entertainment/2026/11/30/tributes-for-mike-love-who-died-at-85/",
+          "title": "Tributes pour in for Mike Love, The Beach Boys co-founder",
+          "source": "Deseret News",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.abc.net.au/news/2026-12-30/hawks-players-gather-at-club-after-jarman-impey-death/107544702",
-          "title": "Hawks players gather at club HQ after death of Jarman Impey in Murray River boat accident",
-          "source": "ABC News",
-          "date": "2026-12-30"
+          "url": "https://bleacherreport.com/articles/25539836-haloti-ngata-dies-age-42-nfl-legend-won-super-bowl-47-ravens",
+          "title": "Haloti Ngata Dies at Age 42, NFL Legend Won Super Bowl 47 With Ravens",
+          "source": "Bleacher Report",
+          "date": "2026-11-30"
         },
         {
-          "url": "https://www.abc.net.au/news/2026-12-29/jarman-impey-tributes-after-boating-death-on-murray-river/107543176",
-          "title": "Tributes flow for Hawthorn AFL player Jarman Impey after death in Murray River boating accident",
-          "source": "ABC News",
-          "date": "2026-12-29"
+          "url": "https://deadline.com/2026/11/mike-love-tributes-john-stamos-beach-boys-founding-member-1237234865/",
+          "title": "Mike Love Tributes: John Stamos Remembers Beach Boys Founding Member",
+          "source": "Deadline",
+          "date": ""
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=Jarman%20Impey&hl=en"
+        "news": "https://news.google.com/search?q=Deaths%20in%202026&hl=en"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "2027 PDC World Darts Championship",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">2027 PDC World Darts Championship</span></span>",
+      "description": "Darts tournament",
+      "extract": "The 2027 PDC World Darts Championship is an ongoing professional darts tournament that is taking place from 11 December 2026 to 3 January 2027 at Alexandra Palace in London, England. The 34th World Darts Championship organised by the Professional Darts Corporation (PDC), it is the 20th to be staged at Alexandra Palace, where it is being held in the venue's Great Hall for the first time ever. The tournament's total prize fund is £5,000,000, of which the winner will receive £1,000,000.",
+      "views": 137087,
+      "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+      "thumbnail": null,
+      "summary": "The 2027 PDC World Darts Championship is still in progress at Alexandra Palace, so the event page is attracting heavy readership during its busy run of matches around the end of December. Play resumed on 27 December after a Christmas break, and 30 December was a day of round matches in the tournament. The event runs until 3 January 2027, and interest typically peaks as the later rounds and final approach.",
+      "news": [
+        {
+          "url": "https://www.live-darts.com/pdc-darts-news/pdc-world-championship/world-darts-championship-2026-27-day-17-preview/",
+          "title": "Live Darts on December 30th | World Darts Championship 2026/27 Day 17 Preview and Order of Play",
+          "source": "Live Darts",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://www.vavel.com/en/more-sport/2026/12/30/1285556-luke-humphries-vs-jermaine-wattimena-live-set-by-set-score-180s-and-world-darts-championship-up.html",
+          "title": "Luke Humphries 4-1 Jermaine Wattimena, Humphries Wins in World Darts Championship",
+          "source": "VAVEL",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://swikblog.com/world-darts-championship-2026-27-results/",
+          "title": "World Darts Championship 2026/27 Results as Price Exits",
+          "source": "SWIK Blog",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://www.goal.com/en-om/news/watch-live-stream-pdc-world-darts-championship/blt0da3e518772e7549",
+          "title": "PDC World Darts Championship 2026/27: How to watch and live stream, dates, schedule, session start times, prize money. Can Luke Littler retain his crown?",
+          "source": "Goal",
+          "date": ""
+        }
+      ],
+      "researched_on": "2026-12-31",
+      "search_links": {
+        "news": "https://news.google.com/search?q=2027%20PDC%20World%20Darts%20Championship&hl=en"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Dune: Part Three",
+      "display_title": "<i>Dune: Part Three</i>",
+      "description": "2026 film by Denis Villeneuve",
+      "extract": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Villeneuve and Legendary Pictures. Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary's Mary Parent and Cale Boyter. Timothée Chalamet leads an ensemble cast as Paul Atreides, the despotic emperor overseeing a catastrophic holy war. In the fallout, a conspiracy orchestrated by Scytale emerges aiming to depose the imperial state with help from Paul's wife Empress Irulan Corrino. Zendaya, Jason Momoa, Rebecca Ferguson, Isaach de Bankolé, Charlotte Rampling, Anya Taylor-Joy, and Javier Bardem appear in supporting roles.",
+      "views": 135431,
+      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 260,
+        "height": 385
+      },
+      "researched_on": "2026-12-16",
+      "summary": "Interest is likely driven by the release of Dune: Part Three, the final film in Denis Villeneuve's trilogy, which opens in US cinemas on December 18, 2026, just as reviews appear and box office forecasts are published. Early-screening reviews began appearing around December 15–16, and the film's Los Angeles premiere took place on December 2. Analysts expect a domestic opening of roughly $91–115 million, a franchise record that would run alongside Avengers: Doomsday's opening weekend.",
+      "news": [
+        {
+          "url": "https://abc.net.au/news/2026-12-16/dune-part-three-review-zendaya-timothee-chalamet/107500282",
+          "title": "Dune: Part Three soars visually but can't stick the landing",
+          "source": "ABC News",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
+          "title": "Doomsday & Dune 3 $612M+ WW Presales Point To $1.1B Combined Opening Weekend",
+          "source": "Deadline",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.slashfilm.com/2327399/dune-part-three-box-office-preview/",
+          "title": "Dune 3 Will Set A Box Office Record For The Franchise (But It Can't Compete With Doomsday)",
+          "source": "SlashFilm",
+          "date": ""
+        },
+        {
+          "url": "https://screenrant.com/dune-part-3-los-angeles-premiere-postponed/",
+          "title": "Dune 3 Premiere Postponed",
+          "source": "Screen Rant",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Dune%3A%20Part%20Three&hl=en"
       }
     }
   ]
