@@ -1,129 +1,16 @@
 {
   "lang": "fr",
-  "date": "2026-12-31",
-  "views_date": "2026-12-30",
-  "generated_at": "2026-12-31T13:07:53-08:00",
+  "date": "2027-01-01",
+  "views_date": "2026-12-31",
+  "generated_at": "2027-01-01T04:08:44-08:00",
   "articles": [
     {
       "rank": 1,
-      "title": "Alain Jérôme",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alain Jérôme</span></span>",
-      "description": "journaliste français, présentateur de télévision et producteur de films d'entreprise",
-      "extract": "Alain Jérôme est un journaliste et présentateur de télévision français, né le 17 mars 1936 à Paris 9e et mort le 29 décembre 2026 à Paris.",
-      "views": 70827,
-      "url": "https://fr.wikipedia.org/wiki/Alain_J%C3%A9r%C3%B4me",
-      "thumbnail": null,
-      "researched_on": "2026-12-31",
-      "summary": "Le journaliste et présentateur Alain Jérôme est mort à Paris dans la nuit du 29 décembre 2026, à l'âge de 90 ans, ce qui explique l'afflux de lectures de sa page. Sa famille a confirmé le décès à l'AFP et a indiqué qu'il souffrait d'un cancer. Il était surtout connu pour avoir animé « Les Dossiers de l'écran » de 1967 à 1991, d'abord sur l'ORTF puis sur Antenne 2.",
-      "news": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-30/disparition-alain-jerome-presentateur-emblematique-des-dossiers-de-lecran-est",
-          "title": "Disparition : Alain Jérôme, présentateur emblématique des «Dossiers de l'écran», est mort à l'âge de 90 ans",
-          "source": "CNews",
-          "date": "2026-12-30"
-        },
-        {
-          "url": "https://www.ouest-france.fr/culture/people/le-journaliste-alain-jerome-presentateur-emblematique-de-lemission-les-dossiers-de-lecran-est-decede-e2d0ef84-043f-11f2-a857-f1736a6d7287",
-          "title": "Le journaliste Alain Jérôme, présentateur emblématique de l'émission « Les Dossiers de l'écran », est mort à l'âge de 90 ans",
-          "source": "Ouest-France",
-          "date": ""
-        },
-        {
-          "url": "https://actu.orange.fr/france/alain-jerome-presentateur-des-dossiers-de-l-ecran-est-mort-6medias-CNT000002ujQSz.html",
-          "title": "Alain Jérôme, présentateur des \"Dossiers de l'écran, est mort",
-          "source": "Orange actualités",
-          "date": ""
-        },
-        {
-          "url": "https://www.rts.ch/info/culture/2026/article/mort-d-alain-jerome-presentateur-des-dossiers-de-l-ecran-29462575.html",
-          "title": "Mort d'Alain Jérôme, présentateur des Dossiers de l'Écran",
-          "source": "RTS",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Alain%20J%C3%A9r%C3%B4me&hl=fr"
-      }
-    },
-    {
-      "rank": 2,
-      "title": "Élisabeth Ire (reine d'Angleterre)",
-      "display_title": "<span class=\"nowrap\">Élisabeth <abbr class=\"abbr\" title=\"première\"><span class=\"romain\" style=\"text-transform:uppercase\">I</span><sup>re</sup></abbr></span> (reine d'Angleterre)",
-      "description": "reine d’Angleterre et d'Irlande de 1558 à 1603",
-      "extract": "Élisabeth Ire, née le 7 septembre 1533 au palais de Placentia à Londres et morte le 24 mars 1603 au palais de Richmond dans la même ville, est reine d'Angleterre et d'Irlande de 1558 à sa mort.",
-      "views": 67837,
-      "url": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_Ire_(reine_d'Angleterre)",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Elizabeth1England.jpg/330px-Elizabeth1England.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 400
-      },
-      "researched_on": "2026-12-31",
-      "summary": "L'intérêt pour cet article s'explique probablement par la diffusion, le mercredi 30 décembre 2026 à 20h55 sur Arte, du film « Elizabeth » de Shekhar Kapur, consacré au règne d'Élisabeth Ire. Le long-métrage, sorti en 1998 avec Cate Blanchett dans le rôle principal, retrace son accession au trône en 1558 et les complots de sa cour. Aucune actualité propre à la reine elle-même n'a été relevée dans les sources consultées, et la date de diffusion coïncide avec le jour de consultation de l'article.",
-      "news": [
-        {
-          "url": "https://programmetv.ouest-france.fr/film/biographie/elizabeth-c80690/",
-          "title": "Elizabeth mercredi 30 décembre 2026 sur Arte : résumé et diffusions",
-          "source": "Programme TV Ouest-France",
-          "date": "2026-12-30"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=%C3%89lisabeth%20Ire%20%28reine%20d%27Angleterre%29&hl=fr"
-      }
-    },
-    {
-      "rank": 3,
-      "title": "Elizabeth (film)",
-      "display_title": "<i>Elizabeth</i> (film)",
-      "description": "film de 1998",
-      "extract": "Elizabeth est un film britannique du réalisateur indien Shekhar Kapur, sorti en 1998, sur la vie de la reine d'Angleterre Élisabeth Ire.",
-      "views": 38277,
-      "url": "https://fr.wikipedia.org/wiki/Elizabeth_(film)",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Elizabeth_I_in_coronation_robes.jpg/330px-Elizabeth_I_in_coronation_robes.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 443
-      },
-      "researched_on": "2026-12-31",
-      "summary": "La page attire beaucoup de lecteurs surtout parce que le film est diffusé sur Arte le mercredi 30 décembre 2026 à 20 h 55. La presse télévisuelle française a annoncé cette programmation dans les jours précédents, en mettant en avant Cate Blanchett dans le rôle d'Élisabeth Ire. Certains articles reviennent aussi sur la part de fiction du scénario et sur des anecdotes de casting, ce qui peut également nourrir la curiosité des lecteurs.",
-      "news": [
-        {
-          "url": "https://toutelatele.ouest-france.fr/elizabeth-marlon-brando-a-ete-ecarte-du-role-du-pape-pour-une-raison-tres-precise-192466",
-          "title": "Elizabeth : Marlon Brando a été écarté du rôle du pape pour une raison très précise",
-          "source": "Ouest-France (Toute la télé)",
-          "date": "2026-12-30"
-        },
-        {
-          "url": "https://www.coulisses-tv.fr/index.php/cin%C3%A9ma/item/58312-elizabeth-avec-cate-blanchett-%C3%A0-revoir-sur-arte-mercredi-30-d%C3%A9cembre-2026",
-          "title": "\"Elizabeth\" avec Cate Blanchett à revoir sur Arte mercredi 30 décembre 2026",
-          "source": "Coulisses TV",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://castprod.com/distribution-delizabeth-film-1998/",
-          "title": "Distribution d'Elizabeth (1998) : Cate Blanchett et les acteurs du film historique",
-          "source": "Castprod",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://stephanelarue.com/elizabeth-avec-cate-blanchett-est-il-une-histoire-vraie/",
-          "title": "Elizabeth, avec Cate Blanchett, est-il une histoire vraie ?",
-          "source": "stephanelarue.com",
-          "date": "2026-12-26"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Elizabeth%20%28film%29&hl=fr"
-      }
-    },
-    {
-      "rank": 4,
       "title": "Liste de sondages sur l'élection présidentielle française de 2027",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
       "description": "page de liste de Wikimédia",
       "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 11 avril 2027 et 25 avril 2027.",
-      "views": 31197,
+      "views": 25011,
       "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
       "thumbnail": null,
       "researched_on": "2026-11-29",
@@ -159,53 +46,143 @@
       }
     },
     {
-      "rank": 5,
-      "title": "Joseph Menconi",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joseph Menconi</span></span>",
-      "description": "braqueur français",
-      "extract": "Joseph Menconi, dit « José Menconi », né le 7 août 1965 à Bastia (Corse) et mort assassiné le 29 décembre 2026 à Cannes (Alpes-Maritimes), est un braqueur français et figure du crime organisé corse, considéré comme membre du gang criminel corse de la Brise de mer et allié du Gang du Petit bar d'Ajaccio.",
-      "views": 30499,
-      "url": "https://fr.wikipedia.org/wiki/Joseph_Menconi",
-      "thumbnail": null,
-      "researched_on": "2026-12-30",
-      "summary": "Joseph Menconi, figure du grand banditisme corse, a été abattu par balles le 29 décembre 2026 en centre-ville de Cannes, ce qui explique l'afflux de lecteurs sur sa page. Selon le procureur de Grasse, il se trouvait au volant de son véhicule lorsque les coups de feu ont été tirés, et un tireur présumé a été interpellé. Il avait été acquitté en juillet 2026 d'un double assassinat commis à Bastia en décembre 2017, et il s'était évadé à deux reprises de la prison de Borgo.",
+      "rank": 2,
+      "title": "Sabrina Agresti-Roubache",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sabrina Agresti-Roubache</span></span>",
+      "description": "productrice audiovisuelle et femme politique franco-algérienne",
+      "extract": "Sabrina Agresti-Roubache, née Sabrina Roubache, le 13 octobre 1976 à Marseille (Bouches-du-Rhône), est une productrice audiovisuelle et femme politique française.",
+      "views": 21884,
+      "url": "https://fr.wikipedia.org/wiki/Sabrina_Agresti-Roubache",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Portrait_de_Madame_Sabrina_Agresti-Roubache.jpg/330px-Portrait_de_Madame_Sabrina_Agresti-Roubache.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "summary": "Sabrina Agresti-Roubache a remis sa démission du gouvernement le 30 décembre 2026, ce qui explique l'intérêt pour sa page le jour même. Ministre déléguée à l'Enseignement professionnel et à l'Apprentissage, elle quitte ses fonctions après une dizaine d'années de vie politique, son départ prenant effet le 31 décembre après publication au Journal officiel. Plusieurs médias présentent aussi son départ comme le retrait de la seule ministre d'origine algérienne du gouvernement, et elle affirme vouloir revenir à la vie civile.",
       "news": [
         {
-          "url": "https://www.ici.fr/provence-alpes-cote-d-azur/bouches-du-rhone-13/une-figure-du-grand-banditisme-corse-tuee-a-cannes-2074249",
-          "title": "Mort de Joseph Menconi à Cannes : cette figure du grand banditisme corse avait été interpellé à Aubagne en 2003",
-          "source": "ICI",
-          "date": "2026-12-29"
+          "url": "https://diasporas.tsa-algerie.com/france-la-seule-ministre-dorigine-algerienne-quitte-le-gouvernement/",
+          "title": "France : la seule ministre d'origine algérienne quitte le gouvernement",
+          "source": "TSA Algérie",
+          "date": "2026-12-31"
         },
         {
-          "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/cannes/cannes-un-membre-du-grand-banditisme-corse-abattu-au-volant-de-sa-voiture-3473105.html",
-          "title": "Fusillade à Cannes : la figure du grand banditisme corse Joseph Menconi abattue en plein centre-ville, le tireur présumé interpellé par la police",
-          "source": "France 3 Régions",
-          "date": "2026-12-29"
+          "url": "https://www.boursorama.com/bourse/actualites/sabrina-roubache-ministre-et-proche-du-chef-de-l-etat-retourne-a-sa-vie-d-avant-ad01e5250f99f55a52c6ddbf9482a1ca",
+          "title": "Sabrina Roubache, ministre et proche du chef de l'État, retourne à sa vie d'avant",
+          "source": "Boursorama (France 24/AFP)",
+          "date": "2026-12-31"
         },
         {
-          "url": "https://actu.orange.fr/societe/fait-divers/joseph-menconi-la-figure-du-banditisme-corse-tuee-par-balles-a-cannes-le-tireur-presume-interpelle-6medias-CNT000002ujEEd.html",
-          "title": "Joseph Menconi : la figure du banditisme corse tuée par balles à Cannes, le tireur présumé interpellé",
-          "source": "Orange Actu",
-          "date": "2026-12-29"
+          "url": "https://stephanelarue.com/sabrina-roubache-demissionne-et-dit-vouloir-revenir-a-la-vraie-vie/",
+          "title": "Sabrina Roubache démissionne et dit vouloir « revenir à la vraie vie »",
+          "source": "Stéphane Larue",
+          "date": "2026-12-30"
         },
         {
-          "url": "https://www.cnews.fr/faits-divers/2026-12-29/qui-etait-joseph-menconi-figure-du-banditisme-corse-assassine-cannes",
-          "title": "Qui était Joseph Menconi, figure du banditisme corse, assassiné à Cannes ?",
-          "source": "CNews",
-          "date": "2026-12-29"
+          "url": "https://www.ouest-france.fr/politique/gouvernement/sabrina-roubache-ministre-deleguee-a-lenseignement-professionnel-a-remis-sa-lettre-de-demission-a-emmanuel-macron-a782a2b4-0490-11f2-9efb-48a3d252f214",
+          "title": "Sabrina Roubache, ministre déléguée à l'Enseignement professionnel, a remis sa lettre de démission à Emmanuel Macron",
+          "source": "Ouest-France",
+          "date": "2026-12-30"
         }
       ],
+      "researched_on": "2027-01-01",
       "search_links": {
-        "news": "https://news.google.com/search?q=Joseph%20Menconi&hl=fr"
+        "news": "https://news.google.com/search?q=Sabrina%20Agresti-Roubache&hl=fr"
       }
     },
     {
-      "rank": 6,
+      "rank": 3,
+      "title": "King Kong (film, 2005)",
+      "display_title": "<i>King Kong</i> (film, 2005)",
+      "description": "film réalisé par Peter Jackson, sorti en 2005",
+      "extract": "King Kong est un film américano-néo-zélandais réalisé, coproduit et coécrit par Peter Jackson, sorti en 2005. Il s'agit de la deuxième reprise du film éponyme de 1933, après celle de 1976. Le film met en vedette Naomi Watts, Jack Black et Adrien Brody. Se déroulant en 1933, il raconte l'histoire d'un cinéaste américain ambitieux et sans scrupules qui persuade ses acteurs et l'équipage de son navire de se rendre sur la mystérieuse île du Crâne. Là, ils rencontrent diverses créatures préhistoriques et un gorille géant légendaire nommé Kong, qu'ils capturent et ramènent à New York.",
+      "views": 18413,
+      "url": "https://fr.wikipedia.org/wiki/King_Kong_(film%2C_2005)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/King_Kong.svg/langfr-330px-King_Kong.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 109
+      },
+      "summary": "Le film de Peter Jackson attire l'attention le 31 décembre 2026 surtout parce que France 2 le diffuse ce soir-là à 13h50. Le même jour, des médias signalent qu'il quitte Netflix aux États-Unis le 1er janvier 2027, ce qui pousse sans doute certains spectateurs à le revoir avant cette date. La réédition en SteelBook 4K annoncée pour le 3 février 2027 et sa présence sur Amazon entretiennent aussi l'intérêt autour du titre.",
+      "news": [
+        {
+          "url": "https://moustique.be/television/2026/12/31/des-martiens-dejantes-a-king-kong-les-films-a-la-tele-du-31-decembre-promettent-une-fin-dannee-mouvementee-CZ5WEVKA75DYDK3XM3APJKYJQM",
+          "title": "Des Martiens déjantés à King Kong : les films à la télé du 31 décembre promettent une fin d'année mouvementée",
+          "source": "Moustique",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://www.newsminimalist.com/articles/peter-jacksons-king-kong-leaves-netflix-on-january-1-2027-0b0cdf82",
+          "title": "Peter Jackson's King Kong Leaves Netflix on January 1, 2027",
+          "source": "NewsMinimalist",
+          "date": ""
+        },
+        {
+          "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000236570.html",
+          "title": "Ce soir sur Amazon : ce chef-d'oeuvre aux 3 Oscars nous rappelle ce que le cinéma hollywoodien peut accomplir de meilleur et de plus noble",
+          "source": "AlloCiné",
+          "date": ""
+        },
+        {
+          "url": "https://www.hdnumerique.com/actualite/articles/22978-king-kong-2027.html",
+          "title": "King Kong (2005) de nouveau disponible en Steelbook 4K le 3 février 2027",
+          "source": "HD Numérique",
+          "date": ""
+        }
+      ],
+      "researched_on": "2027-01-01",
+      "search_links": {
+        "news": "https://news.google.com/search?q=King%20Kong%20%28film%2C%202005%29&hl=fr"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Alain Jérôme",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alain Jérôme</span></span>",
+      "description": "journaliste français, présentateur de télévision et producteur de films d'entreprise",
+      "extract": "Alain Jérôme est un journaliste et présentateur de télévision français, né le 17 mars 1936 à Paris 9e et mort le 29 décembre 2026 à Paris.",
+      "views": 16582,
+      "url": "https://fr.wikipedia.org/wiki/Alain_J%C3%A9r%C3%B4me",
+      "thumbnail": null,
+      "researched_on": "2026-12-31",
+      "summary": "Le journaliste et présentateur Alain Jérôme est mort à Paris dans la nuit du 29 décembre 2026, à l'âge de 90 ans, ce qui explique l'afflux de lectures de sa page. Sa famille a confirmé le décès à l'AFP et a indiqué qu'il souffrait d'un cancer. Il était surtout connu pour avoir animé « Les Dossiers de l'écran » de 1967 à 1991, d'abord sur l'ORTF puis sur Antenne 2.",
+      "news": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-30/disparition-alain-jerome-presentateur-emblematique-des-dossiers-de-lecran-est",
+          "title": "Disparition : Alain Jérôme, présentateur emblématique des «Dossiers de l'écran», est mort à l'âge de 90 ans",
+          "source": "CNews",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://www.ouest-france.fr/culture/people/le-journaliste-alain-jerome-presentateur-emblematique-de-lemission-les-dossiers-de-lecran-est-decede-e2d0ef84-043f-11f2-a857-f1736a6d7287",
+          "title": "Le journaliste Alain Jérôme, présentateur emblématique de l'émission « Les Dossiers de l'écran », est mort à l'âge de 90 ans",
+          "source": "Ouest-France",
+          "date": ""
+        },
+        {
+          "url": "https://actu.orange.fr/france/alain-jerome-presentateur-des-dossiers-de-l-ecran-est-mort-6medias-CNT000002ujQSz.html",
+          "title": "Alain Jérôme, présentateur des \"Dossiers de l'écran, est mort",
+          "source": "Orange actualités",
+          "date": ""
+        },
+        {
+          "url": "https://www.rts.ch/info/culture/2026/article/mort-d-alain-jerome-presentateur-des-dossiers-de-l-ecran-29462575.html",
+          "title": "Mort d'Alain Jérôme, présentateur des Dossiers de l'Écran",
+          "source": "RTS",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Alain%20J%C3%A9r%C3%B4me&hl=fr"
+      }
+    },
+    {
+      "rank": 5,
       "title": "Elizabeth Holmes",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elizabeth Holmes</span></span>",
       "description": "entrepreneuse américaine coupable de fraudes",
       "extract": "Elizabeth Holmes, née le 3 février 1984 à Washington, D.C., est une femme d'affaire et personnalité américaine, connue pour avoir fondé et dirigé l'ancienne entreprise de biotechnologie Theranos, spécialisée dans les services médicaux. Elle est reconnue coupable de fraudes scientifiques sur les preuves des technologies mises en œuvre par cette entreprise, et sur les résultats financiers de cette société.",
-      "views": 29806,
+      "views": 16190,
       "url": "https://fr.wikipedia.org/wiki/Elizabeth_Holmes",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg/330px-Elizabeth_Holmes_2014_%28cropped_2%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -245,12 +222,28 @@
       }
     },
     {
+      "rank": 6,
+      "title": "La Femme de paille",
+      "display_title": "<i>La Femme de paille</i>",
+      "description": "film britannique",
+      "extract": "La Femme de paille est un film britannique réalisé par Basil Dearden en 1964.",
+      "views": 15186,
+      "url": "https://fr.wikipedia.org/wiki/La_Femme_de_paille",
+      "thumbnail": null,
+      "summary": "Aucun événement récent précis n'a été signalé pour expliquer l'intérêt pour ce film britannique de 1964, réalisé par Basil Dearden. Cet intérêt est probablement lié à la redécouverte ou à la diffusion du film, qui réunit Sean Connery, Gina Lollobrigida et Ralph Richardson dans un thriller romantique. Aucun article de presse récent le concernant n'a été retenu, faute de sources pertinentes trouvées.",
+      "news": [],
+      "researched_on": "2027-01-01",
+      "search_links": {
+        "news": "https://news.google.com/search?q=La%20Femme%20de%20paille&hl=fr"
+      }
+    },
+    {
       "rank": 7,
       "title": "Clint Eastwood",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
       "description": "acteur, réalisateur et compositeur américain",
       "extract": "Clinton Eastwood Jr., dit Clint Eastwood [klɪnt iːstwʊd], est un acteur, réalisateur, compositeur et producteur de cinéma américain, né le 31 mai 1930 à San Francisco (Californie) et mort le 22 décembre 2026 à Carmel (Californie). Autodidacte, il entre grâce à des amis au studio Universal où il interprète d'abord de petits rôles dans des séries B, puis l'un des rôles phares de la série Rawhide.",
-      "views": 18057,
+      "views": 14934,
       "url": "https://fr.wikipedia.org/wiki/Clint_Eastwood",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -291,11 +284,38 @@
     },
     {
       "rank": 8,
+      "title": "Élisabeth Ire (reine d'Angleterre)",
+      "display_title": "<span class=\"nowrap\">Élisabeth <abbr class=\"abbr\" title=\"première\"><span class=\"romain\" style=\"text-transform:uppercase\">I</span><sup>re</sup></abbr></span> (reine d'Angleterre)",
+      "description": "reine d’Angleterre et d'Irlande de 1558 à 1603",
+      "extract": "Élisabeth Ire, née le 7 septembre 1533 au palais de Placentia à Londres et morte le 24 mars 1603 au palais de Richmond dans la même ville, est reine d'Angleterre et d'Irlande de 1558 à sa mort.",
+      "views": 14845,
+      "url": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_Ire_(reine_d'Angleterre)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Elizabeth1England.jpg/330px-Elizabeth1England.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 400
+      },
+      "researched_on": "2026-12-31",
+      "summary": "L'intérêt pour cet article s'explique probablement par la diffusion, le mercredi 30 décembre 2026 à 20h55 sur Arte, du film « Elizabeth » de Shekhar Kapur, consacré au règne d'Élisabeth Ire. Le long-métrage, sorti en 1998 avec Cate Blanchett dans le rôle principal, retrace son accession au trône en 1558 et les complots de sa cour. Aucune actualité propre à la reine elle-même n'a été relevée dans les sources consultées, et la date de diffusion coïncide avec le jour de consultation de l'article.",
+      "news": [
+        {
+          "url": "https://programmetv.ouest-france.fr/film/biographie/elizabeth-c80690/",
+          "title": "Elizabeth mercredi 30 décembre 2026 sur Arte : résumé et diffusions",
+          "source": "Programme TV Ouest-France",
+          "date": "2026-12-30"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=%C3%89lisabeth%20Ire%20%28reine%20d%27Angleterre%29&hl=fr"
+      }
+    },
+    {
+      "rank": 9,
       "title": "Harry Potter (série télévisée)",
       "display_title": "<i>Harry Potter</i> (série télévisée)",
       "description": "série télévisée fantastique de HBO",
       "extract": "Harry Potter est une série télévisée américano-britannique développée par Francesca Gardiner et Jon Brown diffusée depuis le 25 décembre 2026 sur HBO Max. La série est une adaptation des aventures de Harry Potter écrites par la romancière J. K. Rowling entre le 26 juin 1997 et le 21 juillet 2007. Elle est produite par HBO Entertainment, Brontë Film & TV, Warner Bros. Television Studios et Heyday Films.",
-      "views": 17802,
+      "views": 11979,
       "url": "https://fr.wikipedia.org/wiki/Harry_Potter_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -335,83 +355,48 @@
       }
     },
     {
-      "rank": 9,
-      "title": "XXX",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">XXX</span></span>",
-      "description": "page d'homonymie de Wikimedia",
-      "extract": "XXX, voire XXX, est la représentation du nombre 30 en chiffres romains, traditionnellement écrit en lettres X le plus souvent capitales.",
-      "views": 15545,
-      "url": "https://fr.wikipedia.org/wiki/XXX",
-      "thumbnail": null,
-      "researched_on": "2026-12-20",
-      "summary": "L'intérêt pour cette page d'homonymie semble lié à la franchise de films xXx de Vin Diesel, sans événement précis confirmé à la date du 19 décembre 2026. Le film de 2002 a été annoncé comme arrivant sur Paramount+ en juillet 2026, puis comme quittant Netflix le 1er décembre 2026. La page couvre aussi le nombre 30 en chiffres romains, mais les recherches n'ont rien relié à cet usage. Ces articles sont en anglais, faute de couverture française trouvée.",
-      "news": [
-        {
-          "url": "https://showtimespot.com/article/vin-diesel-s-xxx-blasts-onto-paramount-in-july-2026-24-years-later",
-          "title": "Vin Diesel's 'xXx' Blasts Onto Paramount+ in July 2026, 24 Years Later",
-          "source": "ShowtimeSpot",
-          "date": "2026-07-04"
-        },
-        {
-          "url": "https://www.comingsoon.net/movies/news/2219280-xxx-vin-diesel-movie-leaving-netflix-date",
-          "title": "xXx Movie Leaving Netflix Before It Leaves Streaming",
-          "source": "ComingSoon",
-          "date": ""
-        },
-        {
-          "url": "https://www.thestatesman.com/entertainment/hollywood/xxx-4-is-coming-but-you-wont-believe-whats-in-store-for-vin-diesel-1503420889.html",
-          "title": "xXx 4 is Coming, But You Won't Believe What's in Store for Vin Diesel!",
-          "source": "The Statesman",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=XXX&hl=fr"
-      }
-    },
-    {
       "rank": 10,
-      "title": "Paula Jacques",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Paula Jacques</span></span>",
-      "description": "romancière et animatrice de radio française",
-      "extract": "Paula Jacques, née Paula Abadi le 8 mai 1949 au Caire et morte le 29 décembre 2026 à Paris, est une animatrice et productrice de radio française, figure de France Inter. Également écrivaine, autrice de plus d'une douzaine d'ouvrages, elle reçoit le prix Femina en 1991, et fait partie du jury à partir de 1996.",
-      "views": 15070,
-      "url": "https://fr.wikipedia.org/wiki/Paula_Jacques",
+      "title": "TeddyBear",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">TeddyBear</span></span>",
+      "description": "auteur-compositeur, chanteur et batteur belge",
+      "extract": "TeddyBear, de son vrai nom Jules Scinta, né le 8 mars 2002 à Mons (Belgique), est un chanteur, rappeur et musicien belge.",
+      "views": 11827,
+      "url": "https://fr.wikipedia.org/wiki/TeddyBear",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Paula_Jacques_20100328_Salon_du_livre_de_Paris_2.jpg/330px-Paula_Jacques_20100328_Salon_du_livre_de_Paris_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Teddybear_at_2026_Montreux_Jazz_Festival_09.jpg/330px-Teddybear_at_2026_Montreux_Jazz_Festival_09.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
         "height": 220
       },
-      "researched_on": "2026-12-31",
-      "summary": "Paula Jacques, figure historique de France Inter, est morte le 29 décembre 2026 à l'âge de 77 ans, ce qui explique l'afflux de lecteurs sur sa page. Elle a présenté et produit des émissions sur la station de 1975 à 2016, dont « L'Oreille en coin » et « Cosmopolitaine ». Romancière, elle avait reçu le prix Femina en 1991 et rejoint le jury de ce prix à partir de 1996.",
+      "summary": "TeddyBear, chanteur belge révélé en 2026, attire l'attention surtout depuis sa nomination à quatre reprises aux prochaines Victoires de la Musique. Il a aussi donné un concert gratuit surprise sur la Grand-Place de Bruxelles le 11 décembre 2026, à l'occasion des 25 ans de Plaisirs d'hiver. Son premier album, « Le Plus Beau », est sorti le 30 octobre 2026, après des singles comme « Chaussures roses », certifié or en France par le SNEP.",
       "news": [
         {
-          "url": "https://www.franceinfo.fr/economie/medias/l-ancienne-animatrice-et-productrice-de-france-inter-paula-jacques-est-morte-a-l-age-de-77-ans_8349962.html",
-          "title": "L'ancienne animatrice et productrice de France Inter Paula Jacques est morte à l'âge de 77 ans",
-          "source": "franceinfo",
-          "date": "2026-12-30"
-        },
-        {
-          "url": "https://www.jeanmarcmorandini.com/article-661387-l-ancienne-animatrice-et-productrice-paula-jacques-figure-historique-de-france-inter-pendant-40-ans-est-decedee-a-l-age-de-77-ans.html",
-          "title": "L'ancienne animatrice et productrice Paula Jacques, figure historique de France Inter pendant 40 ans, est décédée à l'âge de 77 ans",
-          "source": "Jean-Marc Morandini",
-          "date": "2026-12-30"
-        },
-        {
-          "url": "https://www.radioactu.com/mort-de-paula-jacques-la-voix-emblematique-de-france-inter-seteint-a-77-ans/",
-          "title": "Mort de Paula Jacques : la voix emblématique de France Inter s'éteint à 77 ans",
-          "source": "Radioactu",
+          "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/charente-maritime/la-rochelle/teddybear-revele-sur-le-chantier-des-francofolies-de-la-rochelle-est-nomme-quatre-fois-aux-prochaines-victoires-de-la-musique-3466454.html",
+          "title": "TeddyBear révélé sur le Chantier des Francofolies de La Rochelle est nommé quatre fois aux prochaines Victoires de la Musique",
+          "source": "France 3 Régions",
           "date": ""
         },
         {
-          "url": "https://www.livreshebdo.fr/article/deces-de-paula-jacques-romanciere-et-grande-voix-de-france-inter",
-          "title": "Décès de Paula Jacques, romancière et grande voix de France Inter",
-          "source": "Livres Hebdo",
-          "date": ""
+          "url": "https://www.rtbf.be/article/teddybear-sera-en-concert-surprise-aux-plaisirs-d-hiver-ce-vendredi-soir-11828842",
+          "title": "TeddyBear sera en concert surprise aux Plaisirs d'Hiver de Bruxelles ce vendredi soir",
+          "source": "RTBF Actus",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.dhnet.be/medias/musique/2026/12/11/un-concert-surprise-pour-teddybear-ce-vendredi-11-decembre-gratuit-FQ47L5UOQFFDDARYLUNLYKCI2A/",
+          "title": "Un concert surprise pour TeddyBear ce vendredi 11 décembre… gratuit !",
+          "source": "La DH",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.lavenir.net/actu/discover/2026/10/28/tout-ce-que-je-raconte-est-vrai-teddybear-devoile-son-premier-album-le-plus-beau-ancre-dans-ses-racines-musicales-de-jurbise-a-mons-KJNH34ZOPBDP5LHAUWOUOEJI6Q/",
+          "title": "\"Tout ce que je raconte est vrai\" : TeddyBear dévoile son premier album « Le plus beau »",
+          "source": "L'Avenir",
+          "date": "2026-10-28"
         }
       ],
+      "researched_on": "2027-01-01",
       "search_links": {
-        "news": "https://news.google.com/search?q=Paula%20Jacques&hl=fr"
+        "news": "https://news.google.com/search?q=TeddyBear&hl=fr"
       }
     }
   ]

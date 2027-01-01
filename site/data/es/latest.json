@@ -1,16 +1,126 @@
 {
   "lang": "es",
-  "date": "2026-12-31",
-  "views_date": "2026-12-30",
-  "generated_at": "2026-12-31T13:07:51-08:00",
+  "date": "2027-01-01",
+  "views_date": "2026-12-31",
+  "generated_at": "2027-01-01T04:08:24-08:00",
   "articles": [
     {
       "rank": 1,
+      "title": "Toni Acosta",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Toni Acosta</span></span>",
+      "description": "actriz y humorista española",
+      "extract": "Antonia del Carmen Acosta León, más conocida como Toni Acosta, es una actriz y humorista española.",
+      "views": 20106,
+      "url": "https://es.wikipedia.org/wiki/Toni_Acosta",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Toni_Acosta_-_Seminci_2015.jpg/330px-Toni_Acosta_-_Seminci_2015.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 220
+      },
+      "summary": "Toni Acosta está en el foco por su papel como presentadora, junto a Kira Miró, de las Campanadas que RTVE emite desde Las Palmas de Gran Canaria la noche del 31 de diciembre de 2026. RTVE anunció la elección de ambas actrices el 16 de diciembre, y el regreso de las dos a Canarias, tierra natal de Acosta, ha generado bastante cobertura. Durante diciembre, Acosta también estrenó en Altea el monólogo «Una madre de película» y participó en otros programas navideños.",
+      "news": [
+        {
+          "url": "https://dosyahaber.com/post/toni-acosta-y-kira-miro-regresan-a-canarias-para-dar-las-campanadas-17537384633871",
+          "title": "Toni Acosta y Kira Miró regresan a Canarias para dar las Campanadas",
+          "source": "Dosya Haber",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://www.lecturas.com/recetas/cocina-famosos/ensaladilla-rusa-toni-acosta-receta-de-su-madre_24027",
+          "title": "Toni Acosta: \"Mi madre y mi abuela Libertad son mis cocineras favoritas, preparo esta ensaladilla rusa con la receta de mi madre.\"",
+          "source": "Lecturas",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://lacritica.es/toni-acosta-kira-miro-campanadas/",
+          "title": "Toni Acosta afronta las Campanadas con Kira Miró y un riesgo que ya ha advertido en RTVE",
+          "source": "La Crítica",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://www.todoalicante.es/culturas/toni-acosta-peliculas-eternas-madre-20261218103614-nt.html",
+          "title": "Toni Acosta: «Las películas son eternas, pero yo ya no soy esa madre»",
+          "source": "TODOAlicante",
+          "date": "2026-12-18"
+        }
+      ],
+      "researched_on": "2027-01-01",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Toni%20Acosta&hl=es"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Camela",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Camela</span></span>",
+      "description": "grupo musical de España",
+      "extract": "Camela es un grupo musical precursor del estilo bautizado en los años 1990 como tecno-rumba, compuesto por los cantantes Dionisio Martín Lobato y María de los Ángeles Muñoz Dueñas y, hasta febrero de 2013, el teclista Miguel Ángel Cabrera Jiménez, originarios del barrio madrileño de San Cristóbal de los Ángeles. Es el segundo grupo español con más ventas en las últimas tres décadas, por detrás de La Oreja de Van Gogh.",
+      "views": 19768,
+      "url": "https://es.wikipedia.org/wiki/Camela",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Camela2011.jpg/330px-Camela2011.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 280
+      },
+      "summary": "Es probable que el interés se deba a la fecha: el 31 de diciembre es Nochevieja, y Camela, conocida por su música festiva de tecno-rumba, suele asociarse con las celebraciones de fin de año. El propio artículo indica que el grupo es el segundo español con más ventas en las últimas tres décadas, lo que ayuda a explicar un público amplio. No se han verificado con fuentes de noticias recientes lanzamientos, fallecimientos ni otros acontecimientos concretos que lo provoquen.",
+      "news": [],
+      "researched_on": "2027-01-01",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Camela&hl=es"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Nochevieja",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nochevieja</span></span>",
+      "description": "último día del año en el calendario gregoriano; 31 de diciembre",
+      "extract": "La Nochevieja, víspera de Año Nuevo o fin de año es la última noche del año en el calendario gregoriano; comprende, por tanto, desde la noche del 31 de diciembre hasta la madrugada del 1 de enero. Se suele celebrar desde que se cambió al calendario gregoriano en el año 1582, aunque se ha ido modificando al pasar los años y cada año se celebra conforme a la cultura de la familia o el país.",
+      "views": 18730,
+      "url": "https://es.wikipedia.org/wiki/Nochevieja",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/DinnerSavoy.jpg/330px-DinnerSavoy.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 208
+      },
+      "summary": "La Nochevieja aparece entre los artículos más leídos porque el 31 de diciembre de 2026 es el último día del año, con las tradicionales campanadas, las uvas y las retransmisiones televisivas. Las cadenas de televisión emitieron especiales con presentadores en la Puerta del Sol y en otras ciudades, y se publicaron guías sobre dónde y cómo seguir las campanadas. El interés por el artículo es, por tanto, estacional y coincide con la fecha.",
+      "news": [
+        {
+          "url": "https://www.formulatv.com/noticias/asi-han-sido-campanadas-2026-2027-la-1-telecinco-la-septima-139101/",
+          "title": "Así fueron las Campanadas 2026-2027: el dardo de Jesús Vázquez a Pedroche, Mediaset en Santiago y el debut de La Séptima",
+          "source": "FormulaTV",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://www.swissinfo.ch/spa/jueves,-31-de-diciembre-de-2026/92616341",
+          "title": "Jueves, 31 de diciembre de 2026",
+          "source": "SWI swissinfo.ch",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://radiolider.com/nochevieja-2026-horarios-campanadas-donde-ver/",
+          "title": "Nochevieja 2026 las campanadas en televisión horarios y dónde verlas",
+          "source": "Radio Líder",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://miarevista.okdiario.com/actualidad/donde-ver-las-campanadas-de-nochevieja-2026-y-quienes-nos-acompanaran-para-dar-la-bienvenida-a-2027.html",
+          "title": "Dónde ver las Campanadas de Nochevieja 2026 y quiénes nos acompañarán para dar la bienvenida a 2027",
+          "source": "Revista Mia (OKDiario)",
+          "date": "2026-12-28"
+        }
+      ],
+      "researched_on": "2027-01-01",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Nochevieja&hl=es"
+      }
+    },
+    {
+      "rank": 4,
       "title": "Cayetana Álvarez de Toledo",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cayetana Álvarez de Toledo</span></span>",
-      "description": "Presidenta del Congreso de los Diputados de España",
+      "description": "política, periodista y aristócrata española",
       "extract": "Cayetana Álvarez de Toledo Peralta-Ramos, xv marquesa de Casa Fuerte, es una historiadora, periodista y política española. También posee nacionalidad argentina y francesa. Desde el 23 de diciembre de 2026 es presidenta del Congreso de los Diputados.",
-      "views": 36055,
+      "views": 18403,
       "url": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg/330px-Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -50,12 +160,237 @@
       }
     },
     {
-      "rank": 2,
+      "rank": 5,
+      "title": "Judeline",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Judeline</span></span>",
+      "description": "cantante española",
+      "extract": "Lara Fernández Castrelo, conocida como Judeline, es una cantante y productora española. Se dio a conocer inicialmente en redes sociales publicando covers y composiciones propias. Su introducción en la industria musical española llegó en el año 2020, cuando colaboró con el cantante y productor Alizzz.",
+      "views": 15056,
+      "url": "https://es.wikipedia.org/wiki/Judeline",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Malaga_Film_Festival_2025_-_Judeline_%283x4_cropped%29.jpg/330px-Malaga_Film_Festival_2025_-_Judeline_%283x4_cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "summary": "No se ha identificado un hecho concreto de finales de diciembre de 2026 que explique el interés por este artículo, por lo que es probable que responda a la atención sostenida hacia la carrera reciente de la cantante. Sus nominaciones a los Premios Grammy Latinos y su colaboración internacional con Nine Inch Nails para una banda sonora han sido objeto de cobertura en prensa en español. En julio de 2026 se difundió también el sencillo \"Besito\", que le dio nueva visibilidad en medios de México y España.",
+      "news": [
+        {
+          "url": "https://www.excelsior.com.mx/espectaculos/judeline-trasciende-con-besito-generos-son-tonteria-importante-es-identidad",
+          "title": "Judeline trasciende con 'Besito': \"Los géneros son una tontería, lo importante es la identidad\"",
+          "source": "Excélsior",
+          "date": "2026-07-31"
+        },
+        {
+          "url": "https://www.infobae.com/entretenimiento/2026/01/31/la-nueva-era-de-judeline-de-las-nominaciones-a-los-grammy-latinos-a-la-conquista-de-escenarios-internacionales/",
+          "title": "La nueva era de Judeline: de las nominaciones a los Grammy Latinos a la conquista de escenarios internacionales",
+          "source": "Infobae",
+          "date": "2026-01-31"
+        },
+        {
+          "url": "https://www.que.es/2026/10/12/judeline-entrevista-lista-global-vivienda/",
+          "title": "Judeline, primera española en liderar una lista mundial, reivindica la vivienda en su entrevista",
+          "source": "Que.es",
+          "date": "2026-10-12"
+        },
+        {
+          "url": "https://www.xaxuko.com/noticias/bby-wow-judeline-primera-espanola-numero-1-spotify/",
+          "title": "BbY WOW: Judeline, primera española en número 1 en Spotify",
+          "source": "Xaxuko",
+          "date": "2026-08-31"
+        }
+      ],
+      "researched_on": "2027-01-01",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Judeline&hl=es"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Doce uvas",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Doce uvas</span></span>",
+      "description": "tradición de Año Nuevo de origen español",
+      "extract": "Las doce uvas de la suerte es una tradición española que consiste en comerse doce uvas a las 00:00:00 del 1 de enero.",
+      "views": 13680,
+      "url": "https://es.wikipedia.org/wiki/Doce_uvas",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Real_Casa_de_Correos_-_03.jpg/330px-Real_Casa_de_Correos_-_03.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "summary": "El artículo aparece entre los más leídos porque el 31 de diciembre es la víspera de Año Nuevo, cuando se celebra la tradición de tomar doce uvas al compás de las campanadas de medianoche. Las noticias publicadas en los días previos al 31 de diciembre recordaron el origen y el significado de esta costumbre, lo que suele aumentar las consultas sobre el tema. Su popularidad es recurrente cada año en España y en otros países de habla hispana que la han adoptado.",
+      "news": [
+        {
+          "url": "https://www.estrelladigital.es/sociedad/que-comemos-doce-uvas-nochevieja-origen-tradicion/20261231153308456111.html",
+          "title": "¿Por qué comemos doce uvas en Nochevieja? La historia que se esconde detrás de esta tradición",
+          "source": "Estrella Digital",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://www.elindependiente.com/sociedad/2026/12/29/12-uvas-nochevieja-origen-tradicion/",
+          "title": "Por qué se comen 12 uvas en Nochevieja y de dónde viene esta tradición",
+          "source": "El Independiente",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.ultimahora.es/xaloc/historia/2026/12/27/2776451/uvas-nochevieja-ritual-conecta-generaciones-frente-reloj-ano-tras-ano.html",
+          "title": "Las 12 uvas de Nochevieja: un ritual que conecta generaciones frente al reloj año tras año",
+          "source": "Última Hora",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://www.noticiasdenavarra.com/gastronomia/2026/12/26/donde-viene-costumbre-comer-doce-uvas-nochevieja-11893039.html",
+          "title": "De dónde viene la costumbre de comer doce uvas en Nochevieja",
+          "source": "Noticias de Navarra",
+          "date": "2026-12-26"
+        }
+      ],
+      "researched_on": "2027-01-01",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Doce%20uvas&hl=es"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Kira Miró",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kira Miró</span></span>",
+      "description": "actriz y presentadora de televisión española",
+      "extract": "Kira García-Beltrán Miró, más conocida como Kira Miró, es una actriz y presentadora de televisión española.",
+      "views": 13632,
+      "url": "https://es.wikipedia.org/wiki/Kira_Mir%C3%B3",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Kira_Mir%C3%B3_2015.jpg/330px-Kira_Mir%C3%B3_2015.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 496
+      },
+      "summary": "Kira Miró aparece en los medios por su papel como presentadora de las Campanadas de RTVE junto a Toni Acosta, emitidas desde la plaza de Santa Ana en Las Palmas de Gran Canaria, lo que encaja con el pico de visitas del 31 de diciembre. La actriz también tiene actualidad por su nueva serie Olivia en Disney+ y por otros títulos de 2026 como La desconocida y Machos Alfa. Sus recientes entrevistas y apariciones en televisión han mantenido su nombre en el foco mediático.",
+      "news": [
+        {
+          "url": "https://www.infobae.com/america/agencias/2027/01/01/kira-miro-eleva-el-rojo-a-protagonista-con-un-diseno-inspirado-en-sus-raices-canarias-para-las-campanadas/",
+          "title": "Kira Miró eleva el rojo a protagonista con un diseño inspirado en sus raíces canarias para las Campanadas",
+          "source": "Infobae",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://elfolio.es/quien-es-kira-miro/",
+          "title": "Quién es Kira Miró: edad, pareja y las Campanadas de RTVE",
+          "source": "El Folio",
+          "date": ""
+        },
+        {
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000208082/",
+          "title": "Kira Miró (46 años): \"También he tenido momentos de bajón y no me llama nadie, pero me he ido manteniendo\"",
+          "source": "SensaCine",
+          "date": "2026-06-10"
+        },
+        {
+          "url": "https://www.elespanol.com/corazon/famosos/20270101/kira-miro-deslumbra-campanadas-rtve-canarias-vestido-rojo-volcanico-pronovias/1003744513342_0.html",
+          "title": "Kira Miró deslumbra en las Campanadas de RTVE en Canarias con un vestido rojo volcánico de Pronovias",
+          "source": "El Español",
+          "date": "2027-01-01"
+        }
+      ],
+      "researched_on": "2027-01-01",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Kira%20Mir%C3%B3&hl=es"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Jesús Vázquez",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jesús Vázquez</span></span>",
+      "description": "presentador de televisión español",
+      "extract": "Jesús Vázquez Martínez es un presentador de televisión y actor español, principalmente conocido por los numerosos programas presentados en Telecinco.",
+      "views": 12444,
+      "url": "https://es.wikipedia.org/wiki/Jes%C3%BAs_V%C3%A1zquez",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Jes%C3%BAs_V%C3%A1zquez.jpg/330px-Jes%C3%BAs_V%C3%A1zquez.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 467
+      },
+      "summary": "Jesús Vázquez presenta las Campanadas de La 1 desde la Puerta del Sol de Madrid la noche del 31 de diciembre, y el interés por su biografía probablemente responde a ese estreno. El presentador gallego, que pasó casi toda su carrera en Telecinco, dará la bienvenida a 2027 junto a Silvia Abril y Manuel Carrasco en un duelo de audiencia con Cristina Pedroche en Antena 3. Su salida de Mediaset tras más de tres décadas y su patrimonio también han generado cobertura reciente.",
+      "news": [
+        {
+          "url": "https://theobjective.com/gente/2026-12-31/extenso-patrimonio-jesus-vazquez-problemas-hacienda-empresas-millonarias/",
+          "title": "El extenso patrimonio de Jesús Vázquez: sus problemas con Hacienda, varias empresas millonarias y una herencia que donará",
+          "source": "The Objective",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://www.infobae.com/america/agencias/2026/12/17/jesus-vazquez-manuel-carrasco-y-silvia-abril-ante-el-reto-de-presentar-las-campanadas-nada-puede-salir-mal/",
+          "title": "Jesús Vázquez, Manuel Carrasco y Silvia Abril, ante el reto de presentar las Campanadas: \"Nada puede salir mal\"",
+          "source": "Infobae",
+          "date": "2026-12-17"
+        },
+        {
+          "url": "https://www.eleconomista.es/informalia/television/noticias/14037315/12/26/la-pullita-de-jesus-vazquez-tras-casi-25-anos-en-mediaset-toda-la-vida-he-visto-las-campanadas-en-tve.html",
+          "title": "La 'pullita' de Jesús Vázquez tras casi 25 años en Mediaset: \"Toda la vida he visto las Campanadas en TVE\"",
+          "source": "El Economista",
+          "date": "2026-12-17"
+        },
+        {
+          "url": "https://www.hola.com/actualidad/20261125937265/presentadores-campanadas-rtve/",
+          "title": "Jesús Vázquez, Silvia Abril y Manuel Carrasco, presentadores de las Campanadas de RTVE",
+          "source": "Hola",
+          "date": "2026-11-25"
+        }
+      ],
+      "researched_on": "2027-01-01",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Jes%C3%BAs%20V%C3%A1zquez&hl=es"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Alaska (cantante)",
+      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alaska (cantante)</span></span>",
+      "description": "cantante mexicana-española",
+      "extract": "María del Olvido Gara Jova, más conocida por su nombre artístico Alaska, es una cantante, actriz, compositora, presentadora de televisión, empresaria, escritora, productora y DJ mexico-española. Ha sido elogiada por ser una figura emblemática de la música y la cultura pop hispana, pionera de la movida madrileña, con una trayectoria transgresora y una estética vanguardista, por lo que recibió el título de la «Reina de la Movida». Ganadora del Premio Grammy Latino a la Excelencia Musical 2026.",
+      "views": 12270,
+      "url": "https://es.wikipedia.org/wiki/Alaska_(cantante)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Alaska2024.png/330px-Alaska2024.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 416
+      },
+      "summary": "El interés por el artículo está relacionado con el Premio a la Excelencia Musical de los Latin Grammy 2026, que la Academia Latina de la Grabación anunció en julio y que Alaska ya había recibido en noviembre. El galardón, que reconoce una trayectoria de varias décadas, volvió a poner su figura en el centro de la prensa musical española y mexicana. No se ha identificado un hecho concreto del 31 de diciembre, así que el tráfico podría responder también a la atención general hacia su carrera y a noticias recientes sobre su vida personal.",
+      "news": [
+        {
+          "url": "https://www.kissfm.es/2026/11/10/alaska-leyenda-sin-fecha-de-caducidad/",
+          "title": "Alaska, leyenda sin fecha de caducidad",
+          "source": "Kiss FM",
+          "date": "2026-11-10"
+        },
+        {
+          "url": "https://www.cadena100.es/musica/noticias/latin-grammy-reconocen-alaska-premio-excelencia-musical-toda-vida-entregada-carrera-20260703_152571.html",
+          "title": "Los Latin Grammy reconocen a Alaska con el Premio a la Excelencia Musical: toda una vida entregada a su carrera",
+          "source": "Cadena 100",
+          "date": "2026-07-03"
+        },
+        {
+          "url": "https://shangay.com/2026/07/02/alaska-latin-grammy-premio-excelencia-musical/",
+          "title": "Alaska recibirá el Premio a la Excelencia Musical en los Latin Grammy 2026",
+          "source": "Shangay",
+          "date": "2026-07-02"
+        },
+        {
+          "url": "https://www.libertaddigital.com/cultura/musica/2026-07-01/alaska-recibira-el-premio-a-la-excelencia-musical-2026-de-los-latin-grammy-7429125/",
+          "title": "Alaska recibirá el Premio a la Excelencia Musical 2026 de los Latin Grammy",
+          "source": "Libertad Digital",
+          "date": "2026-07-01"
+        }
+      ],
+      "researched_on": "2027-01-01",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Alaska%20%28cantante%29&hl=es"
+      }
+    },
+    {
+      "rank": 10,
       "title": "Manuel Azaña",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Manuel Azaña</span></span>",
       "description": "político, escritor y periodista español, jefe de Estado de España",
       "extract": "Manuel Azaña Díaz-Gallo fue un político, escritor y periodista español, presidente del Consejo de Ministros (1931-1933) y presidente de la Segunda República (1936-1939). Destacó por las reformas que implementó durante su gobierno, el llamado bienio social-azañista, y por su papel como presidente republicano durante la guerra civil española.",
-      "views": 32213,
+      "views": 11574,
       "url": "https://es.wikipedia.org/wiki/Manuel_Aza%C3%B1a",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Manuel_Aza%C3%B1a_cropped.jpg/330px-Manuel_Aza%C3%B1a_cropped.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -92,366 +427,6 @@
       ],
       "search_links": {
         "news": "https://news.google.com/search?q=Manuel%20Aza%C3%B1a&hl=es"
-      }
-    },
-    {
-      "rank": 3,
-      "title": "Fidel Castro",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fidel Castro</span></span>",
-      "description": "político y revolucionario cubano",
-      "extract": "Fidel Alejandro Castro Ruz fue un político revolucionario marxista y abogado cubano que ejerció el poder ejecutivo en su país durante casi 50 años, como primer ministro entre 1959 y 1976 y presidente de 1976 a 2008, siendo uno de los gobernantes no monárquicos con el mandato más largo en la historia. Llegó al poder tras derrocar la dictadura de Fulgencio Batista mediante una guerra de guerrillas durante la Revolución cubana. Es considerado por diversas fuentes como un dictador.",
-      "views": 18409,
-      "url": "https://es.wikipedia.org/wiki/Fidel_Castro",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fidel_Castro_1950s.jpg/330px-Fidel_Castro_1950s.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 488
-      },
-      "researched_on": "2026-12-29",
-      "summary": "El interés parece deberse al ataque militar de Estados Unidos contra instalaciones de las Fuerzas Armadas Revolucionarias en el puerto de La Habana, ocurrido la madrugada del 28 de diciembre de 2026, tras el cual su nieto, Fidel Antonio Castro Smirnov, condenó la acción públicamente. Durante diciembre también se han sucedido homenajes por el décimo aniversario de la muerte de Fidel Castro, con actos culturales, científicos y políticos en Cuba y en otros países. Una exposición en São Paulo, dedicada al centenario de su nacimiento, se inauguró el 3 de diciembre.",
-      "news": [
-        {
-          "url": "https://www.cibercuba.com/noticias/2026-12-28-u1-e129488-s27061-nid349383-nieto-fidel-castro-desafia-trump-tras-ataque-eeuu",
-          "title": "Nieto de Fidel Castro desafía a Trump tras el ataque de EE.UU. a Cuba y llama a los aliados del régimen a sumarse",
-          "source": "CiberCuba",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.breitbart.com/latin-america/2026/12/21/fidel-castros-influencer-grandson-goes-turkey-cringeworthy-christmas-video/",
-          "title": "Fidel Castro's Influencer Grandson Flees to 'Turkey' in Cringeworthy Christmas Video",
-          "source": "Breitbart",
-          "date": "2026-12-21"
-        },
-        {
-          "url": "https://www.prensa-latina.cu/2026/12/16/jovenes-creadores-de-cuba-rendiran-homenaje-a-fidel-castro/",
-          "title": "Jóvenes creadores de Cuba rendirán homenaje a Fidel Castro",
-          "source": "Prensa Latina",
-          "date": "2026-12-16"
-        },
-        {
-          "url": "https://noticiassin.com/mundo/mundo-general/2026/12/04/diaz-canel-encabeza-homenaje-a-fidel-castro-en-santiago-de-cuba-2182457",
-          "title": "Díaz-Canel encabeza homenaje a Fidel Castro en Santiago de Cuba",
-          "source": "Noticias SIN",
-          "date": "2026-12-04"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Fidel%20Castro&hl=es"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "Diógenes Vinicius da Silva",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Diógenes Vinicius da Silva</span></span>",
-      "description": "futbolista brasileño",
-      "extract": "Diógenes Vinicius da Silva ,conocido simplemente como Diógenes, fue un futbolista brasileño que jugó de arquero en el Santos F. C. del Campeonato Brasileño de Serie A.",
-      "views": 17983,
-      "url": "https://es.wikipedia.org/wiki/Di%C3%B3genes_Vinicius_da_Silva",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Diogenes_Santos_2023.png/330px-Diogenes_Santos_2023.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 408
-      },
-      "researched_on": "2026-12-31",
-      "summary": "El futbolista brasileño Diógenes Vinicius da Silva, portero del Santos, murió el 30 de diciembre de 2026 tras un accidente de lancha en Búzios, Río de Janeiro, y el interés por su figura responde a esa noticia. El siniestro, ocurrido el 29 de diciembre, también causó la muerte de su hijo de once meses, de su madre y de la niñera del niño. Diógenes había sido titular en buena parte de la temporada 2026 tras la lesión de Gabriel Brazão, y el club lamentó oficialmente su fallecimiento.",
-      "news": [
-        {
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/santos/quem-e-diogenes-goleiro-do-santos-desaparecido-em-acidente-com-lanchas/",
-          "title": "Quem foi Diógenes, goleiro do Santos morto em acidente com lancha",
-          "source": "CNN Brasil",
-          "date": "2026-12-30"
-        },
-        {
-          "url": "https://www.lance.com.br/santos/diogenes-goleiro-do-santos-morre-aos-25-anos-apos-acidente-de-lancha-em-buzios.html",
-          "title": "Diógenes, goleiro do Santos, morre aos 25 anos após acidente de lancha em Búzios",
-          "source": "Lance",
-          "date": "2026-12-30"
-        },
-        {
-          "url": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687220/quem-diogenes-vinicius-goleiro-santos-morreu-acidente-lancha-buzios-ferias",
-          "title": "Quem é Diógenes, goleiro do Santos que morreu após acidente de lancha em Búzios",
-          "source": "ESPN",
-          "date": "2026-12-30"
-        },
-        {
-          "url": "https://www.band.com.br/esportes/futebol/times/santos/quem-e-diogenes-goleiro-do-santos-desaparecido-apos-acidente-em-buzios",
-          "title": "Quem é Diógenes, goleiro do Santos desaparecido após acidente em Búzios",
-          "source": "Band",
-          "date": "2026-12-29"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Di%C3%B3genes%20Vinicius%20da%20Silva&hl=es"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "Avengers: Doomsday",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avengers: Doomsday</span></span>",
-      "description": "película de 2026 dirigida por Anthony Russo y Joe Russo",
-      "extract": "Avengers: Doomsday es una película de superhéroes estadounidense de 2026 basada en el equipo de superhéroes de Marvel Comics, los Vengadores. Producida por Marvel Studios y AGBO, y distribuida por Walt Disney Studios Motion Pictures, es la quinta película de la hexalogía de Avengers, después de Avengers: Endgame (2019), y la película número 39 del Universo cinematográfico de Marvel (UCM). Dirigida por Anthony y Joe Russo y escrita por Michael Waldron y Stephen McFeely, la película cuenta con un reparto coral liderado por Robert Downey Jr. como Doctor Doom. Después de que Doom desencadena el colapso del multiverso, miembros de los Vengadores, los Cuatro Fantásticos y los X-Men de tres universos supervivientes se unen en un intento por salvar sus respectivos mundos.",
-      "views": 12545,
-      "url": "https://es.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Avengers_Doomsday_logo.png/330px-Avengers_Doomsday_logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 131
-      },
-      "researched_on": "2026-12-16",
-      "summary": "El interés parece deberse al estreno de Avengers: Doomsday en cines, previsto para el 18 de diciembre de 2026, apenas tres días después de la fecha de consulta. Algunos medios latinoamericanos citan el 17 de diciembre, pero Marvel y Disney indican el 18 en Estados Unidos. La promoción reciente, con un nuevo tráiler y la venta de entradas ya abierta, suma atención al título. Las coberturas destacan el reparto coral encabezado por Robert Downey Jr. como Doctor Doom y la reunión de personajes de distintos universos.",
-      "news": [
-        {
-          "url": "https://www.eluniversal.com.co/farandula/2026/12/15/vengadores-doomsday-fecha-de-estreno-reparto-y-detalles-de-la-pelicula-de-marvel/",
-          "title": "‘Vengadores: Doomsday’: fecha de estreno, reparto y detalles de la película de Marvel",
-          "source": "El Universal",
-          "date": "2026-12-15"
-        },
-        {
-          "url": "https://www.infobae.com/entretenimiento/2026/11/26/tres-franquicias-un-solo-universo-todo-lo-que-se-sabe-sobre-el-estreno-de-avengers-doomsday/",
-          "title": "Tres franquicias, un solo universo: todo lo que se sabe sobre el estreno de “Avengers: Doomsday”",
-          "source": "Infobae",
-          "date": "2026-11-26"
-        },
-        {
-          "url": "https://www.sensacine.com.mx/noticias/noticia-1000235509/",
-          "title": "De los Vengadores a los X-Men: todo lo que sabemos de 'Avengers: Doomsday'",
-          "source": "SensaCine México",
-          "date": ""
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/articles/cu-ndo-se-estrena-avengers-200221387.html",
-          "title": "¿Cuándo se estrena Avengers: Doomsday? Esto es lo que sabemos",
-          "source": "Yahoo Entretenimiento",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Avengers%3A%20Doomsday&hl=es"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Julián Andrés Quiñones",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Julián Andrés Quiñones</span></span>",
-      "description": "futbolista mexicano",
-      "extract": "Julián Andrés Quiñones Quiñones es un futbolista colombiano naturalizado mexicano, que juega como delantero centro o extremo en el Al-Qadisiyah Football Club de la Saudi Pro League. Es jugador internacional absoluto con la selección mexicana desde 2023. En 2026 fue nominado al Balón de Oro, convirtiéndose en el tercer mexicano en el listado de finalistas, junto a Guillermo Ochoa (2007) y Scarlett Camberos (2026).",
-      "views": 12368,
-      "url": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Andr%C3%A9s_Qui%C3%B1ones",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Juli%C3%A1n_Qui%C3%B1ones.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 309,
-        "height": 386
-      },
-      "researched_on": "2026-12-29",
-      "summary": "Julián Quiñones es tema de interés tras conocerse el 28 de diciembre de 2026 el fallecimiento de su esposa, Ana Gabriela Amato, lo que llevó a clubes y dirigentes del fútbol mexicano a expresarle sus condolencias. Además, el lector que consulta su artículo probablemente recuerda su año récord: el delantero, nacido en Colombia y naturalizado mexicano, figuró en la lista de 30 finalistas del Balón de Oro 2026 (puesto 28), un hecho que no ocurría con un mexicano desde 2015. También destacó con la Selección Mexicana en el Mundial 2026 y con 33 goles en la Saudi Pro League con el Al-Qadisiyah.",
-      "news": [
-        {
-          "url": "https://infobae.com/mexico/deportes/2026/12/28/el-mundo-del-futbol-mexicano-se-une-a-la-pena-de-julian-quinones-por-el-fallecimiento-de-su-esposa",
-          "title": "El mundo del futbol mexicano se une a la pena de Julián Quiñones por el fallecimiento de su esposa",
-          "source": "Infobae",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://flashscore.es/noticias/futbol-al-qadsiah-julian-quinones-fallece-su-mujer/hzwiWdHF",
-          "title": "Conmoción para Julián Quiñones, fallece su mujer",
-          "source": "Flashscore",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.excelsior.com.mx/deportes/julian-quinones-heroe-mexicano-que-consagro-2026",
-          "title": "Julián Quiñones: el héroe mexicano que se consagró en 2026",
-          "source": "Excélsior",
-          "date": "2026-12-21"
-        },
-        {
-          "url": "https://www.razon.com.mx/deportes/2026/10/26/en-que-lugares-quedaron-scarlett-camberos-y-julian-quinones-en-el-balon-de-oro-2026/",
-          "title": "¿En qué lugares quedaron Scarlett Camberos y Julián Quiñones en el Balón de Oro 2026?",
-          "source": "La Razón",
-          "date": "2026-10-26"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Juli%C3%A1n%20Andr%C3%A9s%20Qui%C3%B1ones&hl=es"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Raúl Castro",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Raúl Castro</span></span>",
-      "description": "primer secretario del Partido Comunista de Cuba (2011-2021)",
-      "extract": "Raúl Modesto Castro Ruz es un general y político cubano. Fue presidente del Consejo de Estado de Cuba y del Consejo de Ministros, y por tanto, presidente de la República de Cuba desde el 24 de febrero de 2008 hasta el 18 de abril de 2018, aunque desempeñaba el cargo de manera interina desde el 31 de julio de 2006. Desde abril de 2011 hasta abril de 2021, fue el primer secretario del Partido Comunista de Cuba, sucediendo a su hermano Fidel Castro.",
-      "views": 11368,
-      "url": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Castro",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ra%C3%BAl_Castro_Ruz_en_M%C3%A9xico%2C_2015_%28cropped%29.jpg/330px-Ra%C3%BAl_Castro_Ruz_en_M%C3%A9xico%2C_2015_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 452
-      },
-      "researched_on": "2026-12-29",
-      "summary": "El interés por Raúl Castro se explica sobre todo por el ataque militar de Estados Unidos contra instalaciones militares cercanas al puerto de La Habana el 28 de diciembre de 2026, que lo colocó en el centro de la crisis. El canciller cubano Bruno Rodríguez afirmó ese mismo día que Castro y Miguel Díaz-Canel seguirán en la isla, y Cuba anunció la ruptura de relaciones diplomáticas con Washington. Además, un informe citado por The Telegraph sostiene que el exmandatario pidió a su familia que lo matara antes de dejarse capturar, mientras su ausencia en un acto oficialista de ese lunes también llamó la atención.",
-      "news": [
-        {
-          "url": "https://english.alarabiya.net/News/world/2026/12/29/cuba-s-raul-castro-tells-family-to-kill-him-if-us-forces-attempt-to-arrest-him-report",
-          "title": "Cuba's Raul Castro tells family to kill him if US forces attempt to arrest him: Report",
-          "source": "Al Arabiya English",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://www.infobae.com/cuba/2026/12/29/la-ausencia-de-raul-castro-marca-la-movilizacion-oficialista-tras-la-intervencion-de-eeuu-en-cuba/",
-          "title": "La ausencia de Raúl Castro marca la movilización del régimen tras la intervención de EE.UU. en Cuba",
-          "source": "Infobae",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/28/bruno-rodriguez-declara-que-raul-castro-y-diaz-canel-estan-en-cuba-y-moririan-si-es-necesario.shtml",
-          "title": "Canciller cubano declara que Raúl Castro y Díaz-Canel están en la isla y morirían \"si es necesario\"",
-          "source": "BioBioChile",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://en.cibercuba.com/noticias/2026-12-21-u1-e207888-s27061-nid348822-rick-scott-advierte-raul-castro-sera-arrestado",
-          "title": "Rick Scott warns that Raúl Castro will be arrested within the next 12 months if he does not leave Cuba",
-          "source": "CiberCuba",
-          "date": "2026-12-21"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Ra%C3%BAl%20Castro&hl=es"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "Clint Eastwood",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
-      "description": "actor y cineasta estadounidense",
-      "extract": "Clinton Eastwood Jr. fue un actor, cineasta y guionista estadounidense. Su primer papel relevante fue como secundario en el reparto de la serie de televisión Rawhide (1959-1965). Alcanzó la fama interpretando al Hombre sin nombre en los spaghetti western conocidos como Trilogía del dólar, que dirigió Sergio Leone en la década de 1960 —Por un puñado de dólares, La muerte tenía un precio y El bueno, el feo y el malo—, y a Harry Callahan en la serie de películas de Harry el Sucio entre los años 1971 y 1988. Estos papeles, entre otros, lo convirtieron en un icono cultural de masculinidad.",
-      "views": 11331,
-      "url": "https://es.wikipedia.org/wiki/Clint_Eastwood",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Clint_Eastwood_-_Dirty_Harry_NBC_press_photo.webp/330px-Clint_Eastwood_-_Dirty_Harry_NBC_press_photo.webp?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 420
-      },
-      "researched_on": "2026-12-24",
-      "summary": "Clint Eastwood murió el 22 de diciembre de 2026 a los 96 años en su rancho de Carmel, California, y el anuncio de su fallecimiento explica el fuerte aumento de visitas a su biografía. La familia atribuyó la muerte a causas naturales, según confirmó después el forense del condado de Monterey. La noticia generó una cobertura internacional y homenajes a una carrera de más de siete décadas como actor y director, con títulos como Harry el Sucio y Million Dollar Baby.",
-      "news": [
-        {
-          "url": "https://www.elespanol.com/sociedad/20261223/muere-clint-eastwood-anos-ultima-hora-directo-hollywood-da-ultimo-adios-harry-sucio/1003744504851_10.html",
-          "title": "Muere Clint Eastwood a los 96 años: causa del fallecimiento, última hora y reacciones en directo",
-          "source": "El Español",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.eltiempo.com/cultura/cine-y-tv/revelan-la-causa-de-muerte-de-clint-eastwood-actor-y-director-ganador-de-cuatro-premios-oscar-quien-fallecio-a-los-96-anos-en-carmel-california-3611670",
-          "title": "Revelan la causa de muerte de Clint Eastwood, actor y director ganador de cuatro premios Óscar, quien falleció a los 96 años en Carmel, California",
-          "source": "El Tiempo",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.milenio.com/espectaculos/famosos/de-que-murio-clint-eastwood-esto-sabemos",
-          "title": "De qué murió Clint Eastwood; esto sabemos de su muerte",
-          "source": "Grupo Milenio",
-          "date": "2026-12-22"
-        },
-        {
-          "url": "https://www.lanacion.com.ar/espectaculos/murio-el-emblematico-actor-clint-eastwood-a-los-96-anos-nid22122026/",
-          "title": "Murió el emblemático actor y director Clint Eastwood, a los 96 años",
-          "source": "LA NACION",
-          "date": "2026-12-22"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Clint%20Eastwood&hl=es"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "Miguel Díaz-Canel",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miguel Díaz-Canel</span></span>",
-      "description": "presidente de Cuba desde 2019",
-      "extract": "Miguel Mario Díaz-Canel Bermúdez es un ingeniero electrónico, docente y político cubano. Desde el 10 de octubre de 2019 se desempeña como presidente de la República de Cuba, cargo para el que fue reelegido el 13 de octubre de 2023, y desde el 19 de abril de 2021 ocupa el puesto de primer secretario del Partido Comunista de Cuba. Es el primer mandatario del país en nacer después de la Revolución cubana.",
-      "views": 11010,
-      "url": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg/330px-Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 438
-      },
-      "researched_on": "2026-12-29",
-      "summary": "No se ha identificado un hecho reciente concreto que explique el aumento de visitas, por lo que el interés probablemente responde a que Miguel Díaz-Canel es presidente de Cuba y primer secretario del Partido Comunista, cargos que lo mantienen en el centro de la actualidad política de la isla. Su mandato, iniciado en 2019 y renovado en 2023, hace que sus decisiones sobre la crisis económica, las relaciones con Estados Unidos y la política interna generen cobertura constante. Las visitas diarias al artículo suelen crecer cuando surgen noticias sobre el gobierno cubano, aunque en este caso no pudo confirmarse un detonante específico.",
-      "news": [
-        {
-          "url": "https://www.infobae.com/cuba/2026/12/28/el-dictador-cubano-miguel-diaz-canel-volvio-a-desafiar-a-estados-unidos-tras-el-bombardeo-en-la-habana-no-habra-dialogo-bajo-coaccion/",
-          "title": "Díaz-Canel: Cuba no dialoga bajo coacción ni intimidación",
-          "source": "Infobae",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.elespectador.com/mundo/america/cuba-rompe-relaciones-estados-unidos-tras-ataque/",
-          "title": "Cuba rompe relaciones con Estados Unidos tras el ataque: ¿qué pasó la última vez?",
-          "source": "El Espectador",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.ambito.com/mundo/eeuu-ataque-cuba-la-habana-bombardeo-ofensiva-militar-donald-trump-en-vivo-minuto-a-minuto-28-diciembre",
-          "title": "EEUU atacó Cuba EN VIVO: Donald Trump defendió la intervención",
-          "source": "Ámbito",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.latercera.com/mundo/noticia/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-el-ataque-contra-la-habana/",
-          "title": "Cuba rompe relaciones diplomáticas con EE.UU. tras el ataque contra La Habana",
-          "source": "La Tercera",
-          "date": "2026-12-28"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Miguel%20D%C3%ADaz-Canel&hl=es"
-      }
-    },
-    {
-      "rank": 10,
-      "title": "Cuba",
-      "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cuba</span></span>",
-      "description": "país insular del Caribe",
-      "extract": "Cuba, oficialmente República de Cuba, es un Estado soberano e insular ubicado en las Antillas del mar Caribe en la región de Norteamérica. El territorio está organizado en quince provincias y un municipio especial con La Habana como capital y ciudad más poblada.",
-      "views": 10995,
-      "url": "https://es.wikipedia.org/wiki/Cuba",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/langes-330px-Flag_of_Cuba.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 165
-      },
-      "researched_on": "2026-12-29",
-      "summary": "Es probable que el interés por Cuba se deba a la cobertura informativa reciente sobre la isla, en particular a la confrontación entre Estados Unidos y Cuba que sigue siendo seguida por los medios internacionales. No se ha confirmado un único acontecimiento desencadenante, y el artículo también recibe lecturas habituales por tratarse de una referencia general sobre el país, su geografía y su organización territorial. Las fuentes siguen actualizándose a finales de diciembre de 2026.",
-      "news": [
-        {
-          "url": "https://www.cubanet.org/ultimas-noticias/",
-          "title": "Últimas Noticias",
-          "source": "CubaNet",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.cfr.org/global-conflict-tracker/conflict/u-s-confrontation-with-cuba/alerts",
-          "title": "Latest News",
-          "source": "Council on Foreign Relations",
-          "date": "2026-12-28"
-        },
-        {
-          "url": "https://www.infobae.com/cuba/2026/12/29/gobierno-de-estados-unidos-recomienda-a-sus-ciudadanos-permanecer-refugiados-tras-la-operacion-militar-cerca-de-la-habana/",
-          "title": "Gobierno de Estados Unidos recomienda a sus ciudadanos permanecer refugiados tras la operación militar cerca de La Habana",
-          "source": "Infobae",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://www.wfla.com/tampa-hoy/cuba/estados-unidos-cuba-ultimas-noticias-diciembre-2026/",
-          "title": "Cuba anuncia ruptura de relaciones con Estados Unidos y suspensión de vuelos de devolución de migrantes",
-          "source": "WFLA",
-          "date": "2026-12-28"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Cuba&hl=es"
       }
     }
   ]

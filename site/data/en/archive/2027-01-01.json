@@ -1,0 +1,450 @@
+{
+  "lang": "en",
+  "date": "2027-01-01",
+  "views_date": "2026-12-31",
+  "generated_at": "2027-01-01T04:07:49-08:00",
+  "articles": [
+    {
+      "rank": 1,
+      "title": "Avengers: Doomsday",
+      "display_title": "<i>Avengers: Doomsday</i>",
+      "description": "2026 Marvel Studios film",
+      "extract": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Victor von Doom / Doctor Doom. In Doomsday, after Doom triggers the collapse of the multiverse, members of the Avengers, Fantastic Four, and X-Men unite in an attempt to save their three respective universes.",
+      "views": 274387,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 260,
+        "height": 375
+      },
+      "researched_on": "2026-12-09",
+      "summary": "Readers are likely looking up Avengers: Doomsday ahead of its December 18, 2026 release, with its Los Angeles premiere set for December 14. The final trailer, released on November 23, drew about 563 million views in a day, and advance ticket tracking points to a possible record December opening. The film also opens the same day as Dune: Part Three, a head-to-head release that has drawn wide press attention.",
+      "news": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-09/avengers-doomsday-marvel-cinematic-universe/107474422",
+          "title": "Can Avengers: Doomsday and its cast of old favourites save the Marvel Cinematic Universe?",
+          "source": "ABC News",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.space.com/entertainment/space-movies-shows/everything-we-know-about-avengers-doomsday",
+          "title": "Avengers: Doomsday: Release date, plot, cast, & everything else we know about the next big MCU showdown",
+          "source": "Space.com",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday",
+          "title": "Marvel Studios' Avengers: Doomsday Arrives Exclusively In Theaters December 18",
+          "source": "Disney+",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://abcnews.com/GMA/Culture/avengers-doomsday-final-trailer-released/story?id=138375955",
+          "title": "What we know from the new 'Avengers: Doomsday' trailer",
+          "source": "ABC News",
+          "date": "2026-11-25"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Avengers%3A%20Doomsday&hl=en"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "King (2026 film)",
+      "display_title": "<i>King</i> (2026 film)",
+      "description": "Indian film by Siddharth Anand",
+      "extract": "King is a 2026 Indian Hindi-language action thriller film co-written and directed by Siddharth Anand. Produced by Gauri Khan and Mamta Anand under Red Chillies Entertainment and Marflix Pictures, the film stars Shah Rukh Khan in the titular role alongside Suhana Khan, Abhishek Bachchan, Jaideep Ahlawat, Raghav Juyal, Jackie Shroff, Arshad Warsi, Abhay Verma and Akshay Oberoi with Deepika Padukone, Anil Kapoor, and Rani Mukerji in special appearances. The film follows a ruthless assassin who trains a young woman seeking revenge for her parents' deaths. As they pursue those responsible, they become entangled in the criminal underworld, where shifting alliances force him to confront his violent past and personal losses.",
+      "views": 220669,
+      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 283,
+        "height": 354
+      },
+      "researched_on": "2026-12-25",
+      "summary": "King, Shah Rukh Khan's action thriller, opened in Indian and international cinemas on 24 December 2026, which is the day the page received its traffic. Reports say the film earned about Rs 99 crore worldwide on its first day, and the trailer and advance bookings had drawn attention in the preceding weeks. Interest also reflects the film's casting of Suhana Khan in her feature debut and its high-profile supporting cast, including Deepika Padukone, Abhishek Bachchan and Anil Kapoor.",
+      "news": [
+        {
+          "url": "https://www.india.com/entertainment/bollywood/king-box-office-collection-day-1-shah-rukh-khan-suhana-khans-action-entertainer-falls-short-of-pathaan-and-jawan-records-check-earnings-8556708/",
+          "title": "King box office collection Day 1: Shah Rukh Khan, Suhana Khan's action entertainer falls short of Pathaan and Jawan records- Check earnings",
+          "source": "India.com",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://www.siasat.com/king-first-day-collection-king-box-office-collection-worldwide-day-1-shah-rukh-khan-3607700/",
+          "title": "King box office collection day 1: Did SRK hit Rs 100 cr mark?",
+          "source": "Siasat",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://www.esquireindia.co.in/entertainment/at-the-movies/king-advance-booking-cast-plot-runtime-release-date-shah-rukh-khan-suhana-khan-anil-kapoor-deepika-padukone",
+          "title": "King Advance Booking, Cast, Plot, Runtime: Shah Rukh Khan's Action Thriller Gears Up For Christmas Eve Opening",
+          "source": "Esquire India",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.outlookindia.com/art-entertainment/shah-rukh-khan-unveils-king-poster-film-set-for-december-24-2026-release",
+          "title": "Shah Rukh Khan Unveils King Poster; Film Set for December 24, 2026 Release",
+          "source": "Outlook India",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=King%20%282026%20film%29&hl=en"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Werwulf",
+      "display_title": "<i>Werwulf</i>",
+      "description": "2026 film by Robert Eggers",
+      "extract": "Werwulf is a 2026 period gothic horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón. It stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in early fourteenth-century England, the film follows a village haunted by a beast that threatens the safety of a man and his family.",
+      "views": 184047,
+      "url": "https://en.wikipedia.org/wiki/Werwulf",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 260,
+        "height": 383
+      },
+      "researched_on": "2026-12-25",
+      "summary": "Werwulf, Robert Eggers' folk horror film, is drawing readers because it opens in US theaters on Christmas Day, 25 December 2026, with reviews appearing just before the release. The film, set in 14th-century England and starring Aaron Taylor-Johnson, Willem Dafoe and Lily-Rose Depp, follows a town hunted by a beast that threatens a man and his family. Critical reaction has been mixed, and the film's December 9 premiere in Los Angeles and its planned January 1, 2027 UK release add to the interest.",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-reviews-roundup-critics-aaron-taylor-johnson-horror-1236782996/",
+          "title": "'Werwulf' Gets Mixed Reviews: Here's What the Critics Are Saying",
+          "source": "The Hollywood Reporter",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://avclub.com/werwulf-review-robert-eggers-aaron-taylor-johnson-werewolf-horror",
+          "title": "Monsters and magic dwell inside us in Robert Eggers' brutal, esoteric Werwulf",
+          "source": "The A.V. Club",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://qz.com/robert-eggers-werwulf-from-nosferatu-follow-up-to-dec-25-release",
+          "title": "Robert Eggers' Werwulf moved from idea to Dec. 25 release in theaters",
+          "source": "Quartz",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.broadwayworld.com/bwwtv/article/Robert-Eggers-Aaron-Taylor-Johnson-and-Willem-Dafoe-Attend-WERWULF-Premiere-in-Los-Angeles-20261210",
+          "title": "Robert Eggers, Aaron Taylor-Johnson and Willem Dafoe Attend WERWULF Premiere in Los Angeles",
+          "source": "BroadwayWorld",
+          "date": "2026-12-10"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Werwulf&hl=en"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Deaths in 2026",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
+      "description": "",
+      "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
+      "views": 154974,
+      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+      "thumbnail": null,
+      "researched_on": "2026-12-01",
+      "summary": "Interest is most likely driven by a cluster of high-profile deaths reported in late November 2026, most prominently former NFL defensive tackle Haloti Ngata, whose death was announced on November 30. Beach Boys co-founder Mike Love also died on November 28 at age 85, and his death drew wide tributes. Other recent deaths listed on the page include Duran Duran guitarist Andy Taylor, WWE wrestler Bronson Reed, and Nigerian actor Pete Edochie. No source ties the page's traffic directly to these events, so this is an inference from the timing.",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/sports/nfl/haloti-ngata-super-bowl-champion-dies-age-42-baltimore-ravens-rcna612120",
+          "title": "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion, dies at age 42",
+          "source": "NBC News",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.deseret.com/entertainment/2026/11/30/tributes-for-mike-love-who-died-at-85/",
+          "title": "Tributes pour in for Mike Love, The Beach Boys co-founder",
+          "source": "Deseret News",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25539836-haloti-ngata-dies-age-42-nfl-legend-won-super-bowl-47-ravens",
+          "title": "Haloti Ngata Dies at Age 42, NFL Legend Won Super Bowl 47 With Ravens",
+          "source": "Bleacher Report",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://deadline.com/2026/11/mike-love-tributes-john-stamos-beach-boys-founding-member-1237234865/",
+          "title": "Mike Love Tributes: John Stamos Remembers Beach Boys Founding Member",
+          "source": "Deadline",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Deaths%20in%202026&hl=en"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Irandu Vaanam",
+      "display_title": "<i>Irandu Vaanam</i>",
+      "description": "2026 Indian film",
+      "extract": "Irandu Vaanam is a 2026 Indian Tamil-language romantic fantasy drama film written and directed by Ram Kumar. Produced by Sathya Jyothi Films, the film stars Vishnu Vishal and Mamitha Baiju as a teacher and a radio jockey who form an unlikely bond through a community radio station, helping each other navigate life's challenges.",
+      "views": 147504,
+      "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 240,
+        "height": 300
+      },
+      "researched_on": "2026-12-28",
+      "summary": "Interest is most likely driven by the film's theatrical release worldwide on December 25, 2026, which fell on Christmas after an earlier postponement from October. Reports also say Netflix has reportedly acquired the streaming rights, which may be adding to curiosity about the film. The page shows the film's cast, Vishnu Vishal and Mamitha Baiju, and its director, Ram Kumar, whose earlier films include Ratsasan.",
+      "news": [
+        {
+          "url": "https://www.keralatv.in/irandu-vaanam-ott-release-date-platform/",
+          "title": "Irandu Vaanam OTT Release Date – Netflix Reportedly Secures Streaming Rights of Mamitha Baiju's Latest Tamil Movie",
+          "source": "Kerala TV",
+          "date": ""
+        },
+        {
+          "url": "https://www.dtnext.in/entertainment/cinema/vishnu-vishal-mamitha-baijus-irandu-vaanam-to-now-hit-screens-on-december-25",
+          "title": "Vishnu Vishal, Mamitha Baiju's 'Irandu Vaanam' to now hit screens on December 25",
+          "source": "DT Next",
+          "date": ""
+        },
+        {
+          "url": "https://www.hollywoodreporterindia.com/features/insight/irandu-vaanam-mamitha-baiju-vishnu-vishal-fantasy-romance-set-for-christmas-release",
+          "title": "Irandu Vaanam set for Christmas release: Vishnu Vishal and Mamitha Baiju's fantasy romance",
+          "source": "The Hollywood Reporter India",
+          "date": ""
+        },
+        {
+          "url": "https://www.newsbytesapp.com/news/entertainment/vishnu-vishal-s-irandu-vaanam-christmas-release/story",
+          "title": "Vishnu Vishal-Mamitha Baiju's 'Irandu Vaanam' to release on Christmas",
+          "source": "NewsBytes",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Irandu%20Vaanam&hl=en"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Harry Potter (TV series)",
+      "display_title": "<i>Harry Potter</i> (TV series)",
+      "description": "HBO fantasy television series",
+      "extract": "Harry Potter is a fantasy television series developed by Francesca Gardiner for HBO, based on the book series by J. K. Rowling. It is the second screen adaptation of the books, following the film series distributed by Warner Bros. Pictures, and is part of the Wizarding World franchise. Produced by HBO Entertainment, Brontë Film & TV, Heyday Television, and Warner Bros. Television, the series stars Dominic McLaughlin as Harry Potter, with Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley. The cast also includes Nick Frost as Rubeus Hagrid, John Lithgow as Albus Dumbledore, Janet McTeer as Minerva McGonagall, and Paapa Essiedu as Severus Snape, among others.",
+      "views": 125013,
+      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 158
+      },
+      "researched_on": "2026-12-26",
+      "summary": "Interest is driven by the series' premiere on Christmas Day 2026, when the first two episodes debut on HBO and HBO Max. The page's traffic spike coincides with the launch of HBO's adaptation of Harry Potter and the Philosopher's Stone, the first season of an eight-episode series. A final trailer released in early December 2026 built additional anticipation for the premiere.",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/",
+          "title": "Where to Watch 'Harry Potter and the Philosopher's Stone' TV Series",
+          "source": "The Hollywood Reporter",
+          "date": ""
+        },
+        {
+          "url": "https://www.tvline.com/2339477/harry-potter-season-1-hbo-final-trailer-voldemort-peeves/",
+          "title": "HBO's Harry Potter Series Reveals Voldemort And Peeves In Final Season 1 Trailer — Watch",
+          "source": "TVLine",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://mugglenet.com/resources/harry-potter-tv-series-trailers-teasers/",
+          "title": "HBO's Harry Potter TV Series Trailers and Teasers",
+          "source": "MuggleNet",
+          "date": ""
+        },
+        {
+          "url": "https://www.fanbolt.com/185197/harry-potter-hbo-series-release-date/",
+          "title": "When Does the 'Harry Potter' HBO Series Come Out? Release Date, Cast and Episode Schedule",
+          "source": "FanBolt",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Harry%20Potter%20%28TV%20series%29&hl=en"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Dune: Part Three",
+      "display_title": "<i>Dune: Part Three</i>",
+      "description": "2026 film by Denis Villeneuve",
+      "extract": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Villeneuve and Legendary Pictures. Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary's Mary Parent and Cale Boyter. Timothée Chalamet leads an ensemble cast as Paul Atreides, the despotic emperor overseeing a catastrophic holy war. In the fallout, a conspiracy orchestrated by Scytale emerges aiming to depose the imperial state with help from Paul's wife Empress Irulan Corrino. Zendaya, Jason Momoa, Rebecca Ferguson, Isaach de Bankolé, Charlotte Rampling, Anya Taylor-Joy, and Javier Bardem appear in supporting roles.",
+      "views": 115905,
+      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 260,
+        "height": 385
+      },
+      "researched_on": "2026-12-16",
+      "summary": "Interest is likely driven by the release of Dune: Part Three, the final film in Denis Villeneuve's trilogy, which opens in US cinemas on December 18, 2026, just as reviews appear and box office forecasts are published. Early-screening reviews began appearing around December 15–16, and the film's Los Angeles premiere took place on December 2. Analysts expect a domestic opening of roughly $91–115 million, a franchise record that would run alongside Avengers: Doomsday's opening weekend.",
+      "news": [
+        {
+          "url": "https://abc.net.au/news/2026-12-16/dune-part-three-review-zendaya-timothee-chalamet/107500282",
+          "title": "Dune: Part Three soars visually but can't stick the landing",
+          "source": "ABC News",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
+          "title": "Doomsday & Dune 3 $612M+ WW Presales Point To $1.1B Combined Opening Weekend",
+          "source": "Deadline",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.slashfilm.com/2327399/dune-part-three-box-office-preview/",
+          "title": "Dune 3 Will Set A Box Office Record For The Franchise (But It Can't Compete With Doomsday)",
+          "source": "SlashFilm",
+          "date": ""
+        },
+        {
+          "url": "https://screenrant.com/dune-part-3-los-angeles-premiere-postponed/",
+          "title": "Dune 3 Premiere Postponed",
+          "source": "Screen Rant",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Dune%3A%20Part%20Three&hl=en"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Mary Bell",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mary Bell</span></span>",
+      "description": "Britain's youngest female killer (1957–2026)",
+      "extract": "Mary Flora Bell was an English woman who, as a juvenile, killed two preschool-age boys in Scotswood, an inner suburb of Newcastle upon Tyne, in 1968. Bell committed her first killing when she was ten years old. In both instances, Bell informed her victim that he had a sore throat, which she would massage before proceeding to strangle him.",
+      "views": 98033,
+      "url": "https://en.wikipedia.org/wiki/Mary_Bell",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/d/df/Mary_Flora_Bell_ScotswoodA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 210,
+        "height": 260
+      },
+      "summary": "Mary Bell, Britain's youngest female killer, is reported to have died aged 69, and news of her death broke on 31 December 2026, which is why her article is drawing readers. The family of one of her victims learned of the death through the Probation Service but was not told when it happened, and that has kept the story in the news. Interest also reflects the notoriety of the 1968 Newcastle killings and the lifelong anonymity granted to Bell and her daughter in 2003.",
+      "news": [
+        {
+          "url": "https://www.itv.com/news/2027-12-31/child-killer-mary-bell-has-died-victims-family-told",
+          "title": "Child killer Mary Bell has died, victim's family told",
+          "source": "ITV News",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://www.canberratimes.com.au/story/9416076/notorious-british-child-killer-mary-bell-dies-at-69/",
+          "title": "Notorious British child killer Mary Bell dies at 69",
+          "source": "The Canberra Times",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://uk.news.yahoo.com/child-killer-mary-bell-dies-094500910.html",
+          "title": "Mary Bell, who killed two young boys when she was aged 10, dies",
+          "source": "Sky News (via Yahoo News UK)",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://www.gbnews.com/news/mary-bell-dead-britains-youngest-female-killer-newcastle",
+          "title": "Mary Bell dead: Britain's youngest female killer Mary Bell dies almost 60 years after strangling young boys to death",
+          "source": "GB News",
+          "date": "2026-12-31"
+        }
+      ],
+      "researched_on": "2027-01-01",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Mary%20Bell&hl=en"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "New Year's Eve",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">New Year&#039;s Eve</span></span>",
+      "description": "Last day of the Gregorian year",
+      "extract": "New Year's Eve in the Gregorian calendar refers to the evening—or commonly the entire day—of the last day of the year: 31 December. In many countries, New Year's Eve is celebrated with dancing, eating, drinking, and watching or lighting fireworks. Many Christians attend a watchnight service to mark the occasion. New Year's Eve celebrations generally continue into New Year's Day, 1 January, past midnight.",
+      "views": 92074,
+      "url": "https://en.wikipedia.org/wiki/New_Year's_Eve",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Fireworks_on_New_Year%27s_Eve_in_a_small_Swabian_village_%281%29%2C_brightened.jpg/330px-Fireworks_on_New_Year%27s_Eve_in_a_small_Swabian_village_%281%29%2C_brightened.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 186
+      },
+      "summary": "Page views spiked because 31 December 2026 was New Year's Eve, the day the article covers, and readers looked it up alongside the night's celebrations. Local outlets in the United States were publishing guides to fireworks, parties and midnight countdowns for the evening. Coverage also pointed to large events such as the Times Square ball drop and Las Vegas fireworks, which draw attention to the holiday's traditions.",
+      "news": [
+        {
+          "url": "https://www.tampabay28.com/news/region-hillsborough/new-years-eve-2026-where-to-celebrate-watch-fireworks-across-tampa-bay",
+          "title": "New Year's Eve 2026: Where to celebrate, watch fireworks across Tampa Bay",
+          "source": "Tampa Bay 28",
+          "date": ""
+        },
+        {
+          "url": "https://leooperations.com/guides/best-new-years-eve-celebrations-usa/",
+          "title": "The best New Year's Eve celebrations in the USA for 2026: where to go, when it starts and how to photograph it",
+          "source": "LEO Operations",
+          "date": ""
+        },
+        {
+          "url": "https://allevents.in/blog/best-new-years-eve-events-usa-2026",
+          "title": "12 Best New Year's Eve Events in the USA for 2026",
+          "source": "AllEvents",
+          "date": ""
+        },
+        {
+          "url": "https://www.cbsnews.com/amp/texas/news/new-year-2026-celebrations-around-world-photos-fireworks",
+          "title": "New Year's Eve 2026 celebrations kick off as the new year dawns around the world",
+          "source": "CBS News",
+          "date": ""
+        }
+      ],
+      "researched_on": "2027-01-01",
+      "search_links": {
+        "news": "https://news.google.com/search?q=New%20Year%27s%20Eve&hl=en"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "National Payments Corporation of India",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">National Payments Corporation of India</span></span>",
+      "description": "Indian public sector company",
+      "extract": "National Payments Corporation of India (NPCI) is an Indian public sector company that operates retail payments and settlement systems in India. The organization is an initiative of the Reserve Bank of India (RBI) and the Indian Banks' Association (IBA) under the provisions of the Payment and Settlement Systems Act, 2007, for creating a robust payment and settlement infrastructure in India.",
+      "views": 89898,
+      "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+      "thumbnail": null,
+      "researched_on": "2026-12-30",
+      "summary": "Interest is likely driven by reports that the National Payments Corporation of India (NPCI) may again postpone the 30% market-share cap on third-party UPI apps, with the December 31, 2026 deadline expected to move to December 31, 2027. Coverage of the cap and of the deferred rollout of a proposed merchant discount rate (MDR) on UPI has kept the company in the news in the days before the spike. A government reply in the Rajya Sabha on December 22 confirmed the MDR rollout had been deferred, and no official announcement on the cap had been made at the time of the reports.",
+      "news": [
+        {
+          "url": "https://www.newsbytesapp.com/news/business/npci-may-push-3rd-party-upi-app-cap-to-2027/tldr",
+          "title": "NPCI may push 3rd-party UPI app cap to 2027",
+          "source": "NewsBytes",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://m.thewire.in/article/banking/npci-likely-to-defer-enforcement-of-30-upi-market-cap-deadline-for-third-time-report",
+          "title": "NPCI Likely to Defer Enforcement of 30% UPI Market Cap Deadline For Third Time: Report",
+          "source": "The Wire",
+          "date": ""
+        },
+        {
+          "url": "https://www.medianama.com/2026/12/223-npci-defers-upi-mdr-implementation-deferred/",
+          "title": "NPCI defers UPI MDR rollout indefinitely, leaving fintech firms in limbo",
+          "source": "MediaNama",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://inc42.com/buzz/npci-likely-to-defer-upi-market-cap-deadline-amid-mdr-uncertainty-report/",
+          "title": "NPCI Likely To Defer UPI Market Cap Deadline Amid MDR Uncertainty: Report",
+          "source": "Inc42",
+          "date": "2026-12-01"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=National%20Payments%20Corporation%20of%20India&hl=en"
+      }
+    }
+  ]
+}
