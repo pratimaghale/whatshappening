@@ -2,7 +2,7 @@
   "lang": "en",
   "date": "2027-01-01",
   "views_date": "2026-12-31",
-  "generated_at": "2027-01-01T04:07:49-08:00",
+  "generated_at": "2027-01-01T13:08:03-08:00",
   "articles": [
     {
       "rank": 1,
@@ -99,7 +99,7 @@
       "title": "Werwulf",
       "display_title": "<i>Werwulf</i>",
       "description": "2026 film by Robert Eggers",
-      "extract": "Werwulf is a 2026 period gothic horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón. It stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in early fourteenth-century England, the film follows a village haunted by a beast that threatens the safety of a man and his family.",
+      "extract": "Werwulf is a 2026 period folk horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón. It stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in early fourteenth-century England, the film follows a village haunted by a beast that threatens the safety of a man and his family.",
       "views": 184047,
       "url": "https://en.wikipedia.org/wiki/Werwulf",
       "thumbnail": {
@@ -141,43 +141,43 @@
     },
     {
       "rank": 4,
-      "title": "Deaths in 2026",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deaths in 2026</span></span>",
+      "title": "Lists of deaths by year",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lists of deaths by year</span></span>",
       "description": "",
-      "extract": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth, subsequent nationality, what subject was noted for, cause of death, and a reference.",
+      "extract": "\n\nThis is a list of lists of deaths of notable people, organized by year. New deaths articles are added to their respective month and then linked below.",
       "views": 154974,
-      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+      "url": "https://en.wikipedia.org/wiki/Lists_of_deaths_by_year",
       "thumbnail": null,
-      "researched_on": "2026-12-01",
-      "summary": "Interest is most likely driven by a cluster of high-profile deaths reported in late November 2026, most prominently former NFL defensive tackle Haloti Ngata, whose death was announced on November 30. Beach Boys co-founder Mike Love also died on November 28 at age 85, and his death drew wide tributes. Other recent deaths listed on the page include Duran Duran guitarist Andy Taylor, WWE wrestler Bronson Reed, and Nigerian actor Pete Edochie. No source ties the page's traffic directly to these events, so this is an inference from the timing.",
+      "summary": "Readers are most likely visiting this hub page on New Year's Eve because a run of high-profile deaths in December 2026 has prompted year-end tallies of notable people who died in 2026. Coverage names Warren Buffett and Michael Caine among those who died on December 1, Chief Raoni on December 14, and Frankie Valli on December 20. Clint Eastwood's death on December 22 was also widely covered, and the page's role as an index of death lists makes it a natural place for readers to look up who has died.",
       "news": [
         {
-          "url": "https://www.nbcnews.com/sports/nfl/haloti-ngata-super-bowl-champion-dies-age-42-baltimore-ravens-rcna612120",
-          "title": "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion, dies at age 42",
-          "source": "NBC News",
-          "date": "2026-11-30"
+          "url": "https://time.com/article/2026/12/25/in-memoriam-notable-deaths-of-2026/",
+          "title": "In Memoriam: Notable People Who Died in 2026",
+          "source": "TIME",
+          "date": "2026-12-25"
         },
         {
-          "url": "https://www.deseret.com/entertainment/2026/11/30/tributes-for-mike-love-who-died-at-85/",
-          "title": "Tributes pour in for Mike Love, The Beach Boys co-founder",
-          "source": "Deseret News",
-          "date": "2026-11-30"
+          "url": "https://www.enca.com/news/notable-deaths-2026",
+          "title": "Notable deaths of 2026",
+          "source": "eNCA",
+          "date": ""
         },
         {
-          "url": "https://bleacherreport.com/articles/25539836-haloti-ngata-dies-age-42-nfl-legend-won-super-bowl-47-ravens",
-          "title": "Haloti Ngata Dies at Age 42, NFL Legend Won Super Bowl 47 With Ravens",
-          "source": "Bleacher Report",
-          "date": "2026-11-30"
+          "url": "https://www.yahoo.com/news/us/articles/notable-deaths-2026-102403697.html",
+          "title": "Notable deaths of 2026",
+          "source": "Yahoo News",
+          "date": ""
         },
         {
-          "url": "https://deadline.com/2026/11/mike-love-tributes-john-stamos-beach-boys-founding-member-1237234865/",
-          "title": "Mike Love Tributes: John Stamos Remembers Beach Boys Founding Member",
-          "source": "Deadline",
+          "url": "https://www.legacy.com/groups/notable-deaths/celebrities",
+          "title": "2026 Celebrity Deaths and Notable Obituaries in the News",
+          "source": "Legacy.com",
           "date": ""
         }
       ],
+      "researched_on": "2027-01-01",
       "search_links": {
-        "news": "https://news.google.com/search?q=Deaths%20in%202026&hl=en"
+        "news": "https://news.google.com/search?q=Lists%20of%20deaths%20by%20year&hl=en"
       }
     },
     {
@@ -319,7 +319,7 @@
       "rank": 8,
       "title": "Mary Bell",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mary Bell</span></span>",
-      "description": "Britain's youngest female killer (1957–2026)",
+      "description": "English murderer (1957–2026)",
       "extract": "Mary Flora Bell was an English woman who, as a juvenile, killed two preschool-age boys in Scotswood, an inner suburb of Newcastle upon Tyne, in 1968. Bell committed her first killing when she was ten years old. In both instances, Bell informed her victim that he had a sore throat, which she would massage before proceeding to strangle him.",
       "views": 98033,
       "url": "https://en.wikipedia.org/wiki/Mary_Bell",
@@ -328,6 +328,7 @@
         "width": 210,
         "height": 260
       },
+      "researched_on": "2027-01-01",
       "summary": "Mary Bell, Britain's youngest female killer, is reported to have died aged 69, and news of her death broke on 31 December 2026, which is why her article is drawing readers. The family of one of her victims learned of the death through the Probation Service but was not told when it happened, and that has kept the story in the news. Interest also reflects the notoriety of the 1968 Newcastle killings and the lifelong anonymity granted to Bell and her daughter in 2003.",
       "news": [
         {
@@ -355,7 +356,6 @@
           "date": "2026-12-31"
         }
       ],
-      "researched_on": "2027-01-01",
       "search_links": {
         "news": "https://news.google.com/search?q=Mary%20Bell&hl=en"
       }
@@ -373,6 +373,7 @@
         "width": 330,
         "height": 186
       },
+      "researched_on": "2027-01-01",
       "summary": "Page views spiked because 31 December 2026 was New Year's Eve, the day the article covers, and readers looked it up alongside the night's celebrations. Local outlets in the United States were publishing guides to fireworks, parties and midnight countdowns for the evening. Coverage also pointed to large events such as the Times Square ball drop and Las Vegas fireworks, which draw attention to the holiday's traditions.",
       "news": [
         {
@@ -400,7 +401,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2027-01-01",
       "search_links": {
         "news": "https://news.google.com/search?q=New%20Year%27s%20Eve&hl=en"
       }

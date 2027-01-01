@@ -2,7 +2,7 @@
   "lang": "fr",
   "date": "2027-01-01",
   "views_date": "2026-12-31",
-  "generated_at": "2027-01-01T04:08:44-08:00",
+  "generated_at": "2027-01-01T13:08:06-08:00",
   "articles": [
     {
       "rank": 1,
@@ -58,6 +58,7 @@
         "width": 330,
         "height": 440
       },
+      "researched_on": "2027-01-01",
       "summary": "Sabrina Agresti-Roubache a remis sa démission du gouvernement le 30 décembre 2026, ce qui explique l'intérêt pour sa page le jour même. Ministre déléguée à l'Enseignement professionnel et à l'Apprentissage, elle quitte ses fonctions après une dizaine d'années de vie politique, son départ prenant effet le 31 décembre après publication au Journal officiel. Plusieurs médias présentent aussi son départ comme le retrait de la seule ministre d'origine algérienne du gouvernement, et elle affirme vouloir revenir à la vie civile.",
       "news": [
         {
@@ -85,7 +86,6 @@
           "date": "2026-12-30"
         }
       ],
-      "researched_on": "2027-01-01",
       "search_links": {
         "news": "https://news.google.com/search?q=Sabrina%20Agresti-Roubache&hl=fr"
       }
@@ -103,6 +103,7 @@
         "width": 330,
         "height": 109
       },
+      "researched_on": "2027-01-01",
       "summary": "Le film de Peter Jackson attire l'attention le 31 décembre 2026 surtout parce que France 2 le diffuse ce soir-là à 13h50. Le même jour, des médias signalent qu'il quitte Netflix aux États-Unis le 1er janvier 2027, ce qui pousse sans doute certains spectateurs à le revoir avant cette date. La réédition en SteelBook 4K annoncée pour le 3 février 2027 et sa présence sur Amazon entretiennent aussi l'intérêt autour du titre.",
       "news": [
         {
@@ -130,7 +131,6 @@
           "date": ""
         }
       ],
-      "researched_on": "2027-01-01",
       "search_links": {
         "news": "https://news.google.com/search?q=King%20Kong%20%28film%2C%202005%29&hl=fr"
       }
@@ -181,7 +181,7 @@
       "title": "Elizabeth Holmes",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elizabeth Holmes</span></span>",
       "description": "entrepreneuse américaine coupable de fraudes",
-      "extract": "Elizabeth Holmes, née le 3 février 1984 à Washington, D.C., est une femme d'affaire et personnalité américaine, connue pour avoir fondé et dirigé l'ancienne entreprise de biotechnologie Theranos, spécialisée dans les services médicaux. Elle est reconnue coupable de fraudes scientifiques sur les preuves des technologies mises en œuvre par cette entreprise, et sur les résultats financiers de cette société.",
+      "extract": "Elizabeth Holmes, née le 3 février 1984 à Washington, D.C., est une femme d'affaires et personnalité américaine, connue pour avoir fondé et dirigé l'ancienne entreprise de biotechnologie Theranos, spécialisée dans les services médicaux.",
       "views": 16190,
       "url": "https://fr.wikipedia.org/wiki/Elizabeth_Holmes",
       "thumbnail": {
@@ -230,9 +230,9 @@
       "views": 15186,
       "url": "https://fr.wikipedia.org/wiki/La_Femme_de_paille",
       "thumbnail": null,
+      "researched_on": "2027-01-01",
       "summary": "Aucun événement récent précis n'a été signalé pour expliquer l'intérêt pour ce film britannique de 1964, réalisé par Basil Dearden. Cet intérêt est probablement lié à la redécouverte ou à la diffusion du film, qui réunit Sean Connery, Gina Lollobrigida et Ralph Richardson dans un thriller romantique. Aucun article de presse récent le concernant n'a été retenu, faute de sources pertinentes trouvées.",
       "news": [],
-      "researched_on": "2027-01-01",
       "search_links": {
         "news": "https://news.google.com/search?q=La%20Femme%20de%20paille&hl=fr"
       }
@@ -367,6 +367,7 @@
         "width": 330,
         "height": 220
       },
+      "researched_on": "2027-01-01",
       "summary": "TeddyBear, chanteur belge révélé en 2026, attire l'attention surtout depuis sa nomination à quatre reprises aux prochaines Victoires de la Musique. Il a aussi donné un concert gratuit surprise sur la Grand-Place de Bruxelles le 11 décembre 2026, à l'occasion des 25 ans de Plaisirs d'hiver. Son premier album, « Le Plus Beau », est sorti le 30 octobre 2026, après des singles comme « Chaussures roses », certifié or en France par le SNEP.",
       "news": [
         {
@@ -394,7 +395,6 @@
           "date": "2026-10-28"
         }
       ],
-      "researched_on": "2027-01-01",
       "search_links": {
         "news": "https://news.google.com/search?q=TeddyBear&hl=fr"
       }

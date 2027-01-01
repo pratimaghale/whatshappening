@@ -2,7 +2,7 @@
   "lang": "es",
   "date": "2027-01-01",
   "views_date": "2026-12-31",
-  "generated_at": "2027-01-01T04:08:24-08:00",
+  "generated_at": "2027-01-01T13:08:05-08:00",
   "articles": [
     {
       "rank": 1,
@@ -17,6 +17,7 @@
         "width": 330,
         "height": 220
       },
+      "researched_on": "2027-01-01",
       "summary": "Toni Acosta está en el foco por su papel como presentadora, junto a Kira Miró, de las Campanadas que RTVE emite desde Las Palmas de Gran Canaria la noche del 31 de diciembre de 2026. RTVE anunció la elección de ambas actrices el 16 de diciembre, y el regreso de las dos a Canarias, tierra natal de Acosta, ha generado bastante cobertura. Durante diciembre, Acosta también estrenó en Altea el monólogo «Una madre de película» y participó en otros programas navideños.",
       "news": [
         {
@@ -44,7 +45,6 @@
           "date": "2026-12-18"
         }
       ],
-      "researched_on": "2027-01-01",
       "search_links": {
         "news": "https://news.google.com/search?q=Toni%20Acosta&hl=es"
       }
@@ -62,9 +62,9 @@
         "width": 330,
         "height": 280
       },
+      "researched_on": "2027-01-01",
       "summary": "Es probable que el interés se deba a la fecha: el 31 de diciembre es Nochevieja, y Camela, conocida por su música festiva de tecno-rumba, suele asociarse con las celebraciones de fin de año. El propio artículo indica que el grupo es el segundo español con más ventas en las últimas tres décadas, lo que ayuda a explicar un público amplio. No se han verificado con fuentes de noticias recientes lanzamientos, fallecimientos ni otros acontecimientos concretos que lo provoquen.",
       "news": [],
-      "researched_on": "2027-01-01",
       "search_links": {
         "news": "https://news.google.com/search?q=Camela&hl=es"
       }
@@ -82,6 +82,7 @@
         "width": 330,
         "height": 208
       },
+      "researched_on": "2027-01-01",
       "summary": "La Nochevieja aparece entre los artículos más leídos porque el 31 de diciembre de 2026 es el último día del año, con las tradicionales campanadas, las uvas y las retransmisiones televisivas. Las cadenas de televisión emitieron especiales con presentadores en la Puerta del Sol y en otras ciudades, y se publicaron guías sobre dónde y cómo seguir las campanadas. El interés por el artículo es, por tanto, estacional y coincide con la fecha.",
       "news": [
         {
@@ -109,7 +110,6 @@
           "date": "2026-12-28"
         }
       ],
-      "researched_on": "2027-01-01",
       "search_links": {
         "news": "https://news.google.com/search?q=Nochevieja&hl=es"
       }
@@ -119,7 +119,7 @@
       "title": "Cayetana Álvarez de Toledo",
       "display_title": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cayetana Álvarez de Toledo</span></span>",
       "description": "política, periodista y aristócrata española",
-      "extract": "Cayetana Álvarez de Toledo Peralta-Ramos, xv marquesa de Casa Fuerte, es una historiadora, periodista y política española. También posee nacionalidad argentina y francesa. Desde el 23 de diciembre de 2026 es presidenta del Congreso de los Diputados.",
+      "extract": "Cayetana Álvarez de Toledo Peralta-Ramos, XV marquesa de Casa Fuerte, es una historiadora, periodista y política española. También posee nacionalidad argentina y francesa. Desde el 23 de diciembre de 2026 es presidenta del Congreso de los Diputados.",
       "views": 18403,
       "url": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo",
       "thumbnail": {
@@ -172,6 +172,7 @@
         "width": 330,
         "height": 440
       },
+      "researched_on": "2027-01-01",
       "summary": "No se ha identificado un hecho concreto de finales de diciembre de 2026 que explique el interés por este artículo, por lo que es probable que responda a la atención sostenida hacia la carrera reciente de la cantante. Sus nominaciones a los Premios Grammy Latinos y su colaboración internacional con Nine Inch Nails para una banda sonora han sido objeto de cobertura en prensa en español. En julio de 2026 se difundió también el sencillo \"Besito\", que le dio nueva visibilidad en medios de México y España.",
       "news": [
         {
@@ -199,7 +200,6 @@
           "date": "2026-08-31"
         }
       ],
-      "researched_on": "2027-01-01",
       "search_links": {
         "news": "https://news.google.com/search?q=Judeline&hl=es"
       }
@@ -217,6 +217,7 @@
         "width": 330,
         "height": 440
       },
+      "researched_on": "2027-01-01",
       "summary": "El artículo aparece entre los más leídos porque el 31 de diciembre es la víspera de Año Nuevo, cuando se celebra la tradición de tomar doce uvas al compás de las campanadas de medianoche. Las noticias publicadas en los días previos al 31 de diciembre recordaron el origen y el significado de esta costumbre, lo que suele aumentar las consultas sobre el tema. Su popularidad es recurrente cada año en España y en otros países de habla hispana que la han adoptado.",
       "news": [
         {
@@ -244,7 +245,6 @@
           "date": "2026-12-26"
         }
       ],
-      "researched_on": "2027-01-01",
       "search_links": {
         "news": "https://news.google.com/search?q=Doce%20uvas&hl=es"
       }
@@ -262,6 +262,7 @@
         "width": 330,
         "height": 496
       },
+      "researched_on": "2027-01-01",
       "summary": "Kira Miró aparece en los medios por su papel como presentadora de las Campanadas de RTVE junto a Toni Acosta, emitidas desde la plaza de Santa Ana en Las Palmas de Gran Canaria, lo que encaja con el pico de visitas del 31 de diciembre. La actriz también tiene actualidad por su nueva serie Olivia en Disney+ y por otros títulos de 2026 como La desconocida y Machos Alfa. Sus recientes entrevistas y apariciones en televisión han mantenido su nombre en el foco mediático.",
       "news": [
         {
@@ -289,7 +290,6 @@
           "date": "2027-01-01"
         }
       ],
-      "researched_on": "2027-01-01",
       "search_links": {
         "news": "https://news.google.com/search?q=Kira%20Mir%C3%B3&hl=es"
       }
@@ -307,6 +307,7 @@
         "width": 330,
         "height": 467
       },
+      "researched_on": "2027-01-01",
       "summary": "Jesús Vázquez presenta las Campanadas de La 1 desde la Puerta del Sol de Madrid la noche del 31 de diciembre, y el interés por su biografía probablemente responde a ese estreno. El presentador gallego, que pasó casi toda su carrera en Telecinco, dará la bienvenida a 2027 junto a Silvia Abril y Manuel Carrasco en un duelo de audiencia con Cristina Pedroche en Antena 3. Su salida de Mediaset tras más de tres décadas y su patrimonio también han generado cobertura reciente.",
       "news": [
         {
@@ -334,7 +335,6 @@
           "date": "2026-11-25"
         }
       ],
-      "researched_on": "2027-01-01",
       "search_links": {
         "news": "https://news.google.com/search?q=Jes%C3%BAs%20V%C3%A1zquez&hl=es"
       }
@@ -352,6 +352,7 @@
         "width": 330,
         "height": 416
       },
+      "researched_on": "2027-01-01",
       "summary": "El interés por el artículo está relacionado con el Premio a la Excelencia Musical de los Latin Grammy 2026, que la Academia Latina de la Grabación anunció en julio y que Alaska ya había recibido en noviembre. El galardón, que reconoce una trayectoria de varias décadas, volvió a poner su figura en el centro de la prensa musical española y mexicana. No se ha identificado un hecho concreto del 31 de diciembre, así que el tráfico podría responder también a la atención general hacia su carrera y a noticias recientes sobre su vida personal.",
       "news": [
         {
@@ -379,7 +380,6 @@
           "date": "2026-07-01"
         }
       ],
-      "researched_on": "2027-01-01",
       "search_links": {
         "news": "https://news.google.com/search?q=Alaska%20%28cantante%29&hl=es"
       }
