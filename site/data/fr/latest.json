@@ -1,16 +1,61 @@
 {
   "lang": "fr",
-  "date": "2027-01-01",
-  "views_date": "2026-12-31",
-  "generated_at": "2027-01-01T13:08:06-08:00",
+  "date": "2027-01-02",
+  "views_date": "2027-01-01",
+  "generated_at": "2027-01-02T04:08:56-08:00",
   "articles": [
     {
       "rank": 1,
+      "title": "Tugan Sokhiev",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tugan Sokhiev</span></span>",
+      "description": "chef d'orchestre russe",
+      "extract": "Tugan Sokhiev, né le 21 octobre 1977 à Vladikavkaz, est un chef d'orchestre russe d'origine ossète.",
+      "views": 35598,
+      "url": "https://fr.wikipedia.org/wiki/Tugan_Sokhiev",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Tugan_Sokhiev_at_the_Philharmonie_de_Paris_1.jpg/330px-Tugan_Sokhiev_at_the_Philharmonie_de_Paris_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 496
+      },
+      "summary": "Tugan Sokhiev est très consulté parce qu'il dirige le Concert du Nouvel An de l'Orchestre philharmonique de Vienne le 1er janvier 2027, choix qui suscite une polémique liée à la guerre en Ukraine. Le Philharmonique de Vienne a défendu ce choix le 29 décembre, tandis que l'Ukraine, la Lettonie, la Lituanie et l'Estonie refusent de diffuser le concert en signe de solidarité. Tugan Sokhiev, chef russe d'origine ossète, est aussi chef principal et conseiller artistique de l'Orchestre de la Suisse romande depuis la saison 2026-2027.",
+      "news": [
+        {
+          "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/l-ancien-chef-d-orchestre-du-capitole-dirige-le-concert-du-nouvel-an-a-vienne-3474083.html",
+          "title": "L'ancien chef d'orchestre du Capitole dirige le concert du nouvel an à Vienne",
+          "source": "France 3 Occitanie",
+          "date": ""
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/music/articles/russian-conductor-leads-vienna-years-151826682.html",
+          "title": "Russian conductor leads Vienna New Year's Concert despite boycotts",
+          "source": "Yahoo",
+          "date": ""
+        },
+        {
+          "url": "https://www.rts.ch/info/culture/musiques/2026/article/concert-du-nouvel-an-le-chef-de-l-osr-tugan-sokhiev-a-vienne-29463123.html",
+          "title": "Concert du Nouvel An : le chef de l'OSR Tugan Sokhiev à Vienne",
+          "source": "RTS",
+          "date": ""
+        },
+        {
+          "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/guerre-en-ukraine-le-philharmonique-de-vienne-defend-le-choix-controverse-d-un-chef-d-orchestre-russe-pour-son-concert-du-nouvel-an_8348933.html",
+          "title": "Guerre en Ukraine : le Philharmonique de Vienne défend le choix controversé d'un chef d'orchestre russe pour son concert du Nouvel An",
+          "source": "franceinfo",
+          "date": "2026-12-29"
+        }
+      ],
+      "researched_on": "2027-01-02",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Tugan%20Sokhiev&hl=fr"
+      }
+    },
+    {
+      "rank": 2,
       "title": "Liste de sondages sur l'élection présidentielle française de 2027",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liste de sondages sur l&#039;élection présidentielle française de 2027</span></span>",
       "description": "page de liste de Wikimédia",
       "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 11 avril 2027 et 25 avril 2027.",
-      "views": 25011,
+      "views": 30003,
       "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
       "thumbnail": null,
       "researched_on": "2026-11-29",
@@ -46,204 +91,12 @@
       }
     },
     {
-      "rank": 2,
-      "title": "Sabrina Agresti-Roubache",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sabrina Agresti-Roubache</span></span>",
-      "description": "productrice audiovisuelle et femme politique franco-algérienne",
-      "extract": "Sabrina Agresti-Roubache, née Sabrina Roubache, le 13 octobre 1976 à Marseille (Bouches-du-Rhône), est une productrice audiovisuelle et femme politique française.",
-      "views": 21884,
-      "url": "https://fr.wikipedia.org/wiki/Sabrina_Agresti-Roubache",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Portrait_de_Madame_Sabrina_Agresti-Roubache.jpg/330px-Portrait_de_Madame_Sabrina_Agresti-Roubache.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "researched_on": "2027-01-01",
-      "summary": "Sabrina Agresti-Roubache a remis sa démission du gouvernement le 30 décembre 2026, ce qui explique l'intérêt pour sa page le jour même. Ministre déléguée à l'Enseignement professionnel et à l'Apprentissage, elle quitte ses fonctions après une dizaine d'années de vie politique, son départ prenant effet le 31 décembre après publication au Journal officiel. Plusieurs médias présentent aussi son départ comme le retrait de la seule ministre d'origine algérienne du gouvernement, et elle affirme vouloir revenir à la vie civile.",
-      "news": [
-        {
-          "url": "https://diasporas.tsa-algerie.com/france-la-seule-ministre-dorigine-algerienne-quitte-le-gouvernement/",
-          "title": "France : la seule ministre d'origine algérienne quitte le gouvernement",
-          "source": "TSA Algérie",
-          "date": "2026-12-31"
-        },
-        {
-          "url": "https://www.boursorama.com/bourse/actualites/sabrina-roubache-ministre-et-proche-du-chef-de-l-etat-retourne-a-sa-vie-d-avant-ad01e5250f99f55a52c6ddbf9482a1ca",
-          "title": "Sabrina Roubache, ministre et proche du chef de l'État, retourne à sa vie d'avant",
-          "source": "Boursorama (France 24/AFP)",
-          "date": "2026-12-31"
-        },
-        {
-          "url": "https://stephanelarue.com/sabrina-roubache-demissionne-et-dit-vouloir-revenir-a-la-vraie-vie/",
-          "title": "Sabrina Roubache démissionne et dit vouloir « revenir à la vraie vie »",
-          "source": "Stéphane Larue",
-          "date": "2026-12-30"
-        },
-        {
-          "url": "https://www.ouest-france.fr/politique/gouvernement/sabrina-roubache-ministre-deleguee-a-lenseignement-professionnel-a-remis-sa-lettre-de-demission-a-emmanuel-macron-a782a2b4-0490-11f2-9efb-48a3d252f214",
-          "title": "Sabrina Roubache, ministre déléguée à l'Enseignement professionnel, a remis sa lettre de démission à Emmanuel Macron",
-          "source": "Ouest-France",
-          "date": "2026-12-30"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Sabrina%20Agresti-Roubache&hl=fr"
-      }
-    },
-    {
       "rank": 3,
-      "title": "King Kong (film, 2005)",
-      "display_title": "<i>King Kong</i> (film, 2005)",
-      "description": "film réalisé par Peter Jackson, sorti en 2005",
-      "extract": "King Kong est un film américano-néo-zélandais réalisé, coproduit et coécrit par Peter Jackson, sorti en 2005. Il s'agit de la deuxième reprise du film éponyme de 1933, après celle de 1976. Le film met en vedette Naomi Watts, Jack Black et Adrien Brody. Se déroulant en 1933, il raconte l'histoire d'un cinéaste américain ambitieux et sans scrupules qui persuade ses acteurs et l'équipage de son navire de se rendre sur la mystérieuse île du Crâne. Là, ils rencontrent diverses créatures préhistoriques et un gorille géant légendaire nommé Kong, qu'ils capturent et ramènent à New York.",
-      "views": 18413,
-      "url": "https://fr.wikipedia.org/wiki/King_Kong_(film%2C_2005)",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/King_Kong.svg/langfr-330px-King_Kong.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 109
-      },
-      "researched_on": "2027-01-01",
-      "summary": "Le film de Peter Jackson attire l'attention le 31 décembre 2026 surtout parce que France 2 le diffuse ce soir-là à 13h50. Le même jour, des médias signalent qu'il quitte Netflix aux États-Unis le 1er janvier 2027, ce qui pousse sans doute certains spectateurs à le revoir avant cette date. La réédition en SteelBook 4K annoncée pour le 3 février 2027 et sa présence sur Amazon entretiennent aussi l'intérêt autour du titre.",
-      "news": [
-        {
-          "url": "https://moustique.be/television/2026/12/31/des-martiens-dejantes-a-king-kong-les-films-a-la-tele-du-31-decembre-promettent-une-fin-dannee-mouvementee-CZ5WEVKA75DYDK3XM3APJKYJQM",
-          "title": "Des Martiens déjantés à King Kong : les films à la télé du 31 décembre promettent une fin d'année mouvementée",
-          "source": "Moustique",
-          "date": "2026-12-31"
-        },
-        {
-          "url": "https://www.newsminimalist.com/articles/peter-jacksons-king-kong-leaves-netflix-on-january-1-2027-0b0cdf82",
-          "title": "Peter Jackson's King Kong Leaves Netflix on January 1, 2027",
-          "source": "NewsMinimalist",
-          "date": ""
-        },
-        {
-          "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000236570.html",
-          "title": "Ce soir sur Amazon : ce chef-d'oeuvre aux 3 Oscars nous rappelle ce que le cinéma hollywoodien peut accomplir de meilleur et de plus noble",
-          "source": "AlloCiné",
-          "date": ""
-        },
-        {
-          "url": "https://www.hdnumerique.com/actualite/articles/22978-king-kong-2027.html",
-          "title": "King Kong (2005) de nouveau disponible en Steelbook 4K le 3 février 2027",
-          "source": "HD Numérique",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=King%20Kong%20%28film%2C%202005%29&hl=fr"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "Alain Jérôme",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alain Jérôme</span></span>",
-      "description": "journaliste français, présentateur de télévision et producteur de films d'entreprise",
-      "extract": "Alain Jérôme est un journaliste et présentateur de télévision français, né le 17 mars 1936 à Paris 9e et mort le 29 décembre 2026 à Paris.",
-      "views": 16582,
-      "url": "https://fr.wikipedia.org/wiki/Alain_J%C3%A9r%C3%B4me",
-      "thumbnail": null,
-      "researched_on": "2026-12-31",
-      "summary": "Le journaliste et présentateur Alain Jérôme est mort à Paris dans la nuit du 29 décembre 2026, à l'âge de 90 ans, ce qui explique l'afflux de lectures de sa page. Sa famille a confirmé le décès à l'AFP et a indiqué qu'il souffrait d'un cancer. Il était surtout connu pour avoir animé « Les Dossiers de l'écran » de 1967 à 1991, d'abord sur l'ORTF puis sur Antenne 2.",
-      "news": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-30/disparition-alain-jerome-presentateur-emblematique-des-dossiers-de-lecran-est",
-          "title": "Disparition : Alain Jérôme, présentateur emblématique des «Dossiers de l'écran», est mort à l'âge de 90 ans",
-          "source": "CNews",
-          "date": "2026-12-30"
-        },
-        {
-          "url": "https://www.ouest-france.fr/culture/people/le-journaliste-alain-jerome-presentateur-emblematique-de-lemission-les-dossiers-de-lecran-est-decede-e2d0ef84-043f-11f2-a857-f1736a6d7287",
-          "title": "Le journaliste Alain Jérôme, présentateur emblématique de l'émission « Les Dossiers de l'écran », est mort à l'âge de 90 ans",
-          "source": "Ouest-France",
-          "date": ""
-        },
-        {
-          "url": "https://actu.orange.fr/france/alain-jerome-presentateur-des-dossiers-de-l-ecran-est-mort-6medias-CNT000002ujQSz.html",
-          "title": "Alain Jérôme, présentateur des \"Dossiers de l'écran, est mort",
-          "source": "Orange actualités",
-          "date": ""
-        },
-        {
-          "url": "https://www.rts.ch/info/culture/2026/article/mort-d-alain-jerome-presentateur-des-dossiers-de-l-ecran-29462575.html",
-          "title": "Mort d'Alain Jérôme, présentateur des Dossiers de l'Écran",
-          "source": "RTS",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Alain%20J%C3%A9r%C3%B4me&hl=fr"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "Elizabeth Holmes",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elizabeth Holmes</span></span>",
-      "description": "entrepreneuse américaine coupable de fraudes",
-      "extract": "Elizabeth Holmes, née le 3 février 1984 à Washington, D.C., est une femme d'affaires et personnalité américaine, connue pour avoir fondé et dirigé l'ancienne entreprise de biotechnologie Theranos, spécialisée dans les services médicaux.",
-      "views": 16190,
-      "url": "https://fr.wikipedia.org/wiki/Elizabeth_Holmes",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg/330px-Elizabeth_Holmes_2014_%28cropped_2%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 440
-      },
-      "researched_on": "2026-12-31",
-      "summary": "L'article figure parmi les plus consultés le 30 décembre 2026 parce que les avocats d'Elizabeth Holmes ont demandé à un juge fédéral d'annuler sa condamnation pour fraude, en invoquant des données de Theranos présentées comme des preuves que le parquet aurait dissimulées. Selon Bloomberg, le ministère public juge cette requête tardive et pourrait la contester pour des motifs de procédure, le juge Edward Davila ayant fixé les prochaines étapes lors d'une audience à San José. Le cabinet d'avocats historique de Holmes s'est retiré du dossier, et une nouvelle équipe, celle du cabinet Kasowitz, la représente désormais pour la phase post-condamnation. Cette actualité judiciaire intervient après la sortie en 2026 du documentaire « You Can See Everything », qui a relancé l'intérêt pour son histoire.",
-      "news": [
-        {
-          "url": "https://www.inquirer.com/news/nation-world/elizabeth-holmes-theranos-fraud-appeal-overturn-documentary-20261229.html",
-          "title": "Judge sets next steps in Elizabeth Holmes' attempt to overturn sentence",
-          "source": "The Philadelphia Inquirer",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-29/elizabeth-holmes-bid-to-toss-conviction-comes-too-late-us-says",
-          "title": "Elizabeth Holmes' Bid To Toss Conviction Comes Too Late, US Says",
-          "source": "Bloomberg",
-          "date": "2026-12-29"
-        },
-        {
-          "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-          "title": "Elizabeth Holmes has a new legal team",
-          "source": "TechCrunch",
-          "date": "2026-12-27"
-        },
-        {
-          "url": "https://france24.com/fr/am%C3%A9riques/20261230-you-can-see-everything-elisabeth-holmes-justice-theranos",
-          "title": "\"You can see everything\" : le film peut-il influencer le sort judiciaire d'Elizabeth Holmes ?",
-          "source": "France 24",
-          "date": "2026-12-30"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Elizabeth%20Holmes&hl=fr"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "La Femme de paille",
-      "display_title": "<i>La Femme de paille</i>",
-      "description": "film britannique",
-      "extract": "La Femme de paille est un film britannique réalisé par Basil Dearden en 1964.",
-      "views": 15186,
-      "url": "https://fr.wikipedia.org/wiki/La_Femme_de_paille",
-      "thumbnail": null,
-      "researched_on": "2027-01-01",
-      "summary": "Aucun événement récent précis n'a été signalé pour expliquer l'intérêt pour ce film britannique de 1964, réalisé par Basil Dearden. Cet intérêt est probablement lié à la redécouverte ou à la diffusion du film, qui réunit Sean Connery, Gina Lollobrigida et Ralph Richardson dans un thriller romantique. Aucun article de presse récent le concernant n'a été retenu, faute de sources pertinentes trouvées.",
-      "news": [],
-      "search_links": {
-        "news": "https://news.google.com/search?q=La%20Femme%20de%20paille&hl=fr"
-      }
-    },
-    {
-      "rank": 7,
       "title": "Clint Eastwood",
       "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
       "description": "acteur, réalisateur et compositeur américain",
       "extract": "Clinton Eastwood Jr., dit Clint Eastwood [klɪnt iːstwʊd], est un acteur, réalisateur, compositeur et producteur de cinéma américain, né le 31 mai 1930 à San Francisco (Californie) et mort le 22 décembre 2026 à Carmel (Californie). Autodidacte, il entre grâce à des amis au studio Universal où il interprète d'abord de petits rôles dans des séries B, puis l'un des rôles phares de la série Rawhide.",
-      "views": 14934,
+      "views": 27242,
       "url": "https://fr.wikipedia.org/wiki/Clint_Eastwood",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -283,39 +136,184 @@
       }
     },
     {
-      "rank": 8,
-      "title": "Élisabeth Ire (reine d'Angleterre)",
-      "display_title": "<span class=\"nowrap\">Élisabeth <abbr class=\"abbr\" title=\"première\"><span class=\"romain\" style=\"text-transform:uppercase\">I</span><sup>re</sup></abbr></span> (reine d'Angleterre)",
-      "description": "reine d’Angleterre et d'Irlande de 1558 à 1603",
-      "extract": "Élisabeth Ire, née le 7 septembre 1533 au palais de Placentia à Londres et morte le 24 mars 1603 au palais de Richmond dans la même ville, est reine d'Angleterre et d'Irlande de 1558 à sa mort.",
-      "views": 14845,
-      "url": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_Ire_(reine_d'Angleterre)",
+      "rank": 4,
+      "title": "Sondra Locke",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sondra Locke</span></span>",
+      "description": "actrice américaine",
+      "extract": "Sondra Locke est une actrice, réalisatrice et productrice américaine, née le 28 mai 1944 à Shelbyville (Tennessee) et morte le 3 novembre 2018 à Los Angeles (Californie).",
+      "views": 24050,
+      "url": "https://fr.wikipedia.org/wiki/Sondra_Locke",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Elizabeth1England.jpg/330px-Elizabeth1England.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sondra_Locke_1976.jpg/330px-Sondra_Locke_1976.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 400
+        "height": 444
       },
-      "researched_on": "2026-12-31",
-      "summary": "L'intérêt pour cet article s'explique probablement par la diffusion, le mercredi 30 décembre 2026 à 20h55 sur Arte, du film « Elizabeth » de Shekhar Kapur, consacré au règne d'Élisabeth Ire. Le long-métrage, sorti en 1998 avec Cate Blanchett dans le rôle principal, retrace son accession au trône en 1558 et les complots de sa cour. Aucune actualité propre à la reine elle-même n'a été relevée dans les sources consultées, et la date de diffusion coïncide avec le jour de consultation de l'article.",
+      "summary": "Sondra Locke revient dans l'actualité depuis la mort de Clint Eastwood, survenue le 22 décembre 2026 à l'âge de 96 ans, car elle fut sa compagne et sa partenaire à l'écran. Les articles rappellent leur liaison d'environ quatorze ans, de 1975 à 1989, ainsi que les procès qui ont suivi leur séparation. L'intérêt est également nourri par la découverte tardive de la mort de l'actrice en novembre 2018, rendue publique seulement plusieurs semaines après les faits.",
       "news": [
         {
-          "url": "https://programmetv.ouest-france.fr/film/biographie/elizabeth-c80690/",
-          "title": "Elizabeth mercredi 30 décembre 2026 sur Arte : résumé et diffusions",
-          "source": "Programme TV Ouest-France",
-          "date": "2026-12-30"
+          "url": "https://www.nacionale.com/en/articles/who-was-sondra-locke-clint-eastwood-partner-lawsuit-movies-together",
+          "title": "Who was Sondra Locke? Clint Eastwood's partner for 14 years and co-star in six films",
+          "source": "Nacionale",
+          "date": ""
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/inside-clint-eastwood-complicated-romantic-153831367.html",
+          "title": "Inside Clint Eastwood's complicated romantic history, from Hollywood affairs to his final love",
+          "source": "Yahoo Entertainment",
+          "date": ""
+        },
+        {
+          "url": "https://www.aol.com/articles/happened-between-clint-eastwood-sondra-181405000.html",
+          "title": "What happened between Clint Eastwood and Sondra Locke? Inside their bitter Hollywood breakup",
+          "source": "AOL",
+          "date": ""
+        },
+        {
+          "url": "https://www.soapcentral.com/entertainment/what-happened-sondra-locke-clint-eastwood-fan-recalls-feud-actor-passes-away",
+          "title": "What happened between Sondra Locke and Clint Eastwood? A look back at their tumultuous relationship and legal battle",
+          "source": "Soap Central",
+          "date": ""
         }
       ],
+      "researched_on": "2027-01-02",
       "search_links": {
-        "news": "https://news.google.com/search?q=%C3%89lisabeth%20Ire%20%28reine%20d%27Angleterre%29&hl=fr"
+        "news": "https://news.google.com/search?q=Sondra%20Locke&hl=fr"
       }
     },
     {
-      "rank": 9,
+      "rank": 5,
+      "title": "Un monde parfait (film)",
+      "display_title": "<i>Un monde parfait</i> (film)",
+      "description": "film sorti en 1993",
+      "extract": "Un monde parfait ou Un monde idéal au Québec est un film américain réalisé par Clint Eastwood et sorti en 1993.",
+      "views": 23582,
+      "url": "https://fr.wikipedia.org/wiki/Un_monde_parfait_(film)",
+      "thumbnail": null,
+      "summary": "La diffusion du film sur France 5 le vendredi 1er janvier 2027 à 21h05 est la raison la plus probable de l'intérêt pour cette page ce jour-là. Réalisé par Clint Eastwood en 1993, ce road movie suit un détenu évadé, interprété par Kevin Costner, qui prend en otage un jeune garçon. Arte l'avait déjà programmé le 23 août 2026, et certains médias le présentent comme une œuvre injustement tombée dans l'oubli, ce qui nourrit la curiosité du public.",
+      "news": [
+        {
+          "url": "https://www.weculte.com/featured/un-monde-parfait-road-movie-humaniste-signe-clint-eastwood/",
+          "title": "\"Un Monde parfait\", road-movie humaniste signé Clint Eastwood",
+          "source": "WeCulte",
+          "date": ""
+        },
+        {
+          "url": "https://toutelatele.ouest-france.fr/un-monde-parfait-clint-eastwood-cette-decision-radicale-qui-provoque-un-clash-avec-kevin-costner-189050",
+          "title": "Un monde parfait : Clint Eastwood, cette décision radicale qui provoque un clash avec Kevin Costner",
+          "source": "Ouest-France (Toutelatele)",
+          "date": ""
+        },
+        {
+          "url": "https://www.watson.ch/fr/divertissement/cinema/347586603-un-monde-parfait-le-thriller-bouleversant-de-clint-eastwood",
+          "title": "Un monde parfait, le thriller bouleversant de Clint Eastwood",
+          "source": "Watson",
+          "date": ""
+        },
+        {
+          "url": "https://toutelatele.ouest-france.fr/le-film-elvis-deprogramme-sur-france-5-clint-eastwood-a-l-honneur-avec-un-monde-parfait-192473",
+          "title": "Le film Elvis déprogrammé sur France 5, Clint Eastwood à l'honneur avec Un monde parfait",
+          "source": "Toutelatele (Ouest-France)",
+          "date": "2027-01-01"
+        }
+      ],
+      "researched_on": "2027-01-02",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Un%20monde%20parfait%20%28film%29&hl=fr"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Boulevard du crépuscule",
+      "display_title": "<i>Boulevard du crépuscule</i>",
+      "description": "film sorti en 1950",
+      "extract": "Boulevard du crépuscule est un film noir américain, réalisé et coécrit par Billy Wilder, sorti sur les écrans en 1950, mêlant drame et humour noir. Il tire son nom du célèbre Sunset Boulevard, qui traverse Los Angeles et Beverly Hills, bordé de villas de vedettes hollywoodiennes.",
+      "views": 20909,
+      "url": "https://fr.wikipedia.org/wiki/Boulevard_du_cr%C3%A9puscule",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Sunset_Boulevard_%281950_poster%29.jpg/330px-Sunset_Boulevard_%281950_poster%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 496
+      },
+      "summary": "Aucun événement précis lié à l'article n'a été relevé pour le 1er janvier 2027, et l'intérêt semble donc lié au contexte récent du film. Le film a fait l'objet d'une ressortie en salles en France le 21 janvier 2026, dans une version 4K distribuée par Park Circus. Une grande rétrospective consacrée à Billy Wilder se tient par ailleurs au BFI Southbank de Londres du 19 octobre au 31 décembre 2026, avec Sunset Boulevard parmi les films programmés.",
+      "news": [
+        {
+          "url": "https://ayoungishperspective.co.uk/2026/11/13/feature-sunset-boulevard/?amp=1",
+          "title": "FEATURE: Sunset Boulevard",
+          "source": "A Youngish Perspective",
+          "date": "2026-11-13"
+        },
+        {
+          "url": "https://www.bfi.org.uk/news/almost-perfect-films-billy-wilder-major-new-season-arriving-bfi-southbank-october",
+          "title": "Almost Perfect: The Films of Billy Wilder, a major new season arriving at BFI Southbank in October",
+          "source": "BFI",
+          "date": "2026-09-09"
+        },
+        {
+          "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=836.html",
+          "title": "Boulevard du crépuscule - Film 1950 - AlloCiné",
+          "source": "AlloCiné",
+          "date": "2026-01-21"
+        },
+        {
+          "url": "https://www.offi.fr/cinema/evenement/sunset-boulevard-25254.html",
+          "title": "Boulevard du Crépuscule : séances à Paris et en Île-de-France - L'Officiel des spectacles",
+          "source": "L'Officiel des spectacles",
+          "date": ""
+        }
+      ],
+      "researched_on": "2027-01-02",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Boulevard%20du%20cr%C3%A9puscule&hl=fr"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Bronco Billy",
+      "display_title": "<i><span lang=\"en\">Bronco Billy</span></i>",
+      "description": "film de Clint Eastwood, sorti en 1980",
+      "extract": "Bronco Billy est un film américain réalisé par Clint Eastwood et sorti en 1980.",
+      "views": 19590,
+      "url": "https://fr.wikipedia.org/wiki/Bronco_Billy",
+      "thumbnail": null,
+      "summary": "L'intérêt pour Bronco Billy semble lié au décès de Clint Eastwood, qui réalisait ce film et en était la vedette, survenu le 22 décembre 2026 à l'âge de 96 ans. Des critiques et des hommages consacrés à sa carrière ont mis en avant ce film de 1980, souvent présenté comme l'une de ses œuvres les plus sous-estimées. Le film, sorti aux États-Unis le 7 juin 1980, raconte l'histoire d'une troupe de spectacle de western itinérant, et la fréquentation de la page reste plausiblement alimentée par ces rétrospectives autour de l'acteur. Aucun article de presse française n'a pu être identifié dans les recherches effectuées.",
+      "news": [
+        {
+          "url": "https://www.thedailybeast.com/obsessed/bronco-billy-clint-eastwoods-most-underrated-film-is-an-unmissable-masterpiece",
+          "title": "Clint Eastwood's Most Underrated Film Is an Unmissable Masterpiece",
+          "source": "The Daily Beast",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.slashfilm.com/2184377/clint-eastwood-surprised-1980-western-bronco-billy-not-successful/",
+          "title": "Clint Eastwood Still Stands By His 1980 Western That Audiences Passed On",
+          "source": "/Film (SlashFilm)",
+          "date": "2026-06-01"
+        },
+        {
+          "url": "https://www.ozap.com/actu/deprogrammation-w9-bouleverse-a-son-tour-sa-grille-en-derniere-minute-pour-rendre-hommage-a-clint-eastwood/658680",
+          "title": "Déprogrammation : W9 bouleverse à son tour sa grille en dernière minute pour rendre hommage à Clint Eastwood",
+          "source": "Puremédias",
+          "date": ""
+        },
+        {
+          "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/",
+          "title": "Mort de Clint Eastwood : actualités, biographie et filmographie",
+          "source": "franceinfo",
+          "date": "2026-12-23"
+        }
+      ],
+      "researched_on": "2027-01-02",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Bronco%20Billy&hl=fr"
+      }
+    },
+    {
+      "rank": 8,
       "title": "Harry Potter (série télévisée)",
       "display_title": "<i>Harry Potter</i> (série télévisée)",
       "description": "série télévisée fantastique de HBO",
       "extract": "Harry Potter est une série télévisée américano-britannique développée par Francesca Gardiner et Jon Brown diffusée depuis le 25 décembre 2026 sur HBO Max. La série est une adaptation des aventures de Harry Potter écrites par la romancière J. K. Rowling entre le 26 juin 1997 et le 21 juillet 2007. Elle est produite par HBO Entertainment, Brontë Film & TV, Warner Bros. Television Studios et Heyday Films.",
-      "views": 11979,
+      "views": 18928,
       "url": "https://fr.wikipedia.org/wiki/Harry_Potter_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)",
       "thumbnail": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -355,48 +353,87 @@
       }
     },
     {
-      "rank": 10,
-      "title": "TeddyBear",
-      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">TeddyBear</span></span>",
-      "description": "auteur-compositeur, chanteur et batteur belge",
-      "extract": "TeddyBear, de son vrai nom Jules Scinta, né le 8 mars 2002 à Mons (Belgique), est un chanteur, rappeur et musicien belge.",
-      "views": 11827,
-      "url": "https://fr.wikipedia.org/wiki/TeddyBear",
+      "rank": 9,
+      "title": "La Chute de l'Empire romain",
+      "display_title": "<i>La Chute de l'Empire romain</i>",
+      "description": "film d'Anthony Mann, sorti en 1964",
+      "extract": "La Chute de l'Empire romain (The Fall of the Roman Empire) est un film américain réalisé par Anthony Mann, sorti en 1964 et qui se place à la fin du IIeme siècle, dans l’Empire Romain, lors des prémices de la crise du troisième siècle. Ce péplum à très gros budget figure dans la liste des films les moins rentables de toute l'histoire du cinéma.",
+      "views": 18196,
+      "url": "https://fr.wikipedia.org/wiki/La_Chute_de_l'Empire_romain",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Teddybear_at_2026_Montreux_Jazz_Festival_09.jpg/330px-Teddybear_at_2026_Montreux_Jazz_Festival_09.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/James_Mason_-_still.JPG/330px-James_Mason_-_still.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "width": 330,
-        "height": 220
+        "height": 422
       },
-      "researched_on": "2027-01-01",
-      "summary": "TeddyBear, chanteur belge révélé en 2026, attire l'attention surtout depuis sa nomination à quatre reprises aux prochaines Victoires de la Musique. Il a aussi donné un concert gratuit surprise sur la Grand-Place de Bruxelles le 11 décembre 2026, à l'occasion des 25 ans de Plaisirs d'hiver. Son premier album, « Le Plus Beau », est sorti le 30 octobre 2026, après des singles comme « Chaussures roses », certifié or en France par le SNEP.",
+      "researched_on": "2026-12-28",
+      "summary": "L'article est très consulté ce jour-là parce que le film est programmé le 27 décembre 2026 à 21h00 sur Arte. Le péplum d'Anthony Mann (1964), avec Sophia Loren et Alec Guinness, figure dans la sélection télévisée de ce jour-là. Aucun autre événement récent lié au film n'a été relevé, et la diffusion télévisée de fin d'année est donc la explication la plus probable de cette hausse de fréquentation.",
       "news": [
         {
-          "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/charente-maritime/la-rochelle/teddybear-revele-sur-le-chantier-des-francofolies-de-la-rochelle-est-nomme-quatre-fois-aux-prochaines-victoires-de-la-musique-3466454.html",
-          "title": "TeddyBear révélé sur le Chantier des Francofolies de La Rochelle est nommé quatre fois aux prochaines Victoires de la Musique",
-          "source": "France 3 Régions",
+          "url": "https://www.moustique.be/television/2026/12/27/du-livre-de-la-jungle-aux-aventures-de-belmondo-les-films-a-la-tele-du-27-decembre-nous-font-voyager-QS7GNAFRGBFZNJLBOSJBKJ44A4/",
+          "title": "Du Livre de la jungle aux aventures de Belmondo : les films à la télé du 27 décembre nous font voyager",
+          "source": "Moustique",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://www.coulisses-tv.fr/index.php/cin%C3%A9ma/item/58261-la-chute-de-l-empire-romain-avec-sophia-loren-%C3%A0-revoir-sur-arte-dimanche-27-d%C3%A9cembre-2026",
+          "title": "\"La chute de l'Empire romain\" avec Sophia Loren à revoir sur Arte dimanche 27 décembre 2026",
+          "source": "Coulisses TV",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://programmetv.ouest-france.fr/film/peplum/la-chute-de-l-empire-romain-c12354/",
+          "title": "La chute de l'Empire romain vendredi 01 janvier 2027 sur Arte : résumé et diffusions",
+          "source": "Ouest-France Programme TV",
           "date": ""
-        },
-        {
-          "url": "https://www.rtbf.be/article/teddybear-sera-en-concert-surprise-aux-plaisirs-d-hiver-ce-vendredi-soir-11828842",
-          "title": "TeddyBear sera en concert surprise aux Plaisirs d'Hiver de Bruxelles ce vendredi soir",
-          "source": "RTBF Actus",
-          "date": "2026-12-11"
-        },
-        {
-          "url": "https://www.dhnet.be/medias/musique/2026/12/11/un-concert-surprise-pour-teddybear-ce-vendredi-11-decembre-gratuit-FQ47L5UOQFFDDARYLUNLYKCI2A/",
-          "title": "Un concert surprise pour TeddyBear ce vendredi 11 décembre… gratuit !",
-          "source": "La DH",
-          "date": "2026-12-11"
-        },
-        {
-          "url": "https://www.lavenir.net/actu/discover/2026/10/28/tout-ce-que-je-raconte-est-vrai-teddybear-devoile-son-premier-album-le-plus-beau-ancre-dans-ses-racines-musicales-de-jurbise-a-mons-KJNH34ZOPBDP5LHAUWOUOEJI6Q/",
-          "title": "\"Tout ce que je raconte est vrai\" : TeddyBear dévoile son premier album « Le plus beau »",
-          "source": "L'Avenir",
-          "date": "2026-10-28"
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=TeddyBear&hl=fr"
+        "news": "https://news.google.com/search?q=La%20Chute%20de%20l%27Empire%20romain&hl=fr"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Elizabeth Holmes",
+      "display_title": "<span lang=\"fr\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elizabeth Holmes</span></span>",
+      "description": "entrepreneuse américaine coupable de fraudes",
+      "extract": "Elizabeth Holmes, née le 3 février 1984 à Washington, D.C., est une femme d'affaires et personnalité américaine, connue pour avoir fondé et dirigé l'ancienne entreprise de biotechnologie Theranos, spécialisée dans les services médicaux.",
+      "views": 16897,
+      "url": "https://fr.wikipedia.org/wiki/Elizabeth_Holmes",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg/330px-Elizabeth_Holmes_2014_%28cropped_2%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 440
+      },
+      "researched_on": "2026-12-31",
+      "summary": "L'article figure parmi les plus consultés le 30 décembre 2026 parce que les avocats d'Elizabeth Holmes ont demandé à un juge fédéral d'annuler sa condamnation pour fraude, en invoquant des données de Theranos présentées comme des preuves que le parquet aurait dissimulées. Selon Bloomberg, le ministère public juge cette requête tardive et pourrait la contester pour des motifs de procédure, le juge Edward Davila ayant fixé les prochaines étapes lors d'une audience à San José. Le cabinet d'avocats historique de Holmes s'est retiré du dossier, et une nouvelle équipe, celle du cabinet Kasowitz, la représente désormais pour la phase post-condamnation. Cette actualité judiciaire intervient après la sortie en 2026 du documentaire « You Can See Everything », qui a relancé l'intérêt pour son histoire.",
+      "news": [
+        {
+          "url": "https://www.inquirer.com/news/nation-world/elizabeth-holmes-theranos-fraud-appeal-overturn-documentary-20261229.html",
+          "title": "Judge sets next steps in Elizabeth Holmes' attempt to overturn sentence",
+          "source": "The Philadelphia Inquirer",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/elizabeth-holmes-bid-to-toss-conviction-comes-too-late-us-says",
+          "title": "Elizabeth Holmes' Bid To Toss Conviction Comes Too Late, US Says",
+          "source": "Bloomberg",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+          "title": "Elizabeth Holmes has a new legal team",
+          "source": "TechCrunch",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://france24.com/fr/am%C3%A9riques/20261230-you-can-see-everything-elisabeth-holmes-justice-theranos",
+          "title": "\"You can see everything\" : le film peut-il influencer le sort judiciaire d'Elizabeth Holmes ?",
+          "source": "France 24",
+          "date": "2026-12-30"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Elizabeth%20Holmes&hl=fr"
       }
     }
   ]

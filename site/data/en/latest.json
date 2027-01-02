@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "date": "2027-01-01",
-  "views_date": "2026-12-31",
-  "generated_at": "2027-01-01T13:08:03-08:00",
+  "date": "2027-01-02",
+  "views_date": "2027-01-01",
+  "generated_at": "2027-01-02T04:08:02-08:00",
   "articles": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "display_title": "<i>Avengers: Doomsday</i>",
       "description": "2026 Marvel Studios film",
       "extract": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Victor von Doom / Doctor Doom. In Doomsday, after Doom triggers the collapse of the multiverse, members of the Avengers, Fantastic Four, and X-Men unite in an attempt to save their three respective universes.",
-      "views": 274387,
+      "views": 280088,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -51,277 +51,56 @@
     },
     {
       "rank": 2,
-      "title": "King (2026 film)",
-      "display_title": "<i>King</i> (2026 film)",
-      "description": "Indian film by Siddharth Anand",
-      "extract": "King is a 2026 Indian Hindi-language action thriller film co-written and directed by Siddharth Anand. Produced by Gauri Khan and Mamta Anand under Red Chillies Entertainment and Marflix Pictures, the film stars Shah Rukh Khan in the titular role alongside Suhana Khan, Abhishek Bachchan, Jaideep Ahlawat, Raghav Juyal, Jackie Shroff, Arshad Warsi, Abhay Verma and Akshay Oberoi with Deepika Padukone, Anil Kapoor, and Rani Mukerji in special appearances. The film follows a ruthless assassin who trains a young woman seeking revenge for her parents' deaths. As they pursue those responsible, they become entangled in the criminal underworld, where shifting alliances force him to confront his violent past and personal losses.",
-      "views": 220669,
-      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+      "title": "New Year's Day",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">New Year&#039;s Day</span></span>",
+      "description": "",
+      "extract": "In the Gregorian calendar, New Year's Day is the first day of the calendar year, 1 January. Most solar calendars, such as the Gregorian and Julian calendars, begin the year regularly at or near the northern winter solstice. In contrast, cultures and religions that observe a lunisolar or lunar calendar celebrate their Lunar New Year at varying points relative to the solar year.",
+      "views": 248016,
+      "url": "https://en.wikipedia.org/wiki/New_Year's_Day",
       "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 283,
-        "height": 354
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Loz_ny_batrch3.jpg/330px-Loz_ny_batrch3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 185
       },
-      "researched_on": "2026-12-25",
-      "summary": "King, Shah Rukh Khan's action thriller, opened in Indian and international cinemas on 24 December 2026, which is the day the page received its traffic. Reports say the film earned about Rs 99 crore worldwide on its first day, and the trailer and advance bookings had drawn attention in the preceding weeks. Interest also reflects the film's casting of Suhana Khan in her feature debut and its high-profile supporting cast, including Deepika Padukone, Abhishek Bachchan and Anil Kapoor.",
+      "summary": "Interest is most likely driven by the holiday itself: 1 January 2027 fell on a Friday, and people around the world marked the start of the year with fireworks, parties and public events. Coverage from the day shows large crowds and firework displays in cities including Singapore, Istanbul, Bengaluru, Kenya, Seoul and New York City. The article's explanation of how the Gregorian calendar fixes the year's start also makes it a common reference point on the date.",
       "news": [
         {
-          "url": "https://www.india.com/entertainment/bollywood/king-box-office-collection-day-1-shah-rukh-khan-suhana-khans-action-entertainer-falls-short-of-pathaan-and-jawan-records-check-earnings-8556708/",
-          "title": "King box office collection Day 1: Shah Rukh Khan, Suhana Khan's action entertainer falls short of Pathaan and Jawan records- Check earnings",
-          "source": "India.com",
-          "date": "2026-12-24"
+          "url": "https://www.yahoo.com/lifestyle/food-drink/articles/years-2027-photos-people-celebrations-110452111.html",
+          "title": "New Year's 2027: Photos of people, celebrations worldwide",
+          "source": "Yahoo",
+          "date": "2027-01-01"
         },
         {
-          "url": "https://www.siasat.com/king-first-day-collection-king-box-office-collection-worldwide-day-1-shah-rukh-khan-3607700/",
-          "title": "King box office collection day 1: Did SRK hit Rs 100 cr mark?",
-          "source": "Siasat",
-          "date": "2026-12-24"
+          "url": "https://www.rte.ie/news/2027/0101/1604446-new-years-day/",
+          "title": "Global celebrations usher in 2027 with firework displays",
+          "source": "RTÉ",
+          "date": "2027-01-01"
         },
         {
-          "url": "https://www.esquireindia.co.in/entertainment/at-the-movies/king-advance-booking-cast-plot-runtime-release-date-shah-rukh-khan-suhana-khan-anil-kapoor-deepika-padukone",
-          "title": "King Advance Booking, Cast, Plot, Runtime: Shah Rukh Khan's Action Thriller Gears Up For Christmas Eve Opening",
-          "source": "Esquire India",
-          "date": "2026-12-23"
+          "url": "https://www.wxii12.com/article/first-nations-welcome-in-2027-as-world-celebrates-a-new-year/74822644",
+          "title": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace",
+          "source": "WXII12",
+          "date": "2027-01-01"
         },
         {
-          "url": "https://www.outlookindia.com/art-entertainment/shah-rukh-khan-unveils-king-poster-film-set-for-december-24-2026-release",
-          "title": "Shah Rukh Khan Unveils King Poster; Film Set for December 24, 2026 Release",
-          "source": "Outlook India",
-          "date": ""
+          "url": "https://www.timeanddate.com/holidays/us/new-year-day",
+          "title": "New Year's Day 2027 in the United States",
+          "source": "timeanddate.com",
+          "date": "2027-01-01"
         }
       ],
+      "researched_on": "2027-01-02",
       "search_links": {
-        "news": "https://news.google.com/search?q=King%20%282026%20film%29&hl=en"
+        "news": "https://news.google.com/search?q=New%20Year%27s%20Day&hl=en"
       }
     },
     {
       "rank": 3,
-      "title": "Werwulf",
-      "display_title": "<i>Werwulf</i>",
-      "description": "2026 film by Robert Eggers",
-      "extract": "Werwulf is a 2026 period folk horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón. It stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in early fourteenth-century England, the film follows a village haunted by a beast that threatens the safety of a man and his family.",
-      "views": 184047,
-      "url": "https://en.wikipedia.org/wiki/Werwulf",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 260,
-        "height": 383
-      },
-      "researched_on": "2026-12-25",
-      "summary": "Werwulf, Robert Eggers' folk horror film, is drawing readers because it opens in US theaters on Christmas Day, 25 December 2026, with reviews appearing just before the release. The film, set in 14th-century England and starring Aaron Taylor-Johnson, Willem Dafoe and Lily-Rose Depp, follows a town hunted by a beast that threatens a man and his family. Critical reaction has been mixed, and the film's December 9 premiere in Los Angeles and its planned January 1, 2027 UK release add to the interest.",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-reviews-roundup-critics-aaron-taylor-johnson-horror-1236782996/",
-          "title": "'Werwulf' Gets Mixed Reviews: Here's What the Critics Are Saying",
-          "source": "The Hollywood Reporter",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://avclub.com/werwulf-review-robert-eggers-aaron-taylor-johnson-werewolf-horror",
-          "title": "Monsters and magic dwell inside us in Robert Eggers' brutal, esoteric Werwulf",
-          "source": "The A.V. Club",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://qz.com/robert-eggers-werwulf-from-nosferatu-follow-up-to-dec-25-release",
-          "title": "Robert Eggers' Werwulf moved from idea to Dec. 25 release in theaters",
-          "source": "Quartz",
-          "date": "2026-12-23"
-        },
-        {
-          "url": "https://www.broadwayworld.com/bwwtv/article/Robert-Eggers-Aaron-Taylor-Johnson-and-Willem-Dafoe-Attend-WERWULF-Premiere-in-Los-Angeles-20261210",
-          "title": "Robert Eggers, Aaron Taylor-Johnson and Willem Dafoe Attend WERWULF Premiere in Los Angeles",
-          "source": "BroadwayWorld",
-          "date": "2026-12-10"
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Werwulf&hl=en"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "Lists of deaths by year",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lists of deaths by year</span></span>",
-      "description": "",
-      "extract": "\n\nThis is a list of lists of deaths of notable people, organized by year. New deaths articles are added to their respective month and then linked below.",
-      "views": 154974,
-      "url": "https://en.wikipedia.org/wiki/Lists_of_deaths_by_year",
-      "thumbnail": null,
-      "summary": "Readers are most likely visiting this hub page on New Year's Eve because a run of high-profile deaths in December 2026 has prompted year-end tallies of notable people who died in 2026. Coverage names Warren Buffett and Michael Caine among those who died on December 1, Chief Raoni on December 14, and Frankie Valli on December 20. Clint Eastwood's death on December 22 was also widely covered, and the page's role as an index of death lists makes it a natural place for readers to look up who has died.",
-      "news": [
-        {
-          "url": "https://time.com/article/2026/12/25/in-memoriam-notable-deaths-of-2026/",
-          "title": "In Memoriam: Notable People Who Died in 2026",
-          "source": "TIME",
-          "date": "2026-12-25"
-        },
-        {
-          "url": "https://www.enca.com/news/notable-deaths-2026",
-          "title": "Notable deaths of 2026",
-          "source": "eNCA",
-          "date": ""
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/notable-deaths-2026-102403697.html",
-          "title": "Notable deaths of 2026",
-          "source": "Yahoo News",
-          "date": ""
-        },
-        {
-          "url": "https://www.legacy.com/groups/notable-deaths/celebrities",
-          "title": "2026 Celebrity Deaths and Notable Obituaries in the News",
-          "source": "Legacy.com",
-          "date": ""
-        }
-      ],
-      "researched_on": "2027-01-01",
-      "search_links": {
-        "news": "https://news.google.com/search?q=Lists%20of%20deaths%20by%20year&hl=en"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "Irandu Vaanam",
-      "display_title": "<i>Irandu Vaanam</i>",
-      "description": "2026 Indian film",
-      "extract": "Irandu Vaanam is a 2026 Indian Tamil-language romantic fantasy drama film written and directed by Ram Kumar. Produced by Sathya Jyothi Films, the film stars Vishnu Vishal and Mamitha Baiju as a teacher and a radio jockey who form an unlikely bond through a community radio station, helping each other navigate life's challenges.",
-      "views": 147504,
-      "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 240,
-        "height": 300
-      },
-      "researched_on": "2026-12-28",
-      "summary": "Interest is most likely driven by the film's theatrical release worldwide on December 25, 2026, which fell on Christmas after an earlier postponement from October. Reports also say Netflix has reportedly acquired the streaming rights, which may be adding to curiosity about the film. The page shows the film's cast, Vishnu Vishal and Mamitha Baiju, and its director, Ram Kumar, whose earlier films include Ratsasan.",
-      "news": [
-        {
-          "url": "https://www.keralatv.in/irandu-vaanam-ott-release-date-platform/",
-          "title": "Irandu Vaanam OTT Release Date – Netflix Reportedly Secures Streaming Rights of Mamitha Baiju's Latest Tamil Movie",
-          "source": "Kerala TV",
-          "date": ""
-        },
-        {
-          "url": "https://www.dtnext.in/entertainment/cinema/vishnu-vishal-mamitha-baijus-irandu-vaanam-to-now-hit-screens-on-december-25",
-          "title": "Vishnu Vishal, Mamitha Baiju's 'Irandu Vaanam' to now hit screens on December 25",
-          "source": "DT Next",
-          "date": ""
-        },
-        {
-          "url": "https://www.hollywoodreporterindia.com/features/insight/irandu-vaanam-mamitha-baiju-vishnu-vishal-fantasy-romance-set-for-christmas-release",
-          "title": "Irandu Vaanam set for Christmas release: Vishnu Vishal and Mamitha Baiju's fantasy romance",
-          "source": "The Hollywood Reporter India",
-          "date": ""
-        },
-        {
-          "url": "https://www.newsbytesapp.com/news/entertainment/vishnu-vishal-s-irandu-vaanam-christmas-release/story",
-          "title": "Vishnu Vishal-Mamitha Baiju's 'Irandu Vaanam' to release on Christmas",
-          "source": "NewsBytes",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Irandu%20Vaanam&hl=en"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "Harry Potter (TV series)",
-      "display_title": "<i>Harry Potter</i> (TV series)",
-      "description": "HBO fantasy television series",
-      "extract": "Harry Potter is a fantasy television series developed by Francesca Gardiner for HBO, based on the book series by J. K. Rowling. It is the second screen adaptation of the books, following the film series distributed by Warner Bros. Pictures, and is part of the Wizarding World franchise. Produced by HBO Entertainment, Brontë Film & TV, Heyday Television, and Warner Bros. Television, the series stars Dominic McLaughlin as Harry Potter, with Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley. The cast also includes Nick Frost as Rubeus Hagrid, John Lithgow as Albus Dumbledore, Janet McTeer as Minerva McGonagall, and Paapa Essiedu as Severus Snape, among others.",
-      "views": 125013,
-      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-      "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 158
-      },
-      "researched_on": "2026-12-26",
-      "summary": "Interest is driven by the series' premiere on Christmas Day 2026, when the first two episodes debut on HBO and HBO Max. The page's traffic spike coincides with the launch of HBO's adaptation of Harry Potter and the Philosopher's Stone, the first season of an eight-episode series. A final trailer released in early December 2026 built additional anticipation for the premiere.",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/",
-          "title": "Where to Watch 'Harry Potter and the Philosopher's Stone' TV Series",
-          "source": "The Hollywood Reporter",
-          "date": ""
-        },
-        {
-          "url": "https://www.tvline.com/2339477/harry-potter-season-1-hbo-final-trailer-voldemort-peeves/",
-          "title": "HBO's Harry Potter Series Reveals Voldemort And Peeves In Final Season 1 Trailer — Watch",
-          "source": "TVLine",
-          "date": "2026-12-08"
-        },
-        {
-          "url": "https://mugglenet.com/resources/harry-potter-tv-series-trailers-teasers/",
-          "title": "HBO's Harry Potter TV Series Trailers and Teasers",
-          "source": "MuggleNet",
-          "date": ""
-        },
-        {
-          "url": "https://www.fanbolt.com/185197/harry-potter-hbo-series-release-date/",
-          "title": "When Does the 'Harry Potter' HBO Series Come Out? Release Date, Cast and Episode Schedule",
-          "source": "FanBolt",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Harry%20Potter%20%28TV%20series%29&hl=en"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "Dune: Part Three",
-      "display_title": "<i>Dune: Part Three</i>",
-      "description": "2026 film by Denis Villeneuve",
-      "extract": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Villeneuve and Legendary Pictures. Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary's Mary Parent and Cale Boyter. Timothée Chalamet leads an ensemble cast as Paul Atreides, the despotic emperor overseeing a catastrophic holy war. In the fallout, a conspiracy orchestrated by Scytale emerges aiming to depose the imperial state with help from Paul's wife Empress Irulan Corrino. Zendaya, Jason Momoa, Rebecca Ferguson, Isaach de Bankolé, Charlotte Rampling, Anya Taylor-Joy, and Javier Bardem appear in supporting roles.",
-      "views": 115905,
-      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-      "thumbnail": {
-        "url": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "width": 260,
-        "height": 385
-      },
-      "researched_on": "2026-12-16",
-      "summary": "Interest is likely driven by the release of Dune: Part Three, the final film in Denis Villeneuve's trilogy, which opens in US cinemas on December 18, 2026, just as reviews appear and box office forecasts are published. Early-screening reviews began appearing around December 15–16, and the film's Los Angeles premiere took place on December 2. Analysts expect a domestic opening of roughly $91–115 million, a franchise record that would run alongside Avengers: Doomsday's opening weekend.",
-      "news": [
-        {
-          "url": "https://abc.net.au/news/2026-12-16/dune-part-three-review-zendaya-timothee-chalamet/107500282",
-          "title": "Dune: Part Three soars visually but can't stick the landing",
-          "source": "ABC News",
-          "date": "2026-12-16"
-        },
-        {
-          "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
-          "title": "Doomsday & Dune 3 $612M+ WW Presales Point To $1.1B Combined Opening Weekend",
-          "source": "Deadline",
-          "date": "2026-12-16"
-        },
-        {
-          "url": "https://www.slashfilm.com/2327399/dune-part-three-box-office-preview/",
-          "title": "Dune 3 Will Set A Box Office Record For The Franchise (But It Can't Compete With Doomsday)",
-          "source": "SlashFilm",
-          "date": ""
-        },
-        {
-          "url": "https://screenrant.com/dune-part-3-los-angeles-premiere-postponed/",
-          "title": "Dune 3 Premiere Postponed",
-          "source": "Screen Rant",
-          "date": ""
-        }
-      ],
-      "search_links": {
-        "news": "https://news.google.com/search?q=Dune%3A%20Part%20Three&hl=en"
-      }
-    },
-    {
-      "rank": 8,
       "title": "Mary Bell",
       "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mary Bell</span></span>",
-      "description": "English murderer (1957–2026)",
+      "description": "English killer (1957–2026)",
       "extract": "Mary Flora Bell was an English woman who, as a juvenile, killed two preschool-age boys in Scotswood, an inner suburb of Newcastle upon Tyne, in 1968. Bell committed her first killing when she was ten years old. In both instances, Bell informed her victim that he had a sore throat, which she would massage before proceeding to strangle him.",
-      "views": 98033,
+      "views": 239758,
       "url": "https://en.wikipedia.org/wiki/Mary_Bell",
       "thumbnail": {
         "url": "https://upload.wikimedia.org/wikipedia/en/d/df/Mary_Flora_Bell_ScotswoodA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -361,89 +140,318 @@
       }
     },
     {
-      "rank": 9,
-      "title": "New Year's Eve",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">New Year&#039;s Eve</span></span>",
-      "description": "Last day of the Gregorian year",
-      "extract": "New Year's Eve in the Gregorian calendar refers to the evening—or commonly the entire day—of the last day of the year: 31 December. In many countries, New Year's Eve is celebrated with dancing, eating, drinking, and watching or lighting fireworks. Many Christians attend a watchnight service to mark the occasion. New Year's Eve celebrations generally continue into New Year's Day, 1 January, past midnight.",
-      "views": 92074,
-      "url": "https://en.wikipedia.org/wiki/New_Year's_Eve",
+      "rank": 4,
+      "title": "King (2026 film)",
+      "display_title": "<i>King</i> (2026 film)",
+      "description": "Indian film by Siddharth Anand",
+      "extract": "King is a 2026 Indian Hindi-language action thriller film co-written and directed by Siddharth Anand. Produced by Gauri Khan and Mamta Anand under Red Chillies Entertainment and Marflix Pictures, the film stars Shah Rukh Khan in the titular role alongside Suhana Khan, Abhishek Bachchan, Jaideep Ahlawat, Raghav Juyal, Jackie Shroff, Arshad Warsi, Abhay Verma and Akshay Oberoi with Deepika Padukone, Anil Kapoor, and Rani Mukerji in special appearances. The film follows a ruthless assassin who trains a young woman seeking revenge for her parents' deaths. As they pursue those responsible, they become entangled in the criminal underworld, where shifting alliances force him to confront his violent past and personal losses.",
+      "views": 196178,
+      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
       "thumbnail": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Fireworks_on_New_Year%27s_Eve_in_a_small_Swabian_village_%281%29%2C_brightened.jpg/330px-Fireworks_on_New_Year%27s_Eve_in_a_small_Swabian_village_%281%29%2C_brightened.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 330,
-        "height": 186
+        "url": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 283,
+        "height": 354
       },
-      "researched_on": "2027-01-01",
-      "summary": "Page views spiked because 31 December 2026 was New Year's Eve, the day the article covers, and readers looked it up alongside the night's celebrations. Local outlets in the United States were publishing guides to fireworks, parties and midnight countdowns for the evening. Coverage also pointed to large events such as the Times Square ball drop and Las Vegas fireworks, which draw attention to the holiday's traditions.",
+      "researched_on": "2026-12-25",
+      "summary": "King, Shah Rukh Khan's action thriller, opened in Indian and international cinemas on 24 December 2026, which is the day the page received its traffic. Reports say the film earned about Rs 99 crore worldwide on its first day, and the trailer and advance bookings had drawn attention in the preceding weeks. Interest also reflects the film's casting of Suhana Khan in her feature debut and its high-profile supporting cast, including Deepika Padukone, Abhishek Bachchan and Anil Kapoor.",
       "news": [
         {
-          "url": "https://www.tampabay28.com/news/region-hillsborough/new-years-eve-2026-where-to-celebrate-watch-fireworks-across-tampa-bay",
-          "title": "New Year's Eve 2026: Where to celebrate, watch fireworks across Tampa Bay",
-          "source": "Tampa Bay 28",
-          "date": ""
+          "url": "https://www.india.com/entertainment/bollywood/king-box-office-collection-day-1-shah-rukh-khan-suhana-khans-action-entertainer-falls-short-of-pathaan-and-jawan-records-check-earnings-8556708/",
+          "title": "King box office collection Day 1: Shah Rukh Khan, Suhana Khan's action entertainer falls short of Pathaan and Jawan records- Check earnings",
+          "source": "India.com",
+          "date": "2026-12-24"
         },
         {
-          "url": "https://leooperations.com/guides/best-new-years-eve-celebrations-usa/",
-          "title": "The best New Year's Eve celebrations in the USA for 2026: where to go, when it starts and how to photograph it",
-          "source": "LEO Operations",
-          "date": ""
+          "url": "https://www.siasat.com/king-first-day-collection-king-box-office-collection-worldwide-day-1-shah-rukh-khan-3607700/",
+          "title": "King box office collection day 1: Did SRK hit Rs 100 cr mark?",
+          "source": "Siasat",
+          "date": "2026-12-24"
         },
         {
-          "url": "https://allevents.in/blog/best-new-years-eve-events-usa-2026",
-          "title": "12 Best New Year's Eve Events in the USA for 2026",
-          "source": "AllEvents",
-          "date": ""
+          "url": "https://www.esquireindia.co.in/entertainment/at-the-movies/king-advance-booking-cast-plot-runtime-release-date-shah-rukh-khan-suhana-khan-anil-kapoor-deepika-padukone",
+          "title": "King Advance Booking, Cast, Plot, Runtime: Shah Rukh Khan's Action Thriller Gears Up For Christmas Eve Opening",
+          "source": "Esquire India",
+          "date": "2026-12-23"
         },
         {
-          "url": "https://www.cbsnews.com/amp/texas/news/new-year-2026-celebrations-around-world-photos-fireworks",
-          "title": "New Year's Eve 2026 celebrations kick off as the new year dawns around the world",
-          "source": "CBS News",
+          "url": "https://www.outlookindia.com/art-entertainment/shah-rukh-khan-unveils-king-poster-film-set-for-december-24-2026-release",
+          "title": "Shah Rukh Khan Unveils King Poster; Film Set for December 24, 2026 Release",
+          "source": "Outlook India",
           "date": ""
         }
       ],
       "search_links": {
-        "news": "https://news.google.com/search?q=New%20Year%27s%20Eve&hl=en"
+        "news": "https://news.google.com/search?q=King%20%282026%20film%29&hl=en"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Werwulf",
+      "display_title": "<i>Werwulf</i>",
+      "description": "2026 film by Robert Eggers",
+      "extract": "Werwulf is a 2026 period folk horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón. It stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in early fourteenth-century England, the film follows a village haunted by a beast that threatens the safety of a man and his family.",
+      "views": 183810,
+      "url": "https://en.wikipedia.org/wiki/Werwulf",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 260,
+        "height": 383
+      },
+      "researched_on": "2026-12-25",
+      "summary": "Werwulf, Robert Eggers' folk horror film, is drawing readers because it opens in US theaters on Christmas Day, 25 December 2026, with reviews appearing just before the release. The film, set in 14th-century England and starring Aaron Taylor-Johnson, Willem Dafoe and Lily-Rose Depp, follows a town hunted by a beast that threatens a man and his family. Critical reaction has been mixed, and the film's December 9 premiere in Los Angeles and its planned January 1, 2027 UK release add to the interest.",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-reviews-roundup-critics-aaron-taylor-johnson-horror-1236782996/",
+          "title": "'Werwulf' Gets Mixed Reviews: Here's What the Critics Are Saying",
+          "source": "The Hollywood Reporter",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://avclub.com/werwulf-review-robert-eggers-aaron-taylor-johnson-werewolf-horror",
+          "title": "Monsters and magic dwell inside us in Robert Eggers' brutal, esoteric Werwulf",
+          "source": "The A.V. Club",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://qz.com/robert-eggers-werwulf-from-nosferatu-follow-up-to-dec-25-release",
+          "title": "Robert Eggers' Werwulf moved from idea to Dec. 25 release in theaters",
+          "source": "Quartz",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.broadwayworld.com/bwwtv/article/Robert-Eggers-Aaron-Taylor-Johnson-and-Willem-Dafoe-Attend-WERWULF-Premiere-in-Los-Angeles-20261210",
+          "title": "Robert Eggers, Aaron Taylor-Johnson and Willem Dafoe Attend WERWULF Premiere in Los Angeles",
+          "source": "BroadwayWorld",
+          "date": "2026-12-10"
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Werwulf&hl=en"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Journey (band)",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Journey (band)</span></span>",
+      "description": "American rock band",
+      "extract": "Journey is an American rock band formed in San Francisco in 1973 by former members of Santana, the Steve Miller Band, and Frumious Bandersnatch. The band as of 2027 consists of Neal Schon on guitars and vocals; Jonathan Cain on keyboards, guitars and vocals; Arnel Pineda on lead vocals; Jason Derlatka on keyboards and vocals; Todd Jensen on bass and vocals; and Brian Tichy on drums.",
+      "views": 147476,
+      "url": "https://en.wikipedia.org/wiki/Journey_(band)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Journey_publicity_photo_2013.jpg/330px-Journey_publicity_photo_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 376
+      },
+      "summary": "Interest in Journey is most likely driven by the sudden death of drummer and vocalist Deen Castronovo, which was announced on December 13, 2026. Castronovo had stepped away from the band weeks earlier to focus on his health, after a demanding year of touring. The death came as the band's lineup was already in the news ahead of its 2026 farewell tour, with Neal Schon and others publicly clarifying who would perform.",
+      "news": [
+        {
+          "url": "https://ktla.com/news/journey-drummer-dies-suddenly-just-weeks-after-leaving-bandup/",
+          "title": "Journey drummer dies suddenly just weeks after leaving band",
+          "source": "KTLA",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://ultimateclassicrock.com/journey-final-tour-lineup/",
+          "title": "Speculation Surrounds Journey's Lineup Ahead of Final Tour",
+          "source": "Ultimate Classic Rock",
+          "date": ""
+        },
+        {
+          "url": "https://americansongwriter.com/journeys-new-drummer-reveals-he-played-deen-castronovos-drum-kit-during-his-new-years-eve-debut",
+          "title": "Journey's New Drummer Reveals He Played Deen Castronovo's Drum Kit During His New Year's Eve Debut",
+          "source": "American Songwriter",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://abcnews.com/GMA/Culture/journey-drummer-deen-castronovo-dies-62-after-medical/story?id=138889712",
+          "title": "Journey drummer Deen Castronovo dies at 62 after medical emergency",
+          "source": "ABC News",
+          "date": "2026-12-13"
+        }
+      ],
+      "researched_on": "2027-01-02",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Journey%20%28band%29&hl=en"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Harry Potter (TV series)",
+      "display_title": "<i>Harry Potter</i> (TV series)",
+      "description": "HBO fantasy television series",
+      "extract": "Harry Potter is a fantasy television series developed by Francesca Gardiner for HBO, based on the book series by J. K. Rowling. It is the second screen adaptation of the books, following the film series distributed by Warner Bros. Pictures, and is part of the Wizarding World franchise. Produced by HBO Entertainment, Brontë Film & TV, Heyday Television, and Warner Bros. Television, the series stars Dominic McLaughlin as Harry Potter, with Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley. The cast also includes Nick Frost as Rubeus Hagrid, John Lithgow as Albus Dumbledore, Janet McTeer as Minerva McGonagall, and Paapa Essiedu as Severus Snape, among others.",
+      "views": 145876,
+      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 158
+      },
+      "researched_on": "2026-12-26",
+      "summary": "Interest is driven by the series' premiere on Christmas Day 2026, when the first two episodes debut on HBO and HBO Max. The page's traffic spike coincides with the launch of HBO's adaptation of Harry Potter and the Philosopher's Stone, the first season of an eight-episode series. A final trailer released in early December 2026 built additional anticipation for the premiere.",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/",
+          "title": "Where to Watch 'Harry Potter and the Philosopher's Stone' TV Series",
+          "source": "The Hollywood Reporter",
+          "date": ""
+        },
+        {
+          "url": "https://www.tvline.com/2339477/harry-potter-season-1-hbo-final-trailer-voldemort-peeves/",
+          "title": "HBO's Harry Potter Series Reveals Voldemort And Peeves In Final Season 1 Trailer — Watch",
+          "source": "TVLine",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://mugglenet.com/resources/harry-potter-tv-series-trailers-teasers/",
+          "title": "HBO's Harry Potter TV Series Trailers and Teasers",
+          "source": "MuggleNet",
+          "date": ""
+        },
+        {
+          "url": "https://www.fanbolt.com/185197/harry-potter-hbo-series-release-date/",
+          "title": "When Does the 'Harry Potter' HBO Series Come Out? Release Date, Cast and Episode Schedule",
+          "source": "FanBolt",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Harry%20Potter%20%28TV%20series%29&hl=en"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Irandu Vaanam",
+      "display_title": "<i>Irandu Vaanam</i>",
+      "description": "2026 Indian film",
+      "extract": "Irandu Vaanam is a 2026 Indian Tamil-language romantic fantasy drama film written and directed by Ram Kumar. Produced by Sathya Jyothi Films, the film stars Vishnu Vishal and Mamitha Baiju as a teacher and a radio jockey who form an unlikely bond through a community radio station, helping each other navigate life's challenges.",
+      "views": 141203,
+      "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+      "thumbnail": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 240,
+        "height": 300
+      },
+      "researched_on": "2026-12-28",
+      "summary": "Interest is most likely driven by the film's theatrical release worldwide on December 25, 2026, which fell on Christmas after an earlier postponement from October. Reports also say Netflix has reportedly acquired the streaming rights, which may be adding to curiosity about the film. The page shows the film's cast, Vishnu Vishal and Mamitha Baiju, and its director, Ram Kumar, whose earlier films include Ratsasan.",
+      "news": [
+        {
+          "url": "https://www.keralatv.in/irandu-vaanam-ott-release-date-platform/",
+          "title": "Irandu Vaanam OTT Release Date – Netflix Reportedly Secures Streaming Rights of Mamitha Baiju's Latest Tamil Movie",
+          "source": "Kerala TV",
+          "date": ""
+        },
+        {
+          "url": "https://www.dtnext.in/entertainment/cinema/vishnu-vishal-mamitha-baijus-irandu-vaanam-to-now-hit-screens-on-december-25",
+          "title": "Vishnu Vishal, Mamitha Baiju's 'Irandu Vaanam' to now hit screens on December 25",
+          "source": "DT Next",
+          "date": ""
+        },
+        {
+          "url": "https://www.hollywoodreporterindia.com/features/insight/irandu-vaanam-mamitha-baiju-vishnu-vishal-fantasy-romance-set-for-christmas-release",
+          "title": "Irandu Vaanam set for Christmas release: Vishnu Vishal and Mamitha Baiju's fantasy romance",
+          "source": "The Hollywood Reporter India",
+          "date": ""
+        },
+        {
+          "url": "https://www.newsbytesapp.com/news/entertainment/vishnu-vishal-s-irandu-vaanam-christmas-release/story",
+          "title": "Vishnu Vishal-Mamitha Baiju's 'Irandu Vaanam' to release on Christmas",
+          "source": "NewsBytes",
+          "date": ""
+        }
+      ],
+      "search_links": {
+        "news": "https://news.google.com/search?q=Irandu%20Vaanam&hl=en"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Steve Perry",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Steve Perry</span></span>",
+      "description": "American singer and songwriter (born 1949)",
+      "extract": "Stephen Ray Perry is an American singer and songwriter. He was the lead singer and frontman of the rock band Journey during their most successful years from 1977 to 1987, and again from 1995 to 1998. He wrote or co-wrote several Journey hit songs, including \"Any Way You Want It\", \"Don't Stop Believin'\", \"Open Arms\", \"Who's Crying Now\", \"Faithfully\" and \"Separate Ways \". Perry had a solo career from the mid-1980s to the mid-1990s, made sporadic appearances in the 2000s, and returned to music full-time in 2018.",
+      "views": 140570,
+      "url": "https://en.wikipedia.org/wiki/Steve_Perry",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Steve_Perry%2C_cropped_from_Steve_Perry_%26_Efrim_Manuel_Manuck_03.jpg/330px-Steve_Perry%2C_cropped_from_Steve_Perry_%26_Efrim_Manuel_Manuck_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 462
+      },
+      "summary": "Interest in Steve Perry is most likely tied to Journey's \"Final Frontier\" farewell tour, which drew attention to Perry in early 2026 after bandmate Jonathan Cain said Perry was considering a guest appearance, and Perry publicly denied it. No specific news event dated to January 1, 2027 turned up in my results, so the high traffic may also reflect New Year's Day listening to Journey's best-known songs, such as \"Don't Stop Believin',\" which Perry co-wrote. The most recent coverage I could confirm dates from early 2026.",
+      "news": [
+        {
+          "url": "https://variety.com/2026/music/news/steve-perry-not-true-appear-journey-tour-1236668103/",
+          "title": "Steve Perry Says He Won't Sing With Journey, After the Band Floats It",
+          "source": "Variety",
+          "date": "2026-02-20"
+        },
+        {
+          "url": "https://www.livenowfox.com/news/singer-stever-perry-sets-record-straight-says-rumors-hes-rejoining-journey-not-true",
+          "title": "Singer Steve Perry sets the record straight, says rumors he's rejoining Journey not true",
+          "source": "LiveNOW from FOX",
+          "date": ""
+        },
+        {
+          "url": "https://www.sfchronicle.com/entertainment/article/steve-perry-journey-reunion-21368831.php",
+          "title": "Journey farewell tour will not include Steve Perry",
+          "source": "San Francisco Chronicle",
+          "date": ""
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/music/articles/steve-perry-shuts-down-journey-160000804.html",
+          "title": "Journey farewell tour will not include Steve Perry",
+          "source": "Yahoo Entertainment",
+          "date": ""
+        }
+      ],
+      "researched_on": "2027-01-02",
+      "search_links": {
+        "news": "https://news.google.com/search?q=Steve%20Perry&hl=en"
       }
     },
     {
       "rank": 10,
-      "title": "National Payments Corporation of India",
-      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">National Payments Corporation of India</span></span>",
-      "description": "Indian public sector company",
-      "extract": "National Payments Corporation of India (NPCI) is an Indian public sector company that operates retail payments and settlement systems in India. The organization is an initiative of the Reserve Bank of India (RBI) and the Indian Banks' Association (IBA) under the provisions of the Payment and Settlement Systems Act, 2007, for creating a robust payment and settlement infrastructure in India.",
-      "views": 89898,
-      "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
-      "thumbnail": null,
-      "researched_on": "2026-12-30",
-      "summary": "Interest is likely driven by reports that the National Payments Corporation of India (NPCI) may again postpone the 30% market-share cap on third-party UPI apps, with the December 31, 2026 deadline expected to move to December 31, 2027. Coverage of the cap and of the deferred rollout of a proposed merchant discount rate (MDR) on UPI has kept the company in the news in the days before the spike. A government reply in the Rajya Sabha on December 22 confirmed the MDR rollout had been deferred, and no official announcement on the cap had been made at the time of the reports.",
+      "title": "Andy Cohen",
+      "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andy Cohen</span></span>",
+      "description": "American radio and television talk show host (born 1968)",
+      "extract": "Andrew Joseph Cohen is an American radio and television talk show host, producer, and writer. He is the host and executive producer of The Real Housewives franchise and Bravo's late night talk show, Watch What Happens Live! He also hosts a two-hour show with co-host John Hill twice a week on SiriusXM.",
+      "views": 139180,
+      "url": "https://en.wikipedia.org/wiki/Andy_Cohen",
+      "thumbnail": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/AndyCohen-byPhilipRomano2.jpg/330px-AndyCohen-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 330,
+        "height": 496
+      },
+      "summary": "Andy Cohen is in the news because he announced his engagement to businessman Kevin Sobieski on December 31, 2026, just before hosting CNN's New Year's Eve Live. The announcement drew wide coverage, and readers are likely looking up the host's personal life. Cohen also discussed the proposal on air with co-host Anderson Cooper, and he appeared on the broadcast for the tenth year in a row.",
       "news": [
         {
-          "url": "https://www.newsbytesapp.com/news/business/npci-may-push-3rd-party-upi-app-cap-to-2027/tldr",
-          "title": "NPCI may push 3rd-party UPI app cap to 2027",
-          "source": "NewsBytes",
-          "date": "2026-12-29"
+          "url": "https://www.rte.ie/entertainment/2027/0101/1604462-andy-cohen/",
+          "title": "The Real Housewives host Andy Cohen announces engagement to businessman Kevin Sobieski",
+          "source": "RTÉ",
+          "date": "2027-01-01"
         },
         {
-          "url": "https://m.thewire.in/article/banking/npci-likely-to-defer-enforcement-of-30-upi-market-cap-deadline-for-third-time-report",
-          "title": "NPCI Likely to Defer Enforcement of 30% UPI Market Cap Deadline For Third Time: Report",
-          "source": "The Wire",
-          "date": ""
+          "url": "https://deadline.com/2026/12/andy-cohen-details-proposal-new-years-eve-anderson-cooper-1237261151/",
+          "title": "Andy Cohen Details Proposal During New Year's Eve Coverage With Anderson Cooper",
+          "source": "Deadline",
+          "date": "2026-12-31"
         },
         {
-          "url": "https://www.medianama.com/2026/12/223-npci-defers-upi-mdr-implementation-deferred/",
-          "title": "NPCI defers UPI MDR rollout indefinitely, leaving fintech firms in limbo",
-          "source": "MediaNama",
-          "date": "2026-12-24"
+          "url": "https://abcnews.com/GMA/Culture/andy-cohen-announces-engagement-kevin-sobieski/story?id=139287289",
+          "title": "Andy Cohen announces engagement to Kevin Sobieski",
+          "source": "ABC News",
+          "date": "2026-12-31"
         },
         {
-          "url": "https://inc42.com/buzz/npci-likely-to-defer-upi-market-cap-deadline-amid-mdr-uncertainty-report/",
-          "title": "NPCI Likely To Defer UPI Market Cap Deadline Amid MDR Uncertainty: Report",
-          "source": "Inc42",
-          "date": "2026-12-01"
+          "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/andy-cohen-engaged-kevin-sobieski-1236787934/",
+          "title": "Andy Cohen Is Engaged to Kevin Sobieski",
+          "source": "The Hollywood Reporter",
+          "date": "2026-12-31"
         }
       ],
+      "researched_on": "2027-01-02",
       "search_links": {
-        "news": "https://news.google.com/search?q=National%20Payments%20Corporation%20of%20India&hl=en"
+        "news": "https://news.google.com/search?q=Andy%20Cohen&hl=en"
       }
     }
   ]
